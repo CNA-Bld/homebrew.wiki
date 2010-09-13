@@ -157,6 +157,8 @@ Exit out of the interactive shell.
 
 The v is for verbose, the d debug. Debug mode dumps you to an interactive shell if the build fails so you can try to figure out what went wrong.
 
+Check the top of the <code>./configure</code> output, if applicable! Some configure scripts do not recognize <code>--disable-debug</code>. If you see a warning about it, remove the option from the formula.
+
 h2. A Quick Word on Naming
 
 Name the formula like the project markets the product. So it is pkg-config not pkgconfig, it is sdl_mixer not sdl-mixer or sdlmixer. The exception is eg. Apache Ant. Apache stick Apache in front of everything, but we use the formula name "ant". We only include the prefix in cases like: GNUplot and GNU Go. The former because it is part of the name. The latter is because everyone calls it GNU go, nobody refers to GNU's Go as merely Go. The word Go is too common and there are too many implementations of it.
