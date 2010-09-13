@@ -1,3 +1,7 @@
+h2. How do I contribute to Homebrew?
+
+See the [[Formula Cookbook]].
+
 h2. Why do you "make install" rather than "make" and then "make install" separately?
 
 It saves time, eg. Qt is about 40 seconds faster to build without the separate steps. However some projects won't build this way because their Makefile dependencies aren't set right, so beware!
