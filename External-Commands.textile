@@ -44,3 +44,7 @@ h1. User-submitted commands
 h2. brew-more
 
 Scrapes a formula's homepage to get more information: "http://gist.github.com/475200":http://gist.github.com/475200
+
+h2. brew-refresh
+
+Does brew update followed by brew outdated: "http://github.com/mrtazz/homebrew/commit/db89633be8953ab1a674d31d311ee0c55269dba3":http://github.com/mrtazz/homebrew/commit/db89633be8953ab1a674d31d311ee0c55269dba3
