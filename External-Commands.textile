@@ -14,7 +14,7 @@ In both cases, the command file should be <code>+x</code> (executable) and live 
 
 h2. Ruby Commands.
 
-An external command <code>foo<code> implemented as a Ruby command should be named <code>brew-foo</code>. The command is executed by doing a <code>require</code> on the full pathname. As the command is require'd, it has full access to the Homebrew "environment", ie, all global variables and modules that any internal command has access to.
+An external command <code>foo</code> implemented as a Ruby command should be named <code>brew-foo.rb</code>. The command is executed by doing a <code>require</code> on the full pathname. As the command is require'd, it has full access to the Homebrew "environment", ie, all global variables and modules that any internal command has access to.
 
 The command may <code>Kernel.exit</code> with a status code if it needs to; if it doesn't explicitly exit then Homebrew will return 0.
 
