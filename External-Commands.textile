@@ -1,4 +1,3 @@
-
 h1. Overview
 
 Homebrew, like Git, supports *external commands*. This lets you create new commands that can be run like:
@@ -11,7 +10,7 @@ h1. Command Types
 
 External commands come in two flavors, Ruby commands and shell scripts.
 
-In both cases, the command file should be <code>+x<code> (executable) and live somewhere in your <code>$PATH</code>. (Homebrew internally finds commands with <code>which</code>.)
+In both cases, the command file should be <code>+x</code> (executable) and live somewhere in your <code>$PATH</code>. (Homebrew internally finds commands with <code>which</code>.)
 
 h2. Ruby Commands.
 
