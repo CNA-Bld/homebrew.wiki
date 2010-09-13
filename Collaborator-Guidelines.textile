@@ -102,7 +102,7 @@ Send mxcl a message telling him to pull your branch. mxcl will not install formu
 
 h1. Prefer binaries for large projects
 
-Building large projects is error prone. We just end up with a greater support burden. Prefer binary distributions but with common sense:
+Building large projects is error prone (and blimey they can take forever to build!) We just end up with a greater support burden. Prefer binary distributions but with common sense:
 
 1. MySQL for instance is faster due to the compile flags we use than the binary (there was tests done in an issue somewhere)
 2. If the extracted product is non flexible and doesn't work well with Homebrew's layout/mindset
