@@ -4,9 +4,9 @@ Someone needs to write some nice blog entries on using Homebrew and link them fr
 
 h2. Contributing Formula
 
-Fork, clone, <code>brew create</code>, commit, push, and "request a merge":http://github.com/mxcl/homebrew/issues.
+In summary: fork, clone, <code>brew create</code>, commit, push, and "request a merge":http://github.com/mxcl/homebrew/issues.
 
-The [[Formula Cookbook]] is an exhaustive guide to creating and submitting Homebrew package descriptions.
+In depth: [[Formula Cookbook]].
 
 h2. Arenas for Discussion
 
