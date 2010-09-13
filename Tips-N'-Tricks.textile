@@ -1,0 +1,1 @@
+* If you need something out of the path quickly just do `brew unlink foo'. This can be useful if some package can't build against the version of some package you have linked into /usr/local, or other such conflicts.
