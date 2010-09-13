@@ -1,0 +1,20 @@
+Evenutally, you'll be able to type "man brew", but for now, this wiki entry may help you learn the ropes.
+
+|_. Command |_. Consequence |
+| brew install | Lists all formula that you can install |
+| brew install foo | Installs foo |
+| brew list | Lists all install formula |
+| brew list foo | Lists the installed files for foo |
+| brew info | Summarises all installed Homebrew packages |
+| brew info foo | Gives all available information for installed or not installed formula foo |
+| brew home | Open's Homebrew's homepage in your default browser |
+| brew home foo | Opens foo's homepage in your default browser |
+| brew remove foo | Uninstalls foo |
+| brew make http://bar.com/foo-0.1.tgz | Generates a formula for foo and opens it in TextMate [1] |
+| brew link foo | Symlinks all of foo's installed files into the Homebrew prefix [2] |
+| brew unlink foo | Unsymlinks foo from the Homebrew prefix |
+| brew prune | Removes dead symlinks from the Homebrew prefix [3] |
+
+[1] Homebrew will attempt to automatically derive the formula name and version, if it fails, you'll have to make your own template. I suggest copying wget's.
+[2] This is done automatically when you install formula. It is useful for DIY installation, or in cases where you want to swap out different versions of the same package that you have installed at the same time.
+[3] This is done automatically when you use brew remove. However again, it can be useful if you are doing DIY installations.
