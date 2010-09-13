@@ -7,12 +7,19 @@ Find a nice blog entry on using Homebrew and link it here.
 * "MacPorts to Homebrew : New Packaging system for Mac OS X":http://abhinay.wordpress.com/2010/01/02/macports-to-homebrew-new-packaging-system-for-mac-os-x/
 
 
-
 h2. Contributing Formula
 
 In summary: fork, clone, <code>brew create</code>, commit, push, and "open a ticket":http://github.com/mxcl/homebrew/issues.
 
 In depth: [[Formula Cookbook]].
+
+
+h2. Extending Homebrew
+
+Either fork, add features, commit, push and "open a ticket":http://github.com/mxcl/homebrew/issues _or_ create a new external command.
+
+In depth: [[External Commands]].
+
 
 h2. Arenas for Discussion
 
