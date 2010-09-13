@@ -120,7 +120,7 @@ Edit @~/.cpan/CPAN/MyConfig.pm@ and amend this section:
 
 h2. EasyInstall
 
-Note that this method does not work that well if you use @virtualenv@: the @~/.pydistutils.cfg@ file will overwrite the virtual environment install location.
+Note that this method does not work that well if you use @virtualenv@: the @~/.pydistutils.cfg@ file will overwrite the virtual environment install location. See "issue 1061":http://github.com/mxcl/homebrew/issues#issue/1061 for more details.
 
 <pre>
 echo '[install]
