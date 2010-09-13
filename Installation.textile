@@ -1,10 +1,8 @@
 Installing Homebrew is as simple as extracting its tarball. But there's some other stuff you should know:
 
-h1. Brewing requires Xcode *with X11*
+h1. Most brewing requires Xcode *with X11*
 
-"Download Xcode":https://connect.apple.com.
-
-If you have an old version of Xcode installed, you should upgrade to the latest or you are almost certainly going to get build trouble.
+"Download Xcode":https://connect.apple.com. (Save yourself future woe and upgrade to the latest version now!)
 
 Note that Homebrew itself does not depend on Xcode and not all formula require Xcode. Homebrew will still attempt to install formula if Xcode is not installed; this is so people can create custom Homebrew installations that eg. only install binaries.
 
