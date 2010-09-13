@@ -31,7 +31,7 @@ It is not trivial to tell gem to look in non-standard directories for headers an
 
 h2. Installing to <code>/usr/local</code>
 
-See the "README":http://github.com/mxcl/homebrew/blob/master/README.md for instructions.
+The "README":http://github.com/mxcl/homebrew/blob/master/README.md links to a script that extracts Homebrew into /usr/local and ensures that permissions are set so that you don't have to use sudo when calling <code>brew install</code>. It also has a three liner that will do the same, but more crudely.
 
 If you have any existing stuff installed into <code>/usr/local</code> then Homebrew can happily coexist with these other tools.
 
