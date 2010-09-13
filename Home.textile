@@ -6,8 +6,6 @@ Contributing new formula is easy, just fork, clone, <code>brew create http://exa
 
 The [[Formula Cookbook]] is an exhaustive guide to creating and submitting Homebrew package descriptions.
 
-If you plan to maintain your fork, please read the [[Git Guidelines]].
-
 h2. Arenas for Discussion
 
 "irc://freenode.net#machomebrew":irc://freenode.net#machomebrew
