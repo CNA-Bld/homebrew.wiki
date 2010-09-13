@@ -21,6 +21,8 @@ class Foo <Formula
 end
 </pre>
 
+If that fixes it, please open an "issue":http://github.com/mxcl/homebrew/issues so that we can fix it for everyone.
+
 h2. Still doesn't work?
 
 MacPorts and Fink can break stuff. But it's pretty rare, so feel free to file a bug report rather than uninstall those things first (although uninstalling them later can break stuff you built with homebrew for unfortunate reasons).
