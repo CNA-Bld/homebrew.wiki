@@ -1,4 +1,4 @@
-Eventually, you'll be able to type "man brew", but for now, this wiki entry may help you learn the ropes.
+Use `man brew` to view the manpage.
 
 You can update outdated packages like so:
 
