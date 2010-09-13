@@ -6,14 +6,10 @@ h2. Why does Homebrew download with CURL rather than with Ruby's HTTP lib?
 
 CURL supports an ungodly number of transfer protocols which makes it more useful. It also has been proven by time to be stable and reliable.
 
-h2. I wrote a formula and the deps function is ignored!
-
-Yes, sorry to mislead you with all the deps function in all the formulae, but the dependency resolution is not yet complete. But do add similar signatures for deps to the other packages. That way it'll just start working when we get that functionality written.
-
 h2. Macports sucks because it takes so long to compile everything, why are you doing that?
 
 Well, because we don't duplicate all the stuff that OS X already installs (eg openssl, libz, libxml), generally you will compile an awful lot less stuff with Homebrew. So then it just becomes convenient because you can decide how the software builds. Open Source software is meant to be built from source, it comes with all sorts of options. Binary packages take away your choices.
 
-h2. How about "Gentoo Prefix":http://www.gentoo.org/proj/en/gentoo-alt/prefix/bootstrap-macos.xml ?
+h2. How about "Gentoo Prefix":http://www.gentoo.org/proj/en/gentoo-alt/prefix/bootstrap-macos.xml?
 
 Gentoo Prefix seems pretty cool, but it isn't optimised specfically for Mac users and it duplicates worse than MacPorts, including gcc and all that jazz. Otherwise I'd use it.
