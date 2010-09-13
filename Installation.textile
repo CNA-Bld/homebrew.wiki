@@ -38,7 +38,7 @@ If you have any existing stuff installed into /usr/local then Homebrew can happi
 
 h2. Installing anywhere else
 
-Just grab the master tarball and extract it *anywhere* you like. Homebrew is self-contained and works as it extracts. Just make sure you add the bin directory to your PATH, or always call the brew tool with a full path.
+Just grab the master tarball and extract it *anywhere* you like. Homebrew is self-contained and will install its brews into its extracted directory. Just make sure you add the bin directory to your PATH, or always call the brew tool with a full path.
 
 h1. Sudo
 
@@ -74,3 +74,7 @@ It is worth noting that if you installed somewhere like /usr/local then these
 uninstallation steps will leave that directory exactly like it was before
 Homebrew was installed. Unless you manually added new stuff there, in which
 case those things will still be there too.
+
+h1. Alternate Installation Style
+
+You can also install Homebrew into eg. ~/.homebrew and then symlink the brew command into /usr/local/bin.
