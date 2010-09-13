@@ -1,4 +1,4 @@
-Use `man brew` to view the manpage.
+Use @man brew@ to view the manpage.
 
 You can update outdated packages like so:
 
