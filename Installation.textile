@@ -27,17 +27,17 @@ h2. Do yourself a favour and pick <code>/usr/local</code>
 
 <center><big style='color:red'><b>If you plan to install gems that depend on brews then save yourself a bunch of hassle and install to <code>/usr/local</code>!</b></big></center>
 
-It is not trivial to tell gem to look in non-standard directories for headers and dylibs. If you choose /usr/local, everything “just works!”
+It is not trivial to tell gem to look in non-standard directories for headers and dylibs. If you choose <code>/usr/local</code>, everything “just works!”
 
 h2. Installing to <code>/usr/local</code>
 
 See the "README":http://github.com/mxcl/homebrew/blob/master/README.md for instructions.
 
-If you have any existing stuff installed into /usr/local then Homebrew can happily coexist with these other tools.
+If you have any existing stuff installed into <code>/usr/local</code> then Homebrew can happily coexist with these other tools.
 
 h2. Installing anywhere else
 
-Just grab the master tarball and extract it *anywhere* you like. Homebrew is self-contained and will install its brews into its extracted directory. Just make sure you add the bin directory to your PATH, or always call the brew tool with a full path.
+Just grab the master tarball and extract it *anywhere* you like. Homebrew is self-contained and will install its brews into its extracted directory. Just make sure you add the bin directory to your <code>PATH</code>, or always call the brew tool with a full path.
 
 h1. Sudo
 
@@ -54,7 +54,7 @@ And indeed, I have seen some build scripts try to modify <code>/usr</code> even 
 Also:
 
 # Did you <code>chown root /Applications/TextMate.app</code>? Probably not. So is it that important to <code>chown root wget</code>?
-# You can always sudo install specific packages if you like.
+# You can always <code>sudo install</code> specific packages if you like.
 
 Some stuff should be installed <code>chown root</code>. And in those cases install without sudo and then do this:
 
@@ -69,7 +69,7 @@ brew prune
 rm -rf Library .git .gitignore bin/brew README.md
 </pre>
 
-It is worth noting that if you installed somewhere like /usr/local then these
+It is worth noting that if you installed somewhere like <code>/usr/local</code> then these
 uninstallation steps will leave that directory exactly like it was before
 Homebrew was installed. Unless you manually added new stuff there, in which
 case those things will still be there too.
