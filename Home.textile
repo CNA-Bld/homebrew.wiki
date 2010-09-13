@@ -9,7 +9,7 @@ Find a nice blog entry on using Homebrew and link it here.
 
 h2. Contributing Formula
 
-In summary: fork, clone, <code>brew create</code>, commit, push, and "open a ticket":http://github.com/mxcl/homebrew/issues.
+In summary: fork, clone, <code>brew create</code>, commit, push,  <code>brew audit (new-formula)</code> and "open a ticket":http://github.com/mxcl/homebrew/issues.
 
 In depth: [[Formula Cookbook]].
 
