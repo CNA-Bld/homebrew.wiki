@@ -1,8 +1,8 @@
 h1. Terminology
 
-| Formula | The package description | `/usr/local/Library/Formula/foo.rb` |
-| Keg | The installation prefix of a Formula | `/usr/local/Cellar/foo/0.1` |
-| Cellar | All kegs are installed in here | `/usr/local/Cellar` |
+| Formula | The package description | /usr/local/Library/Formula/foo.rb |
+| Keg | The installation prefix of a Formula | /usr/local/Cellar/foo/0.1 |
+| Cellar | All kegs are installed in here | /usr/local/Cellar |
 
 h1. Basic Instructions
 
