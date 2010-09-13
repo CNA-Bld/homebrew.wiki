@@ -289,7 +289,7 @@ Small patches should be put in the formula:
 class Foo < Formula
   def patches
     # fixes your mum (she was b0rked)
-    :p2 => DATA
+    DATA
   end
 end
 
