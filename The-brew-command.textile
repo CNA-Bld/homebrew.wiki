@@ -1,7 +1,7 @@
 Evenutally, you'll be able to type "man brew", but for now, this wiki entry may help you learn the ropes.
 
 |_. Command |_. Consequence |
-| brew install | Lists all formula that you can install |
+| brew search | Lists all formula that you can install |
 | brew install foo | Installs foo |
 | brew list | Lists all install formula |
 | brew list foo | Lists the installed files for foo |
