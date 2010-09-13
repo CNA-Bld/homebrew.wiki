@@ -1,6 +1,10 @@
 h1. Dude! My formula doesn't build!
 
-h2. Uninstall Macports and Fink
+h2. `brew doctor`
+
+Run the <code>brew doctor</code> command to do a sanity check on your configuration.
+
+h2. Uninstall MacPorts and Fink
 
 For example yesterday I edited the configure script for CouchDB, it had a hard coded addition to the include path of /opt/local. Which means that it if you have MacPorts installed there the CouchDB build system will use libraries and headers that are installed there, and there's nothing Homebrew can do. Building C and C++ is ridiculously complicated, any number of things can go wrong, it's pretty common to get conflicts between different versions of the same library. Or for a build tool to use the wrong version of a library.
 
