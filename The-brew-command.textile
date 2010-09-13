@@ -25,7 +25,7 @@ You can update outdated packages like so:
 | @brew link foo@ | Symlinks all of foo's installed files into the Homebrew prefix [2] |
 | @brew unlink foo@ | Unsymlinks foo from the Homebrew prefix |
 | @brew prune@ | Removes dead symlinks from the Homebrew prefix [3] |
-| @brew outdated@ | Shows formula that have an updated version available |
+| @brew outdated@ | Shows formula that have an updated version available . To install the new version of foo: @brew install foo@|
 | @brew --config@ | Print some useful system configuration to the console |
 | @brew --prefix@ | Display the real path to your Homebrew prefix (Usually /usr/local) |
 | @brew --prefix (formula)@ | Display the path where this formula is installed |
