@@ -31,9 +31,18 @@ It is not trivial to tell gem to look in non-standard directories for headers an
 
 h2. Installing to <code>/usr/local</code>
 
-The "README":http://github.com/mxcl/homebrew/blob/master/README.md links to a script that extracts Homebrew into /usr/local and ensures that permissions are set so that you don't have to use sudo when calling <code>brew install</code>. It also has a three liner that will do the same, but more crudely.
-
 If you have any existing stuff installed into <code>/usr/local</code> then Homebrew can happily coexist with these other tools.
+
+"This script":http://gist.github.com/323731 does a standard install and ensures that you can brew without sudo.
+
+If you prefer three-liners and know what you are doing you can just run this:
+<pre>cd /usr/local
+sudo chown -R $USER .
+curl -Lsf http://github.com/mxcl/homebrew/tarball/master | tar xz --strip 1</pre>
+
+If you want to use sudo with brew, then just untar into <code>/usr/local</code>
+
+<pre>cd /usr/local && curl -Lsf http://github.com/mxcl/homebrew/tarball/master | sudo tar xz --strip 1</pre>
 
 h2. Installing anywhere else
 
