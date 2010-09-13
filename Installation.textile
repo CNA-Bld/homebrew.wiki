@@ -1,3 +1,9 @@
+h1. Requirements
+
+Xcode *with X11*
+
+You must install X11 for some formula to build correctly.
+
 h1. Location
 
 You can put Homebrew anywhere, but some choices are better than others:
