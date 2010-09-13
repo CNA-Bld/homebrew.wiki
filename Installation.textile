@@ -1,6 +1,6 @@
 h1. Location
 
-You can put Homebrew anyway, but some choices are better than others.
+You can put Homebrew anywhere, but some choices are better than others:
 
 * Avoid directories with spaces in. Homebrew tries to make this work, but some build scripts for external projects are bad, and fail.
 * Avoid `/opt/local` and `/sw`. These directories are already used by MacPorts and Fink. Some tools expect to find those tools there and fail if there is something else there. Some build scripts expect the same.
