@@ -41,11 +41,10 @@ Homebrew will happily coexist with any existing stuff you have installed in <cod
 
 If you're the DIY sort and know what you are doing then you can just run this:
 
-<pre>cd /usr/local
-sudo chown -R $USER .
-curl -Lsf http://github.com/mxcl/homebrew/tarball/master | tar xz --strip 1</pre>
+<pre>sudo chown -R $USER /usr/local
+curl -Lsf http://github.com/mxcl/homebrew/tarball/master | tar xz --strip 1 -C/usr/local</pre>
 
-If you are happy to sudo your brews, then just untar into <code>/usr/local</code>
+If you are happy to sudo your brews, then just untar into <code>/usr/local</code>:
 
 <pre>curl -Lsf http://github.com/mxcl/homebrew/tarball/master | sudo tar xvz --strip 1 -C/usr/local</pre>
 
