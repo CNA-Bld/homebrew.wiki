@@ -1,0 +1,8 @@
+h1. Location
+
+You can put Homebrew anyway, but some choices are better than others.
+
+* Avoid directories with spaces in. Homebrew tries to make this work, but some build scripts for external projects are bad, and fail.
+* Avoid `/opt/local` and `/sw`. These directories are already used by MacPorts and Fink. Some tools expect to find those tools there and fail if there is something else there. Some build scripts expect the same.
+
+/usr/local is a good choice because it is already in your path and build scripts and build systems automatically look there for libraries and headers. But, extending your PATH is easy, and if you only ever install things with Homebrew you don't have to worry about build scripts finding your Homebrew libraries.
