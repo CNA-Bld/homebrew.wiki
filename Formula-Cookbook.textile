@@ -102,6 +102,21 @@ Exit out of the interactive shell.
 
 The v is for verbose, the d debug. Debug mode dumps you to an interactive shell if the build fails so you can try to figure out what went wrong.
 
+h2. A Quick Word on Naming
+
+Name the formula like the project markets the product. So it is pkg-config not pkgconfig, it is sdl_mixer not sdl-mixer or sdlmixer. The exception is eg. Apache Ant. Apache stick Apache in front of everything, but we use the formula name "ant". We only include the prefix in cases like: GNUplot and GNU Go. The former because it is part of the name. The latter is because everyone calls it GNU go, nobody refers to GNU's Go as merely Go. The word Go is too common and there are too many implementations of it.
+
+If you're not sure about the name check the homepage, and check the wikipedia page. If you're still not sure then just commit I'll apply some arbitrary rule and make a decision ;)
+
+When importing classes Homebrew will require the formula file and then create an instance of the class. It does this by assuming the formula name can be directly converted the the Class name using a regexp. The rules are simple:
+
+| foo-bar.rb | FooBar |
+| foobar.rb | Foobar |
+
+Thus if you change the name of the class you must also rename the file. Filenames should be all lowercase.
+
+Add aliases with the <code>aka</code> function.
+
 h2. Submit to Homebrew
 
 Everything is built on git, so contribution is easy:
