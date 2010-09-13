@@ -6,6 +6,20 @@ Homebrew is a lot more flexible than MacPorts, and thus you can easily break sou
 
 h1. Troubleshooting when contributing
 
+Add the following to your formula one at a time. Most problems are related to one of these three:
+
+<code>
+class Foo <Formula
+  def skip_clean?; true end
+  def install
+    ENV.gcc_4_2
+    ENV.no_optimization
+    system "make"  # separate make and make install steps
+    system "make install"
+  end
+end
+</code>
+
 h2. Version detection fails
 
 Homebrew tries to automatically determine the version from the url in order to save on duplication. If the tarball has a funny name though, you may have to assign the version member:
