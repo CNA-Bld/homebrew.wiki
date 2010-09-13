@@ -1,6 +1,6 @@
 h2. tl;dr
 
-@ruby -e "$(curl -# http://gist.github.com/raw/323731/install_homebrew.rb)"@
+@ruby -e "$(curl http://gist.github.com/raw/323731/install_homebrew.rb)"@
 
 Run that[1] and then "install Xcode":http://developer.apple.com/technologies/xcode.html.
 
