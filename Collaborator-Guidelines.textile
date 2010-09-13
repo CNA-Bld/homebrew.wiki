@@ -11,6 +11,10 @@ You don't even need to test it builds. You should. But if time is problematic it
 
 Checking the deps is important because they will likely stick around forever. Nobody really checks if they are necessary or not. Use the :optional and :recommended modifiers as appropriate.
 
+Depend on as little stuff as possible. Avoid X11 functionality unless it is required. Eg. we build Wireshark, but not the monolithic GUI. If users want that, they should just grab the DMG that Wireshark provide themselves.
+
+Homebrew is about UNIX software. Stuff that builds to a .app should be accepted frugally. That is, rarely.
+
 h1. Naming
 
 The name is really the only important bit, because we can't change it after.
