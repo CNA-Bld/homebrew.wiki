@@ -1,3 +1,13 @@
+h1. Quick Review
+
+This is all that really matters:
+
+* Ensure the name is correct, this cannot really be changed later, so it must be right the first time!
+* Add aliases
+* Ensure it is not a dupe of anything that comes with OS X, or anything that can be installed with gem, cpan or pip.
+
+You don't even need to test it builds. You should. But if time is problematic its better just to get it in there and let someone else test it builds.
+
 h1. Naming
 
 The name is really the only important bit, because we can't change it after.
