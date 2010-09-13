@@ -8,7 +8,7 @@ h1. Most brewing requires Xcode *with X11* and an Intel CPU
 
 "Download Xcode":https://connect.apple.com. (Save yourself future woe and upgrade to the latest version now!)
 
-Note that Homebrew itself does not depend on Xcode and not all formula require Xcode. Homebrew will still attempt to install formula if Xcode is not installed; this is so people can create custom Homebrew installations that eg. only install binaries.
+Note that Homebrew itself does not depend on Xcode and not all formula require Xcode. Homebrew will still attempt to install formula if Xcode is not installed; this is so people can create custom Homebrew installations that eg. only install binaries. Note that some formula depend on having the 10.4 SDK installed as well.
 
 h1. We recommend you delete <code>/usr/local/include</code> and <code>/usr/local/lib</code>
 
