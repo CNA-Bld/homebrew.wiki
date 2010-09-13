@@ -1,4 +1,10 @@
-If your compile isn't working or the formula fails to install for some reason:
+h1. Trobuleshooting as an end-user
+
+Verify you don't have MacPorts or Fink installed and your /usr/local is otherwise clean.
+
+Homebrew is a lot more flexible than MacPorts, and thus you can easily break source compiles if you have installed your own source based packages into some build paths. We request you do some initial detective work before filing an issue.
+
+h1. Troubleshooting when contributing
 
 h2. Version detection fails
 
