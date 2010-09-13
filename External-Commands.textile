@@ -45,7 +45,7 @@ Scrapes a formula's homepage to get more information: "http://gist.github.com/47
 
 h2. brew-refresh
 
-Does brew update followed by brew outdated: "http://gist.github.com/514247
+Does brew update followed by brew outdated: "http://gist.github.com/514247":http://gist.github.com/514247
 
 h2. brew-rebase
 
