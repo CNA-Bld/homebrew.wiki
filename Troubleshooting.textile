@@ -74,7 +74,7 @@ system "make install"
 
 h2. Extremely slow build times
 
-On Snow Leopard we use -O4 optimisation. This can take a very long time for large projects. If that is the case you should use ENV.O3 in your install function.
+On Snow Leopard "we use -O4 optimisation":http://github.com/mxcl/homebrew/blob/master/Library/Homebrew/extend/ENV.rb. This can take a very long time for large projects. If that is the case you should use ENV.O3 in your install function.
 
 h2. Still won't work?
 
