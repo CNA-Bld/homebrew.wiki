@@ -117,7 +117,7 @@ If anything isn't clear you can usually figure it out with some grep and the Lib
 
 h2. HEAD formula
 
-HEAD formula have an alternate URL that users can choose with --HEAD. This URL points to trunk/master/HEAD. It will build the development cutting edge. Specifying it is easy:
+HEAD formula have an alternate URL that users can choose with @--HEAD@. This URL points to trunk/master/HEAD. It will build the development cutting edge. Specifying it is easy:
 
 <pre>
 class Foo < Formula
