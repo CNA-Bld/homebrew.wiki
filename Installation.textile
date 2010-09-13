@@ -16,16 +16,16 @@ h1. Location
 
 You can put Homebrew anywhere, but some choices are better than others:
 
-* Avoid directories that contain spaces. Homebrew tries to make this work—but some build scripts for external projects are bad and fail.
-* Avoid `/opt/local` and `/sw`. These directories are already used by MacPorts and Fink. Some tools and build scripts expect to find things there and get confused if something else is there instead.
+# *Avoid directories that contain spaces*<br>Homebrew tries to make this work, but some build scripts that formula execute don't like spaces.
+# *Avoid <code>/opt/local</code> and <code>/sw</code>*<br>These directories are already used by MacPorts and Fink. Some tools and build scripts expect to find things there and get confused if something else is there instead.
 
 h2. Do yourself a favour and pick /usr/local
 
-# It's easier: /usr/local/bin is already in your PATH
-# It's easier: Tons of build scripts break if their dependencies aren't in either /usr or /usr/local. We fix this for Homebrew formulas (although we don't always test for it), but you'll find that many RubyGems and Python setup scripts break which is something outside our control.
-# It's safe: Apple has conformed to POSIX and left this directory for us. Which means there is no /usr/local directory by default, so there is no need to worry about messing up existing tools.
+# *It's easier*<br>/usr/local/bin is already in your PATH
+# *It's easier*<br>Tons of build scripts break if their dependencies aren't in either /usr or /usr/local. We fix this for Homebrew formulas (although we don't always test for it), but you'll find that many RubyGems and Python setup scripts break which is something outside our control.
+# *It's safe*<br>Apple has conformed to POSIX and left this directory for us. Which means there is no /usr/local directory by default, so there is no need to worry about messing up existing tools.
 
-*If you plan to install gems with dependency brews then save yourself a tonne of pain and install to /usr/local!*
+<center><big style='color:red'><b>If you plan to install gems that depend on brews then save yourself a bunch of hassle and install to /usr/local!</b></big></center>
 
 It is not trivial to tell gem to look in non-standard directories for headers and dylibs. If you choose /usr/local, everything “just works!”
 
