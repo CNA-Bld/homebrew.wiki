@@ -205,6 +205,7 @@ This may seem crazy short, but you'll find that forcing yourself to summarise th
 
 Ensure you reference any GitHub tickets if relevant in the commit message. Homebrew's history is the first thing future contributors will look to when they are trying to understand the current state of formula they are interested in.
 
+<a name="push"></a>
 h2. Push
 
 Now you just need to push back to Github. If you haven't forked Homebrew yet, then the easiest way to do that is with the github gem:
