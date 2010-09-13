@@ -79,7 +79,7 @@ h2. Installing anywhere else
 
 Just grab the master tarball and extract it *anywhere* you like. Homebrew is self-contained and will install its brews into its extracted directory. Just make sure you add the bin directory to your <code>PATH</code>, or always call the brew tool via its full path.
 
-h1. Sudo
+h1(#sudo). Sudo
 
 *tl;dr* Sudo is dangerous, and you installed TextMate.app without sudo anyway.
 
