@@ -318,7 +318,7 @@ Homebrew understands git, svn, and hg URLs, and has a way to specify cvs reposit
 
 h2. Specifying the Download Strategy explicitly
 
-Override the Formula::download_strategy function. Return the class type. Eg:
+Override the @Formula#download_strategy@ function. Return the class type. Eg:
 
 <pre>
 class Foo < Formula
