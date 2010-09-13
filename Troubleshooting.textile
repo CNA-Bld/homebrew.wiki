@@ -1,0 +1,40 @@
+If your compile isn't working or the formula fails to install for some reason:
+
+h2. Version detection fails
+
+Homebrew tries to automatically determine the version from the url in order to save on duplication. If the tarball has a funny name though, you may have to assign the version member:
+
+<code>
+class Foobar
+  version "0.7"
+end
+</code>
+
+h2. Binaries fail when trying to do dynamic library loading at runtime
+
+Homebrew aggressively strips symbols from built binaries. In most cases the only effect of this is smaller resulting binaries, but some times stripping can break executables that use dynamic loading at runtime. In this case, your formula can specify that a given binary should not be stripped; see the Python formula for an example. (When stripped, the python executable fails to load .so based modules.)
+
+h2. Bad Makefiles
+
+Not all projects have makefiles that will run in parallel so try to deparallelize:
+
+<code>ENV.deparallelize</code>
+
+It may help to run make and make install separately:
+
+<code>
+system "make"
+system "make install"
+</code>
+
+h2. Extremely slow build times
+
+On Snow Leopard we use -O4 optimisation. This can take a very long time for large projects. If that is the case you should use ENV.O3 in your install function.
+
+h2. Still won't work?
+
+If you can't get a formula working, then post it to the "Failed Formulae wiki":http://wiki.github.com/brettcannon/homebrew. By doing so you will at least prevent another poor soul from having to go through what you did. And if you are lucky someone might be able to pick up your formula and work off of it and get it working.
+
+Also check out what macports do:
+
+<code>brew create --macports foo</code>
