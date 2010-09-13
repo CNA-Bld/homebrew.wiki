@@ -1,4 +1,10 @@
-Installing Homebrew is as simple as extracting its tarball. But there's some other stuff you should know:
+Installing Homebrew is as simple as extracting its tarball. But there's caveats and stuff.
+
+h1. Quick Install
+
+Just "run this script":http://gist.github.com/323731 and then "install Xcode":http://developer.apple.com/technologies/xcode.html.
+
+Homebrew is now installed in the default and recommended way and you've saved a bunch of reading.
 
 h1. Homebrew requires an Intel CPU and OS X Leopard or higher
 
