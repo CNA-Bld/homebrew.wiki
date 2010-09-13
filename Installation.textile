@@ -10,7 +10,7 @@ Note that Homebrew itself does not depend on Xcode and not all formula require X
 
 h1. Homebrew recommends you delete <code>/usr/local/include</code> and <code>/usr/local/lib</code>
 
-Most likely you've done a bit of "homebrew" installation already. We've had a *lot* of bug reports that are first inexplicable and later it turns out that it's because the user has some of their own libs and headers in /usr/local. Homebrew can't stop gcc and other build tools from using these libraries. Before you install we *strongly* recommend you delete the contents of these two directories.
+Most likely you've done a bit of "homebrew" installation already. We've had a *lot* of bug reports that are first inexplicable and later it turns out that it's because the user has some of their own libs and headers in <code>/usr/local</code>. Homebrew can't stop gcc and other build tools from using these libraries. Before you install we *strongly* recommend you delete the contents of these two directories.
 
 h1. Location
 
@@ -19,17 +19,17 @@ You can put Homebrew anywhere, but some choices are better than others:
 # *Avoid directories that contain spaces*<br>Homebrew tries to make this work, but some build scripts that formula execute don't like spaces.
 # *Avoid <code>/opt/local</code> and <code>/sw</code>*<br>These directories are already used by MacPorts and Fink. Some tools and build scripts expect to find things there and get confused if something else is there instead.
 
-h2. Do yourself a favour and pick /usr/local
+h2. Do yourself a favour and pick <code>/usr/local</code>
 
-# *It's easier*<br>/usr/local/bin is already in your PATH
-# *It's easier*<br>Tons of build scripts break if their dependencies aren't in either /usr or /usr/local. We fix this for Homebrew formulas (although we don't always test for it), but you'll find that many RubyGems and Python setup scripts break which is something outside our control.
-# *It's safe*<br>Apple has conformed to POSIX and left this directory for us. Which means there is no /usr/local directory by default, so there is no need to worry about messing up existing tools.
+# *It's easier*<br><code>/usr/local/bin</code> is already in your <code>PATH</code>.
+# *It's easier*<br>Tons of build scripts break if their dependencies aren't in either <code>/usr</code> or <code>/usr/local</code>. We fix this for Homebrew formulas (although we don't always test for it), but you'll find that many RubyGems and Python setup scripts break which is something outside our control.
+# *It's safe*<br>Apple has conformed to POSIX and left this directory for us. Which means there is no <code>/usr/local</code> directory by default, so there is no need to worry about messing up existing tools.
 
 <center><big style='color:red'><b>If you plan to install gems that depend on brews then save yourself a bunch of hassle and install to <code>/usr/local</code>!</b></big></center>
 
 It is not trivial to tell gem to look in non-standard directories for headers and dylibs. If you choose /usr/local, everything “just works!”
 
-h2. Installing to /usr/local
+h2. Installing to <code>/usr/local</code>
 
 See the "README":http://github.com/mxcl/homebrew/blob/master/README.md for instructions.
 
@@ -47,16 +47,16 @@ Homebrew works with or without sudo.
 
 So it is up to you.
 
-However, you should only ever sudo a tool you trust. Of course, you can trust Homebrew ;) But do you trust the 1MB Makefile that Homebrew runs? Developers often understand C++ far better than they understand make syntax. It's too high a risk to sudo such stuff. It could break your base system, or alter it subtely.
+However, you should only ever sudo a tool you trust. Of course, you can trust Homebrew ;) But do you trust the multi-megabyte Makefile that Homebrew runs? Developers often understand C++ far better than they understand make syntax. It's too high a risk to sudo such stuff. It could break your base system, or alter it subtely.
 
-And indeed, I have seen some build scripts try to modify /usr even when the prefix was specified as something else entirely.
+And indeed, I have seen some build scripts try to modify <code>/usr</code> even when the prefix was specified as something else entirely.
 
 Also:
 
-# Did you chown root /Applications/TextMate.app? Probably not. So is it that important to `chown root wget`?
+# Did you <code>chown root /Applications/TextMate.app</code>? Probably not. So is it that important to <code>chown root wget</code>?
 # You can always sudo install specific packages if you like.
 
-Some stuff should be installed chown root. And in those cases install without sudo and then do this:
+Some stuff should be installed <code>chown root</code>. And in those cases install without sudo and then do this:
 
 <code>brew list foo | xargs sudo chown root</code>
 
@@ -76,4 +76,4 @@ case those things will still be there too.
 
 h1. Alternate Installation Style
 
-You can also install Homebrew into eg. ~/.homebrew and then symlink the brew command into /usr/local/bin.
+You can also install Homebrew into eg. <code>~/.homebrew</code> and then symlink the brew command into <code>/usr/local/bin</code>.
