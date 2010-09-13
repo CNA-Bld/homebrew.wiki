@@ -37,6 +37,7 @@ end</code></pre>
 * Aliases
 ** Formula like jpeg can also be called libjpeg or jpegsrc. Add an `aliased_as` method similar to the url/homepage/version/md5 etc methods to the formula class, which allows formula to be installed via other named.
 *** If an alias is the same in two different formula, homebrew should prompt you to use the proper name of the formula, listing which formula used this alias. If only one formula uses this alias, homebrew should assume thats what you want.
+** Aliases are supported with the 'aka' command. See objective-caml formula for an example.
 
 * Multiple version support
 ** Add support for multiple versions of formula installed.
