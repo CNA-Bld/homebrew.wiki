@@ -1,0 +1,134 @@
+h1. Basic Instructions
+
+h2. Grab the URL
+
+All you need to make a formula is a URL to the tarball.
+
+<pre>brew create http://example.com/foo-0.1.tar.gz</pre>
+
+This creates:
+
+<pre>/usr/local/Library/Formula/foo.rb</pre>
+
+And opens it in your $EDITOR. It'll look like:
+
+<pre>require 'formula'
+
+class Foo <Formula
+  url 'http://example.com/foo-0.1.tar.gz'
+  homepage ''
+  md5 ''
+
+# depends_on 'cmake'
+
+  def install
+    system "./configure", "--prefix=#{prefix}", "--disable-debug", "--disable-dependency-tracking"
+#   system "cmake . #{std_cmake_parameters}"
+    system "make install"
+  end
+end
+</pre>
+
+h2. Fill in the Homepage
+
+We don't accept formula without homepages!
+
+Homebrew doesn't have a description field because the homepage is always up to date, and Homebrew is not. Thus it's less maintenance for us. To satisfy the description we're going to invent a new packaging microformat and persuade everyone to publish it on their homepage.
+
+h2. Fill in the MD5
+
+<pre> brew install -i foo</pre>
+
+This downloads the formula and extracts it to a sandbox. Homebrew tells you the MD5 as it does this. Fill the formula in.
+
+h2. Check the build system
+
+You're now at new prompt with the tarball extracted to a temporary sandbox.
+
+Check the package's README. Does the package install with autotools, cmake or something else? Delete the commented out cmake lines if the package uses autotools (ie. it has a configure script).
+
+h2. Check for dependencies
+
+The README probably tells you about dependencies. Homebrew or OS X probably already has them. You can check for Homebrew deps with brew search. These are the common deps that OS X comes with:
+
+| Freetype |
+| libexpat |
+| libGL |
+| libiconv |
+| libpcap |
+| libpng |
+| libxml2 |
+| Python |
+| Ruby |
+| X11 |
+
+There are plenty of others. Check /usr/lib, /usr/X11/lib to see.
+
+We try to never duplicate libraries and complicated tools. We dupe some common tools (eg scons). But generally we avoid dupes because it is a foundation of Homebrew, and because it causes build and usage problems.
+
+We encourage you to maintain your own fork with dupes as you require them.
+
+h2. Specifying other formula as dependencies
+
+<pre>
+class Foo < Formula
+  depends_on 'jpeg'
+end
+</pre>
+
+h1. Test the formula
+
+Exit out of the interactive shell.
+
+<pre>brew install -vd foo</pre>
+
+The v is for verbose, the d debug. Debug mode dumps you to an interactive shell if the build fails so you can try to figure out what went wrong.
+
+h2. Submit to Homebrew
+
+Everything is built on git, so contribution is easy:
+
+<pre>
+brew install git
+brew update  # required in more ways than you think
+git add Library/Formula/foo.rb
+git commit
+</pre>
+
+Now you just need to push back to Github. If you haven't forked Homebrew yet, then the easiest way to do that is with the github gem:
+
+<pre>
+gem install github
+github fork
+git push myname master
+</pre>
+
+Now "create an issue":http://github.com/mxcl/homebrew/issues/ so that one of the Homebrew collaborators can schedule a merge.
+
+h1. Advanced Formula Tricks
+
+If anything isn't clear you can usually figure it out with some grep and the Library/Formula directory. Please amend this wiki page if you think it will help!
+
+h2. HEAD formula
+
+HEAD formula have an alternate URL that users can choose with --HEAD. This URL points to trunk/master/HEAD. It will build the development cutting edge. Specifying it is easy:
+
+<pre>
+class Foo < Formula
+  head 'git://github.com/mxcl/lastfm-cocoa.git'
+end
+</pre>
+
+Homebrew understands git, svn, cvs and hg URLs.
+
+h2. Specifying the Download Strategy explicitly
+
+Override the Formula::download_strategy function. Return the class type. Eg:
+
+<pre>
+class Foo < Formula
+  def download_strategy
+    GitDownloadStrategy
+  end
+end
+</pre>
