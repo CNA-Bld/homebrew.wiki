@@ -63,10 +63,9 @@ If you are happy to sudo your brews, then just untar into <code>/usr/local</code
 
 <pre>curl -Lsf http://github.com/mxcl/homebrew/tarball/master | sudo tar xvz --strip 1 -C/usr/local</pre>
 
-If you install via tarball and would like to track the upstream source repository via git after the fact you can do so easily. This works even if you chose to use brew to install git!
+If you install via tarball and would like to track the upstream source repository via git after the fact you can do so easily. This works even if you chose to use brew to install git! Note you have to already have Git installed for these steps to work:
 
-<pre>which git || brew install git ## install git if you haven't already
-git clone http://github.com/mxcl/homebrew.git /tmp/homebrew
+<pre>git clone http://github.com/mxcl/homebrew.git /tmp/homebrew
 mv /tmp/homebrew/.git /usr/local/
 rm -rf /tmp/homebrew
 cd /usr/local
