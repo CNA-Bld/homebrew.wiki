@@ -10,7 +10,9 @@ h1. Command Types
 
 External commands come in two flavors, Ruby commands and shell scripts.
 
-In both cases, the command file should be <code>+x</code> (executable) and live somewhere in your <code>$PATH</code>. (Homebrew internally finds commands with <code>which</code>.)
+In both cases, the command file should be <code>+x</code> (executable) and live somewhere in your <code>$PATH</code>.
+
+Internally, Homebrew finds commands with <code>/usr/bin/which</code>.
 
 h2. Ruby Commands
 
