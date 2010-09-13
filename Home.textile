@@ -2,23 +2,13 @@ Welcome to Homebrew!
 
 The "README":http://github.com/mxcl/homebrew/blob/master/README.md file contains up-to-date installation instructions.
 
-Here's the quick introduction to contributing:
+Contributing new formula is easy, first fork homebrew
 
-<pre>
-brew create http://example.com/foo-1.2.1.tar.bz2
-git commit Library/Formula/foo.rb
-github fork
-git push myname master
-github pull-request
-</pre>
-
-The github tool is a useful gem:
-
-<pre>
-gem install defunkt-github -s http://gems.github.com
-</pre>
-
-If you don't want to sudo that, you may want to read the [[CPAN, Ruby Gems and Python Disttools]] page.
+1. "Fork Homebrew":http://github.com/mxcl/homebrew/fork
+2. $ <code>git clone git@github.com:myname/homebrew.git</code>
+2. $ <code>brew create http://example.com/foo-1.2.1.tar.bz2</code>
+3. $ <code>git commit Library/Formula/foo.rb</code>
+4. $ <code>git push</code>
 
 There is more detailed information on the [[Contributing]] page.
 
