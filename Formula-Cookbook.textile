@@ -14,7 +14,7 @@ Make sure you search thoroughly (all aliases!) We don't want you to waste your t
 
 h2. Formula we don't accept
 
-The mxcl fork doesn't dupe stuff that comes with OS X or stuff that is provided by "RubyGems, CPAN or PyPi":http://wiki.github.com/mxcl/homebrew/gems-eggs-and-perl modules. There are good reasons for this:
+The mxcl fork doesn't dupe stuff that comes with OS X or stuff that is provided by "RubyGems, CPAN or PyPi":http://wiki.github.com/mxcl/homebrew/gems-eggs-and-perl-modules. There are good reasons for this:
 
 1. Duplicate libraries regularly break builds
 2. Subtle bugs emerge with duplicate libraries, and to a lesser extent, duplicate tools
