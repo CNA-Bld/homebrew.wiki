@@ -206,9 +206,11 @@ brew install -i foo
 git init
 git add -A
 …
-git diff >> /usr/local/Library/Formula/foo.rb
+git diff | pbcopy
 brew edit foo
 </pre>
+
+Now just paste into the formula after <code>__END__</code>.
 
 h1. Advanced Formula Tricks
 
