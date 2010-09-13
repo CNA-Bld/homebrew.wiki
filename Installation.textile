@@ -2,7 +2,7 @@ Installing Homebrew is as simple as extracting its tarball. But there's caveats 
 
 h1. Quick Install
 
-Just "run this script":http://gist.github.com/323731 and then "install Xcode":http://developer.apple.com/technologies/xcode.html.
+"Run this script":http://gist.github.com/323731 and then "install Xcode":http://developer.apple.com/technologies/xcode.html.
 
 Homebrew is now installed in the default and recommended way and you've saved a bunch of reading.
 
