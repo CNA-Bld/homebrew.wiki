@@ -61,7 +61,7 @@ h2. RubyGems
 
 Doing the above for RubyGems is non-ideal because OS X comes with some Gems already installed (ie rails). So this guide needs some work first IMO. Perhaps we should uninstall all installed gems first? And then reinstall after changing the bindir?
 
-_(No, we should never touch anything in /System, this is only for Apple to touch. Other apps/tools could depend on them, and rightfully so. Ie: just because we like a different package style, that does not mean we should break others. And actually I'm not even sure why we'd want people to install gems somewhere else, why is that?)_ -- Eloy
+_(No, we should never touch anything in /System, this is only for Apple to touch. Other apps/tools could depend on them, and rightfully so. Ie: just because we like a different package style, that does not mean we should break others. And actually I'm not even sure why we'd want people to install gems somewhere else, why is that? Lastly, if we really do want to change the installation prefix, then the configurability of the prefix should be fixed in RubyGems asap, so we can get this into the next OS update.)_ -- Eloy
 
 Apple decided to hardcode the bin dir for RubyGems :P
 
