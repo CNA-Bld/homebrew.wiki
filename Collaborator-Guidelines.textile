@@ -1,39 +1,62 @@
-# Check the formula name conforms to Homebrew policy, that is, it should be the name the project itself uses on its homepage. You can open the Formula's homepage with `brew home foo`
-# Add aliases if the project has common alternative names
-# Cherry-pick if the formula has minor issues that should be corrected without bloating the history
-# Do not merge if the user's branch is not clean, ie. if it is a mess of merges. We don't want to import this history into our maintree.
-# If you cherry-pick, tell the user, and point them at our Git Guidelines so they can rebase their branch and thus avoid merge hell.
+h1. Naming
 
---
+The name is really the only important bit, because we can't change it after.
 
-# in order to test the formula specifies its dependencies properly try to have as little installed into /usr/local as possible. Ideally we'd create some kind of `brew sandbox`…
-# Check the formula builds. If possible on both 10.5 and 10.6. If it doesn't fix it if you like, or comment on the issue.
-# Verify the formula works if possible. If it's some library and you can't tell, trust the original contributor, it worked for them, so chances are it is fine. If you aren't an expert in the tool in question, you can't really gauge if the formula installs the product correctly. At some point an expert will come along, cry blue murder that it doesn't work, and fix it. This is how open source works.
-# If the formula uses a git repo or svn etc. then the url parameter should have a tag or revision, url's have versions and are stable (note this isn't yet implemented)
+Prefer the name that is most common, colloquial for the project. So we chose objective-caml, but we should have chosen ocaml. Choose what people say to each other when talking about the project.
 
---
+Add other names as aliases with the aka class function. Ensure the name referenced on the homepage is one of these, as it may be different and have underscores and hyphens and such things.
+
+We don't allow version in the formula name, eg. python3.rb. This currently is frustrating to some extent, but we are trying to solve this problem properly. If someone submits a formula like this, then for now, we are leaving them in their tree.
+
+h1. Merging, rebasing, cherry-picking
+
+Merging is mainly useful when new work is being done. Feel free to rebase or cherry-pick contributions rather than fill our tree up with noisy merge commits. Don't rebase until you finally push. Once pushed, you can't rebase, you're a collaborator now.
+
+Cherry-picking changes the date of the commit, which kind of sucks.
+
+Don't merge unclean branches. So if the guy clearly has some git-foo to learn and his branch is filled with nonsensical merges, then rebase and squash the commits. Our main branch history should be useful to other people and not confusing.
+
+h1. Testing
+
+We need to at least check it builds.
+
+In order to test the formula specifies its dependencies properly try to have as little installed into /usr/local as possible. Ideally we'd create some kind of `brew sandbox`…
+
+Check the formula builds. If possible on both 10.5 and 10.6. If it doesn't fix it if you like, or comment on the issue.
+
+Verify the formula works if possible. If it's some library and you can't tell, trust the original contributor, it worked for them, so chances are it is fine. If you aren't an expert in the tool in question, you can't really gauge if the formula installs the product correctly. At some point an expert will come along, cry blue murder that it doesn't work, and fix it. This is how open source works.
+
+If the formula uses a git repo or svn etc. then the url parameter should have a tag or revision, url's have versions and are stable (note this isn't yet implemented)
+
+h1. Things to watch out for
 
 # "Ensure you have set your username and email address properly":http://help.github.com/git-email-settings/
 # Sign off cherry-picks (GitX can do this, otherwise there is a command line flag for it)
 # If the commit fixes a bug, use "Fixes #104" syntax to close the bug report and link to the commit
 
---
+h1. Common build issues you may miss
 
-# We don't allow version in the formula name, eg. python3.rb. This currently is frustrating to some extent, but we are trying to solve this problem properly.
+Often parallel builds work with two core systems, but fail on 4 core systems.
 
-h2. Add comments!
+h1. Don't pull duplicate formulas
 
-I made this a separate section as it is important. It may be enough to refer to an issue ticket, but make sure changes that if you came to them unaware of the surrounding issues would make sense to you. Many times on other projects I've seen code removed because the new guy didn't know why it was there. Regressions suck.
+The main branch avoids dupes as much as possible. The exception is libraries that OS X provides but have bugs, and the bugs are fixed in a newer version. Or libraries that OS X provides, but they are too old for some other formula.
 
-h2. Don't allow bloated diffs
+Still determine if it possible to avoid the dupe. Be thorough. Duped libs and tools cause bugs that are tricky to solve. Once the formula is pulled, we can't go back on that willy-nilly.
 
-Amend a cherry-pick to remove whitespace changes. They are not acceptable because our history is important and git blame should be useful.
+h1. Add comments!
 
-Whitespace corrections (to ruby standard etc.) are allowed provided the line itself has some kind of modification that is not whitespace in it. But be careful about making changes to inline patches -- make sure they still apply.
+It may be enough to refer to an issue ticket, but make sure changes that if you came to them unaware of the surrounding issues would make sense to you. Many times on other projects I've seen code removed because the new guy didn't know why it was there. Regressions suck.
+
+h1. Don't allow bloated diffs
+
+Amend a cherry-pick to remove commits that are only changes in whitespace. They are not acceptable because our history is important and git blame should be useful.
+
+Whitespace corrections (to ruby standard etc.) are allowed (in fact this is a good opportunity to do it) provided the line itself has some kind of modification that is not whitespace in it. But be careful about making changes to inline patches -- make sure they still apply.
 
 This rule is why the case statement in the brew tool is a mess. We'll fix such things up for v2.
 
-h2. Working with the network
+h1. Working with the network
 
 The network is huge, you can get an idea for that by doing:
 
