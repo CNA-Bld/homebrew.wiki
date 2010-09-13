@@ -2,8 +2,8 @@ On a fresh OS X installation there are three empty directories:
 
 <pre>
 /Library/Ruby
-/Library/Perl
 /Library/Python
+/Library/Perl
 </pre>
 
 When you <code>gem install</code>, <code>cpan -i</code> or <code>easy_install</code> stuff gets installed to these directories in a nicely segregated fashion similar to Homebrew.
