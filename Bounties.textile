@@ -1,2 +1,1 @@
 * "Native (non-X11) GTK+/Gimp formulas":http://nextsprocket.com/tasks/native-non-x11-gtk-gimp-formulas-for-homebrew – $50 ("rkh":http://github.com)
-* "JA2-Stracciatella":http://tron.homeunix.org/ja2/ (Jagged Alliance 2 ported to SDL).  Note: A OSX patch for a previous version is available "here":http://members.multimania.co.uk/eribr/ - $10 ("eqnx":http://github.com)
