@@ -1,20 +1,28 @@
-Installing Homebrew is as simple as extracting its tarball. But there's caveats and stuff.
-
-h1. Quick Install
+h2. tl;dr
 
 "Run this script":http://gist.github.com/323731 and then "install Xcode":http://developer.apple.com/technologies/xcode.html.
 
 Homebrew is now installed in the default and recommended way and you've saved a bunch of reading.
 
-h1. Homebrew requires an Intel CPU and OS X Leopard or higher
+ 
 
-Well… most brewing requires these things. But you can find PowerPC and Tiger branches from other users in the fork tree.
+ 
 
-h1. Most brewing requires Xcode *with X11* and an Intel CPU
+ 
 
-"Download Xcode":https://connect.apple.com. (Save yourself future woe and upgrade to the latest version now!)
+ 
 
-Note that Homebrew itself does not depend on Xcode and not all formula require Xcode. Homebrew will still attempt to install formula if Xcode is not installed; this is so people can create custom Homebrew installations that eg. only install binaries. Note that some formula depend on having the 10.4 SDK installed as well.
+And now for all the other stuff that you should read, but we'll forgive you if you don't (just this once):
+
+h1. Requirements
+
+* An Intel CPU[1]
+* OS X Leopard or higher[1]
+* "Xcode":https://connect.apple.com *with X11*[2][3]
+
+fn1. Not all brews have CPU or OS requirements, but you can assume you will have trouble if you don't conform. Also, you can find PowerPC and Tiger branches from other users in the fork tree.
+
+fn2. Homebrew itself does not depend on Xcode and not all formula require Xcode. Homebrew will still attempt to install formula if Xcode is not installed; this is so people can create custom Homebrew installations that eg. only install binaries.
 
 h1. We recommend you delete <code>/usr/local/include</code> and <code>/usr/local/lib</code>
 
