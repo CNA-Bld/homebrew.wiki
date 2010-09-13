@@ -8,7 +8,7 @@ h1. Troubleshooting when contributing
 
 Add the following to your formula one at a time. Most problems are related to one of these three:
 
-<code>
+<pre>
 class Foo <Formula
   def skip_clean?; true end
   def install
@@ -19,7 +19,7 @@ class Foo <Formula
     system "make install"
   end
 end
-</code>
+</pre>
 
 h2. Version detection fails
 
