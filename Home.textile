@@ -57,6 +57,8 @@ The brew command links up CPAN into the Homebrew filesystem heirarchy, which is 
 
 h2. RubyGems
 
+Doing the above for RubyGems is non-ideal because OS X comes with some Gems already installed (ie rails). So this guide needs some work first IMO. Perhaps we should uninstall all installed gems first? And then reinstall after changing the bindir?
+
 Apple decided to hardcode the bin dir for RubyGems :P
 
 So you need to edit <em>/Library/Ruby/Site/1.8/rubygems/defaults.rb</em> and ensure this function:
