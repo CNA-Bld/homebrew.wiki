@@ -54,3 +54,7 @@ $ find /Library/Perl/5.8.8/File
 </pre>
 
 The brew command links up CPAN into the Homebrew filesystem heirarchy, which is probably /usr/local, but of course that is up to you.
+
+h2. RubyGems
+
+So far I can't figure out a way to make RubyGems not install to /usr like I did with CPAN. Hopefully someone will figure it out.
