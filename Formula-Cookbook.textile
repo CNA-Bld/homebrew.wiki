@@ -149,6 +149,13 @@ class Foo < Formula
 end
 </pre>
 
+h2. Check your "system" calls
+
+If you call OS X provided binaries, such as <code>bsdmake</code>, be sure to use the full system path:
+    <code>system "/usr/bin/bsdmake"</code>
+
+This will help prevent errors in case another version of the same tool appears in the user's PATH.
+
 h1. Test the formula
 
 Exit out of the interactive shell.
