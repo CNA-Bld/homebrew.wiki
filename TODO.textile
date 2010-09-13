@@ -26,7 +26,7 @@ end</code></pre>
 *** after_unsymlink
 *** after_uninstall
 ** I pretty much disagree with all of these --mxcl
-** Some hooks like before_install would be nice as they would let one do things such as set up the environment, then do debugging and testing with `brew install -i` without worrying about duplicating the homebrew environment settings. -- Sharpie
+** Some hooks like before_install would be nice as they would let one do things such as set up the environment, then do debugging and testing with brew install -i without worrying about duplicating the homebrew environment settings. -- Sharpie
 
 * Multiple OS integration
 ** Split out code that is tied to Mac into a os/mac.rb file or similar (various things like determining cores, memory, arch types etc will be different)
