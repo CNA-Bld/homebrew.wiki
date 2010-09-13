@@ -4,7 +4,7 @@ Install in the default and recommended way:
 
 @curl -fsS http://gist.github.com/raw/323731/install_homebrew.rb | ruby@
 
-Pastexecute "that gist"::http://gist.github.com/323731 and then "install Xcode":http://developer.apple.com/technologies/xcode.html.
+Execute "that gist":http://gist.github.com/323731 and then "install Xcode":http://developer.apple.com/technologies/xcode.html.
 
  
 
