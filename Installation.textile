@@ -11,7 +11,7 @@ Note that not all formula require Xcode, and Homebrew will still attempt to inst
 
 h1. Homebrew recommends you delete /usr/local/include and /usr/local/lib
 
-Most likely you've done a bit of "homebrew" installation already. We've had a *lot* of bug reports that are first inexplicable and later it's because the user has some libs and headers in /usr/local. Homebrew can't stop gcc and other build tools from using these libraries. Before you install we *strongly* recommend you delete the contents of these two directories.
+Most likely you've done a bit of "homebrew" installation already. We've had a *lot* of bug reports that are first inexplicable and later it turns out that it's because the user has some of their own libs and headers in /usr/local. Homebrew can't stop gcc and other build tools from using these libraries. Before you install we *strongly* recommend you delete the contents of these two directories.
 
 h1. Location
 
