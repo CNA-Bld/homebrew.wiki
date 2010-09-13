@@ -111,6 +111,46 @@ git push myname master
 
 Now "create an issue":http://github.com/mxcl/homebrew/issues/ so that one of the Homebrew collaborators can schedule a merge.
 
+h1. Overview of the Formula Install Process
+
+1. The result of Formula.download_strategy is instantiated.
+2. DownloadStrategy.fetch is called — eg. downloads tarball, checks out git repository, etc.
+3. A temporary sandbox is created in /tmp/homebrew
+3. DownloadStrategy.stage is called — eg. extracts tarball to above sandbox, exports git repository to sandbox, etc.
+4. Patches are applied
+5. Current directory is changed to the stage root (so when you system "Make", it works)
+6. Formula.install is called
+7. Anything installed to the keg is cleaned (see later)
+8. The keg is symlinked into Homebrew's prefix
+9. Caveats are displayed
+
+h1. Convenience Tools
+
+h2. bin.install('foo')
+
+You'll see stuff like that in other formula. This installs the file foo into the Formula's bin directory (`/usr/local/Cellar/pkg/0.1/bin`).
+
+h2. inreplace
+
+A convenience function that can edit files in-place. Eg:
+
+    inreplace 'path', before, after
+
+`before` and `after` can be strings or regexps. You can also use the block form:
+
+    inreplace 'path' do |contents| 
+      contents.gsub! /foo/, 'bar'
+    end
+
+Make sure you modify `contents` — this block ignores the returned value.
+
+There are some special functions you can use inside the block that makes it easier to modify Makefiles:
+
+    inreplace 'Makefile' do |contents| 
+      contents.remove_make_var! %w[CFLAGS LDFLAGS CC LD]
+      contents.change_make_var! "CC", ENV.cc
+    end
+
 h1. Advanced Formula Tricks
 
 If anything isn't clear you can usually figure it out with some grep and the Library/Formula directory. Please amend this wiki page if you think it will help!
