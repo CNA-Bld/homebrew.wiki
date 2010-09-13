@@ -1,4 +1,4 @@
-You are not a collaborator. This wiki page is not relevant to you. Don't do the stuff it says! Thanks.
+This guide is for collaborators, these special people merge contributions to Homebrew into mxcl's fork. You may find what is written here interesting but it is not by any means a beginners guide. The guide you may be looking for is the [[Formula Cookbook]].
 
 h1. Quick Review
 
