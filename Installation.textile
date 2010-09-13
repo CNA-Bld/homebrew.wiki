@@ -8,7 +8,7 @@ If you have an old version of Xcode installed, you should upgrade to the latest 
 
 Note that Homebrew itself does not depend on Xcode and not all formula require Xcode. Homebrew will still attempt to install formula if Xcode is not installed; this is so people can create custom Homebrew installations that eg. only install binaries.
 
-h1. Homebrew recommends you delete /usr/local/include and /usr/local/lib
+h1. Homebrew recommends you delete <code>/usr/local/include</code> and <code>/usr/local/lib</code>
 
 Most likely you've done a bit of "homebrew" installation already. We've had a *lot* of bug reports that are first inexplicable and later it turns out that it's because the user has some of their own libs and headers in /usr/local. Homebrew can't stop gcc and other build tools from using these libraries. Before you install we *strongly* recommend you delete the contents of these two directories.
 
@@ -25,7 +25,7 @@ h2. Do yourself a favour and pick /usr/local
 # *It's easier*<br>Tons of build scripts break if their dependencies aren't in either /usr or /usr/local. We fix this for Homebrew formulas (although we don't always test for it), but you'll find that many RubyGems and Python setup scripts break which is something outside our control.
 # *It's safe*<br>Apple has conformed to POSIX and left this directory for us. Which means there is no /usr/local directory by default, so there is no need to worry about messing up existing tools.
 
-<center><big style='color:red'><b>If you plan to install gems that depend on brews then save yourself a bunch of hassle and install to /usr/local!</b></big></center>
+<center><big style='color:red'><b>If you plan to install gems that depend on brews then save yourself a bunch of hassle and install to <code>/usr/local</code>!</b></big></center>
 
 It is not trivial to tell gem to look in non-standard directories for headers and dylibs. If you choose /usr/local, everything “just works!”
 
