@@ -2,14 +2,6 @@ Welcome to Homebrew!
 
 The "README":http://github.com/mxcl/homebrew/blob/master/README.md file contains up-to-date installation instructions.
 
-Contributing new formula is easy:
-
-# "Fork Homebrew":http://github.com/mxcl/homebrew/fork
-# $ <code>git clone git@github.com:myname/homebrew.git</code>
-# $ <code>brew create http://example.com/foo-1.2.1.tar.bz2</code>
-# $ <code>git commit Library/Formula/foo.rb</code>
-# $ <code>git push</code>
-
-There is more detailed information on the [[Contributing]] page.
+Contributing new formula is easy, just fork, clone, <code>brew create http://example.com/foo-1.2.1.tar.bz2</code>, commit and push, then send mxcl a pull request. There is more detailed information on the [[Contributing]] page.
 
 If you plan to maintain your fork, please read the [[Git Guidelines]].
