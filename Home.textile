@@ -4,11 +4,11 @@ The "README":http://github.com/mxcl/homebrew/blob/master/README.md file contains
 
 Contributing new formula is easy:
 
-1. "Fork Homebrew":http://github.com/mxcl/homebrew/fork
-2. $ <code>git clone git@github.com:myname/homebrew.git</code>
-2. $ <code>brew create http://example.com/foo-1.2.1.tar.bz2</code>
-3. $ <code>git commit Library/Formula/foo.rb</code>
-4. $ <code>git push</code>
+# "Fork Homebrew":http://github.com/mxcl/homebrew/fork
+# $ <code>git clone git@github.com:myname/homebrew.git</code>
+# $ <code>brew create http://example.com/foo-1.2.1.tar.bz2</code>
+# $ <code>git commit Library/Formula/foo.rb</code>
+# $ <code>git push</code>
 
 There is more detailed information on the [[Contributing]] page.
 
