@@ -1,16 +1,10 @@
-h1. Build Trouble
+h1. Dude! My formula doesn't build!
 
-Verify you don't have MacPorts or Fink installed and your /usr/local is otherwise clean.
-
-Homebrew is a lot more flexible than MacPorts, and thus you can easily break source compiles if you have installed your own source based packages into some build paths. We request you do some initial detective work before filing an issue.
-
-h2. Common build issues that can be corrected by editing the formula
-
-For formula foo:
+Homebrew is a little keen to optimise and speed up builds, but this can be troublesome, so lets reset it a little:
 
 <pre>brew edit foo</pre>
 
-Add the following to your formula one at a time. Most problems are related to one of these three:
+Add all this to the formula (so there will already be a class line, don't add another or change that, and there's already an install function, don't add another one, add the lines in the install function below to the top of the problem formula's install function).
 
 <pre>
 class Foo <Formula
@@ -24,6 +18,12 @@ class Foo <Formula
   end
 end
 </pre>
+
+h2. Still doesn't work?
+
+MacPorts and Fink can break stuff. But it's pretty rare, so feel free to file a bug report rather than uninstall those things first (although uninstalling them later can break stuff you built with homebrew for unfortunate reasons).
+
+If you have ever installed your own versions of c libraries and that into /usr/local, and they are still installed, this is quite likely to cause trouble if the thing you build with homebrew tries to build against that.
 
 h1. Troubleshooting for people writing their new formula
 
