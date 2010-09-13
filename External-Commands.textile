@@ -36,3 +36,11 @@ Note that the script itself can use any suitable <code>#!</code> line, so an ext
 h1. Examples
 
 Homebrew comes with some sample commands in <code>Library/Contributions/examples</code>. To run these commands, that folder should be added to your <code>$PATH</code>.
+
+h1. User-submitted commands
+
+*NOTE:* These commands are largely untested, and as always, be careful about running untested code on your machine.
+
+h2. brew-more
+
+Scrapes a formula's homepage to get more information: "http://gist.github.com/475200":http://gist.github.com/475200
