@@ -4,14 +4,7 @@ This isn't an official list, so don't expect work you do to always be pulled in.
 
 
 * Installation tests
-** A method in each formula, `def test_install`  or similar, would be invoked after the formula is installed to test things went well. For example, imagemagick might have the following:
-<pre><code>def test_install
-  formats = `identify -list formats`
-  %w{ jpeg png tiff }.each do |format|
-    assert formats.include?(format)
-  end
-end</code></pre>
-** If an assertion fails, homebrew would prompt about a possible corrupted installation, otherwise, it wouldn't prompt anything. This system would go a long way to maintaining multi OS support when the time comes.
+** Done: You can now define a "def test" method and then run "brew test foo"; note that this is a post-install smoke test and not a "prevent installation" test.
 
 * Installation hooks
 ** Sometimes it might be necessary to hook into various parts of the installation process. Various hooks would be good to have to allow as much flexibility as possible.
