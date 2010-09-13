@@ -80,3 +80,12 @@ If you can't get a formula working, then post it to the "Failed Formulae wiki":h
 Also check out what macports do:
 
 <code>brew create --macports foo</code>
+
+h1. Troubleshooting for built formulas that won't run properly
+
+h2. Installing homebrew in a FileVault-enabled @$HOME@ may cause problems with permissions
+
+If homebrew is installed in a user directory and FileVault is enabled for this user, these formulas are reported to have some issues:
+
+* @htop@ (need to be run as @sudo@ to see all processes)
+* @mysql@ (if ran in a @screen@, must be restarted after logout/login)
