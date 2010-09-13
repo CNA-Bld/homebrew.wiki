@@ -31,10 +31,10 @@ However CPAN installs by default to /usr, which sucks, and it package management
 To do this <em>edit /System/Library/Perl/5.8.8/CPAN/Config.pm</em> and ensure this line:
 
 <pre>
-'makepl_arg' => q[INSTALLBIN=/usr/local/Cellar/CPAN/bin \
-                  INSTALLSCRIPT=/usr/local/Cellar/CPAN/bin \
-                  INSTALLSITEMAN1DIR=/usr/local/Cellar/CPAN/share/man1 \
-                  INSTALLSITEMAN3DIR=/usr/local/Cellar/CPAN/share/man3],
+'makepl_arg' => q[INSTALLBIN=/usr/local/Cellar/CPAN/5.8.8/bin \
+                  INSTALLSCRIPT=/usr/local/Cellar/CPAN/5.8.8/bin \
+                  INSTALLSITEMAN1DIR=/usr/local/Cellar/CPAN/5.8.8/share/man1 \
+                  INSTALLSITEMAN3DIR=/usr/local/Cellar/CPAN/5.8.8/share/man3],
 </pre>
 
 This way most stuff is still installed to /Library/Perl/5.8.8/Modules (which is already segregated and Homebrew-style), however any tools and man pages that would have been installed to /usr are installed under the Homebrew filesystem heirarchy.
