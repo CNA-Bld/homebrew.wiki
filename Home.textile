@@ -74,3 +74,5 @@ install-data=/usr/local/Cellar/EasyInstall/2.5/share' > ~/.pydistutils.cfg
 </pre>
 
 If you prefer you can edit the System wide file at <em>/System/Library/Frameworks/Python.framework/Versions/2.5/lib/python2.5/distutils/distutils.cfg</em>
+
+Either way, from now on don't use sudo to easy_install.
