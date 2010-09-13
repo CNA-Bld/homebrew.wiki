@@ -6,6 +6,10 @@ h2. bad interpreter: /usr/bin/ruby^M: no such file or directory
 
 You cloned with git, and your git configuration is set to use Windows line endings. Don't do that.
 
+h2. bad interpreter: /usr/bin/ruby
+
+You don't have a /usr/bin/ruby or it is not executable. It's not recommended to let this persist, you'd be surprised how many .apps, tools and scripts expect your OS X provided files and directories to be *unmodified* since OS X was installed.
+
 h2. Why are you compiling everything?
 
 We optimise for your Mac. But we try not compile stuff that takes *ages* but the availability of binary packages dictates that. We don't host our own binaries to keep costs zero. If you want to donate hosting to the project, please let mxcl know.
