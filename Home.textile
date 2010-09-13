@@ -1,5 +1,7 @@
 Welcome to Homebrew!
 
+The "README":http://github.com/mxcl/homebrew/blob/master/README.md file contains up-to-date installation instructions.
+
 Here's the quick introduction to contributing:
 
 <pre>
