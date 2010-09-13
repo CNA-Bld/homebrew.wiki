@@ -65,6 +65,8 @@ _(No, we should never touch anything in /System, this is only for Apple to touch
 
 _(Fair points. We don't "want" people to install gems elsewhere. It is up to them. Personally I don't want things messing around with /usr/bin and that. So the below mod means that everything installs to /Library/Ruby like usual, but executable scripts install to /usr/local/Cellar instead. And agreed regarding fixing RubyGems, so good luck with that. FWIW I agree with not messing with /System, but sometimes you just have to it seems, still I'd rather avoid it.)_ -- mxcl
 
+_(It's also entirely possible to simply `export GEM_HOME=/usr/local/Cellar/RubyGems/1.8/` and then either add `/usr/local/Cellar/RubyGems/1.8/bin` to your PATH, or run `brew ln RubyGems` after installing a new gem. RubyGems still loads system gems, but gives higher priority to the ones you installed, without having to use sudo.)_ -- indirect
+
 Apple decided to hardcode the bin dir for RubyGems :P So you need to edit <em>/Library/Ruby/Site/1.8/rubygems/defaults.rb</em> and ensure this function:
 
 <pre>
