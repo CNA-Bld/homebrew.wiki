@@ -5,10 +5,10 @@ You can update outdated packages like so:
 @brew install `brew outdated`@ (or @brew outdated | xargs brew install@)
 
 |_. Command |_. Consequence |
+| @brew install foo@ | Installs foo |
 | @brew search@ | Lists all formula that you can install |
 | @brew search foo@ | Searches for foo in formula available to install |
 | @brew search /foo/@ | Same as above but parses /foo/ as a regex |
-| @brew install foo@ | Installs foo |
 | @brew list@ | Lists all installed formulae |
 | @brew list foo@ | Lists the installed files for foo |
 | @brew info --github foo@ | Open your browser at the Github History page for formula foo |
