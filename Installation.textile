@@ -83,10 +83,7 @@ brew prune
 rm -rf Library .git .gitignore bin/brew README.md
 </pre>
 
-It is worth noting that if you installed somewhere like <code>/usr/local</code> then these
-uninstallation steps will leave that directory exactly like it was before
-Homebrew was installed. Unless you manually added new stuff there, in which
-case those things will still be there too.
+It is worth noting that if you installed somewhere like <code>/usr/local</code> then these uninstallation steps will leave that directory exactly like it was before Homebrew was installed. Unless you manually (ie. without brew) added new stuff there, in which case those things will still be there too.
 
 h1. Alternate Installation Style
 
