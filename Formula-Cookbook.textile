@@ -197,7 +197,7 @@ Patches can gzipped or not. If the patches are not p1 return a Hash:
 
 <pre>def patches
   # back ported fix for memory leak in drawing functions
-  p0 => "http://gist.github.com/623/my.patch/raw/"
+  :p0 => "http://gist.github.com/623/my.patch/raw/"
 end</pre>
 
 Small patches should be put in the formula:
@@ -206,15 +206,15 @@ Small patches should be put in the formula:
 class Foo < Formula
   def patches
     # fixes your mum (she was b0rked)
-    p0 => DATA
+    :p2 => DATA
   end
 end
 
 __END__
-diff --git a/showfigfonts b/showfigfonts
+diff --git a/foo/showfigfonts b/foo/showfigfonts
 index 643c60b..543379c 100644
---- a/showfigfonts
-+++ b/showfigfonts
+--- a/foo/showfigfonts
++++ b/foo/showfigfonts
 @@ -14,6 +14,7 @@
 …
 </pre>
