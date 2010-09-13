@@ -1,3 +1,3 @@
 Welcome to Homebrew!
 
-If you want to contribute new formula I suggest reading the [[Git Guidellines]] and [[Contributing]] pages.
+If you want to contribute new formula I suggest reading the [[Git Guidelines]] and [[Contributing]] pages.
