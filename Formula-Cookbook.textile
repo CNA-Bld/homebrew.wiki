@@ -314,7 +314,7 @@ class Foo < Formula
 end
 </pre>
 
-Homebrew understands git, svn, cvs and hg URLs.
+Homebrew understands git, svn, and hg URLs, and has a way to specify cvs repositories as a URL as well.
 
 h2. Specifying the Download Strategy explicitly
 
