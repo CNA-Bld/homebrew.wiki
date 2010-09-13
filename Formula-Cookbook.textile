@@ -135,7 +135,8 @@ You can double-check which libraries a binary links to with the <code>otool</cod
 	/usr/lib/libncurses.5.4.dylib (compatibility version 5.4.0, current version 5.4.0)
 	/System/Library/Frameworks/LDAP.framework/Versions/A/LDAP (compatibility version 1.0.0, current version 2.2.0)
 	/usr/lib/libresolv.9.dylib (compatibility version 1.0.0, current version 38.0.0)
-	/usr/lib/libSystem.B.dylib (compatibility version 1.0.0, current version 125.0.0)</pre>
+	/usr/lib/libSystem.B.dylib (compatibility version 1.0.0, current version 125.0.0)
+</pre>
 
 
 h2. Specifying gems, etc. as dependencies
@@ -355,3 +356,15 @@ class Bar < Formula
   head '/users/abc/src/git.git'
 end
 </pre>
+
+h2. Just copying some files
+
+When your code in the install function is run, the current working directory is set to the extracted tarball.
+
+So it is easy to just copy some files:
+
+<code>prefix.install ['file1', 'file2']</code>
+
+Or everything:
+
+<code>prefix.install Dir['*']</code>
