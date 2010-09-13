@@ -1,4 +1,4 @@
-Evenutally, you'll be able to type "man brew", but for now, this wiki entry may help you learn the ropes.
+Eventually, you'll be able to type "man brew", but for now, this wiki entry may help you learn the ropes.
 
 |_. Command |_. Consequence |
 | brew search | Lists all formula that you can install |
