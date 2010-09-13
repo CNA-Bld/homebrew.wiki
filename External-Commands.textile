@@ -6,6 +6,8 @@ Homebrew, like Git, supports *external commands*. This lets you create new comma
 
 without modifying Homebrew's internals.
 
+*Note:* External commands are a new and somewhat experimental feature. Feedback is appreciated.
+
 h1. Command Types
 
 External commands come in two flavors, Ruby commands and shell scripts.
