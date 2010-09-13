@@ -22,12 +22,24 @@ $ <code>./configure --prefix=/usr/local/Cellar/foo/1.2 && make install</code>
 
 $ <code>brew ln foo</code>
 
-h2. CPAN modules we don't install
+h2. CPAN
 
-We don't install CPAN modules as CPAN is already available on OS X.
+CPAN is a packge manager for Perl modules and utilities. Because it comes with OS X we don't duplicate its functionality; you should use the cpan command to install CPAN modules.
 
-You may want the neat rename utility for instance:
+However CPAN installs by default to /usr, which sucks, and it package management is limited only to installation. So we can improve it by making Homebrew manage its packages after installation.
+
+To do this <em>edit /System/Library/Perl/5.8.8/CPAN/Config.pm</em> and ensure this line:
+
+<code>'makepl_arg' => q[INSTALLBIN=/usr/local/Cellar/CPAN/bin \</code>
+<code>                    INSTALLSCRIPT=/usr/local/Cellar/CPAN/bin \</code>
+<code>                    INSTALLSITEMAN1DIR=/usr/local/Cellar/CPAN/share/man1 \</code>
+<code>                    INSTALLSITEMAN3DIR=/usr/local/Cellar/CPAN/share/man3],</code>
+
+This way most stuff is still installed to /Library/Perl/5.8.8/Modules (which is already segregated and Homebrew-style), however any tools and man pages that would have been installed to /usr are installed under the Homebrew filesystem heirarchy.
+
+As an example of usage, I recommend the File::Rename tool:
 
 $ <code>cpan -i File::Rename</code>
+$ <code>brew ln CPAN</code>
 
-Although I do admit, it would be good if homebrew could watch what CPAN installs and then take over package management from it. As it is shit.
+The brew command links up CPAN into the Homebrew filesystem heirarchy, which is probably /usr/local, but of course that is up to you.
