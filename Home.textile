@@ -67,7 +67,7 @@ _(Fair points. We don't "want" people to install gems elsewhere. It is up to the
 
 _(It's also entirely possible to simply `export GEM_HOME=/usr/local/Cellar/RubyGems/1.8/` and then either add `/usr/local/Cellar/RubyGems/1.8/bin` to your PATH, or run `brew ln RubyGems` after installing a new gem. RubyGems still loads system gems, but gives higher priority to the ones you installed, without having to use sudo.)_ -- indirect
 
-**Cool, indirect wins I think for the best solution**
+**Cool, indirect wins for the best solution!**
 
 Apple decided to hardcode the bin dir for RubyGems :P So you need to edit <em>/Library/Ruby/Site/1.8/rubygems/defaults.rb</em> and ensure this function:
 
