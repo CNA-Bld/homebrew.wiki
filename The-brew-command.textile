@@ -33,10 +33,12 @@ You can update outdated packages like so:
 | @brew --cache@ | Display the real path to where Homebrew caches downloads (Usually ~/Library/Caches/Homebrew)  |
 | @brew doctor@ | Checks your installation for common issues |
 | @brew audit@ | Audits all formulae for common code and style issues |
-| @brew cleanup foo@ | For all installed or specific formulae, removes any older versions from the cellar |
+| @brew cleanup foo@ | For all installed or specific formulae, removes any older versions from the cellar [4] |
 
 fn1. Homebrew will attempt to automatically derive the formula name and version, if it fails, you'll have to make your own template. I suggest copying wget's.
 
 fn2. This is done automatically when you install formula. It is useful for DIY installation, or in cases where you want to swap out different versions of the same package that you have installed at the same time.
 
 fn3. This is generally not needed. However, it can be useful if you are doing DIY installations.
+
+fn4. To delete only a specific out of date version, just go to the folder in the Cellar and "rm -rf" it, or drag it to the trash in Finder.
