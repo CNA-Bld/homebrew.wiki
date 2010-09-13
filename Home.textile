@@ -101,3 +101,31 @@ I expect the best combination is:
 * make /usr/local user writable, ie. don't sudo when using brew
 
 Now, you can upgrade easy_install core with sudo and install python packages to Homebrew without.
+
+h3. Slight variant of the above
+
+This assumes you've gone the route of having a writable /usr/local so there's no sudo brewing. The only sudo command necessary for this setup is when writing <code>/Library/Python/2.6/site-packages/homebrew.pth</code>.
+
+<pre>
+$ sudo easy_install -Us /usr/bin setuptools</code>
+$ mkdir -p /usr/local/Cellar/EasyInstall/lib/python2.6/site-packages
+</pre>
+
+File <code>~/.pydistutils.cfg</code>:
+
+<pre>
+[easy_install]
+prefix=/usr/local/Cellar/EasyInstall
+</pre>
+
+File <code>/Library/Python/2.6/site-packages/homebrew.pth</code>:
+
+<pre>
+import os, site; site.addsitedir("/usr/local/Cellar/EasyInstall/lib/python2.6/site-packages")
+</pre>
+
+Note: I'm think its important that this is all on one line. I had it on three at one point before getting it to work, not sure if the two things are related though.
+
+<code>$ easy_install $(PACKAGE)</code>
+
+At some point I'll need to figure out when the best time for running <code>brew ln</code> but for now this works.
