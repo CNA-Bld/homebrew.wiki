@@ -141,7 +141,7 @@ Thus if you change the name of the class you must also rename the file. Filename
 
 Add aliases with the <code>aka</code> function.
 
-h2. Submit to Homebrew
+h2. Commit
 
 Everything is built on git, so contribution is easy:
 
@@ -151,6 +151,14 @@ brew update  # required in more ways than you think
 git add Library/Formula/foo.rb
 git commit
 </pre>
+
+The established standard with Git is for commit messages to have a first line that is *50 characters or less* and then add two newlines, and then explain the commit throughly.
+
+This may seem crazy short, but you'll find that forcing yourself to summarise the commit encourages you to be atomic and concise. If you can't summarise it in 50-80 characters, you probably are trying to commit two commits as one.
+
+Ensure you reference any GitHub tickets if relevant in the commit message. Homebrew's history is the first thing future contributors will look to when they are trying to understand the current state of formula they are interested in.
+
+h2. Push
 
 Now you just need to push back to Github. If you haven't forked Homebrew yet, then the easiest way to do that is with the github gem:
 
