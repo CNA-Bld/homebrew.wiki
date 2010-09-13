@@ -188,7 +188,7 @@ When importing classes Homebrew will require the formula file and then create an
 
 Thus if you change the name of the class you must also rename the file. Filenames should be all lowercase.
 
-Add aliases with the <code>aka</code> function.
+Add aliases by creating symlinks in Library/Aliases.
 
 h2. Audit the formula
 
