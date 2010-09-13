@@ -282,7 +282,7 @@ Patches can gzipped or not. If the patches are not p1 return a Hash:
 
 <pre>def patches
   # back ported fix for memory leak in drawing functions
-  :p0 => "http://gist.github.com/623/my.patch/raw/"
+  { :p0 => "http://gist.github.com/623/my.patch/raw/" }
 end</pre>
 
 Small patches should be put in the formula:
