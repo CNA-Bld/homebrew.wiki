@@ -1,5 +1,9 @@
 Eventually, you'll be able to type "man brew", but for now, this wiki entry may help you learn the ropes.
 
+You can update outdated packages like so:
+
+@brew install `brew outdated`@
+
 |_. Command |_. Consequence |
 | @brew search@ | Lists all formula that you can install |
 | @brew search foo@ | Searches for foo in formula available to install |
