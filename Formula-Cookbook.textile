@@ -23,7 +23,7 @@ The mxcl fork doesn't dupe stuff that comes with OS X or stuff that is provided 
 We currently have a few exceptions:
 
 | Ruby  | People need version 1.9 |
-| Python | People need version 2.7 |
+| Python | People need version 2.6 |
 | Bash | Version 4 is cool |
 | Subversion | For some tasks Homebrew requires a newer version than OS X 10.5 provides |
 | Zsh | This was a mistake, but it's a bit late to remove it |
