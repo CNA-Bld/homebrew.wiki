@@ -109,7 +109,7 @@ gem install brewbygems
 
 h2. CPAN
 
-Edit <em>~/.cpan/CPAN/MyConfig.pm</em> and amend this section:
+Edit @~/.cpan/CPAN/MyConfig.pm@ and amend this section:
 
 <pre>
 'makepl_arg' => q[INSTALLBIN=/usr/local/Cellar/CPAN/5.8/bin \
@@ -120,7 +120,7 @@ Edit <em>~/.cpan/CPAN/MyConfig.pm</em> and amend this section:
 
 h2. EasyInstall
 
-Note that this method does not work that well if you use virtualenv: the ~/.pydistutils.cfg file will overwrite the virtual environment install location.
+Note that this method does not work that well if you use @virtualenv@: the @~/.pydistutils.cfg@ file will overwrite the virtual environment install location.
 
 <pre>
 echo '[install]
