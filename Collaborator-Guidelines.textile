@@ -19,3 +19,17 @@
 --
 
 # We don't allow version in the formula name, eg. python3.rb. This currently is frustrating to some extent, but we are trying to solve this problem properly.
+
+h2. Working with the network
+
+The network is huge, you can get an idea for that by doing:
+
+<pre>
+gem install drnic-github
+cd `brew --prefix`
+gh network fetch
+</pre>
+
+The github gem helps. I wouldn't fetch the whole network into your actual homebrew that you use though.
+
+Other useful github gem commands include fetch (makes a branch too) and fetch_all (just allows you to view the remote branches with gitx/gitk --all).
