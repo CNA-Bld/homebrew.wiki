@@ -43,7 +43,7 @@ h1. User-submitted commands
 
 h2. brew-desc
 
-Opens the formula URL in Safari http://gist.github.com/554205
+Opens the formula URL in Safari "http://gist.github.com/554205":http://gist.github.com/554205
 
 h2. brew-more
 
