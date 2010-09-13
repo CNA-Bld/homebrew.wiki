@@ -59,16 +59,16 @@ h2. RubyGems
 
 So far I can't figure out a way to make RubyGems not install to /usr like I did with CPAN. Hopefully someone will figure it out.
 
-h2. EasyInstall
+h2. EasyInstall (Python)
 
 Firstly upgrade setuptools:
 
-$ <code>easy_install -s /usr/bin setuptools</code>
+$ <code>sudo easy_install -Us /usr/bin setuptools</code>
 
-You can stop here as by default easy_install will install to /usr/local, however if section it off more then you can control the distutils/setuptools configuration thusly:
+You can stop here as by default easy_install will install to /usr/local, however if you want to section it off more then you can control the distutils/setuptools configuration thusly:
 
 <pre>
 echo '[install]
-install-scripts=/usr/local/Cellar/EasyInstall/bin
-install-data=/usr/local/Cellar/EasyInstall/sharearya' > ~/.pydistutils.cfg
+install-scripts=/usr/local/Cellar/EasyInstall/2.5/bin
+install-data=/usr/local/Cellar/EasyInstall/2.5/share' > ~/.pydistutils.cfg
 </pre>
