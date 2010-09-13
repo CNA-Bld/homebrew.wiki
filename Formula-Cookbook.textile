@@ -142,7 +142,9 @@ github fork
 git push myname master
 </pre>
 
-Now "create an issue":http://github.com/mxcl/homebrew/issues/ so that one of the Homebrew collaborators can schedule a merge.
+Now all that remains is to tell a Homebrew collaborator about your formula so it can be merged.
+
+We prefer that you "create an issue":http://github.com/mxcl/homebrew/issues/ rather than send a pull request, as this allows some discussion about the patch before it is accepted (if required, usually it's fine as is), and more easily allows us to delegate which collaborator will apply the merge.
 
 h1. Overview of the Formula Install Process
 
