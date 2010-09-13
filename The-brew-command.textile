@@ -14,6 +14,7 @@ Eventually, you'll be able to type "man brew", but for now, this wiki entry may 
 | brew home foo | Opens foo's homepage in your default browser |
 | brew remove foo | Uninstalls foo |
 | brew create [url] | Generates a formula for the downloadable file at url and opens it in TextMate [1] |
+| brew create url-of-tarball --cache | Generates a formula, then downloads the tarball. Adds the md5 to the formula template for you |
 | brew create --macports foo | Open your browser at the macports package search page, so you can see how they do foo |
 | brew edit foo | Opens the formula in TextMate |
 | brew link foo | Symlinks all of foo's installed files into the Homebrew prefix [2] |
@@ -21,8 +22,8 @@ Eventually, you'll be able to type "man brew", but for now, this wiki entry may 
 | brew prune | Removes dead symlinks from the Homebrew prefix [3] |
 | brew outdated | Shows formula that have an updated version available |
 | brew --config | Print some useful system configuration to the console |
-| brew --prefix | Display the real path to your Homebrew prefix (Usually /usr/local.) |
-| brew --cellar | Display the real path to your Homebrew Cellar (Usually /usr/local/Cellar.)  |
+| brew --prefix | Display the real path to your Homebrew prefix (Usually /usr/local) |
+| brew --cellar | Display the real path to your Homebrew Cellar (Usually /usr/local/Cellar)  |
 
 fn1. Homebrew will attempt to automatically derive the formula name and version, if it fails, you'll have to make your own template. I suggest copying wget's.
 
