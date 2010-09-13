@@ -4,7 +4,7 @@ See the [[Formula Cookbook]].
 
 h2. bad interpreter: /usr/bin/ruby^M: no such file or directory
 
-You cloned with git, and git is set to use Windows line endings. Don't do that.
+You cloned with git, and your git configuration is set to use Windows line endings. Don't do that.
 
 h2. Macports sucks because it takes so long to compile everything, why are you doing that?
 
