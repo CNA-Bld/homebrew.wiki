@@ -9,18 +9,18 @@ h2. Location
 
 You can put Homebrew anywhere, but some choices are better than others:
 
-* Avoid directories with spaces in. Homebrew tries to make this work, but some build scripts for external projects are bad, and fail.
-* Avoid `/opt/local` and `/sw`. These directories are already used by MacPorts and Fink. Some tools expect to find those tools there and fail if there is something else there. Some build scripts expect the same.
+* Avoid directories with that contain spaces. Homebrew tries to make this work, but some build scripts for external projects are bad will fail fail.
+* Avoid `/opt/local` and `/sw`. These directories are already used by MacPorts and Fink. Some tools and build scripts expect to find things there and fail if there is something else already present.
 
 h3. Do yourself a favour and pick /usr/local
 
 # It's easier: /usr/local/bin is already in your PATH
-# It's easier: Tonnes of build scripts break if their dependencies aren't in either /usr or /usr/local. We fix this for Homebrew formula (although we don't generally test for this, so you may be the one to report the bug that we will then fix), but you'll find that many RubyGems and Python disttool scripts break and that's outside our control.
-# It's safe: OS X doesn't even come with a /usr/local directory by default. Apple have conformed to POSIX and left this directory for us.
+# It's easier: Tons of build scripts break if their dependencies aren't in either /usr or /usr/local. We fix this for Homebrew formulas (although we don't generally test for it), but you'll find that many RubyGems and Python disttool scripts break which is something outside our control.
+# It's safe: Apple has conformed to POSIX and left this directory for us. Which means there is no /usr/local directory by default, so there is no need to worry about messing up existing tools. 
 
 h3. Installing to /usr/local
 
-See the README for a script you can use.
+See the README for the script you can use.
 
 h3. Installing anywhere else
 
