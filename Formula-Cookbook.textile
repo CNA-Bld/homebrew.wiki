@@ -420,3 +420,28 @@ If you only need a program for a dependency and it does not need to be linked fo
 <code>keg_only "This is my rationale."</code>
 
 in the formula class.
+
+h2. Adding optional steps
+
+If you want to add an option:
+
+<pre>
+class Yourformula < Formula
+  ...
+  def options
+    [
+      ['--option-name', "Description of the option"],
+      ['--another-option', "Another description"]
+    ]
+  end
+</pre>
+
+And then to define the effects the options have:
+
+<pre>
+    if ARGV.include? '--option-name'
+      ...
+    end
+</pre>
+
+See the "emacs":http://github.com/mxcl/homebrew/tree/master/Library/Formula/emacs.rb formula for an example.
