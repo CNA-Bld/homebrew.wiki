@@ -44,11 +44,18 @@ h1. Common build issues you may miss
 
 Often parallel builds work with two core systems, but fail on 4 core systems.
 
-h1. Don't pull duplicate formulas
+h1. Dupes
 
 The main branch avoids dupes as much as possible. The exception is libraries that OS X provides but have bugs, and the bugs are fixed in a newer version. Or libraries that OS X provides, but they are too old for some other formula.
 
 Still determine if it possible to avoid the dupe. Be thorough. Duped libs and tools cause bugs that are tricky to solve. Once the formula is pulled, we can't go back on that willy-nilly.
+
+If it dupes anything ask mxcl first. Some dupes are ok, some can cause subtle issues we don't want to have to deal with in the future.
+
+Dupes we have allowed:
+
+libxml <-- OS X version is old and buggy
+libpng <-- same as above
 
 h1. Add comments!
 
