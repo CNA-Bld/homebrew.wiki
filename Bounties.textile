@@ -1,1 +1,0 @@
-* "Native (non-X11) GTK+/Gimp formulas":http://nextsprocket.com/tasks/native-non-x11-gtk-gimp-formulas-for-homebrew – $50 ("rkh":http://github.com/rkh)
