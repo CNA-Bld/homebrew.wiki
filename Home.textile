@@ -1,1 +1,5 @@
-Welcome to the homebrew wiki!
+h1. Handy One Liners
+
+Clean POSIX tree in case stray files got there:
+
+$ <code>find bin include lib share -type f | xargs rm</code>
