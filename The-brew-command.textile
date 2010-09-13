@@ -19,6 +19,7 @@ Eventually, you'll be able to type "man brew", but for now, this wiki entry may 
 | brew link foo | Symlinks all of foo's installed files into the Homebrew prefix [2] |
 | brew unlink foo | Unsymlinks foo from the Homebrew prefix |
 | brew prune | Removes dead symlinks from the Homebrew prefix [3] |
+| brew outdated | Shows formula that have an updated version available |
 
 [1] Homebrew will attempt to automatically derive the formula name and version, if it fails, you'll have to make your own template. I suggest copying wget's.
 [2] This is done automatically when you install formula. It is useful for DIY installation, or in cases where you want to swap out different versions of the same package that you have installed at the same time.
