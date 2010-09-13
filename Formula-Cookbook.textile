@@ -310,13 +310,10 @@ h2. Creating the diff
 
 We use git for everything don't you know?
 
-AdamV came up with this ingenious method:
-
 <pre>
-brew install -i foo
+brew install -i --git foo
 …
-git init
-git add -A
+(make some edits)
 …
 git diff | pbcopy
 brew edit foo
