@@ -1,5 +1,11 @@
-h2. Handy One-liners
+h2. Handy one-liners
 
 Clean POSIX tree in case stray files got there:
 
 $ <code>find bin include lib share -type f | xargs rm</code>
+
+h2. Package name collisions
+
+Other packaging systems have issues with name collisions that results in cryptic naming for some packages.
+
+Homebrew just adds collisions to the same file and makes the user pick which one they meant when the script is run.
