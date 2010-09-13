@@ -25,6 +25,7 @@ end</code></pre>
 *** before_unsymlink
 *** after_unsymlink
 *** after_uninstall
+** I pretty much disagree with all of these --mxcl
 
 * Multiple OS integration
 ** Split out code that is tied to Mac into a os/mac.rb file or similar (various things like determining cores, memory, arch types etc will be different)
