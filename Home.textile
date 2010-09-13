@@ -9,3 +9,9 @@ h2. Package name collisions
 Other packaging systems have issues with name collisions that results in cryptic naming for some packages.
 
 Homebrew just adds collisions to the same file and makes the user pick which one they meant when the script is run.
+
+h2. Quick Copy to Another Computer
+
+If it's Leopard on the other machine too, you should be able to scp the whole installation eg.
+
+$ <code>scp -r /usr/local othercomputer:/usr/local</code>
