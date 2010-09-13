@@ -116,13 +116,19 @@ gem install brewbygems
 
 h2. CPAN
 
-Edit @~/.cpan/CPAN/MyConfig.pm@ and amend this section:
+Change where Perl modules are installed:
 
 <pre>
-'makepl_arg' => q[INSTALLBIN=/usr/local/Cellar/CPAN/5.8/bin \
-                  INSTALLSCRIPT=/usr/local/Cellar/CPAN/5.8/bin \
-                  INSTALLSITEMAN1DIR=/usr/local/Cellar/CPAN/5.8/share/man1 \
-                  INSTALLSITEMAN3DIR=/usr/local/Cellar/CPAN/5.8/share/man3],
+cpan> o conf makepl_arg INSTALL_BASE=/usr/local/Cellar/CPAN
+cpan> o conf mbuild_arg --install_base=/usr/local/Cellar/CPAN
+cpan> o conf commit
+</pre>
+
+Make sure you have at least ExtUtils::MakeMaker 6.31 installed.  Its the first version that honors INSTALL_BASE.  If not, install it immediately *after* reconfiguring.  It will install itself with itself and honor INSTALL_BASE.
+
+<pre>
+$ perl -wle 'use ExtUtils::MakeMaker;  print $ExtUtils::MakeMaker::VERSION'
+6.56
 </pre>
 
 h2. EasyInstall
