@@ -6,6 +6,12 @@ h1. Terminology
 
 h1. Basic Instructions
 
+Before contributing, check that the package you are about to create isn't waiting to be merged by doing a search at the "issue tracker":http://github.com/mxcl/homebrew/issues.
+
+Naturally check it already isn't in Homebrew with a search: <code>brew search foo</code>
+
+Make sure you search thoroughly (all aliases!) We don't want you to waste your time.
+
 h2. Formula we don't accept
 
 The mxcl fork doesn't dupe stuff that comes with OS X or stuff that is provided by "RubyGems, CPAN or PyPi":http://wiki.github.com/mxcl/homebrew/cpan-ruby-gems-and-python-disttools. If you find such a dupe. It should be reported so that it can be removed (there are four exceptions: Ruby, Python, libxml2 and libpng).
