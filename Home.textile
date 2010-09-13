@@ -28,4 +28,6 @@ We don't install CPAN modules as CPAN is already available on OS X.
 
 You may want the neat rename utility for instance:
 
-cpan -i File::Rename
+$ <code>cpan -i File::Rename</code>
+
+Although I do admit, it would be good if homebrew could watch what CPAN installs and then take over package management from it. As it is shit.
