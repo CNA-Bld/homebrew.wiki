@@ -29,7 +29,7 @@ MacPorts and Fink can break stuff. But it's pretty rare, so feel free to file a 
 
 If you have ever installed your own versions of c libraries and that into /usr/local, and they are still installed, this is quite likely to cause trouble if the thing you build with homebrew tries to build against that.
 
-h1. Troubleshooting for people writing their new formula
+h1. Troubleshooting for people writing new formula
 
 h2. Version detection fails
 
