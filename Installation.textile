@@ -10,6 +10,8 @@ h1. Homebrew recommends you delete <code>/usr/local/include</code> and <code>/us
 
 Most likely you've done a bit of "homebrew" installation already. We've had a *lot* of bug reports that are first inexplicable and later it turns out that it's because the user has some of their own libs and headers in <code>/usr/local</code>. Homebrew can't stop gcc and other build tools from using these libraries. Before you install we *strongly* recommend you delete the contents of these two directories.
 
+If in doubt, don't delete this stuff, but be aware that this may cause build issues.
+
 h1. Location
 
 You can put Homebrew anywhere, but some choices are better than others:
