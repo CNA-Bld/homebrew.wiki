@@ -2,7 +2,9 @@ h2. Handy one-liners
 
 Clean POSIX tree in case stray files got there:
 
-$ <code>find bin include lib share -type f | xargs rm</code>
+$ <code>cd `brew --prefix` && find bin include lib share -type f | xargs rm</code>
+
+Worth noting, that if you have stuff like the mate or gitx commands in there, I wouldn't run the above line.
 
 h2. Package name collisions
 
