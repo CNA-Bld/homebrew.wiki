@@ -1,5 +1,11 @@
 h1. Basic Instructions
 
+h2. Formula we don't accept
+
+The mxcl fork doesn't dupe stuff that comes with OS X or stuff that is provided by RubyGems, CPAN or PyPi. If you find such a dupe. It should be reported so that it can be removed (there are four exceptions: Ruby, Python, libxml2 and libpng).
+
+We're hoping other people will maintain forks that contain dupes. Currently AdamV is maintaining a duplicates branch.
+
 h2. Grab the URL
 
 All you need to make a formula is a URL to the tarball.
