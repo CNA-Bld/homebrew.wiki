@@ -1,4 +1,4 @@
-This guide is for collaborators, these special people have *write* access to mxcl's fork and help merge your contributions. You may find what is written here interesting but it is not by any means a beginners guide. The guide you may be looking for is the [[Formula Cookbook]].
+<big><big style='color:red'>This guide is for collaborators, these special people have *write* access to mxcl's fork and help merge your contributions. You may find what is written here interesting but it is not by any means a beginners guide. The guide you may be looking for is the [[Formula Cookbook]].</big></big>
 
 h1. Quick Review
 
