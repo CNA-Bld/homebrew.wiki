@@ -63,9 +63,9 @@ Doing the above for RubyGems is non-ideal because OS X comes with some Gems alre
 
 _(No, we should never touch anything in /System, this is only for Apple to touch. Other apps/tools could depend on them, and rightfully so. Ie: just because we like a different package style, that does not mean we should break others. And actually I'm not even sure why we'd want people to install gems somewhere else, why is that? Lastly, if we really do want to change the installation prefix, then the configurability of the prefix should be fixed in RubyGems asap, so we can get this into the next OS update.)_ -- Eloy
 
-Apple decided to hardcode the bin dir for RubyGems :P
+_(Good point. So we advise people to leave what is there alone… probably. However when installing new stuff it seems prudent to advise them not to install things to /usr/bin. Which is the point of this article. All that the below changes is the install location of executable scripts and manpages. Everything else still installs to /Library/blah as it would without these changes.)_ -- mxcl
 
-So you need to edit <em>/Library/Ruby/Site/1.8/rubygems/defaults.rb</em> and ensure this function:
+Apple decided to hardcode the bin dir for RubyGems :P So you need to edit <em>/Library/Ruby/Site/1.8/rubygems/defaults.rb</em> and ensure this function:
 
 <pre>
   def self.default_bindir
