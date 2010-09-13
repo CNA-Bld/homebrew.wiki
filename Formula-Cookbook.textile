@@ -122,7 +122,7 @@ h2. Double-check for dependencies
 
 When you already have a lot of brews installed, its easy to miss a common dependency like glib or gettext.
 
-You can double check what libraries a binary link to with the `otool` command:
+You can double check what libraries a binary link to with the <code>otool</code> command:
 <pre>$ otool -L /usr/local/bin/ldapvi
 /usr/local/bin/ldapvi:
 	/usr/lib/libssl.0.9.8.dylib (compatibility version 0.9.8, current version 0.9.8)
