@@ -2,7 +2,7 @@ h1. Requirements
 
 Xcode *with X11*
 
-* The latest version of Xcode for your OS version is recommended. Find older Xcode downloads at: https://connect.apple.com/
+* The latest version of Xcode for your OS version is recommended. Find Xcode downloads for 10.5 at https://connect.apple.com/
 * You must install X11 for some formula to build correctly.
 
 h1. Location
