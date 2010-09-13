@@ -140,22 +140,22 @@ h2. inreplace
 
 A convenience function that can edit files in-place. Eg:
 
-    inreplace 'path', before, after
+<code>inreplace 'path', before, after</code>
 
 `before` and `after` can be strings or regexps. You can also use the block form:
 
-    inreplace 'path' do |contents| 
-      contents.gsub! /foo/, 'bar'
-    end
+<pre>inreplace 'path' do |contents| 
+  contents.gsub! /foo/, 'bar'
+end</pre>
 
 Make sure you modify `contents` — this block ignores the returned value.
 
 There are some special functions you can use inside the block that makes it easier to modify Makefiles:
 
-    inreplace 'Makefile' do |contents| 
-      contents.remove_make_var! %w[CFLAGS LDFLAGS CC LD]
-      contents.change_make_var! "CC", ENV.cc
-    end
+<pre>inreplace 'Makefile' do |contents| 
+  contents.remove_make_var! %w[CFLAGS LDFLAGS CC LD]
+  contents.change_make_var! "CC", ENV.cc
+end</pre>
 
 h1. Advanced Formula Tricks
 
