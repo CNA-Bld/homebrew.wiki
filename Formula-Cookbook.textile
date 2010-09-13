@@ -248,6 +248,23 @@ h1. Overview of the Formula Install Process
 
 h1. Convenience Tools
 
+h2. Messaging
+
+Three commands are provided for displaying informational messages to the user:
+
+* @ohai@ for general info
+* @opoo@ for warning messages
+* @onoe@ for error messages
+
+In particular, when a test needs to be performed before installation use @onoe@ to bail out gracefully. For example:
+
+<pre><code>if some_test?
+  system "make install"
+else
+  onoe 'Error! Something is wrong.'
+end
+</pre></code>
+
 h2. bin.install('foo')
 
 You'll see stuff like that in other formula. This installs the file foo into the Formula's bin directory (`/usr/local/Cellar/pkg/0.1/bin`).
