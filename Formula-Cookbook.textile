@@ -194,6 +194,22 @@ index 643c60b..543379c 100644
 
 *Always, always, always justify the patch with a comment!* Otherwise nobody will ever know if it's safe to remove the patch, or if it's safe to leave it in when upgrading the formula.
 
+h2. Creating the diff
+
+We use git for everything don't you know?
+
+AdamV came up with this ingenious method:
+
+<pre>
+brew install -i foo
+…
+git init
+git add -A
+…
+git diff >> /usr/local/Library/Formula/foo.rb
+brew edit foo
+</pre>
+
 h1. Advanced Formula Tricks
 
 If anything isn't clear you can usually figure it out with some grep and the Library/Formula directory. Please amend this wiki page if you think it will help!
