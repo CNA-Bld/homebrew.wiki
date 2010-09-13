@@ -118,6 +118,26 @@ class Foo < Formula
 end
 </pre>
 
+h2. Double-check for dependencies
+
+When you already have a lot of brews installed, its easy to miss a common dependency like glib or gettext.
+
+You can double check what libraries a binary link to with the `otool` command:
+<pre>$ otool -L /usr/local/bin/ldapvi
+/usr/local/bin/ldapvi:
+	/usr/lib/libssl.0.9.8.dylib (compatibility version 0.9.8, current version 0.9.8)
+	/usr/lib/libcrypto.0.9.8.dylib (compatibility version 0.9.8, current version 0.9.8)
+	/usr/lib/libz.1.dylib (compatibility version 1.0.0, current version 1.2.3)
+	/usr/local/Cellar/glib/2.22.4/lib/libglib-2.0.0.dylib (compatibility version 2201.0.0, current version 2201.4.0)
+	/usr/local/Cellar/gettext/0.17/lib/libintl.8.dylib (compatibility version 9.0.0, current version 9.2.0)
+	/usr/local/Cellar/readline/6.0/lib/libreadline.6.0.dylib (compatibility version 6.0.0, current version 6.0.0)
+	/usr/local/Cellar/popt/1.15/lib/libpopt.0.dylib (compatibility version 1.0.0, current version 1.0.0)
+	/usr/lib/libncurses.5.4.dylib (compatibility version 5.4.0, current version 5.4.0)
+	/System/Library/Frameworks/LDAP.framework/Versions/A/LDAP (compatibility version 1.0.0, current version 2.2.0)
+	/usr/lib/libresolv.9.dylib (compatibility version 1.0.0, current version 38.0.0)
+	/usr/lib/libSystem.B.dylib (compatibility version 1.0.0, current version 125.0.0)</pre>
+
+
 h2. Specifying gems, etc. as dependencies
 
 Homebrew doesn't package the already packaged. If you formula needs a gem or egg, you'll need to check for these external dependencies:
