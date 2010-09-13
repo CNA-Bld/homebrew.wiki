@@ -15,7 +15,7 @@ You can put Homebrew anywhere, but some choices are better than others:
 h2. Do yourself a favour and pick /usr/local
 
 # It's easier: /usr/local/bin is already in your PATH
-# It's easier: Tonnes of build scripts break if their dependencies aren't in either /usr or /usr/local. We fix this for Homebrew formula, but you'll find that many RubyGems and Python disttool scripts break and that's outside our control.
+# It's easier: Tonnes of build scripts break if their dependencies aren't in either /usr or /usr/local. We fix this for Homebrew formula (although we don't generally test for this, so you may be the one to report the bug that we will then fix), but you'll find that many RubyGems and Python disttool scripts break and that's outside our control.
 # It's safe: OS X doesn't even come with a /usr/local directory by default. Apple have conformed to POSIX and left this directory for us.
 
 h1. Sudo
@@ -24,7 +24,7 @@ Homebrew works with or without sudo.
 
 So it is up to you.
 
-However, you should only ever sudo a tool you trust. Of course, you can trust Homebrew ;) But do you trust the 1MB Makefile that Homebrew runs? Developers often understand C++ far better than they understand Make syntax. It's too high a risk to sudo such stuff. It could break your base system, or alter it subtely.
+However, you should only ever sudo a tool you trust. Of course, you can trust Homebrew ;) But do you trust the 1MB Makefile that Homebrew runs? Developers often understand C++ far better than they understand make syntax. It's too high a risk to sudo such stuff. It could break your base system, or alter it subtely.
 
 And indeed, I have seen some build scripts try to modify /usr/something even when the prefix was specified as something else entirely.
 
