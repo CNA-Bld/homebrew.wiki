@@ -5,3 +5,9 @@ The "README":http://github.com/mxcl/homebrew/blob/master/README.md file contains
 Contributing new formula is easy, just fork, clone, <code>brew create http://example.com/foo-1.2.1.tar.bz2</code>, commit, push, and send mxcl a pull-request. There is more detailed information on the [[Contributing]] page.
 
 If you plan to maintain your fork, please read the [[Git Guidelines]].
+
+h2. Arenas for Discussion
+
+irc://freenode.net#machomebrew
+mailto:homebrew@librelist.com
+http://twitter.com/machomebrew
