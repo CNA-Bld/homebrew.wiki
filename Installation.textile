@@ -6,7 +6,7 @@ h1. Most brewing requires Xcode *with X11*
 
 Note that Homebrew itself does not depend on Xcode and not all formula require Xcode. Homebrew will still attempt to install formula if Xcode is not installed; this is so people can create custom Homebrew installations that eg. only install binaries.
 
-h1. Homebrew recommends you delete <code>/usr/local/include</code> and <code>/usr/local/lib</code>
+h1. We recommend you delete <code>/usr/local/include</code> and <code>/usr/local/lib</code>
 
 Most likely you've done a bit of "homebrew" installation already. We've had a *lot* of bug reports that are first inexplicable and later it turns out that it's because the user has some of their own libs and headers in <code>/usr/local</code>. Homebrew can't stop gcc and other build tools from using these libraries. Before you install we *strongly* recommend you delete the contents of these two directories.
 
