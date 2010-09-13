@@ -1,0 +1,127 @@
+On a fresh OS X installation there are three empty directories:
+
+<pre>
+/Library/Ruby
+/Library/Perl
+/Library/Python
+</pre>
+
+When you <code>gem install</code>, <code>cpan -i</code> or <code>easy_install</code> stuff gets installed to these directories in a nicely segregated fashion similar to Homebrew.
+
+These directories start empty — **you are meant to fill them with your stuff and not worry about it**.
+
+On fresh OS X installing to these three directories *doesn't* require sudo.
+
+h2. But…
+
+Executable files are the problem:
+
+|_. Command |_. With sudo |_. Without sudo |
+| easy_install foo | /usr/local/bin/foo | /usr/local/bin/foo |
+| cpan -i foo | /usr/local/bin/foo | /usr/local/bin/foo |
+| gem install foo | /usr/bin/foo | *~/.gem/bin/foo* |
+
+It would be nice if <code>gem install foo</code> would install to <code>/usr/local/bin</code>.
+
+h2. Fixing Rubygems
+
+We need to add <code>gem: -n/usr/local/bin</code> to your <code>~/.gemrc</code>. It's YAML so do it manually or use this:
+
+<pre>ruby -C$HOME -ryaml -e "
+gemrc = YAML::load_file('.gemrc') rescue {}
+gemrc['gem'] = '-n/usr/local/bin'
+YAML::dump(gemrc, File.new('.gemrc', 'w'))"
+</pre>
+
+Now when you run gem (without sudo) it will install executables to <code>/usr/local/bin</code>. With sudo, <code>/usr/bin</code>.
+
+*However all versions of RubyGems before 1.3.6 are buggy* and ignore the above setting. Sadly a fresh install of Snow Leopard comes with 1.3.1. Currently the only known way to get round this is to upgrade rubygems as root:
+
+<code>sudo gem update --system</code>
+
+Now gem can be used without sudo.
+
+h2. It doesn't work! I get some "permissions" error when I try to install stuff!
+
+If you ever did a <code>sudo gem</code>, etc. before then a lot of files will have been created chown root. Fix with:
+
+<pre>sudo chown -R $USER /Library/Ruby /Library/Perl /Library/Python</pre>
+
+h2. Note, use pip instead of easy_install
+
+There is no easy_uninstall. Homebrew provides pip, we suggest you use that instead of easy_install.
+
+<code>brew install pip</code>
+
+h1. Upgrading RubyGems
+
+$ <code>gem update --system</code>
+
+No sudo required because RubyGems is awesome and uses whatever is newest wherever the gems are installed.
+
+h1. Upgrading CPAN
+
+Frankly, don't bother. When CPAN works, you leave it alone!
+
+<pre>$ cpan
+cpan> o conf prerequisites_policy  # don't ask stupid questions
+cpan> install YAML  # saves you a million warning messages
+cpan> upgrade CPAN  # never seems to work
+</pre>
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+h1. Install everything to Homebrew
+
+Some people prefer to keep everything inside Homebrew's prefix. It looks like this:
+
+<pre>
+$ cpan -i File::Rename
+$ brew ln CPAN
+$ brew ls CPAN
+/usr/local/Cellar/CPAN/5.8/bin/file-rename
+/usr/local/Cellar/CPAN/5.8/share/man1/file-rename.1
+/usr/local/Cellar/CPAN/5.8/share/man3/File::Rename.3pm
+$ find /Library/Perl/5.8.8/File
+/Library/Perl/5.8.8/File
+/Library/Perl/5.8.8/File/Rename.pm
+</pre>
+
+Note that you have to `brew ln` __every time__ you install stuff.
+
+h2. RubyGems
+
+<pre>
+echo "export GEM_HOME='$(brew --prefix)/Cellar/gems/1.8'" >> ~/.bashrc
+source ~/.bashrc
+gem install brewbygems
+</pre>
+
+"Brewbygems":http://github.com/indirect/brewbygems/ is a gem by "indirect":http://github.com/indirect that runs <code>brew link gems</code> and <code>brew unlink gems</code> for you after gems are installed or uninstalled.
+
+h2. CPAN
+
+Edit <em>~/.cpan/CPAN/MyConfig.pm</em> and amend this section:
+
+<pre>
+'makepl_arg' => q[INSTALLBIN=/usr/local/Cellar/CPAN/5.8/bin \
+                  INSTALLSCRIPT=/usr/local/Cellar/CPAN/5.8/bin \
+                  INSTALLSITEMAN1DIR=/usr/local/Cellar/CPAN/5.8/share/man1 \
+                  INSTALLSITEMAN3DIR=/usr/local/Cellar/CPAN/5.8/share/man3],
+</pre>
+
+h2. EasyInstall
+
+<pre>
+echo '[install]
+install-scripts=/usr/local/Cellar/PyPi/2.6/bin
+install-data=/usr/local/Cellar/PyPi/2.6/share' > ~/.pydistutils.cfg
+</pre>
