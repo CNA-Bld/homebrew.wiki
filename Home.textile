@@ -2,7 +2,7 @@ Welcome to Homebrew!
 
 The "README":http://github.com/mxcl/homebrew/blob/master/README.md file contains up-to-date installation instructions.
 
-Contributing new formula is easy, first fork homebrew
+Contributing new formula is easy:
 
 1. "Fork Homebrew":http://github.com/mxcl/homebrew/fork
 2. $ <code>git clone git@github.com:myname/homebrew.git</code>
