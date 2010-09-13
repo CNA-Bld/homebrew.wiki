@@ -1,26 +1,24 @@
-The Homebrew "README":http://github.com/mxcl/homebrew/blob/master/README.md contains installation instructions. This Wiki contains some more detailed information.
-
-h1. Requirements
+h2. Requirements
 
 Xcode *with X11*
 
 * The latest version of Xcode for your OS version is recommended. Find Xcode downloads for 10.5 at https://connect.apple.com/
 * You must install X11 for some formula to build correctly.
 
-h1. Location
+h2. Location
 
 You can put Homebrew anywhere, but some choices are better than others:
 
 * Avoid directories with spaces in. Homebrew tries to make this work, but some build scripts for external projects are bad, and fail.
 * Avoid `/opt/local` and `/sw`. These directories are already used by MacPorts and Fink. Some tools expect to find those tools there and fail if there is something else there. Some build scripts expect the same.
 
-h2. Do yourself a favour and pick /usr/local
+h3. Do yourself a favour and pick /usr/local
 
 # It's easier: /usr/local/bin is already in your PATH
 # It's easier: Tonnes of build scripts break if their dependencies aren't in either /usr or /usr/local. We fix this for Homebrew formula (although we don't generally test for this, so you may be the one to report the bug that we will then fix), but you'll find that many RubyGems and Python disttool scripts break and that's outside our control.
 # It's safe: OS X doesn't even come with a /usr/local directory by default. Apple have conformed to POSIX and left this directory for us.
 
-h1. Sudo
+h2. Sudo
 
 __For detailed instructions on how to install Homebrew to /usr/local so it doesn't require sudo, see the README__
 
@@ -42,3 +40,17 @@ Also:
 Some stuff should be installed chown root. And in those cases install without sudo and then do this:
 
 <code>brew list foo | xargs sudo chown root</code>
+
+h1. Uninstallation
+
+<pre>
+cd `brew --prefix`
+rm -rf Cellar
+brew prune
+rm -rf Library .git .gitignore bin/brew README.md
+</pre>
+
+It is worth noting that if you installed somewhere like /usr/local then these
+uninstallation steps will leave that directory exactly like it was before
+Homebrew was installed. Unless you manually added new stuff there, in which
+case those things will still be there too.
