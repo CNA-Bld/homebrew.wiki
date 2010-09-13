@@ -23,14 +23,14 @@ The mxcl fork doesn't dupe stuff that comes with OS X or stuff that is provided 
 We currently have a few exceptions:
 
 | Ruby  | People need version 1.9 |
-| Python | People need version 2.6 |
+| Python | People need version 2.7 and 3.1 |
 | Bash | Version 4 is cool |
 | Subversion | For some tasks Homebrew requires a newer version than OS X 10.5 provides |
 | Zsh | This was a mistake, but it's a bit late to remove it |
 | libpng | The version that is bundled with OS X has some notable crash bugs |
 | libxml2 | The version that is bundled with OS X has some notable crash bugs |
 
-If you find other dupes. They should be reported and removed.
+If you find other dupes they should be reported and removed.
 
 Will your formula be exempted? Possibly. Submit and justify it.
 
