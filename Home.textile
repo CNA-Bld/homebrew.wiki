@@ -75,6 +75,8 @@ So you need to edit <em>/Library/Ruby/Site/1.8/rubygems/defaults.rb</em> and ens
   end
 </pre>
 
+On a clean Snow Leopard install the path seems to be: <em>/System/Library/Frameworks/Ruby.framework/Versions/1.8/usr/lib/ruby/1.8/rubygems/defaults.rb</em>
+
 "More information here.":http://stackoverflow.com/questions/333508/can-gem-install-be-configured-to-install-executables-outside-usr-bin-by-default
 
 h2. EasyInstall (Python)
