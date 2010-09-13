@@ -22,4 +22,4 @@ $ <code>brew ln foo</code>
 
 h2. Pre-downloading a file for a formula
 
-Sometimes it's faster to download a file via means other than those strategies that are available as part of Homebrew.  For example, Erlang provides a Torrent that'll let you download at 4x or 5x the normal HTTP method.  Download the file and drop it in <code>~/Library/Caches/Homebrew</code>, but watch the file name.  Homebrew downloads files as <code>{{ formula name }}_{{ version }}</code>.  In the case of Erlang, this requires renaming the file from <code>otp_src_R13B03</code> to <code>erlang_R13B03</code>.
+Sometimes it's faster to download a file via means other than those strategies that are available as part of Homebrew.  For example, Erlang provides a Torrent that'll let you download at 4x or 5x the normal HTTP method.  Download the file and drop it in <code>~/Library/Caches/Homebrew</code>, but watch the file name.  Homebrew downloads files as <code>{{ formula name }}-{{ version }}</code>.  In the case of Erlang, this requires renaming the file from <code>otp_src_R13B03</code> to <code>erlang-R13B03</code>.
