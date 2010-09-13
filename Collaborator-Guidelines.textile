@@ -9,3 +9,9 @@
 # Check the formula builds. If possible on both 10.5 and 10.6. If it doesn't fix it if you like, or comment on the issue.
 # Verify the formula works if possible. If it's some library and you can't tell, trust the original contributor, it worked for them, so chances are it is fine.
 # If the formula uses a git repo or svn etc. then the url parameter should have a tag or revision, url's have versions and are stable (note this isn't yet implemented)
+
+--
+
+# "Ensure you have set your username and email address properly":http://help.github.com/git-email-settings/
+# Sign off cherry-picks (GitX can do this, otherwise there is a command line flag for it)
+# If the commit fixes a bug, use "Fixes #104" syntax to close the bug report and link to the commit
