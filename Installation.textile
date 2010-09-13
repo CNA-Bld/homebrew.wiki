@@ -60,10 +60,6 @@ Some stuff should be installed <code>chown root</code>. And in those cases insta
 
 <code>brew list foo | xargs sudo chown root</code>
 
-h1. Gems, Eggs and Perl Modules
-
-We don't bundle this stuff because it would just be duplicated packaging effort. We have figured out how best to install these distributables with OS X though: [[CPAN, Ruby Gems and Python Disttools]].
-
 h1. Uninstallation
 
 <pre>
