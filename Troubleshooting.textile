@@ -38,8 +38,6 @@ If that fixes it, please open an "issue":http://github.com/mxcl/homebrew/issues 
 
 h2. Still doesn't work?
 
-MacPorts and Fink can break stuff. But it's pretty rare, so feel free to file a bug report rather than uninstall those things first (although uninstalling them later can break stuff you built with homebrew for unfortunate reasons).
-
 If you have ever installed your own versions of c libraries and that into /usr/local, and they are still installed, this is quite likely to cause trouble if the thing you build with homebrew tries to build against that.
 
 h1. Troubleshooting for people writing new formula
@@ -70,10 +68,6 @@ It may help to run make and make install separately:
 system "make"
 system "make install"
 </code>
-
-h2. Extremely slow build times
-
-On Snow Leopard "we use -O4 optimisation":http://github.com/mxcl/homebrew/blob/master/Library/Homebrew/extend/ENV.rb. This can take a very long time for large projects. If that is the case you should use ENV.O3 in your install function.
 
 h2. Still won't work?
 
