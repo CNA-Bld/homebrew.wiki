@@ -4,3 +4,5 @@
 h2. As Part of Tutorials And That
 
 "Celery Quick Start":http://mathematism.com/2010/feb/16/message-queues-django-and-celery-quick-start
+
+"CouchDB: The Definitive Guide (Installing on OS X, Appendix B)":http://oreilly.com/catalog/9780596155902
