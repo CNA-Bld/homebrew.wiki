@@ -2,7 +2,8 @@ h1. Requirements
 
 Xcode *with X11*
 
-You must install X11 for some formula to build correctly.
+* The latest version of Xcode for your OS version is recommended. Find older Xcode downloads at: https://connect.apple.com/
+* You must install X11 for some formula to build correctly.
 
 h1. Location
 
