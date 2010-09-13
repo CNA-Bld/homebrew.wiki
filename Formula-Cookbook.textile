@@ -83,6 +83,8 @@ h2. Fill in the MD5
 
 This downloads the formula and extracts it to a sandbox. Homebrew tells you the MD5 as it does this. Fill the formula in.
 
+(Note:  If brew said <code>Warning: Version cannot be determined from URL</code> when doing the <code>create</code> step, you'll need to explicitly add the correct version to the formula with <code>version 'foo'</code> *and then save the formula*. <code>brew install</code> should then proceed without any trouble.)
+
 h2. Check the build system
 
 You're now at new prompt with the tarball extracted to a temporary sandbox.
