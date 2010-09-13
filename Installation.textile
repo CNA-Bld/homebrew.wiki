@@ -6,7 +6,7 @@ Run that[1] and then "install Xcode":http://developer.apple.com/technologies/xco
 
 Homebrew is now installed in the default and recommended way and you've saved a bunch of reading.
 
-fn1. Want a gist with that? "http://gist.github.com/323731":http://gist.github.com/323731
+fn1. Want a gist with that? "http://gist.github.com/323731.":http://gist.github.com/323731
 
  
 
