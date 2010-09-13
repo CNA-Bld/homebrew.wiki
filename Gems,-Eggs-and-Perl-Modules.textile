@@ -65,6 +65,17 @@ $ <code>gem update --system</code>
 
 No sudo required because RubyGems is awesome and uses whatever is newest wherever the gems are installed.
 
+h1. Use cpanminus
+
+"cpanminus":http://search.cpan.org/perldoc?cpanm aka cpanm is a far friendlier installer for CPAN modules than either CPAN.pm or CPANPLUS.  Just grab a copy and go.
+
+<pre>
+$ wget http://xrl.us/cpanm
+$ chmod +x cpanm
+$ cpanm Some::Module
+</pre>
+
+
 h1. Upgrading CPAN
 
 Frankly, don't bother. When CPAN works, you leave it alone!
