@@ -2,13 +2,9 @@ h2. How do I contribute to Homebrew?
 
 See the [[Formula Cookbook]].
 
-h2. Why do you "make install" rather than "make" and then "make install" separately?
+h2. bad interpreter: /usr/bin/ruby^M: no such file or directory
 
-It saves time, eg. Qt is about 40 seconds faster to build without the separate steps. However some projects won't build this way because their Makefile dependencies aren't set right, so beware!
-
-h2. Why does Homebrew download with CURL rather than with Ruby's HTTP lib?
-
-CURL supports an ungodly number of transfer protocols which makes it more useful. It also has been proven by time to be stable and reliable.
+You cloned with git, and git is set to use Windows line endings. Don't do that.
 
 h2. Macports sucks because it takes so long to compile everything, why are you doing that?
 
