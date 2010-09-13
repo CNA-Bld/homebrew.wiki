@@ -33,4 +33,4 @@ Note that the script itself can use any suitable <code>#!</code> line, so an ext
 
 h1. Examples
 
-Homebrew comes with some sample commands, in <code>Library/Contributions/examples</code>. Note that in order to run these commands, that folder should be added to your <code>$PATH</code>.
+Homebrew comes with some sample commands in <code>Library/Contributions/examples</code>. To run these commands, that folder should be added to your <code>$PATH</code>.
