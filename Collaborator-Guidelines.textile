@@ -28,7 +28,7 @@ h2. Don't allow bloated diffs
 
 Amend a cherry-pick to remove whitespace changes. They are not acceptable because our history is important and git blame should be useful.
 
-Whitespace corrections (to ruby standard etc.) are allowed provided the line itself has some kind of modification that is not whitespace in it.
+Whitespace corrections (to ruby standard etc.) are allowed provided the line itself has some kind of modification that is not whitespace in it. But be careful about making changes to inline patches -- make sure they still apply.
 
 This rule is why the case statement in the brew tool is a mess.
 
