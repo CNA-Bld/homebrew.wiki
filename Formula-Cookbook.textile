@@ -373,3 +373,31 @@ So it is easy to just copy some files:
 Or everything:
 
 <code>prefix.install Dir['*']</code>
+
+h2. Variables for directory locations
+
+| Name | Default | E.g. |
+| name | [formula name] | foo |
+| HOMEBREW_PREFIX | /usr/local ||
+| prefix | #{HOMEBREW_PREFIX}/Cellar/#{name}/#{version} | /usr/local/Cellar/foo/0.1 |
+| bin | #{prefix}/bin | /usr/local/Cellar/foo/0.1/bin |
+| lib | #{prefix}/lib | etc. |
+| man | #{prefix}/share/man ||
+
+These can be used, for instance, in code such as
+
+<code>bin.install Dir['*']</code>
+
+to install binaries into their correct location into the cellar, and
+
+<code>man.mkpath</code>
+
+to create the directory structure to the man location.
+
+h2. Installation without linking to /usr/local
+
+If you only need a program for a dependency and it does not need to be linked for public use in /usr/local, specify
+
+<code>keg_only "This is my rationale."</code>
+
+in the formula class.
