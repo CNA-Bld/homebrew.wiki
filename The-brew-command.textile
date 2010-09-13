@@ -5,6 +5,7 @@ Evenutally, you'll be able to type "man brew", but for now, this wiki entry may 
 | brew install foo | Installs foo |
 | brew list | Lists all install formula |
 | brew list foo | Lists the installed files for foo |
+| brew info --github foo | Open your browser at the Github History page for formula foo |
 | brew info | Summarises all installed Homebrew packages |
 | brew info foo | Gives all available information for installed or not installed formula foo |
 | brew home | Open's Homebrew's homepage in your default browser |
