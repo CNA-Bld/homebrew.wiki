@@ -1,0 +1,37 @@
+
+h1. Overview
+
+Homebrew, like Git, supports *external commands*. This lets you create new commands that can be run like:
+
+    <code>brew mycommand --option1 --option2 formula</code>
+
+without modifying Homebrew's internals.
+
+h1. Command Types
+
+External commands come in two flavors, Ruby commands and shell scripts.
+
+In both cases, the command file should be <code>+x<code> (executable) and live somewhere in your <code>$PATH</code>. (Homebrew internally finds commands with <code>which</code>.)
+
+h2. Ruby Commands.
+
+An external command <code>foo<code> implemented as a Ruby command should be named <code>brew-foo</code>. The command is executed by doing a <code>require</code> on the full pathname. As the command is require'd, it has full access to the Homebrew "environment", ie, all global variables and modules that any internal command has access to.
+
+The command may <code>Kernel.exit</code> with a status code if it needs to; if it doesn't explicitly exit then Homebrew will return 0.
+
+h2. Shell Scripts
+
+A shell script for an command named <code>foo</code> should be named <code>brew-foo<code>. This file will be run via <code>exec</code> with some Homebrew variables set as environmental variables, and passed any additional command-line arguments.
+
+| *Variable*  | *Description* |
+|CACHE | Where Homebrew caches downloaded tarballs to, typically <code>~/Library/Caches/Homebrew</code>. |
+|CELLAR | The location of the Homebrew Cellar, where software is built to. |
+|LIBRARY_PATH | The folder containing Homebrew's own application code. |
+|PREFIX | Where Homebrew installs software to, usually <code>/usr/local<code>. |
+|REPOSITORY | If installed from a Git clone, the repo folder. (That is, where Homebrew's <code>.git</code> folder lives.) |
+
+Note that the script itself can use any suitable <code>#!</code> line, so an external "shell script" can be written for sh, bash, Ruby, or anything else.
+
+h1. Examples
+
+Homebrew comes with some sample commands, in <code>Library/Contributions/examples</code>. Note that in order to run these commands, that folder should be added to your <code>$PATH</code>.
