@@ -104,7 +104,7 @@ h1. Prefer binaries for large projects
 
 Building large projects is "error prone":http://wiki.github.com/mxcl/homebrew/troubleshooting (and blimey they can take forever to build!) We just end up with a greater support burden. Prefer binary distributions but with common sense:
 
-1. MySQL for instance is faster due to the compile flags we use than the binary (there were "tests done in issue#144":http://github.com/mxcl/homebrew/issues/issue/144#comment_113061)
+1. MySQL for instance is faster due to the compile flags we use than the binary ("tests done in issue#144":http://github.com/mxcl/homebrew/issues/issue/144#comment_113061)
 2. If the extracted product is non flexible and doesn't work well with Homebrew's layout/mindset
 3. If the binary product is missing a much needed feature.
 
