@@ -58,3 +58,17 @@ The brew command links up CPAN into the Homebrew filesystem heirarchy, which is 
 h2. RubyGems
 
 So far I can't figure out a way to make RubyGems not install to /usr like I did with CPAN. Hopefully someone will figure it out.
+
+h2. EasyInstall
+
+Firstly upgrade setuptools:
+
+$ <code>easy_install -s /usr/bin setuptools</code>
+
+You can stop here as by default easy_install will install to /usr/local, however if section it off more then you can control the distutils/setuptools configuration thusly:
+
+<pre>
+echo '[install]
+install-scripts=/usr/local/Cellar/EasyInstall/bin
+install-data=/usr/local/Cellar/EasyInstall/sharearya' > ~/.pydistutils.cfg
+</pre>
