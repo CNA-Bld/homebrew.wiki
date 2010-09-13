@@ -30,16 +30,27 @@ However CPAN installs by default to /usr, which sucks, and it package management
 
 To do this <em>edit /System/Library/Perl/5.8.8/CPAN/Config.pm</em> and ensure this line:
 
-<code>'makepl_arg' => q[INSTALLBIN=/usr/local/Cellar/CPAN/bin \</code>
-<code>                    INSTALLSCRIPT=/usr/local/Cellar/CPAN/bin \</code>
-<code>                    INSTALLSITEMAN1DIR=/usr/local/Cellar/CPAN/share/man1 \</code>
-<code>                    INSTALLSITEMAN3DIR=/usr/local/Cellar/CPAN/share/man3],</code>
+<pre>
+'makepl_arg' => q[INSTALLBIN=/usr/local/Cellar/CPAN/bin \
+                  INSTALLSCRIPT=/usr/local/Cellar/CPAN/bin \
+                  INSTALLSITEMAN1DIR=/usr/local/Cellar/CPAN/share/man1 \
+                  INSTALLSITEMAN3DIR=/usr/local/Cellar/CPAN/share/man3],
+</pre>
 
 This way most stuff is still installed to /Library/Perl/5.8.8/Modules (which is already segregated and Homebrew-style), however any tools and man pages that would have been installed to /usr are installed under the Homebrew filesystem heirarchy.
 
 As an example of usage, I recommend the File::Rename tool:
 
-$ <code>cpan -i File::Rename</code>
-$ <code>brew ln CPAN</code>
+<pre>
+$ cpan -i File::Rename
+$ brew ln CPAN
+$ brew list CPAN
+/usr/local/Cellar/CPAN/bin/file-rename
+/usr/local/Cellar/CPAN/share/man1/file-rename.1
+/usr/local/Cellar/CPAN/share/man3/File::Rename.3pm
+$ find /Library/Perl/5.8.8/File
+/Library/Perl/5.8.8/File
+/Library/Perl/5.8.8/File/Rename.pm
+</pre>
 
 The brew command links up CPAN into the Homebrew filesystem heirarchy, which is probably /usr/local, but of course that is up to you.
