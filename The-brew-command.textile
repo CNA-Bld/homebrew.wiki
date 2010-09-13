@@ -24,6 +24,7 @@ Eventually, you'll be able to type "man brew", but for now, this wiki entry may 
 | @brew --config@ | Print some useful system configuration to the console |
 | @brew --prefix@ | Display the real path to your Homebrew prefix (Usually /usr/local) |
 | @brew --cellar@ | Display the real path to your Homebrew Cellar (Usually /usr/local/Cellar)  |
+| @brew doctor@ | Audits your installation for common issues |
 
 fn1. Homebrew will attempt to automatically derive the formula name and version, if it fails, you'll have to make your own template. I suggest copying wget's.
 
