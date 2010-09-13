@@ -31,10 +31,10 @@ However CPAN installs by default to /usr, which sucks, and it package management
 To do this edit <em>/System/Library/Perl/5.8.8/CPAN/Config.pm</em> or <em>~/.cpan/CPAN/MyConfig.pm</em> and ensure this line:
 
 <pre>
-'makepl_arg' => q[INSTALLBIN=/usr/local/Cellar/CPAN/5.8.8/bin \
-                  INSTALLSCRIPT=/usr/local/Cellar/CPAN/5.8.8/bin \
-                  INSTALLSITEMAN1DIR=/usr/local/Cellar/CPAN/5.8.8/share/man1 \
-                  INSTALLSITEMAN3DIR=/usr/local/Cellar/CPAN/5.8.8/share/man3],
+'makepl_arg' => q[INSTALLBIN=/usr/local/Cellar/CPAN/5.8/bin \
+                  INSTALLSCRIPT=/usr/local/Cellar/CPAN/5.8/bin \
+                  INSTALLSITEMAN1DIR=/usr/local/Cellar/CPAN/5.8/share/man1 \
+                  INSTALLSITEMAN3DIR=/usr/local/Cellar/CPAN/5.8/share/man3],
 </pre>
 
 This way most stuff is still installed to /Library/Perl/5.8.8/Modules (which is already segregated and Homebrew-style), however any tools and man pages that would have been installed to /usr are installed under the Homebrew filesystem heirarchy.
@@ -45,9 +45,9 @@ As an example of usage, I recommend the File::Rename tool:
 $ cpan -i File::Rename
 $ brew ln CPAN
 $ brew list CPAN
-/usr/local/Cellar/CPAN/bin/file-rename
-/usr/local/Cellar/CPAN/share/man1/file-rename.1
-/usr/local/Cellar/CPAN/share/man3/File::Rename.3pm
+/usr/local/Cellar/CPAN/5.8/bin/file-rename
+/usr/local/Cellar/CPAN/5.8/share/man1/file-rename.1
+/usr/local/Cellar/CPAN/5.8/share/man3/File::Rename.3pm
 $ find /Library/Perl/5.8.8/File
 /Library/Perl/5.8.8/File
 /Library/Perl/5.8.8/File/Rename.pm
@@ -57,7 +57,21 @@ The brew command links up CPAN into the Homebrew filesystem heirarchy, which is 
 
 h2. RubyGems
 
-So far I can't figure out a way to make RubyGems not install to /usr like I did with CPAN. Hopefully someone will figure it out.
+Apple decided to hardcode the bin dir for RubyGems :P
+
+So you need to edit <em>/Library/Ruby/Site/1.8/rubygems/defaults.rb</em> and ensure this function:
+
+<pre>
+  def self.default_bindir
+    if defined? RUBY_FRAMEWORK_VERSION then # mac framework support
+      '/usr/local/Cellar/RubyGems/1.8/bin'
+    else # generic install
+      ConfigMap[:bindir]
+    end
+  end
+</pre>
+
+"More information here.":http://stackoverflow.com/questions/333508/can-gem-install-be-configured-to-install-executables-outside-usr-bin-by-default
 
 h2. EasyInstall (Python)
 
