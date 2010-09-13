@@ -1,1 +1,21 @@
 * If you need something out of the path quickly just do `brew unlink foo'. This can be useful if some package can't build against the version of some package you have linked into /usr/local, or other such conflicts.
+
+h2. Handy one-liners
+
+Clean POSIX tree in case stray files got there:
+
+$ <code>cd `brew --prefix` && find bin include lib share -type f | xargs rm</code>
+
+Worth noting, that if you have stuff like the mate or gitx commands in there, or have installed Fuse (as part of VMWare Fusion, for instance), I wouldn't run the above line.
+
+h2. Quick copy to another computer
+
+If it's Leopard on the other machine too, you should be able to scp the whole installation eg.
+
+$ <code>scp -r /usr/local othercomputer:/usr/local</code>
+
+h2. Insert into the "package database" without a formula
+
+$ <code>./configure --prefix=/usr/local/Cellar/foo/1.2 && make install</code>
+
+$ <code>brew ln foo</code>
