@@ -1,2 +1,6 @@
 "TUAW":http://www.tuaw.com/2009/12/25/homebrew-the-perfect-gift-for-command-line-lovers/
 "Engine Yard – Homebrew: OS X's Missing Package Manager (Engine Yard)":http://www.engineyard.com/blog/2010/homebrew-os-xs-missing-package-manager/
+
+h2. As Part of Tutorials And That
+
+"Celery Quick Start":http://mathematism.com/2010/feb/16/message-queues-django-and-celery-quick-start
