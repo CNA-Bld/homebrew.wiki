@@ -12,6 +12,7 @@ Add the following to your formula one at a time. Most problems are related to on
 class Foo <Formula
   def skip_clean?; true end
   def install
+    ENV.deparallelize
     ENV.gcc_4_2
     ENV.no_optimization
     system "make"  # separate make and make install steps
