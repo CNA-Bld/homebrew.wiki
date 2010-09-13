@@ -22,6 +22,8 @@ h1. Sudo
 
 Homebrew works with or without sudo.
 
+*tl;dr* Sudo is dangerous, and you installed TextMate.app without sudo anyway.
+
 So it is up to you.
 
 However, you should only ever sudo a tool you trust. Of course, you can trust Homebrew ;) But do you trust the 1MB Makefile that Homebrew runs? Developers often understand C++ far better than they understand make syntax. It's too high a risk to sudo such stuff. It could break your base system, or alter it subtely.
@@ -30,5 +32,9 @@ And indeed, I have seen some build scripts try to modify /usr/something even whe
 
 Also:
 
-# Did you chown root /Applications/TextMate.app? Probably not.
+# Did you chown root /Applications/TextMate.app? Probably not. So is it that important to `chown root wget`?
 # You can always sudo install specific packages if you like.
+
+Some stuff should be installed chown root. And in those cases install without sudo and then do this:
+
+<code>brew list foo | xargs sudo chown root</code>
