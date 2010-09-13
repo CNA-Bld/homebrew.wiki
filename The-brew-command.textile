@@ -15,6 +15,7 @@ Evenutally, you'll be able to type "man brew", but for now, this wiki entry may 
 | brew remove foo | Uninstalls foo |
 | brew create [url] | Generates a formula for the downloadable file at url and opens it in TextMate [1] |
 | brew create --macports foo | Open your browser at the macports package search page, so you can see how they do foo |
+| brew edit foo | Opens the formula in TextMate |
 | brew link foo | Symlinks all of foo's installed files into the Homebrew prefix [2] |
 | brew unlink foo | Unsymlinks foo from the Homebrew prefix |
 | brew prune | Removes dead symlinks from the Homebrew prefix [3] |
