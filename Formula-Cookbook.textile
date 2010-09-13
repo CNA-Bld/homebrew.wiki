@@ -159,7 +159,7 @@ If you call OS X provided binaries, such as <code>bsdmake</code>, be sure to use
 
 This will help prevent errors in case another version of the same tool appears in the user's PATH.
 
-h1. Test the formula
+h2. Test the formula
 
 Exit out of the interactive shell.
 
@@ -189,6 +189,10 @@ When importing classes Homebrew will require the formula file and then create an
 Thus if you change the name of the class you must also rename the file. Filenames should be all lowercase.
 
 Add aliases with the <code>aka</code> function.
+
+h2. Audit the formula
+
+Run <code>brew audit foo</code> on your new formula and fix any warnings that come up.
 
 h2. Commit
 
