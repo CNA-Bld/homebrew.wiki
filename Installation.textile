@@ -1,3 +1,5 @@
+The Homebrew "README":http://github.com/mxcl/homebrew/blob/master/README.md contains installation instructions. This Wiki contains some more detailed information.
+
 h1. Requirements
 
 Xcode *with X11*
