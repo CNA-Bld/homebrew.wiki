@@ -124,6 +124,13 @@ File <code>~/.pydistutils.cfg</code>:
 prefix=/usr/local/Cellar/EasyInstall
 </pre>
 
+If you are using pip for package installation, add this lines too:
+
+<pre>
+[install]
+prefix=/usr/local/Cellar/EasyInstall
+</pre>
+
 File <code>/Library/Python/2.6/site-packages/homebrew.pth</code>:
 
 <pre>
