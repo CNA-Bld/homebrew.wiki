@@ -28,6 +28,12 @@ Verify the formula works if possible. If it's some library and you can't tell, t
 
 If the formula uses a git repo or svn etc. then the url parameter should have a tag or revision, url's have versions and are stable (note this isn't yet implemented)
 
+h2. Testing in /usr/local and somewhere else
+
+If not completely annoying, test in both /usr/local and somewhere else. Preferably on different machines to ensure the /usr/local install doesn't effect the other one.
+
+The reason for this is some build systems suck and don't work if deps aren't installed in /usr/local, even though Homebrew goes to some lengths to try to make this work.
+
 h1. Things to watch out for
 
 # "Ensure you have set your username and email address properly":http://help.github.com/git-email-settings/
