@@ -18,6 +18,12 @@ The mxcl fork doesn't dupe stuff that comes with OS X or stuff that is provided 
 
 We're hoping other people will maintain forks that contain dupes. Currently "AdamV":http://github.com/adamv/homebrew/tree/duplicates is maintaining a duplicates branch.
 
+h2. Some Quick Examples Before You Get Started
+
+Formulae aren't that complicated. "wget":http://github.com/mxcl/homebrew/tree/master/Library/Formula/wget.rb is as simple as it gets.
+
+And then "Git":http://github.com/mxcl/homebrew/tree/master/Library/Formula/git.rb and "flac":http://github.com/mxcl/homebrew/tree/master/Library/Formula/flac.rb show more advanced functionality.
+
 h2. Grab the URL
 
 All you need to make a formula is a URL to the tarball.
