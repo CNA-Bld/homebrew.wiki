@@ -8,7 +8,9 @@ Add all this to the formula (so there will already be a class line, don't add an
 
 <pre>
 class Foo <Formula
-  def skip_clean?; true end
+  def skip_clean? path
+    true
+  end
   def install
     ENV.deparallelize
     ENV.gcc_4_2
