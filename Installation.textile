@@ -77,3 +77,7 @@ case those things will still be there too.
 h1. Alternate Installation Style
 
 You can also install Homebrew into eg. <code>~/.homebrew</code> and then symlink the brew command into <code>/usr/local/bin</code>.
+
+h1. Multiple installations
+
+Create a Homebrew installation wherever you extract the tarball. Whichever brew command is called is where the packages will be installed. You can use this as you see fit, eg. a system set of libs in <code>/usr/local</code> and tweaked formula for development in <code>~/homebrew</code>.
