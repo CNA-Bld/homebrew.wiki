@@ -23,11 +23,11 @@ h2. Shell Scripts
 A shell script for an command named <code>foo</code> should be named <code>brew-foo<code>. This file will be run via <code>exec</code> with some Homebrew variables set as environmental variables, and passed any additional command-line arguments.
 
 | *Variable*  | *Description* |
-|CACHE | Where Homebrew caches downloaded tarballs to, typically <code>~/Library/Caches/Homebrew</code>. |
-|CELLAR | The location of the Homebrew Cellar, where software is built to. |
-|LIBRARY_PATH | The folder containing Homebrew's own application code. |
-|PREFIX | Where Homebrew installs software to, usually <code>/usr/local<code>. |
-|REPOSITORY | If installed from a Git clone, the repo folder. (That is, where Homebrew's <code>.git</code> folder lives.) |
+| HOMEBREW_CACHE | Where Homebrew caches downloaded tarballs to, typically <code>~/Library/Caches/Homebrew</code>. |
+| HOMEBREW_CELLAR | The location of the Homebrew Cellar, where software is built to. |
+| HOMEBREW_LIBRARY_PATH | The folder containing Homebrew's own application code. |
+| HOMEBREW_PREFIX | Where Homebrew installs software to, usually <code>/usr/local<code>. |
+| HOMEBREW_REPOSITORY | If installed from a Git clone, the repo folder. (That is, where Homebrew's <code>.git</code> folder lives.) |
 
 Note that the script itself can use any suitable <code>#!</code> line, so an external "shell script" can be written for sh, bash, Ruby, or anything else.
 
