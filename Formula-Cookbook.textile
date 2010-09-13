@@ -118,6 +118,17 @@ class Foo < Formula
 end
 </pre>
 
+h2. Specifying gems, etc. as dependencies
+
+Homebrew doesn't package the already packaged. If you formula needs a gem or egg, you'll need to check for these external dependencies:
+
+<pre>
+class Foo < Formula
+  depends_on 'mg' => :ruby
+  depends_on 'json' => :python
+end
+</pre>
+
 h1. Test the formula
 
 Exit out of the interactive shell.
