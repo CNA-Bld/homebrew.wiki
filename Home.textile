@@ -1,4 +1,4 @@
-h1. Handy One Liners
+h2. Handy One Liners
 
 Clean POSIX tree in case stray files got there:
 
