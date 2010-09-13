@@ -214,6 +214,12 @@ github fork
 git push myname master
 </pre>
 
+If you have already forked Homebrew on Github, then you can manually push (just make sure you have been pulling from the mxcl/homebrew master):
+
+<pre>
+git push git@github.com:myname/homebrew.git
+</pre>
+
 Now all that remains is to tell a Homebrew collaborator about your formula so it can be merged.
 
 We prefer that you "create an issue":http://github.com/mxcl/homebrew/issues/ rather than send a pull request, as this allows some discussion about the patch before it is accepted (if required, usually it's fine as is), and more easily allows us to delegate which collaborator will apply the merge.
