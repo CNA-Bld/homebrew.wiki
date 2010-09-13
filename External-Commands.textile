@@ -12,7 +12,7 @@ External commands come in two flavors, Ruby commands and shell scripts.
 
 In both cases, the command file should be <code>+x</code> (executable) and live somewhere in your <code>$PATH</code>. (Homebrew internally finds commands with <code>which</code>.)
 
-h2. Ruby Commands.
+h2. Ruby Commands
 
 An external command <code>foo</code> implemented as a Ruby command should be named <code>brew-foo.rb</code>. The command is executed by doing a <code>require</code> on the full pathname. As the command is require'd, it has full access to the Homebrew "environment", ie, all global variables and modules that any internal command has access to.
 
