@@ -18,6 +18,14 @@ h3. Do yourself a favour and pick /usr/local
 # It's easier: Tonnes of build scripts break if their dependencies aren't in either /usr or /usr/local. We fix this for Homebrew formula (although we don't generally test for this, so you may be the one to report the bug that we will then fix), but you'll find that many RubyGems and Python disttool scripts break and that's outside our control.
 # It's safe: OS X doesn't even come with a /usr/local directory by default. Apple have conformed to POSIX and left this directory for us.
 
+h3. Installing to /usr/local
+
+See the README for a script you can use.
+
+h3. Installing anywhere else
+
+Just grab the master tarball and extract it *anywhere* you like. Homebrew is self-contained and works as it comes. Just make sure you add the bin directory to your PATH, or always call the brew tool with a full path.
+
 h2. Sudo
 
 __For detailed instructions on how to install Homebrew to /usr/local so it doesn't require sudo, see the README__
