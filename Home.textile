@@ -28,7 +28,7 @@ CPAN is a packge manager for Perl modules and utilities. Because it comes with O
 
 However CPAN installs by default to /usr, which sucks, and it package management is limited only to installation. So we can improve it by making Homebrew manage its packages after installation.
 
-To do this <em>edit /System/Library/Perl/5.8.8/CPAN/Config.pm</em> and ensure this line:
+To do this edit <em>/System/Library/Perl/5.8.8/CPAN/Config.pm</em> or <em>~/.cpan/CPAN/MyConfig.pm</em> and ensure this line:
 
 <pre>
 'makepl_arg' => q[INSTALLBIN=/usr/local/Cellar/CPAN/5.8.8/bin \
@@ -72,3 +72,5 @@ echo '[install]
 install-scripts=/usr/local/Cellar/EasyInstall/2.5/bin
 install-data=/usr/local/Cellar/EasyInstall/2.5/share' > ~/.pydistutils.cfg
 </pre>
+
+If you prefer you can edit the System wide file at <em>/System/Library/Frameworks/Python.framework/Versions/2.5/lib/python2.5/distutils/distutils.cfg</em>
