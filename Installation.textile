@@ -1,10 +1,12 @@
 h2. tl;dr
 
-"Run this script":http://gist.github.com/323731 and then "install Xcode":http://developer.apple.com/technologies/xcode.html.
+@ruby -e "$(curl http://gist.github.com/raw/323731/install_homebrew.rb)"@
+
+Run that[1] and then "install Xcode":http://developer.apple.com/technologies/xcode.html.
 
 Homebrew is now installed in the default and recommended way and you've saved a bunch of reading.
 
- 
+fn1. Want a gist with that? "http://gist.github.com/323731":http://gist.github.com/323731.  
 
  
 
@@ -12,17 +14,18 @@ Homebrew is now installed in the default and recommended way and you've saved a 
 
  
 
+ 
 And now for all the other stuff that you should read, but we'll forgive you if you don't (just this once):
 
 h1. Requirements
 
-* An Intel CPU[1]
-* OS X Leopard or higher[1]
-* "Xcode":https://connect.apple.com *with X11*[2]
+* An Intel CPU[2]
+* OS X Leopard or higher
+* "Xcode":https://connect.apple.com *with X11*[3]
 
-fn1. Not all brews have CPU or OS requirements, but you can assume you will have trouble if you don't conform. Also, you can find PowerPC and Tiger branches from other users in the fork tree.
+fn2. Not all brews have CPU or OS requirements, but you can assume you will have trouble if you don't conform. Also, you can find PowerPC and Tiger branches from other users in the fork tree.
 
-fn2. Homebrew itself does not depend on Xcode and not all formula require Xcode. Homebrew will still attempt to install formula if Xcode is not installed; this is so people can create custom Homebrew installations that eg. only install binaries.
+fn3. Homebrew itself does not depend on Xcode and not all formula require Xcode. Homebrew will still attempt to install formula if Xcode is not installed; this is so people can create custom Homebrew installations that eg. only install binaries.
 
 h1. We recommend you delete <code>/usr/local/include</code> and <code>/usr/local/lib</code>
 
