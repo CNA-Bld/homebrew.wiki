@@ -1,6 +1,9 @@
 h2. Homebrew requires Xcode *with X11*
+
 * The latest version of Xcode for your OS version is recommended. Find Xcode downloads for 10.5 at https://connect.apple.com/
 * You must install X11 for some formula to build correctly.
+
+Note that not all formula require Xcode, and Homebrew will still attempt to install formula if Xcode is not installed. This is so people can create Homebrew installations that install only eg. binaries.
 
 h2. Homebrew recommends you delete /usr/local/include and /usr/local/lib
 
