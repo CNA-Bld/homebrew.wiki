@@ -119,16 +119,16 @@ Now "create an issue":http://github.com/mxcl/homebrew/issues/ so that one of the
 
 h1. Overview of the Formula Install Process
 
-1. The result of Formula.download_strategy is instantiated.
-2. DownloadStrategy.fetch is called — eg. downloads tarball, checks out git repository, etc.
-3. A temporary sandbox is created in /tmp/homebrew
-3. DownloadStrategy.stage is called — eg. extracts tarball to above sandbox, exports git repository to sandbox, etc.
-4. Patches are applied
-5. Current directory is changed to the stage root (so when you system "Make", it works)
-6. Formula.install is called
-7. Anything installed to the keg is cleaned (see later)
-8. The keg is symlinked into Homebrew's prefix
-9. Caveats are displayed
+# The result of Formula.download_strategy is instantiated.
+# DownloadStrategy.fetch is called — eg. downloads tarball, checks out git repository, etc.
+# A temporary sandbox is created in /tmp/homebrew
+# DownloadStrategy.stage is called — eg. extracts tarball to above sandbox, exports git repository to sandbox, etc.
+# Patches are applied
+# Current directory is changed to the stage root (so when you system "Make", it works)
+# Formula.install is called
+# Anything installed to the keg is cleaned (see later)
+# The keg is symlinked into Homebrew's prefix
+# Caveats are displayed
 
 h1. Convenience Tools
 
