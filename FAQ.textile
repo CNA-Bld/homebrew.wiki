@@ -1,6 +1,6 @@
 h2. Why do you "make install" rather than "make" and then "make install" separately?
 
-It saves time, eg. Qt is about 40 seconds faster to build without the separate steps. However some projects won't build this way because their Makfile dependencies aren't set right, so beware!
+It saves time, eg. Qt is about 40 seconds faster to build without the separate steps. However some projects won't build this way because their Makefile dependencies aren't set right, so beware!
 
 h2. Why does Homebrew download with CURL rather than with Ruby's HTTP lib?
 
