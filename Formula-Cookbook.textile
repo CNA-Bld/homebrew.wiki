@@ -138,3 +138,12 @@ class Foo < Formula
   end
 end
 </pre>
+
+This can be useful when used with a local repo, where specifying a url would not let you specify how to access it.  For example:
+
+<pre>
+class Bar < Formula
+  def download_strategy; GitDownloadStrategy; end
+  head '/users/abc/src/git.git'
+end
+</pre>
