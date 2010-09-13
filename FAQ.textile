@@ -21,4 +21,5 @@ Gentoo Prefix seems pretty cool, but it isn't optimised specfically for Mac user
 h2. How do I get a formula from someone else's branch?
 
 <pre>gem install github
+cd `brew --prefix`
 github pull someone_else</pre>
