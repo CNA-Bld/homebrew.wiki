@@ -26,6 +26,7 @@ It would be nice if <code>gem install foo</code> would install to <code>/usr/loc
 h2. Fixing Rubygems
 
 h3. If you only use the system Ruby
+
 We need to add <code>gem: -n/usr/local/bin</code> to your <code>~/.gemrc</code>. It's YAML so do it manually or use this:
 
 <pre>ruby -C$HOME -ryaml -e "
@@ -73,16 +74,6 @@ cpan> o conf prerequisites_policy  # don't ask stupid questions
 cpan> install YAML  # saves you a million warning messages
 cpan> upgrade CPAN  # never seems to work
 </pre>
-
- 
-
- 
-
- 
-
- 
-
- 
 
 h1. Install everything to Homebrew
 
