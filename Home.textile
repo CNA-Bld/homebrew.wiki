@@ -1,3 +1,23 @@
 Welcome to Homebrew!
 
-If you want to contribute new formula I suggest reading the [[Git Guidelines]] and [[Contributing]] pages.
+Here's the quick introduction to contributing:
+
+<pre>
+brew create http://example.com/foo-1.2.1.tar.bz2
+git commit Library/Formula/foo.rb
+github fork
+git push myname master
+github pull-request
+</pre>
+
+The github tool is a useful gem:
+
+<pre>
+gem install defunkt-github -s http://gems.github.com
+</pre>
+
+If you don't want to sudo that, you may want to read the [[CPAN, Ruby Gems and Python Disttools]] page.
+
+There is more detailed information on the [[Contributing]] page.
+
+If you plan to maintain your fork, please read the [[Git Guidelines]].
