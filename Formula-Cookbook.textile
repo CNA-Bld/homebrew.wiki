@@ -201,6 +201,7 @@ Everything is built on git, so contribution is easy:
 <pre>
 brew install git
 brew update  # required in more ways than you think
+cd `brew --prefix`
 git add Library/Formula/foo.rb
 git commit
 </pre>
