@@ -1,10 +1,14 @@
-h1. Trobuleshooting as an end-user
+h1. Build Trouble
 
 Verify you don't have MacPorts or Fink installed and your /usr/local is otherwise clean.
 
 Homebrew is a lot more flexible than MacPorts, and thus you can easily break source compiles if you have installed your own source based packages into some build paths. We request you do some initial detective work before filing an issue.
 
-h1. Troubleshooting when contributing
+h2. Common build issues that can be corrected by editing the formula
+
+For formula foo:
+
+<pre>brew edit foo</pre>
 
 Add the following to your formula one at a time. Most problems are related to one of these three:
 
@@ -20,6 +24,8 @@ class Foo <Formula
   end
 end
 </pre>
+
+h1. Troubleshooting for people writing their new formula
 
 h2. Version detection fails
 
