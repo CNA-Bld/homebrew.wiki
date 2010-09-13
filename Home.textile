@@ -28,7 +28,7 @@ h2. CPAN
 
 CPAN is a packge manager for Perl modules and utilities. Because it comes with OS X we don't duplicate its functionality; you should use the cpan command to install CPAN modules.
 
-However CPAN installs by default to /usr, which sucks, and it package management is limited only to installation. So we can improve it by making Homebrew manage its packages after installation.
+However CPAN installs bin-scripts and man-pages by default to /usr, which sucks, and it package management is limited only to installation. So we can improve it by making Homebrew manage its packages after installation.
 
 To do this edit <em>/System/Library/Perl/5.8.8/CPAN/Config.pm</em> or <em>~/.cpan/CPAN/MyConfig.pm</em> and ensure this line:
 
