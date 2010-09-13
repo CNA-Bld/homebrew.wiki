@@ -1,0 +1,11 @@
+# Check the formula name conforms to Homebrew policy, that is, it should be the name the project itself uses on its homepage. You can open the Formula's homepage with `brew home foo`
+# Add aliases if the project has common alternative names
+# Cherry-pick if the formula has minor issues that should be corrected without bloating the history
+# Do not merge if the user's branch is not clean, ie. if it is a mess of merges. We don't want to import this history into our maintree.
+# If you cherry-pick, tell the user, and point them at our Git Guidelines so they can rebase their branch and thus avoid merge hell.
+
+--
+
+# Check the formula builds. If possible on both 10.5 and 10.6. If it doesn't fix it if you like, or comment on the issue.
+# Verify the formula works if possible. If it's some library and you can't tell, trust the original contributor, it worked for them, so chances are it is fine.
+# If the formula uses a git repo or svn etc. then the url parameter should have a tag or revision, url's have versions and are stable (note this isn't yet implemented)
