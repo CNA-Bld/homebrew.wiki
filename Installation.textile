@@ -20,7 +20,7 @@ h2. Do yourself a favour and pick /usr/local
 
 h1. Sudo
 
-***For detailed instructions on how to install Homebrew to /usr/local so it doesn't require sudo, see the README***
+__For detailed instructions on how to install Homebrew to /usr/local so it doesn't require sudo, see the README__
 
 *tl;dr* Sudo is dangerous, and you installed TextMate.app without sudo anyway.
 
