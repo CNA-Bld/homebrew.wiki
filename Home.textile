@@ -2,7 +2,9 @@ Welcome to Homebrew!
 
 The "README":http://github.com/mxcl/homebrew/blob/master/README.md file contains up-to-date installation instructions.
 
-Contributing new formula is easy, just fork, clone, <code>brew create http://example.com/foo-1.2.1.tar.bz2</code>, commit, push, and create an issue ticket to schedule a merge. There is more detailed information on the [[Contributing]] page.
+Contributing new formula is easy, just fork, clone, <code>brew create http://example.com/foo-1.2.1.tar.bz2</code>, commit, push, and create an issue ticket to schedule a merge.
+
+The [[Formula Cookbook]] is an exhaustive guide to creating Homebrew package descriptions. Don't worry! It's easy :)
 
 If you plan to maintain your fork, please read the [[Git Guidelines]].
 
