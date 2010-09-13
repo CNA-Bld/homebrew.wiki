@@ -21,3 +21,11 @@ h2. Insert into the "package database" without a formula
 $ <code>./configure --prefix=/usr/local/Cellar/foo/1.2 && make install</code>
 
 $ <code>brew ln foo</code>
+
+h2. CPAN modules we don't install
+
+We don't install CPAN modules as CPAN is already available on OS X.
+
+You may want the neat rename utility for instance:
+
+cpan -i File::Rename
