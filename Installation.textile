@@ -47,7 +47,7 @@ curl -Lsf http://github.com/mxcl/homebrew/tarball/master | tar xz --strip 1</pre
 
 If you are happy to sudo your brews, then just untar into <code>/usr/local</code>
 
-<pre>cd /usr/local && curl -Lsf http://github.com/mxcl/homebrew/tarball/master | sudo tar xz --strip 1</pre>
+<pre>curl -Lsf http://github.com/mxcl/homebrew/tarball/master | sudo tar xvz --strip 1 -C/usr/local</pre>
 
 h2. Installing anywhere else
 
