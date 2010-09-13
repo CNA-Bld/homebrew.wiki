@@ -13,3 +13,8 @@ Well, because we don't duplicate all the stuff that OS X already installs (eg op
 h2. How about "Gentoo Prefix":http://www.gentoo.org/proj/en/gentoo-alt/prefix/bootstrap-macos.xml?
 
 Gentoo Prefix seems pretty cool, but it isn't optimised specfically for Mac users and it duplicates worse than MacPorts, including gcc and all that jazz. Otherwise I'd use it.
+
+h2. How do I get a formula from someone else's branch?
+
+<pre>gem install github
+github pull someone_else</pre>
