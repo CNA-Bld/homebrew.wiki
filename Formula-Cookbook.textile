@@ -157,6 +157,43 @@ There are some special functions you can use inside the block that makes it easi
   contents.change_make_var! "CC", ENV.cc
 end</pre>
 
+h2. Patches
+
+Return an array or string from your re-implemented patches function:
+
+<pre>def patches
+  # fixes doc install on OS X 10.6
+  "http://gist.github.com/623/my.patch/raw/"
+end</pre>
+
+Patches can gzipped or not. If the patches are not p1 return a Hash:
+
+<pre>def patches
+  # back ported fix for memory leak in drawing functions
+  p0 => "http://gist.github.com/623/my.patch/raw/"
+end</pre>
+
+Small patches should be put in the formula:
+
+<pre>
+class Foo < Formula
+  def patches
+    # fixes your mum (she was b0rked)
+    p0 => DATA
+  end
+end
+
+__END__
+diff --git a/showfigfonts b/showfigfonts
+index 643c60b..543379c 100644
+--- a/showfigfonts
++++ b/showfigfonts
+@@ -14,6 +14,7 @@
+…
+</pre>
+
+*Always, always, always justify the patch with a comment!* Otherwise nobody will ever know if it's safe to remove the patch, or if it's safe to leave it in when upgrading the formula.
+
 h1. Advanced Formula Tricks
 
 If anything isn't clear you can usually figure it out with some grep and the Library/Formula directory. Please amend this wiki page if you think it will help!
