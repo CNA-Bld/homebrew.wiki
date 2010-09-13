@@ -35,7 +35,7 @@ Homebrew will happily coexist with any existing stuff you have installed in <cod
 
 "This script":http://gist.github.com/323731 is the recommended way to install to <code>/usr/local</code>. It does a lot of checks, and makes the minimum of permissions changes to ensure you can brew without sudo.
 
-If you're the DIY sort and know what you are doing you can just run this:
+If you're the DIY sort and know what you are doing then you can just run this:
 
 <pre>cd /usr/local
 sudo chown -R $USER .
@@ -47,7 +47,7 @@ If you are happy to sudo your brews, then just untar into <code>/usr/local</code
 
 h2. Installing anywhere else
 
-Just grab the master tarball and extract it *anywhere* you like. Homebrew is self-contained and will install its brews into its extracted directory. Just make sure you add the bin directory to your <code>PATH</code>, or always call the brew tool with a full path.
+Just grab the master tarball and extract it *anywhere* you like. Homebrew is self-contained and will install its brews into its extracted directory. Just make sure you add the bin directory to your <code>PATH</code>, or always call the brew tool via its full path.
 
 h1. Sudo
 
