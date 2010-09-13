@@ -25,6 +25,7 @@ It would be nice if <code>gem install foo</code> would install to <code>/usr/loc
 
 h2. Fixing Rubygems
 
+h3. If you only use the system Ruby
 We need to add <code>gem: -n/usr/local/bin</code> to your <code>~/.gemrc</code>. It's YAML so do it manually or use this:
 
 <pre>ruby -C$HOME -ryaml -e "
@@ -40,6 +41,10 @@ Now when you run gem (without sudo) it will install executables to <code>/usr/lo
 <code>sudo gem update --system</code>
 
 Now gem can be used without sudo.
+
+h3. If you use RVM or similar software
+
+If you are using RVM or similar software, don't use <code>gem: -n/usr/local/bin</code>, which would force all gem installs for all Rubies into that same folder. Instead, set your <code>GEM_HOME</code> and <code>GEM_PATH</code> in your .bashrc before sourcing RVM.
 
 h2. It doesn't work! I get some "permissions" error when I try to install stuff!
 
