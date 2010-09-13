@@ -1,5 +1,19 @@
 h1. Dude! My formula doesn't build!
 
+h2. Uninstall Macports and Fink
+
+For example yesterday I edited the configure script for CouchDB, it had a hard coded addition to the include path of /opt/local. Which means that it if you have MacPorts installed there the CouchDB build system will use libraries and headers that are installed there, and there's nothing Homebrew can do. Building C and C++ is ridiculously complicated, any number of things can go wrong, it's pretty common to get conflicts between different versions of the same library. Or for a build tool to use the wrong version of a library.
+
+Homebrew will still work, just be aware of the risk.
+
+h2. Clear out /usr/local of stuff you installed without a package manager before installing Homebrew
+
+<code>brew list --unbrewed | egrep '^(lib|include)'</code>
+
+If anything shows up, you should consider deleting these files *especially* if they are common libs like libexpat.
+
+h2. Editing the formula
+
 Homebrew is a little keen to optimise and speed up builds, but this can be troublesome, so lets reset it a little:
 
 <pre>brew edit foo</pre>
