@@ -15,3 +15,7 @@
 # "Ensure you have set your username and email address properly":http://help.github.com/git-email-settings/
 # Sign off cherry-picks (GitX can do this, otherwise there is a command line flag for it)
 # If the commit fixes a bug, use "Fixes #104" syntax to close the bug report and link to the commit
+
+--
+
+# We don't allow version in the formula name, eg. python3.rb. This currently is frustrating to some extent, but we are trying to solve this problem properly.
