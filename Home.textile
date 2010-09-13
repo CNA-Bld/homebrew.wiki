@@ -16,8 +16,8 @@ If it's Leopard on the other machine too, you should be able to scp the whole in
 
 $ <code>scp -r /usr/local othercomputer:/usr/local</code>
 
-h2. Install without a formula
-<code>
-./configure --prefix=/usr/local/Cellar/foo/1.2</code>
-brew ln foo
-</code>
+h2. Insert into the "package database" without a formula
+
+$ <code>./configure --prefix=/usr/local/Cellar/foo/1.2 && make install</code>
+
+$ <code>brew ln foo</code>
