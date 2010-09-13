@@ -41,6 +41,10 @@ h1. User-submitted commands
 
 *NOTE:* These commands are largely untested, and as always, be careful about running untested code on your machine.
 
+h2. brew-desc
+
+Opens the formula URL in Safari http://gist.github.com/554205
+
 h2. brew-more
 
 Scrapes a formula's homepage to get more information: "http://gist.github.com/475200":http://gist.github.com/475200
