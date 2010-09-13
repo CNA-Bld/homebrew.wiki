@@ -220,6 +220,7 @@ Now you just need to push back to Github. If you haven't forked Homebrew yet, th
 
 <pre>
 gem install github
+cd `brew --prefix`
 github fork
 git push myname master
 </pre>
