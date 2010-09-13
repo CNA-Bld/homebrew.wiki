@@ -24,6 +24,14 @@ h2. Add comments!
 
 I made this a separate section as it is important. It may be enough to refer to an issue ticket, but make sure changes that if you came to them unaware of the surrounding issues would make sense to you. Many times on other projects I've seen code removed because the new guy didn't know why it was there. Regressions suck.
 
+h2. Don't allow bloated diffs
+
+Amend a cherry-pick to remove whitespace changes. They are not acceptable because our history is important and git blame should be useful.
+
+Whitespace corrections (to ruby standard etc.) are allowed provided the line itself has some kind of modification that is not whitespace in it.
+
+This rule is why the case statement in the brew tool is a mess.
+
 h2. Working with the network
 
 The network is huge, you can get an idea for that by doing:
