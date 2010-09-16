@@ -1,9 +1,5 @@
 Use @man brew@ to view the manpage.
 
-You can update outdated packages like so:
-
-@brew install `brew outdated`@ (or @brew outdated | xargs brew install@)
-
 |_. Command |_. Consequence |
 | @brew install foo@ | Installs foo |
 | @brew search@ | Lists all formula that you can install |
@@ -34,6 +30,11 @@ You can update outdated packages like so:
 | @brew doctor@ | Checks your installation for common issues |
 | @brew audit@ | Audits all formulae for common code and style issues |
 | @brew cleanup foo@ | For all installed or specific formulae, removes any older versions from the cellar [4] |
+
+You can update outdated packages like so:
+
+@brew install `brew outdated`@ (or @brew outdated | xargs brew install@)
+
 
 fn1. Homebrew will attempt to automatically derive the formula name and version, if it fails, you'll have to make your own template. I suggest copying wget's.
 
