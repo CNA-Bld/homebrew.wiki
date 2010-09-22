@@ -75,11 +75,11 @@ system "make install"
 
 h2. Still won't work?
 
-If you can't get a formula working, then post it to the "Failed Formulae wiki":http://wiki.github.com/brettcannon/homebrew. By doing so you will at least prevent another poor soul from having to go through what you did. And if you are lucky someone might be able to pick up your formula and work off of it and get it working.
+Check out what macports and fink do:
 
-Also check out what macports do:
+<code>brew -S --macports foo</code>
 
-<code>brew create --macports foo</code>
+<code>brew -S --fink foo</code>
 
 h1. Troubleshooting for built formulas that won't run properly
 
