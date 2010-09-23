@@ -12,6 +12,7 @@ Use @man brew@ to view the manpage.
 | @brew info foo@ | Gives all available information for installed or not installed formula foo |
 | @brew home@ | Open's Homebrew's homepage in your default browser |
 | @brew home foo@ | Opens foo's homepage in your default browser |
+| @brew update@ | Update  homebrew formulae and homebrew itself |
 | @brew remove foo@ | Uninstalls foo |
 | @brew create [url]@ | Generates a formula for the downloadable file at url and opens it in TextMate [1] |
 |{white-space:nowrap}. @brew create url-of-tarball --cache@ | Generates a formula, then downloads the tarball. Adds the md5 to the formula template for you |
