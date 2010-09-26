@@ -212,7 +212,7 @@ This may seem crazy short, but you'll find that forcing yourself to summarise th
 
 Ensure you reference any GitHub tickets if relevant in the commit message. Homebrew's history is the first thing future contributors will look to when they are trying to understand the current state of formula they are interested in.
 
-<a name="push">&nbsp;</a>
+<a name="push"> </a>
 
 h2. Push
 
@@ -445,3 +445,28 @@ And then to define the effects the options have:
 </pre>
 
 See the "emacs":http://github.com/mxcl/homebrew/tree/master/Library/Formula/emacs.rb formula for an example.
+
+h2. File level operations
+
+You can use the file utilities provided by Ruby.
+
+They are documented "here":http://www.ruby-doc.org/core/classes/FileUtils.html, including:
+
+* cd
+* chmod
+* chmod_R
+* chown
+* chown_R
+* cp
+* cp_r
+* install
+* ln
+* ln_s
+* mkdir
+* mkdir_p
+* mv
+* pwd
+* rmdir
+* rm
+* rm_r
+* touch
