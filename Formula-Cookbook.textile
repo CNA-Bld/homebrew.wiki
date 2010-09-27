@@ -279,17 +279,17 @@ A convenience function that can edit files in-place. Eg:
 
 `before` and `after` can be strings or regexps. You can also use the block form:
 
-<pre>inreplace 'path' do |contents| 
-  contents.gsub! /foo/, 'bar'
+<pre>inreplace 'path' do |s| 
+  s.gsub! /foo/, 'bar'
 end</pre>
 
 Make sure you modify `contents` — this block ignores the returned value.
 
 There are some special functions you can use inside the block that makes it easier to modify Makefiles:
 
-<pre>inreplace 'Makefile' do |contents| 
-  contents.remove_make_var! %w[CFLAGS LDFLAGS CC LD]
-  contents.change_make_var! "CC", ENV.cc
+<pre>inreplace 'Makefile' do |s| 
+  s.remove_make_var! %w[CFLAGS LDFLAGS CC LD]
+  s.change_make_var! "CC", ENV.cc
 end</pre>
 
 h2. Patches
