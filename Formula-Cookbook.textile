@@ -283,7 +283,7 @@ A convenience function that can edit files in-place. Eg:
   s.gsub! /foo/, 'bar'
 end</pre>
 
-Make sure you modify `contents` — this block ignores the returned value.
+Make sure you modify `s` — this block ignores the returned value.
 
 There are some special functions you can use inside the block that makes it easier to modify Makefiles:
 
