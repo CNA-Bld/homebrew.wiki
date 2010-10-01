@@ -212,6 +212,10 @@ This may seem crazy short, but you'll find that forcing yourself to summarise th
 
 Ensure you reference any GitHub tickets if relevant in the commit message. Homebrew's history is the first thing future contributors will look to when they are trying to understand the current state of formula they are interested in.
 
+h2. Audit
+
+You can run <code>brew audit</code> to test formulae for adherence to Homebrew house style. This includes warnings for trailing whitespace, preferred URLs for certain source hosts, and a lot of other style issues. Fixing these warnings before committing will make the process a lot smoother for us.
+
 <a name="push"> </a>
 
 h2. Push
@@ -233,7 +237,9 @@ git push git@github.com:myname/homebrew.git
 
 Now all that remains is to tell a Homebrew collaborator about your formula so it can be merged.
 
-We prefer that you "create an issue":http://github.com/mxcl/homebrew/issues/ rather than send a pull request, as this allows some discussion about the patch before it is accepted (if required, usually it's fine as is), and more easily allows us to delegate which collaborator will apply the merge.
+We prefer that you create a Pull Request for new and changed brews. One formula to a commit, on commit to a formula. Try to keep merge commits out of the request if possible. If more than one file is touched in a commit, and the commit isn't one logical bug fix, or the same file is touched in multiple commits then we will probably ask you to rebase your commits. For this reason it is usually easier to work on brews in a separate branch, rather than doing it in your master branch mixed in with other commits.
+
+(Keep Issues for reporting bugs, problems and suggestions.)
 
 h1. Overview of the Formula Install Process
 
