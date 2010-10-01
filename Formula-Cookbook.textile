@@ -192,7 +192,7 @@ Add aliases by creating symlinks in Library/Aliases.
 
 h2. Audit the formula
 
-Run <code>brew audit foo</code> on your new formula and fix any warnings that come up.
+You can run <code>brew audit</code> to test formulae for adherence to Homebrew house style. This includes warnings for trailing whitespace, preferred URLs for certain source hosts, and a lot of other style issues. Fixing these warnings before committing will make the process a lot smoother for us.
 
 h2. Commit
 
@@ -211,10 +211,6 @@ The established standard with Git is for commit messages to have a first line th
 This may seem crazy short, but you'll find that forcing yourself to summarise the commit encourages you to be atomic and concise. If you can't summarise it in 50-80 characters, you probably are trying to commit two commits as one.
 
 Ensure you reference any GitHub tickets if relevant in the commit message. Homebrew's history is the first thing future contributors will look to when they are trying to understand the current state of formula they are interested in.
-
-h2. Audit
-
-You can run <code>brew audit</code> to test formulae for adherence to Homebrew house style. This includes warnings for trailing whitespace, preferred URLs for certain source hosts, and a lot of other style issues. Fixing these warnings before committing will make the process a lot smoother for us.
 
 <a name="push"> </a>
 
