@@ -233,7 +233,7 @@ git push git@github.com:myname/homebrew.git
 
 Now all that remains is to tell a Homebrew collaborator about your formula so it can be merged.
 
-We prefer that you create a Pull Request for new and changed brews. One formula to a commit, on commit to a formula. Try to keep merge commits out of the request if possible. If more than one file is touched in a commit, and the commit isn't one logical bug fix, or the same file is touched in multiple commits then we will probably ask you to rebase your commits. For this reason it is usually easier to work on brews in a separate branch, rather than doing it in your master branch mixed in with other commits.
+We prefer that you create a Pull Request for new and changed brews. **Do not open both an issue and a Pull Request**; Pull Requests automagically create their own issues. One formula to a commit, on commit to a formula. Try to keep merge commits out of the request if possible. If more than one file is touched in a commit, and the commit isn't one logical bug fix, or the same file is touched in multiple commits then we will probably ask you to rebase your commits. For this reason it is usually easier to work on brews in a separate branch, rather than doing it in your master branch mixed in with other commits.
 
 (Keep Issues for reporting bugs, problems and suggestions.)
 
