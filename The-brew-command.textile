@@ -2,6 +2,8 @@ Use @man brew@ to view the manpage.
 
 |_. Command |_. Consequence |
 | @brew install foo@ | Installs foo |
+| @brew install --HEAD foo@ | Installs the HEAD version of foo, if foo defines such a version. |
+| @brew install --force --HEAD foo@ | Installs a newer HEAD version of foo. |
 | @brew search@ | Lists all formula that you can install |
 | @brew search foo@ | Searches for foo in formula available to install |
 | @brew search /foo/@ | Same as above but parses /foo/ as a regex |
