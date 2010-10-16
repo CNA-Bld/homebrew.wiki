@@ -50,11 +50,11 @@ h2. Version detection fails
 
 Homebrew tries to automatically determine the version from the url in order to save on duplication. If the tarball has a funny name though, you may have to assign the version member:
 
-<code>
+<pre>
 class Foobar
   version "0.7"
 end
-</code>
+</pre>
 
 h2. Binaries fail when trying to do dynamic library loading at runtime
 
