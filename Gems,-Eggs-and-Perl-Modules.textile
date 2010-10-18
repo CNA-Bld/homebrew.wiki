@@ -75,6 +75,8 @@ $ chmod +x cpanm
 $ cpanm Some::Module
 </pre>
 
+cpanm fails pretty often while trying to update very old perl modules on Mac OSX. To avoid it install 'local::lib' first and then use cpanm  -l ~/perl5
+thus having installed CPAN modules in your home directory.
 
 h1. Upgrading CPAN
 
