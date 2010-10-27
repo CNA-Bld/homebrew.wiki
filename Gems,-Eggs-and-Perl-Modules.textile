@@ -117,7 +117,7 @@ $ find /Library/Perl/5.8.8/File
 /Library/Perl/5.8.8/File/Rename.pm
 </pre>
 
-Do do this, change where Perl modules are installed:
+To do this, change where Perl modules are installed:
 
 <pre>
 cpan> o conf makepl_arg INSTALL_BASE=/usr/local/Cellar/CPAN
