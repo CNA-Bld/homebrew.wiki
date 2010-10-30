@@ -1,3 +1,5 @@
+[[Installation]]
+
 h2. Using Homebrew
 
 Find a nice blog entry on using Homebrew and link it here.
