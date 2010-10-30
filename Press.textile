@@ -1,5 +1,6 @@
 "TUAW":http://www.tuaw.com/2009/12/25/homebrew-the-perfect-gift-for-command-line-lovers/
 "Engine Yard – Homebrew: OS X's Missing Package Manager (Engine Yard)":http://www.engineyard.com/blog/2010/homebrew-os-xs-missing-package-manager/
+"Gource visualization":http://www.youtube.com/watch?v=ZX0xCWANfW4
 
 h2. As Part of Tutorials And That
 
