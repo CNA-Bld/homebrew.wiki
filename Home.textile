@@ -1,4 +1,4 @@
-[[Installation]]
+[[Installation|Installation instructions]].
 
 h2. Using Homebrew
 
