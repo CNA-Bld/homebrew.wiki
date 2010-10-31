@@ -216,14 +216,9 @@ Ensure you reference any GitHub tickets if relevant in the commit message. Homeb
 
 h2. Push
 
-Now you just need to push back to Github. If you haven't forked Homebrew yet, then the easiest way to do that is with the github gem:
+Now you just need to push back to Github.
 
-<pre>
-gem install github
-cd `brew --prefix`
-github fork
-git push myname master
-</pre>
+If you haven't forked Homebrew yet, [[go to the repo and hit the fork button|http://github.com/mxcl/homebrew]].
 
 If you have already forked Homebrew on Github, then you can manually push (just make sure you have been pulling from the mxcl/homebrew master):
 
@@ -478,23 +473,4 @@ h2. File level operations
 
 You can use the file utilities provided by Ruby.
 
-They are documented "here":http://www.ruby-doc.org/core/classes/FileUtils.html, including:
-
-* cd
-* chmod
-* chmod_R
-* chown
-* chown_R
-* cp
-* cp_r
-* install
-* ln
-* ln_s
-* mkdir
-* mkdir_p
-* mv
-* pwd
-* rmdir
-* rm
-* rm_r
-* touch
+They are documented "here":http://www.ruby-doc.org/core/classes/FileUtils.html
