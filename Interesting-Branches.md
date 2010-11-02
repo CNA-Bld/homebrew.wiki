@@ -18,5 +18,5 @@ The following branches and forks are of note.
 * rgabo: [[http://github.com/rgabo/homebrew/commits/master]]
    * Experimental support for download-and-install for non-source software
 
-* paxan/linux [[http://github.com/paxan/homebrew/commits/linux]]
+* paxan/linux: [[http://github.com/paxan/homebrew/commits/linux]]
    * Experimental Linux version
