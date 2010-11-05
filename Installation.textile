@@ -20,10 +20,13 @@ h1. Requirements
 * An Intel CPU[2]
 * OS X Leopard or higher
 * "Xcode":https://connect.apple.com *with X11*[3]
+* "Java Developer Update":https://connect.apple.com[4]
 
 fn2. Not all brews have CPU or OS requirements, but you can assume you will have trouble if you don't conform. Also, you can find PowerPC and Tiger branches from other users in the fork tree.
 
 fn3. Homebrew itself does not depend on Xcode and not all formula require Xcode. Homebrew will still attempt to install formula if Xcode is not installed; this is so people can create custom Homebrew installations that eg. only install binaries.
+
+fn4. Software that tries to build Java bindings (Subversion, Berkeley-DB, Cmake, etc.) will require an additional JDK download if using Apple's 1.6.0_22 JRE update.
 
 h1. We recommend you delete <code>/usr/local/include</code> and <code>/usr/local/lib</code>
 
