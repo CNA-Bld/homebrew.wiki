@@ -20,7 +20,7 @@ h1. Requirements
 * An Intel CPU[2]
 * OS X Leopard or higher
 * "Xcode":https://connect.apple.com *with X11*[3]
-* "Java Developer Update":https://connect.apple.com[4]
+* "Java Developer Update":https://connect.apple.com [4]
 
 fn2. Not all brews have CPU or OS requirements, but you can assume you will have trouble if you don't conform. Also, you can find PowerPC and Tiger branches from other users in the fork tree.
 
