@@ -1,4 +1,5 @@
 [[Installation instructions|Installation]].
+[[Gems, Eggs and Perl Modules]]
 
 h2. Using Homebrew
 
