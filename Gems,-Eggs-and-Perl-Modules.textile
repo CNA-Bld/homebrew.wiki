@@ -66,7 +66,7 @@ There is no easy_uninstall. Homebrew provides pip, we suggest you use that inste
 
 h3. EasyInstall
 
-If you _must_ use easy_install, note that this method does not work that well if you use @virtualenv@. The @~/.pydistutils.cfg@ file will overwrite the virtual environment install location. See "issue 1061":http://github.com/mxcl/homebrew/issues#issue/1061 for more details.
+If you _must_ use easy_install, note that this method does not work that well if you use @virtualenv@. The @~/.pydistutils.cfg@ file will overwrite the virtual environment install location. See "issue 1061":https://github.com/mxcl/homebrew/issues/issue/1061 for more details.
 
 <pre>
 echo '[install]
