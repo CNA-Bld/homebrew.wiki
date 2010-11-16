@@ -73,7 +73,7 @@ end
 
 h2. Fill in the Homepage
 
-We don't accept formula without homepages!
+We don't accept formulae without homepages!
 
 Homebrew doesn't have a description field because the homepage is always up to date, and Homebrew is not. Thus it's less maintenance for us. To satisfy the description we're going to invent a new packaging microformat and persuade everyone to publish it on their homepage.
 
@@ -112,7 +112,7 @@ We try to never duplicate libraries and complicated tools. We dupe some common t
 
 We encourage you to maintain your own fork with dupes as you require them.
 
-h2. Specifying other formula as dependencies
+h2. Specifying other formulae as dependencies
 
 <pre>
 class Foo < Formula
