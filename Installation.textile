@@ -62,10 +62,6 @@ If you're the DIY sort and know what you are doing then you can just run this:
 <pre>sudo chown -R $USER /usr/local
 curl -Lsf http://github.com/mxcl/homebrew/tarball/master | tar xz --strip 1 -C/usr/local</pre>
 
-If you are happy to sudo your brews, then just untar into <code>/usr/local</code>:
-
-<pre>curl -Lsf http://github.com/mxcl/homebrew/tarball/master | sudo tar xvz --strip 1 -C/usr/local</pre>
-
 If you install via tarball and would like to track the upstream source repository via git after the fact you can do so easily. This works even if you chose to use brew to install git! Note you have to already have Git installed for these steps to work:
 
 <pre>git clone http://github.com/mxcl/homebrew.git /tmp/homebrew
@@ -83,22 +79,16 @@ h1(#sudo). Sudo
 
 *tl;dr* Sudo is dangerous, and you installed TextMate.app without sudo anyway.
 
-Homebrew works with or without sudo.
+Homebrew is designed to work without using sudo. You can decide to use it but we strongly recommend not to. If you have used sudo and run into a bug then that's probably the reason. Please don't file a bug report or if you must please tell us that you're using sudo so we can quickly identify the common problems that result.
 
-So it is up to you.
-
-However, you should only ever sudo a tool you trust. Of course, you can trust Homebrew ;) But do you trust the multi-megabyte Makefile that Homebrew runs? Developers often understand C++ far better than they understand make syntax. It's too high a risk to sudo such stuff. It could break your base system, or alter it subtly.
+You should only ever sudo a tool you trust. Of course, you can trust Homebrew ;) But do you trust the multi-megabyte Makefile that Homebrew runs? Developers often understand C++ far better than they understand make syntax. It's too high a risk to sudo such stuff. It could break your base system, or alter it subtly. Remember, when you run sudo, you are giving any command write permission to any file on your system.
 
 And indeed, I have seen some build scripts try to modify <code>/usr</code> even when the prefix was specified as something else entirely.
 
 Also:
 
 # Did you <code>chown root /Applications/TextMate.app</code>? Probably not. So is it that important to <code>chown root wget</code>?
-# You can always <code>sudo install</code> specific packages if you like.
 
-Some stuff should be installed <code>chown root</code>. And in those cases install without sudo and then do this:
-
-<code>brew list foo | xargs sudo chown root</code>
 
 h1. Uninstallation
 
