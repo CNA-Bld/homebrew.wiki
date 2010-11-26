@@ -2,7 +2,7 @@ h2. tl;dr
 
 Install in the default and recommended way:
 
-@ruby -e "$(curl -fsSL https://gist.github.com/raw/323731/install_homebrew.rb)"@
+@ruby -e "$(curl -fsSLk https://gist.github.com/raw/323731/install_homebrew.rb)"@
 
 Execute "that gist":http://gist.github.com/323731 and then "install Xcode":http://developer.apple.com/technologies/xcode.html.
 
