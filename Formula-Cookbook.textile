@@ -36,6 +36,20 @@ Will your formula be exempted? Possibly. Submit and justify it.
 
 We're hoping other people will maintain forks that contain dupes. Currently "AdamV":http://github.com/adamv/homebrew/tree/duplicates is maintaining a duplicates branch.
 
+h3. Bindings
+
+First check that eg. rubygems don't provide the bindings already.
+
+If not, then put bindings in the formula they bind to. This is more useful to people. Just install the stuff! Having to faff around with foo-ruby foo-perl etc. sucks.
+
+h3. Niche Stuff
+
+The software in question must be 1) maintained 2) known 3) used and 4) have a homepage.
+
+We will reject formula that seem too obscure, partly because they won't get maintained and partly because we have to draw the line somewhere.
+
+Don't forget Homebrew is all git underneath! Maintain your own fork if you have to!
+
 h2. Some Quick Examples Before You Get Started
 
 Formulae aren't that complicated. "wget":http://github.com/mxcl/homebrew/tree/master/Library/Formula/wget.rb is as simple as it gets.
