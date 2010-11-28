@@ -438,6 +438,7 @@ h2. Variables for directory locations
 | prefix | #{HOMEBREW_PREFIX}/Cellar/#{name}/#{version} | /usr/local/Cellar/foo/0.1 |
 | bin | #{prefix}/bin | /usr/local/Cellar/foo/0.1/bin |
 | lib | #{prefix}/lib | etc. |
+| share | #{prefix}/share ||
 | man | #{prefix}/share/man ||
 
 These can be used, for instance, in code such as
