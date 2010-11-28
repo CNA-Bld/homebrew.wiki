@@ -404,7 +404,7 @@ class MyDownloadStrategy < SomeHomebrewDownloadStrategy
 end
 
 class Foo < Formula
-  url "something" => MyDownloadStrategy
+  url "something", :using => MyDownloadStrategy
 end
 </pre>
 
