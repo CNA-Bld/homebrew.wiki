@@ -404,9 +404,7 @@ class MyDownloadStrategy < SomeHomebrewDownloadStrategy
 end
 
 class Foo < Formula
-  def download_strategy
-    MyDownloadStrategy
-  end
+  url "something" => MyDownloadStrategy
 end
 </pre>
 
