@@ -369,7 +369,7 @@ class Foo < Formula
 end
 </pre>
 
-Homebrew understands git, svn, and hg URLs, and has a way to specify cvs repositories as a URL as well.
+Homebrew understands git, svn, and hg URLs, and has a way to specify cvs repositories as a URL as well. You can test whether the head is being build with <code>ARGV.build_head?</code>.
 
 h2. Specifying the Download Strategy explicitly
 
