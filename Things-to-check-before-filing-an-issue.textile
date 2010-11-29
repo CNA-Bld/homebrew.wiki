@@ -1,6 +1,6 @@
 h1. Things to check before filing an issue
 
-h2. `@brew doctor@`
+h2. `brew doctor`
 
 Run the <code>brew doctor</code> command to do a sanity check on your configuration.
 
@@ -23,7 +23,7 @@ If Homebrew is installed in a user directory and FileVault is enabled for this u
 * @htop@ (need to be run as @sudo@ to see all processes)
 * @mysql@ (if ran in a @screen@, must be restarted after logout/login)
 
-h2. Using @sudo@ and fixing permissions
+h2. Using sudo and fixing permissions
 
 Running Homebrew or installed programs as @sudo@ may cause permission problems, please try reinstalling and packages that seem to be mentioned without using @sudo@.
 
