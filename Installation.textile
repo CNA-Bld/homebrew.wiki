@@ -62,7 +62,8 @@ If you're the DIY sort and know what you are doing then you can just run this:
 <pre>sudo chown -R $USER /usr/local
 curl -Lsf http://github.com/mxcl/homebrew/tarball/master | tar xz --strip 1 -C/usr/local</pre>
 
-If you install via tarball and would like to track the upstream source repository via git after the fact you can do so easily. This works even if you chose to use brew to install git <pre>brew install git</pre>.
+If you install via tarball and would like to track the upstream source repository via git after the fact you can do so easily. This works even if you chose to use brew to install git.
+<pre>brew install git</pre>
 Note you have to already have Git installed for these steps to work:
 
 <pre>git clone http://github.com/mxcl/homebrew.git /tmp/homebrew</pre>
