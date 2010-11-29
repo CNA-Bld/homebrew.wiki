@@ -51,7 +51,9 @@ h2. Do yourself a favour and pick <code>/usr/local</code>
 
 It is not trivial to tell gem to look in non-standard directories for headers and dylibs. If you choose <code>/usr/local</code>, everything “just works!”
 
-h2. Installing to <code>/usr/local</code>
+h2. Installing to <code>/usr/local</code> for Developers
+
+If you are going to submit patches to homebrew, then you have to clone the git repo.
 
 Homebrew will happily coexist with any existing stuff you have installed in <code>/usr/local</code>.
 
