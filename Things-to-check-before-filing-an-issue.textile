@@ -1,0 +1,50 @@
+h1. Things to check before filing an issue
+
+h2. `@brew doctor@`
+
+Run the <code>brew doctor</code> command to do a sanity check on your configuration.
+
+h2. Uninstall MacPorts and Fink
+
+Building C/C++ is ridiculously complicated, any number of things can go wrong and it's pretty common to get conflicts between different versions of the same library. Or for a build tool to use the wrong version of a library. For example, CouchDB will look in the MacPorts directory even if it isn't in the path and this will brew installation.
+
+Homebrew may still work, just be aware of the risks.
+
+h2. Clear out /usr/local of stuff you installed without a package manager before installing Homebrew
+
+<code>brew list --unbrewed | egrep '^(lib|include)'</code>
+
+If anything shows up, you should consider deleting these files *especially* if they are common libraries like libexpat.
+
+h2. Installing Homebrew in a FileVault-enabled @$HOME@ may cause problems with permissions
+
+If Homebrew is installed in a user directory and FileVault is enabled for this user, these formulas are reported to have some issues:
+
+* @htop@ (need to be run as @sudo@ to see all processes)
+* @mysql@ (if ran in a @screen@, must be restarted after logout/login)
+
+h2. Using @sudo@ and fixing permissions
+
+Running Homebrew or installed programs as @sudo@ may cause permission problems, please try reinstalling and packages that seem to be mentioned without using @sudo@.
+
+Regardless, you might have still broken your permissions somehow. Fix them by running <code>sudo chown -R $USER /usr/local</code>.
+
+h2. XCode version
+
+Newer beta and older stable versions of XCode have issues with many formulas. Make sure you are running Apple's latest stable release for your version of OSX.
+
+h2. X11
+
+We need X11 installed for a lot of formulas for the libraries it provides (e.g. libpng). If you don't have it installed, please do so from your OSX disc.
+
+h2. Java Developer Update
+
+Apple's changed it's Java packages to no longer install all necessary headers. Please install the "Java Developer Update":https://connect.apple.com from Apple. If you see an error referencing "<code>jni.h</code>" this is probably because you haven't done this yet.
+
+h1. I did all that and it's still broken!
+
+Please try and reinstall your formula with <code>brew install -v</code> and run <code>brew doctor</code> and paste the output into a Gist:https://gist.github.com/ 
+
+If you promise you've done *all of the above* then you "may file an issue":http://github.com/mxcl/homebrew/issues. 
+
+If we find out you didn't actually do *all the above* because you thought *you knew better* or you *really like sudo* then you give us permission to *tell your mother* that you are a *mean person*.
