@@ -509,14 +509,25 @@ h2. Bad Makefiles
 
 Not all projects have makefiles that will run in parallel so try to deparallelize:
 
-<code>ENV.deparallelize</code>
+<pre>brew edit foo</pre>
 
-It may help to run make and make install separately:
+Add all this to the formula (so there will already be a class line, don't add another or change that, and there's already an install function, don't add another one, add the lines in the install function below to the top of the problem formula's install function).
 
-<code>
-system "make"
-system "make install"
-</code>
+<pre>
+class Foo <Formula
+  def skip_clean? path
+    true
+  end
+  def install
+    ENV.deparallelize
+    ENV.no_optimization
+    system "make"  # separate make and make install steps
+    system "make install"
+  end
+end
+</pre>
+
+If that fixes it, please open an "issue":http://github.com/mxcl/homebrew/issues so that we can fix it for everyone.
 
 h2. Still won't work?
 
