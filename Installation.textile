@@ -53,8 +53,6 @@ It is not trivial to tell gem to look in non-standard directories for headers an
 
 h2. Installing to <code>/usr/local</code> for Developers
 
-If you are going to submit patches to homebrew, then you have to clone the git repo.
-
 Homebrew will happily coexist with any existing stuff you have installed in <code>/usr/local</code>.
 
 "This script":http://gist.github.com/323731 is the recommended way to install to <code>/usr/local</code>. It does a lot of checks, and makes the minimum of permissions changes to ensure you can brew without sudo.
@@ -64,9 +62,15 @@ If you're the DIY sort and know what you are doing then you can just run this:
 <pre>sudo chown -R $USER /usr/local
 curl -Lsf http://github.com/mxcl/homebrew/tarball/master | tar xz --strip 1 -C/usr/local</pre>
 
-If you install via tarball and would like to track the upstream source repository via git after the fact you can do so easily. This works even if you chose to use brew to install git! Note you have to already have Git installed for these steps to work:
+If you install via tarball and would like to track the upstream source repository via git after the fact you can do so easily. This works even if you chose to use brew to install git <pre>brew install git</pre>.
+Note you have to already have Git installed for these steps to work:
 
-<pre>git clone http://github.com/mxcl/homebrew.git /tmp/homebrew
+<pre>git clone http://github.com/mxcl/homebrew.git /tmp/homebrew</pre>
+
+You should actually create a fork of the homebrew repository and maintain your own fork
+
+<pre>git clone http://github.com/YOURGITHUBUSERNAME/homebrew.git /tmp/homebrew</pre>
+<pre>
 mv /tmp/homebrew/.git /usr/local/
 rm -rf /tmp/homebrew
 cd /usr/local
