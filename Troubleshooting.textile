@@ -44,43 +44,6 @@ h2. Still doesn't work?
 
 If you have ever installed your own versions of c libraries and that into /usr/local, and they are still installed, this is quite likely to cause trouble if the thing you build with homebrew tries to build against that.
 
-h1. Troubleshooting for people writing new formula
-
-h2. Version detection fails
-
-Homebrew tries to automatically determine the version from the url in order to save on duplication. If the tarball has a funny name though, you may have to assign the version member:
-
-<pre>
-class Foobar
-  version "0.7"
-end
-</pre>
-
-h2. Binaries fail when trying to do dynamic library loading at runtime
-
-Homebrew aggressively strips symbols from built binaries. In most cases the only effect of this is smaller resulting binaries, but some times stripping can break executables that use dynamic loading at runtime. In this case, your formula can specify that a given binary should not be stripped; see the Python formula for an example. (When stripped, the python executable fails to load .so based modules.)
-
-h2. Bad Makefiles
-
-Not all projects have makefiles that will run in parallel so try to deparallelize:
-
-<code>ENV.deparallelize</code>
-
-It may help to run make and make install separately:
-
-<code>
-system "make"
-system "make install"
-</code>
-
-h2. Still won't work?
-
-Check out what macports and fink do:
-
-<code>brew -S --macports foo</code>
-
-<code>brew -S --fink foo</code>
-
 h1. Troubleshooting for built formulas that won't run properly
 
 h2. Installing homebrew in a FileVault-enabled @$HOME@ may cause problems with permissions
