@@ -1,8 +1,24 @@
-h1. Things to check before filing an issue
+h1. Things to check before filing a new issue
+
+h2. Up to date?
+
+We might have already fixed the problem. Please run <code>brew update</code> again.
 
 h2. `brew doctor`
 
 Run the <code>brew doctor</code> command to do a sanity check on your configuration.
+
+h2. XCode version
+
+Newer beta and older stable versions of XCode have issues with many formulas. Make sure you are running Apple's latest stable release for your version of OSX.
+
+h2. X11
+
+We need X11 installed for a lot of formulas for the libraries it provides (e.g. libpng). If you don't have it installed, please do so from your OSX disc.
+
+h2. Java Developer Update
+
+Apple's changed it's Java packages to no longer install all necessary headers. Please install the "Java Developer Update":https://connect.apple.com from Apple. If you see an error referencing "<code>jni.h</code>" this is probably because you haven't done this yet.
 
 h2. Uninstall MacPorts and Fink
 
@@ -28,18 +44,6 @@ h2. Using sudo and fixing permissions
 Running Homebrew or installed programs as @sudo@ may cause permission problems, please try reinstalling and packages that seem to be mentioned without using @sudo@.
 
 Regardless, you might have still broken your permissions somehow. Fix them by running <code>sudo chown -R $USER /usr/local</code>.
-
-h2. XCode version
-
-Newer beta and older stable versions of XCode have issues with many formulas. Make sure you are running Apple's latest stable release for your version of OSX.
-
-h2. X11
-
-We need X11 installed for a lot of formulas for the libraries it provides (e.g. libpng). If you don't have it installed, please do so from your OSX disc.
-
-h2. Java Developer Update
-
-Apple's changed it's Java packages to no longer install all necessary headers. Please install the "Java Developer Update":https://connect.apple.com from Apple. If you see an error referencing "<code>jni.h</code>" this is probably because you haven't done this yet.
 
 h1. I did all that and it's still broken!
 
