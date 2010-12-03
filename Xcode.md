@@ -1,3 +1,5 @@
+**NOTE:** Homebrew only officially supports Xcode 3.1.4 on 10.5 (no earlier versions) and 3.2.x on 10.6. Xcode 4 is *not* supported while it is in preview mode. When it gets an official release, rest assured that we will get right on top of it.
+
 For those who don't want to install the whole of Xcode, the Xcode DMG actually contains many many individual .pkg installers (this is Xcode 4 preview 5 iOS DMG):
 
 <pre>
