@@ -75,3 +75,19 @@ clang.pkg
 gcc4.2.pkg
 llvm-gcc4.2.pkg
 </pre>
+
+**Update**
+
+I just installed on a factory clean MacBook w/ OS X 10.6.5.  This appears to be the list of minimum required packages for Homebrew itself:
+
+<pre>
+DevSDK.pkg
+DeveloperToolsCLI.pkg
+DeveloperToolsSystemSupport.pkg
+gcc4.2.pkg
+llvm-gcc4.2.pkg
+</pre>
+
+I agree with the previous editor that the *SDK.pkg packages mentioned above are likely needed by some forumulae, but I haven't needed to install any of those yet.
+
+The only hitch that I've run into is that installing these packages directly means they have an install prefix of "/", rather than "/Developer".  This seems to be fine, except that Homebrew tries to check for a minimum XCode version by running a binary from /Developer/usr/bin/.  That check will fail and Homebrew will print a warning message ("You should upgrade XCode...").  If the warning bothers you, you can always symlink /Developer to /: `$ sudo ln -s / /Developer`
