@@ -36,7 +36,7 @@ Use @man brew@ to view the manpage.
 
 You can update outdated packages like so:
 
-@brew install `brew outdated`@ (or @brew outdated | xargs brew install@)
+@brew install `brew outdated`@ (or @brew outdated | xargs brew install@ (or @brew upgrade@))
 
 
 fn1. Homebrew will attempt to automatically derive the formula name and version, if it fails, you'll have to make your own template. I suggest copying wget's.
