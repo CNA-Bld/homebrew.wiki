@@ -70,7 +70,7 @@ And opens it in your $EDITOR. It'll look like:
 
 <pre>require 'formula'
 
-class Foo <Formula
+class Foo &#60;Formula
   url 'http://example.com/foo-0.1.tar.gz'
   homepage ''
   md5 ''
@@ -129,7 +129,7 @@ We encourage you to maintain your own fork with dupes as you require them.
 h2. Specifying other formulae as dependencies
 
 <pre>
-class Foo < Formula
+class Foo &#60; Formula
   depends_on 'jpeg'
 end
 </pre>
@@ -160,7 +160,7 @@ h2. Specifying gems, etc. as dependencies
 Homebrew doesn't package the already packaged. If you formula needs a gem or egg, you'll need to check for these external dependencies:
 
 <pre>
-class Foo < Formula
+class Foo &#60; Formula
   depends_on 'mg' => :ruby
   depends_on 'json' => :python
 end
@@ -226,7 +226,7 @@ This may seem crazy short, but you'll find that forcing yourself to summarise th
 
 Ensure you reference any GitHub tickets if relevant in the commit message. Homebrew's history is the first thing future contributors will look to when they are trying to understand the current state of formula they are interested in.
 
-<a name="push"> </a>
+<a name="push"> </a>
 
 h2. Push
 
@@ -322,7 +322,7 @@ end</pre>
 Small patches should be put in the formula:
 
 <pre>
-class Foo < Formula
+class Foo &#60; Formula
   def patches
     # fixes your mum (she was b0rked)
     DATA
@@ -364,7 +364,7 @@ h2. HEAD formula
 HEAD formula have an alternate URL that users can choose with @--HEAD@. This URL points to trunk/master/HEAD. It will build the development cutting edge. Specifying it is easy:
 
 <pre>
-class Foo < Formula
+class Foo &#60; Formula
   head 'git://github.com/mxcl/lastfm-cocoa.git'
 end
 </pre>
@@ -376,7 +376,7 @@ h2. Specifying the Download Strategy explicitly
 To use one of Homebrew's built in download strategies, specify the @:using =>@ flag on a @url@ or @head@.  For example:
 
 <pre>
-class Sip <Formula
+class Sip &#60;Formula
   url 'http://www.riverbankcomputing.co.uk/hg/sip/archive/4.11
   md5 'dbafd7101a4e7caee6f529912a1356e5'
   head 'http://www.riverbankcomputing.co.uk/hg/sip', :using => :hg
@@ -399,11 +399,11 @@ The downloaders offered by Homebrew are:
 If you need more control over the way files are downloaded and staged, you can create a custom download strategy and specify it using the @Formula#download_strategy@ function. Return the class type. Eg:
 
 <pre>
-class MyDownloadStrategy < SomeHomebrewDownloadStrategy
+class MyDownloadStrategy &#60; SomeHomebrewDownloadStrategy
   # Does something cool
 end
 
-class Foo < Formula
+class Foo &#60; Formula
   url "something", :using => MyDownloadStrategy
 end
 </pre>
@@ -411,7 +411,7 @@ end
 Specifying download strategies can be useful when used with a local repo, where a plain url would not let you specify how to access it.  For example:
 
 <pre>
-class Bar < Formula
+class Bar &#60; Formula
   head '/users/abc/src/git.git', :using => :git
 end
 </pre>
@@ -462,7 +462,7 @@ h2. Adding optional steps
 If you want to add an option:
 
 <pre>
-class Yourformula < Formula
+class Yourformula &#60; Formula
   ...
   def options
     [
@@ -514,7 +514,7 @@ Not all projects have makefiles that will run in parallel so try to deparalleliz
 Add all this to the formula (so there will already be a class line, don't add another or change that, and there's already an install function, don't add another one, add the lines in the install function below to the top of the problem formula's install function).
 
 <pre>
-class Foo <Formula
+class Foo &#60;Formula
   def skip_clean? path
     true
   end
