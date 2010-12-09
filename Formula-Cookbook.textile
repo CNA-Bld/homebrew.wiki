@@ -1,10 +1,12 @@
-h1. Terminology
+h1. Formula Cookbook
+
+h2. Terminology
 
 | Formula | The package description | /usr/local/Library/Formula/foo.rb |
 | Keg | The installation prefix of a Formula | /usr/local/Cellar/foo/0.1 |
 | Cellar | All kegs are installed in here | /usr/local/Cellar |
 
-h1. Basic Instructions
+h2. Basic Instructions
 
 Before contributing, check that the package you are about to create isn't waiting to be merged by doing a search at the "issue tracker":http://github.com/mxcl/homebrew/issues.
 
@@ -12,7 +14,7 @@ Naturally check it already isn't in Homebrew with a search: <code>brew search fo
 
 Make sure you search thoroughly (all aliases!) We don't want you to waste your time.
 
-h2. Formula we don't accept
+h3. Formula we don't accept
 
 The mxcl fork doesn't dupe stuff that comes with OS X or stuff that is provided by "RubyGems, CPAN or PyPi":http://wiki.github.com/mxcl/homebrew/wiki/Gems,-Eggs-and-Perl-Modules. There are good reasons for this:
 
@@ -36,7 +38,7 @@ Will your formula be exempted? Possibly. Submit and justify it.
 
 We're hoping other people will maintain forks that contain dupes. Currently "AdamV":http://github.com/adamv/homebrew/tree/duplicates is maintaining a duplicates branch.
 
-h3. Bindings
+h4. Bindings
 
 First check that eg. rubygems don't provide the bindings already.
 
@@ -50,13 +52,13 @@ We will reject formula that seem too obscure, partly because they won't get main
 
 Don't forget Homebrew is all git underneath! Maintain your own fork if you have to!
 
-h2. Some Quick Examples Before You Get Started
+h3. Some Quick Examples Before You Get Started
 
 Formulae aren't that complicated. "wget":http://github.com/mxcl/homebrew/tree/master/Library/Formula/wget.rb is as simple as it gets.
 
 And then "Git":http://github.com/mxcl/homebrew/tree/master/Library/Formula/git.rb and "flac":http://github.com/mxcl/homebrew/tree/master/Library/Formula/flac.rb show more advanced functionality.
 
-h2. Grab the URL
+h3. Grab the URL
 
 All you need to make a formula is a URL to the tarball.
 
@@ -85,13 +87,13 @@ class Foo < Formula
 end
 </pre>
 
-h2. Fill in the Homepage
+h3. Fill in the Homepage
 
 We don't accept formulae without homepages!
 
 Homebrew doesn't have a description field because the homepage is always up to date, and Homebrew is not. Thus it's less maintenance for us. To satisfy the description we're going to invent a new packaging microformat and persuade everyone to publish it on their homepage.
 
-h2. Fill in the MD5
+h3. Fill in the MD5
 
 <pre> brew install -i foo</pre>
 
@@ -99,13 +101,13 @@ This downloads the formula and extracts it to a sandbox. Homebrew tells you the 
 
 (Note:  If brew said <code>Warning: Version cannot be determined from URL</code> when doing the <code>create</code> step, you'll need to explicitly add the correct version to the formula with <code>version 'foo'</code> *and then save the formula*. <code>brew install</code> should then proceed without any trouble.)
 
-h2. Check the build system
+h3. Check the build system
 
 You're now at new prompt with the tarball extracted to a temporary sandbox.
 
 Check the package's README. Does the package install with autotools, cmake or something else? Delete the commented out cmake lines if the package uses autotools (ie. it has a configure script).
 
-h2. Check for dependencies
+h3. Check for dependencies
 
 The README probably tells you about dependencies. Homebrew or OS X probably already has them. You can check for Homebrew deps with brew search. These are the common deps that OS X comes with:
 
@@ -126,7 +128,7 @@ We try to never duplicate libraries and complicated tools. We dupe some common t
 
 We encourage you to maintain your own fork with dupes as you require them.
 
-h2. Specifying other formulae as dependencies
+h3. Specifying other formulae as dependencies
 
 <pre>
 class Foo &#60; Formula
@@ -134,7 +136,7 @@ class Foo &#60; Formula
 end
 </pre>
 
-h2. Double-check for dependencies
+h3. Double-check for dependencies
 
 When you already have a lot of brews installed, its easy to miss a common dependency like glib or gettext.
 
@@ -155,7 +157,7 @@ You can double-check which libraries a binary links to with the <code>otool</cod
 </pre>
 
 
-h2. Specifying gems, etc. as dependencies
+h3. Specifying gems, etc. as dependencies
 
 Homebrew doesn't package the already packaged. If you formula needs a gem or egg, you'll need to check for these external dependencies:
 
@@ -166,14 +168,14 @@ class Foo &#60; Formula
 end
 </pre>
 
-h2. Check your "system" calls
+h3. Check your "system" calls
 
 If you call OS X provided binaries, such as <code>bsdmake</code>, be sure to use the full system path:
     <code>system "/usr/bin/bsdmake"</code>
 
 This will help prevent errors in case another version of the same tool appears in the user's PATH.
 
-h2. Test the formula
+h3. Test the formula
 
 Exit out of the interactive shell.
 
@@ -189,7 +191,7 @@ Homebrew expects to find man pages in <code>[prefix]/share/man/...</code> and no
 
 Some software installs to man instead of share/man, so check the outputs and add a <code>"--mandir=#{man}"</code> to the <code>./configure</code> line if needed.
 
-h2. A Quick Word on Naming
+h3. A Quick Word on Naming
 
 Name the formula like the project markets the product. So it is pkg-config not pkgconfig, it is sdl_mixer not sdl-mixer or sdlmixer. The exception is eg. Apache Ant. Apache stick Apache in front of everything, but we use the formula name "ant". We only include the prefix in cases like: GNUplot and GNU Go. The former because it is part of the name. The latter is because everyone calls it GNU go, nobody refers to GNU's Go as merely Go. The word Go is too common and there are too many implementations of it.
 
@@ -204,11 +206,11 @@ Thus if you change the name of the class you must also rename the file. Filename
 
 Add aliases by creating symlinks in Library/Aliases.
 
-h2. Audit the formula
+h3. Audit the formula
 
 You can run <code>brew audit</code> to test formulae for adherence to Homebrew house style. This includes warnings for trailing whitespace, preferred URLs for certain source hosts, and a lot of other style issues. Fixing these warnings before committing will make the process a lot smoother for us.
 
-h2. Commit
+h3. Commit
 
 Everything is built on git, so contribution is easy:
 
@@ -228,7 +230,7 @@ Ensure you reference any GitHub tickets if relevant in the commit message. Homeb
 
 <a name="push"> </a>
 
-h2. Push
+h3. Push
 
 Now you just need to push back to Github.
 
@@ -246,7 +248,7 @@ We prefer that you create a Pull Request for new and changed brews. **Do not ope
 
 (Keep Issues for reporting bugs, problems and suggestions.)
 
-h1. Overview of the Formula Install Process
+h2. Overview of the Formula Install Process
 
 # The result of Formula.download_strategy is instantiated.
 # DownloadStrategy.fetch is called — eg. downloads tarball, checks out git repository, etc.
@@ -259,9 +261,9 @@ h1. Overview of the Formula Install Process
 # The keg is symlinked into Homebrew's prefix
 # Caveats are displayed
 
-h1. Convenience Tools
+h2. Convenience Tools
 
-h2. Messaging
+h3. Messaging
 
 Three commands are provided for displaying informational messages to the user:
 
@@ -278,11 +280,11 @@ else
 end
 </pre></code>
 
-h2. bin.install('foo')
+h3. bin.install('foo')
 
 You'll see stuff like that in other formula. This installs the file foo into the Formula's bin directory (`/usr/local/Cellar/pkg/0.1/bin`).
 
-h2. inreplace
+h3. inreplace
 
 A convenience function that can edit files in-place. Eg:
 
@@ -303,7 +305,7 @@ There are some special functions you can use inside the block that makes it easi
   s.change_make_var! "CC", ENV.cc
 end</pre>
 
-h2. Patches
+h3. Patches
 
 Return an array or string from your re-implemented patches function:
 
@@ -340,7 +342,7 @@ index 643c60b..543379c 100644
 
 *Always, always, always justify the patch with a comment!* Otherwise nobody will ever know if it's safe to remove the patch, or if it's safe to leave it in when upgrading the formula.
 
-h2. Creating the diff
+h3. Creating the diff
 
 We use git for everything don't you know?
 
@@ -355,11 +357,11 @@ brew edit foo
 
 Now just paste into the formula after <code>__END__</code>.
 
-h1. Advanced Formula Tricks
+h2. Advanced Formula Tricks
 
 If anything isn't clear you can usually figure it out with some grep and the Library/Formula directory. Please amend this wiki page if you think it will help!
 
-h2. HEAD formula
+h3. HEAD formula
 
 HEAD formula have an alternate URL that users can choose with @--HEAD@. This URL points to trunk/master/HEAD. It will build the development cutting edge. Specifying it is easy:
 
@@ -371,7 +373,7 @@ end
 
 Homebrew understands git, svn, and hg URLs, and has a way to specify cvs repositories as a URL as well. You can test whether the head is being build with <code>ARGV.build_head?</code>.
 
-h2. Specifying the Download Strategy explicitly
+h3. Specifying the Download Strategy explicitly
 
 To use one of Homebrew's built in download strategies, specify the @:using =>@ flag on a @url@ or @head@.  For example:
 
@@ -403,7 +405,7 @@ class MyDownloadStrategy &#60; SomeHomebrewDownloadStrategy
   # Does something cool
 end
 
-class Foo &#60; Formula
+class Foo < Formula
   url "something", :using => MyDownloadStrategy
 end
 </pre>
@@ -411,12 +413,12 @@ end
 Specifying download strategies can be useful when used with a local repo, where a plain url would not let you specify how to access it.  For example:
 
 <pre>
-class Bar &#60; Formula
+class Bar < Formula
   head '/users/abc/src/git.git', :using => :git
 end
 </pre>
 
-h2. Just copying some files
+h3. Just copying some files
 
 When your code in the install function is run, the current working directory is set to the extracted tarball.
 
@@ -428,7 +430,7 @@ Or everything:
 
 <code>prefix.install Dir['*']</code>
 
-h2. Variables for directory locations
+h3. Variables for directory locations
 
 | Name | Default | E.g. |
 | name | [formula name] | foo |
@@ -449,7 +451,7 @@ to install binaries into their correct location into the cellar, and
 
 to create the directory structure to the man location.
 
-h2. Installation without linking to /usr/local
+h3. Installation without linking to /usr/local
 
 If you only need a program for a dependency and it does not need to be linked for public use in /usr/local, specify
 
@@ -457,12 +459,12 @@ If you only need a program for a dependency and it does not need to be linked fo
 
 in the formula class.
 
-h2. Adding optional steps
+h3. Adding optional steps
 
 If you want to add an option:
 
 <pre>
-class Yourformula &#60; Formula
+class Yourformula < Formula
   ...
   def options
     [
@@ -482,16 +484,16 @@ And then to define the effects the options have:
 
 See the "emacs":http://github.com/mxcl/homebrew/tree/master/Library/Formula/emacs.rb formula for an example.
 
-h2. File level operations
+h3. File level operations
 
 You can use the file utilities provided by Ruby.
 
 They are documented "here":http://www.ruby-doc.org/core/classes/FileUtils.html
 
 
-h1. Troubleshooting for people writing new formula
+h2. Troubleshooting for people writing new formula
 
-h2. Version detection fails
+h3. Version detection fails
 
 Homebrew tries to automatically determine the version from the url in order to save on duplication. If the tarball has a funny name though, you may have to assign the version member:
 
@@ -501,11 +503,11 @@ class Foobar
 end
 </pre>
 
-h2. Binaries fail when trying to do dynamic library loading at runtime
+h3. Binaries fail when trying to do dynamic library loading at runtime
 
 Homebrew aggressively strips symbols from built binaries. In most cases the only effect of this is smaller resulting binaries, but some times stripping can break executables that use dynamic loading at runtime. In this case, your formula can specify that a given binary should not be stripped; see the Python formula for an example. (When stripped, the python executable fails to load .so based modules.)
 
-h2. Bad Makefiles
+h3. Bad Makefiles
 
 Not all projects have makefiles that will run in parallel so try to deparallelize:
 
@@ -529,7 +531,7 @@ end
 
 If that fixes it, please open an "issue":http://github.com/mxcl/homebrew/issues so that we can fix it for everyone.
 
-h2. Still won't work?
+h3. Still won't work?
 
 Check out what macports and fink do:
 
