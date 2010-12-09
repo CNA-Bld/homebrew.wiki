@@ -131,7 +131,7 @@ We encourage you to maintain your own fork with dupes as you require them.
 h3. Specifying other formulae as dependencies
 
 <pre>
-class Foo &#60; Formula
+class Foo < Formula
   depends_on 'jpeg'
 end
 </pre>
@@ -162,7 +162,7 @@ h3. Specifying gems, etc. as dependencies
 Homebrew doesn't package the already packaged. If you formula needs a gem or egg, you'll need to check for these external dependencies:
 
 <pre>
-class Foo &#60; Formula
+class Foo < Formula
   depends_on 'mg' => :ruby
   depends_on 'json' => :python
 end
@@ -324,7 +324,7 @@ end</pre>
 Small patches should be put in the formula:
 
 <pre>
-class Foo &#60; Formula
+class Foo < Formula
   def patches
     # fixes your mum (she was b0rked)
     DATA
@@ -366,7 +366,7 @@ h3. HEAD formula
 HEAD formula have an alternate URL that users can choose with @--HEAD@. This URL points to trunk/master/HEAD. It will build the development cutting edge. Specifying it is easy:
 
 <pre>
-class Foo &#60; Formula
+class Foo < Formula
   head 'git://github.com/mxcl/lastfm-cocoa.git'
 end
 </pre>
@@ -378,7 +378,7 @@ h3. Specifying the Download Strategy explicitly
 To use one of Homebrew's built in download strategies, specify the @:using =>@ flag on a @url@ or @head@.  For example:
 
 <pre>
-class Sip &#60;Formula
+class Sip <Formula
   url 'http://www.riverbankcomputing.co.uk/hg/sip/archive/4.11
   md5 'dbafd7101a4e7caee6f529912a1356e5'
   head 'http://www.riverbankcomputing.co.uk/hg/sip', :using => :hg
@@ -401,7 +401,7 @@ The downloaders offered by Homebrew are:
 If you need more control over the way files are downloaded and staged, you can create a custom download strategy and specify it using the @Formula#download_strategy@ function. Return the class type. Eg:
 
 <pre>
-class MyDownloadStrategy &#60; SomeHomebrewDownloadStrategy
+class MyDownloadStrategy < SomeHomebrewDownloadStrategy
   # Does something cool
 end
 
@@ -516,7 +516,7 @@ Not all projects have makefiles that will run in parallel so try to deparalleliz
 Add all this to the formula (so there will already be a class line, don't add another or change that, and there's already an install function, don't add another one, add the lines in the install function below to the top of the problem formula's install function).
 
 <pre>
-class Foo &#60;Formula
+class Foo < Formula
   def skip_clean? path
     true
   end
