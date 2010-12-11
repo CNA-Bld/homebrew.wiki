@@ -1,20 +1,20 @@
 h1. Things to check before filing a new issue
 
-* Did you run brew update?
-* Did you check brew doctor?
-* Are you running the latest stable version of XCode?
+* Did you run <code>brew update</code>?
+* Did you check <code>brew doctor</code>?
+* Are you running the latest stable version of "XCode":https://connect.apple.com?
 * Do you have X11 installed?
-* Have you installed the Apple Java Developer Update?
+* Have you installed the "Java Developer Update":https://connect.apple.com?
 * Have you completely removed Macports and/or Fink?
-* Have you deleted everything in /usr/local that isn't from Homebrew?
-* Did you install everything without sudo?
-* Did you recursively chown /usr/local to be owned by your user?
+* Have you deleted everything in <code>/usr/local</code> that isn't from Homebrew?
+* Did you install everything without <code>sudo</code>?
+* Did you <code>sudo chown -R `whoami` /usr/local</code>?
 
-If you promise you've done *all of the above* then you should Gist:https://gist.github.com/ your `brew install -v $FORMULA` output, your `brew doctor` output and then "may file an issue":http://github.com/mxcl/homebrew/issues with this information.
+If you promise you've done *all of the above* then you should "Gist":https://gist.github.com/ your <code>brew install -v $FORMULA</code> output, your <code>brew doctor</code> output and then "file an issue":https://github.com/mxcl/homebrew/issues with all of this information.
 
 If we find out you didn't actually do *all the above* because you thought *you knew better* or you *really like sudo* then you give us permission to *tell your mother* that you are a *mean person*.
 
-You can read about these points in more detail below.
+You can read about each of these points in more detail below:
 
 h2. Up to date?
 
