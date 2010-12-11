@@ -12,7 +12,7 @@ Find a nice blog entry on using Homebrew and link it here.
 
 h2. Contributing Formula
 
-In summary: @fork@, @clone@, @create@, @commit@, @push@,  @audit@, and "open a ticket":[[New Issue]].
+In summary: @fork@, @clone@, @create@, @commit@, @push@,  @audit@, and "open a ticket":https://github.com/mxcl/homebrew/wiki/new-issue.
 
 In depth: [[Formula Cookbook]].
 
