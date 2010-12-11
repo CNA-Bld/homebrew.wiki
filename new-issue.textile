@@ -1,5 +1,21 @@
 h1. Things to check before filing a new issue
 
+* Did you run brew update?
+* Did you check brew doctor?
+* Are you running the latest stable version of XCode?
+* Do you have X11 installed?
+* Have you installed the Apple Java Developer Update?
+* Have you completely removed Macports and/or Fink?
+* Have you deleted everything in /usr/local that isn't from Homebrew?
+* Did you install everything without sudo?
+* Did you recursively chown /usr/local to be owned by your user?
+
+If you promise you've done *all of the above* then you should Gist:https://gist.github.com/ your `brew install -v $FORMULA` output, your `brew doctor` output and then "may file an issue":http://github.com/mxcl/homebrew/issues with this information.
+
+If we find out you didn't actually do *all the above* because you thought *you knew better* or you *really like sudo* then you give us permission to *tell your mother* that you are a *mean person*.
+
+You can read about these points in more detail below.
+
 h2. Up to date?
 
 We might have already fixed the problem. Please run <code>brew update</code> again.
@@ -44,11 +60,3 @@ h2. Using sudo and fixing permissions
 Running Homebrew or installed programs as @sudo@ may cause permission problems, please try reinstalling and packages that seem to be mentioned without using @sudo@.
 
 Regardless, you might have still broken your permissions somehow. Fix them by running <code>sudo chown -R $USER /usr/local</code>.
-
-h1. I did all that and it's still broken!
-
-Please try and reinstall your formula with <code>brew install -v</code> and run <code>brew doctor</code> and paste the output into a Gist:https://gist.github.com/ 
-
-If you promise you've done *all of the above* then you "may file an issue":http://github.com/mxcl/homebrew/issues. 
-
-If we find out you didn't actually do *all the above* because you thought *you knew better* or you *really like sudo* then you give us permission to *tell your mother* that you are a *mean person*.
