@@ -135,6 +135,7 @@ class Foo < Formula
   depends_on 'jpeg'
 end
 </pre>
+Note that you cannot (yet) depend on specific versions of a formula or it being built with certain options. There is the concept of an optional dependency but it has not been implemented yet even though some formulas already sport them.
 
 h3. Double-check for dependencies
 
