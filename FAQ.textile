@@ -1,3 +1,7 @@
+h2. How do i update my local packages.
+
+First update the formulas and homebrew itself: <pre>brew update</pre> afterwards install newer versions of updated packages with <pre>brew install `brew outdated`</pre>
+
 h2. How do I contribute to Homebrew?
 
 See the [[Formula Cookbook]].
