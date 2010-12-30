@@ -56,7 +56,11 @@ Now when you run gem (without sudo) it will install executables to @/usr/local/b
 
 Now @gem@ can be used without sudo.
 
+h3. Or if you like to keep it simple...
 
+You can just use @gem@ to manage your gems inside the brew directory with this:
+
+@echo "export GEM_HOME='$(brew --prefix)'" >> ~/.bashrc@
 
 h2. Python eggs without sudo
 
