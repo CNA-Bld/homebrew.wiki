@@ -308,6 +308,8 @@ end</pre>
 
 h3. Patches
 
+We prefer to not patch wherever possible. Please submit patches upstream at the same time as adding the patch to the formula. We prefer accepted patches from an upstream version control system when possible.
+
 Return an array or string from your re-implemented patches function:
 
 <pre>def patches
@@ -539,3 +541,5 @@ Check out what macports and fink do:
 <code>brew -S --macports foo</code>
 
 <code>brew -S --fink foo</code>
+
+Please don't copy what they don't unless you need to. We're stricter on patching upstream than they are.
