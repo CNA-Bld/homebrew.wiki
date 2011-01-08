@@ -14,7 +14,7 @@ h2. Contributing Formula
 
 Firstly, if you are considering contributing a formula that upgrades tool already included in OS X or the Apple developer tools, consult the [[Formula Cookbook]] for Homebrew policy that applies to these cases.
 
-To contribute a formula: @fork@, @clone@, @create@, @audit@, @commit@, @push@, and then "open a ticket":https://github.com/mxcl/homebrew/wiki/new-issue  **or** create a pull request (from a new branch, not master) but please, not both!  For more details, see the [[Formula Cookbook]]
+To contribute a formula: @fork@, @clone@, @create@, @audit@, @commit@, @push@ and then create a pull request (from a new branch, not master). Please read the [[Formula Cookbook]] before your first contribution or you'll make us cry.
 
 h2. Extending Homebrew
 
