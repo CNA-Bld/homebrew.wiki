@@ -1,7 +1,8 @@
 h2. Installing and Configuring your Homebrew System
 
-[[Installation instructions|Installation]].
-[[Gems, Eggs and Perl Modules]]
+[[Installing Homebrew|Installation]].
+
+Homebrew doesn't install gems and that, if you want them you should read this: [[Gems, Eggs and Perl Modules]]
 
 h2. Using Homebrew
 
