@@ -16,7 +16,7 @@ h3. So why was I using sudo?
 
 Habit maybe?
 
-One reason is executables go in /usr/local/bin. Usually this isn't a writable location. But if you installed Homebrew as we recommend, /usr/local will be writable without sudo. So now you are good to install the development tools you need without risking your operating system's health.
+One reason is executables go in /usr/local/bin. Usually this isn't a writable location. But if you installed Homebrew as we recommend, /usr/local will be writable without sudo. So now you are good to install the development tools you need without risking a sudo.
 
 h2. Rubygems without sudo
 
