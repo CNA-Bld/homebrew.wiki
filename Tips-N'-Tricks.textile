@@ -4,9 +4,9 @@
 h2. Command tab-completion in bash
 
 To enable tab-completion for brew commands and formulas, add the following to your ~/.bashrc:
-<pre>
+<code>
 source `brew --prefix`/Library/Contributions/brew_bash_completion.sh
-</pre>
+</code>
 
 h2. Pre-downloading a file for a formula
 
