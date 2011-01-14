@@ -60,7 +60,7 @@ Homebrew will happily coexist with any existing stuff you have installed in <cod
 If you're the DIY sort and know what you are doing then you can just run this:
 
 <pre>sudo chown -R $USER /usr/local
-curl -Lsf http://github.com/mxcl/homebrew/tarball/master | tar xz --strip 1 -C/usr/local</pre>
+curl -Lsf http://github.com/cozi/homebrew/tarball/master | tar xz --strip 1 -C/usr/local</pre>
 
 If you install via tarball and would like to track the upstream source repository via git after the fact you can do so easily. This works even if you chose to use brew to install git.
 <pre>brew install git</pre>
