@@ -5,7 +5,8 @@ Install in the default and recommended way:
 @ruby -e "$(curl -fsSLk https://gist.github.com/raw/323731/install_homebrew.rb)"@
 
 
-[[http://www.customizedpaper.net/ customized paper]]
+[[great essays]]
+
 
 This will download and execute the gist and then "install Xcode":http://developer.apple.com/technologies/xcode.html.
 
