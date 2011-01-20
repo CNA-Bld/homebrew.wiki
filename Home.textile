@@ -17,7 +17,7 @@ h2. Contributing Formula
 
 To contribute a formula: @fork@, @clone@, @create@, @audit@, @commit@, @push@ and then create a pull request (from a new branch, not master). Please read the [[Formula Cookbook]] before your first contribution or you'll make us cry.
 
-Remember! We don't accept formula that dupe stuff already included with OS X. More details on that in the [[Formula Cookbook]].
+Remember! We don't accept formula into mxcl/master that dupes stuff already included with OS X. More details on that in the [[Formula Cookbook]].
 
 h2. Extending Homebrew
 
