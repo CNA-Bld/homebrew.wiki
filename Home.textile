@@ -13,11 +13,11 @@ Find a nice blog entry on using Homebrew and link it here.
 * "Installing the homebrew package manager for OS X":http://userprimary.net/posts/2010/08/19/installing-homebrew-for-OSX/
 * "Conheça o Homebrew, o Melhor Gerenciador de Pacotes para Mac OS":http://pedromenezes.com/conheca-o-homebrew-o-melhor-gerenciador-de-pacotes-para-mac-os (pt-BR)
 
-h2. Contributing Formula
+h2. Contributing Formulae
 
 To contribute a formula: @fork@, @clone@, @create@, @audit@, @commit@, @push@ and then create a pull request (from a new branch, not master). Please read the [[Formula Cookbook]] before your first contribution or you'll make us cry.
 
-Remember! We don't accept formula into mxcl/master that dupes stuff already included with OS X. More details on that in the [[Formula Cookbook]].
+Remember! We don't accept formulae into mxcl/master that dupes stuff already included with OS X. More details on that in the [[Formula Cookbook]].
 
 h2. Extending Homebrew
 
