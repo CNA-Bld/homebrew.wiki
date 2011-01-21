@@ -21,7 +21,7 @@ h1. Requirements
 
 fn2. Not all brews have CPU or OS requirements, but you can assume you will have trouble if you don't conform. Also, you can find PowerPC and Tiger branches from other users in the fork tree.
 
-fn3. Homebrew itself does not depend on Xcode and not all formula require Xcode. Homebrew will still attempt to install formula if Xcode is not installed; this is so people can create custom Homebrew installations that eg. only install binaries.
+fn3. Homebrew itself does not depend on Xcode and not all formulae require Xcode. Homebrew will still attempt to install formulae if Xcode is not installed; this is so people can create custom Homebrew installations that eg. only install binaries.
 
 fn4. Software that tries to build Java bindings (Subversion, Berkeley-DB, Cmake, etc.) will require an additional JDK download if using Apple's 1.6.0_22 JRE update.
 
@@ -35,13 +35,13 @@ h1. Location
 
 You can put Homebrew anywhere, but some choices are better than others:
 
-# *Avoid directories that contain spaces*<br>Homebrew tries to make this work, but some build scripts that formula execute don't like spaces.
+# *Avoid directories that contain spaces*<br>Homebrew tries to make this work, but some build scripts that formulae execute don't like spaces.
 # *Avoid <code>/opt/local</code> and <code>/sw</code>*<br>These directories are already used by MacPorts and Fink. Some tools and build scripts expect to find things there and get confused if something else is there instead.
 
 h2. Do yourself a favour and pick <code>/usr/local</code>
 
 # *It's easier*<br><code>/usr/local/bin</code> is already in your <code>PATH</code>.
-# *It's easier*<br>Tons of build scripts break if their dependencies aren't in either <code>/usr</code> or <code>/usr/local</code>. We fix this for Homebrew formulas (although we don't always test for it), but you'll find that many RubyGems and Python setup scripts break which is something outside our control.
+# *It's easier*<br>Tons of build scripts break if their dependencies aren't in either <code>/usr</code> or <code>/usr/local</code>. We fix this for Homebrew formulae (although we don't always test for it), but you'll find that many RubyGems and Python setup scripts break which is something outside our control.
 # *It's safe*<br>Apple has conformed to POSIX and left this directory for us. Which means there is no <code>/usr/local</code> directory by default, so there is no need to worry about messing up existing tools.
 
 <center><big style='color:red'><b>If you plan to install gems that depend on brews then save yourself a bunch of hassle and install to <code>/usr/local</code>!</b></big></center>
@@ -110,4 +110,4 @@ You can also install Homebrew into eg. <code>~/.homebrew</code> and then symlink
 
 h1. Multiple installations
 
-Create a Homebrew installation wherever you extract the tarball. Whichever brew command is called is where the packages will be installed. You can use this as you see fit, eg. a system set of libs in <code>/usr/local</code> and tweaked formula for development in <code>~/homebrew</code>.
+Create a Homebrew installation wherever you extract the tarball. Whichever brew command is called is where the packages will be installed. You can use this as you see fit, eg. a system set of libs in <code>/usr/local</code> and tweaked formulae for development in <code>~/homebrew</code>.
