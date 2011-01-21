@@ -14,7 +14,7 @@ Naturally check it already isn't in Homebrew with a search: <code>brew search fo
 
 Make sure you search thoroughly (all aliases!) We don't want you to waste your time.
 
-h3. Formula we don't accept
+h3. Formulae we don't accept
 
 The mxcl fork doesn't dupe stuff that comes with OS X or stuff that is provided by "RubyGems, CPAN or PyPi":http://wiki.github.com/mxcl/homebrew/wiki/Gems,-Eggs-and-Perl-Modules. There are good reasons for this:
 
@@ -40,7 +40,7 @@ We're hoping other people will maintain forks that contain dupes. Currently "Ada
 
 h4. Bindings
 
-First check that eg. rubygems don't provide the bindings already.
+First check that eg. rubygems doesn't provide the bindings already.
 
 If not, then put bindings in the formula they bind to. This is more useful to people. Just install the stuff! Having to faff around with foo-ruby foo-perl etc. sucks.
 
@@ -48,7 +48,7 @@ h3. Niche Stuff
 
 The software in question must be 1) maintained 2) known 3) used and 4) have a homepage.
 
-We will reject formula that seem too obscure, partly because they won't get maintained and partly because we have to draw the line somewhere.
+We will reject formulae that seem too obscure, partly because they won't get maintained and partly because we have to draw the line somewhere.
 
 Don't forget Homebrew is all git underneath! Maintain your own fork if you have to!
 
@@ -135,7 +135,7 @@ class Foo < Formula
   depends_on 'jpeg'
 end
 </pre>
-Note that you cannot (yet) depend on specific versions of a formula or it being built with certain options. There is the concept of an optional dependency but it has not been implemented yet even though some formulas already sport them.
+Note that you cannot (yet) depend on specific versions of a formula or it being built with certain options. There is the concept of an optional dependency but it has not been implemented yet even though some formulae already sport them.
 
 h3. Double-check for dependencies
 
@@ -160,7 +160,7 @@ You can double-check which libraries a binary links to with the <code>otool</cod
 
 h3. Specifying gems, etc. as dependencies
 
-Homebrew doesn't package the already packaged. If you formula needs a gem or egg, you'll need to check for these external dependencies:
+Homebrew doesn't package the already packaged. If your formula needs a gem or egg, you'll need to check for these external dependencies:
 
 <pre>
 class Foo < Formula
@@ -227,7 +227,7 @@ The established standard with Git is for commit messages to have a first line th
 
 This may seem crazy short, but you'll find that forcing yourself to summarise the commit encourages you to be atomic and concise. If you can't summarise it in 50-80 characters, you probably are trying to commit two commits as one.
 
-Ensure you reference any GitHub tickets if relevant in the commit message. Homebrew's history is the first thing future contributors will look to when they are trying to understand the current state of formula they are interested in.
+Ensure you reference any GitHub tickets if relevant in the commit message. Homebrew's history is the first thing future contributors will look to when they are trying to understand the current state of formulae they are interested in.
 
 <a name="push"> </a>
 
@@ -283,7 +283,7 @@ end
 
 h3. bin.install('foo')
 
-You'll see stuff like that in other formula. This installs the file foo into the Formula's bin directory (`/usr/local/Cellar/pkg/0.1/bin`).
+You'll see stuff like that in other formulae. This installs the file foo into the Formula's bin directory (`/usr/local/Cellar/pkg/0.1/bin`).
 
 h3. inreplace
 
@@ -366,7 +366,7 @@ If anything isn't clear you can usually figure it out with some grep and the Lib
 
 h3. HEAD formula
 
-HEAD formula have an alternate URL that users can choose with @--HEAD@. This URL points to trunk/master/HEAD. It will build the development cutting edge. Specifying it is easy:
+HEAD formulae have an alternate URL that users can choose with @--HEAD@. This URL points to trunk/master/HEAD. It will build the development cutting edge. Specifying it is easy:
 
 <pre>
 class Foo < Formula
@@ -494,7 +494,7 @@ You can use the file utilities provided by Ruby.
 They are documented "here":http://www.ruby-doc.org/core/classes/FileUtils.html
 
 
-h2. Troubleshooting for people writing new formula
+h2. Troubleshooting for people writing new formulae
 
 h3. Version detection fails
 
