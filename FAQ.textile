@@ -1,4 +1,4 @@
-h2. How do i update my local packages.
+h2. How do I update my local packages.
 
 First update the formulas and homebrew itself: <pre>brew update</pre> afterwards install newer versions of updated packages with <pre>brew install `brew outdated`</pre>
 
