@@ -24,9 +24,9 @@ h2. `brew doctor`
 
 Run the <code>brew doctor</code> command to do a sanity check on your configuration.
 
-h2. XCode version
+h2. Xcode version
 
-Newer beta and older stable versions of XCode have issues with many formulas. Make sure you are running Apple's latest stable release for your version of OSX.
+Newer beta and older stable versions of Xcode have issues with many formulas. Make sure you are running Apple's latest stable release for your version of OSX.
 
 h2. X11
 
