@@ -1,5 +1,7 @@
 h1. Formula Cookbook
 
+Making formula is easy. Just `brew create URL` and then `brew install FOO`. If you want mxcl/master to merge your new formula then you should read the rest of this document because we want your formula to be awesome, and the cookbook will tell you how.
+
 h2. Terminology
 
 | Formula | The package description | /usr/local/Library/Formula/foo.rb |
