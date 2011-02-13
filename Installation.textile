@@ -1,14 +1,13 @@
-h2. Recommended Installation
+The default and recommended installation:
 
 1. @ruby -e "$(curl -fsSLk https://gist.github.com/raw/323731/install_homebrew.rb)"@
 2. "Install Xcode":http://developer.apple.com/technologies/xcode.html.
 
-
-The rest of this wiki is useful and interesting, but you can maybe skip it.
 .
 .
 .
 .
+You should read the rest of this wiki, but it's up to you.
 
 h1. Requirements
 
