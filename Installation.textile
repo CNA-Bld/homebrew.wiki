@@ -4,10 +4,6 @@ Install in the default and recommended way:
 
 @ruby -e "$(curl -fsSLk https://gist.github.com/raw/323731/install_homebrew.rb)"@
 
-If the above line does not work (e.g. gives you "curl: (22) The requested URL returned error: 502") you can try
-
-@curl -fsSLk https://gist.github.com/raw/323731/install_homebrew.rb | ruby@
-
 This will download and execute the gist and then "install Xcode":http://developer.apple.com/technologies/xcode.html.
  
 And now for all the other stuff that you should read, but we'll forgive you if you don't (just this once):
