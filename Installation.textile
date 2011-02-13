@@ -12,6 +12,8 @@ This will download and execute the gist and then "install Xcode":http://develope
  
 And now for all the other stuff that you should read, but we'll forgive you if you don't (just this once):
 
+
+
 h1. Requirements
 
 * An Intel CPU[2]
@@ -106,7 +108,9 @@ It is worth noting that if you installed somewhere like <code>/usr/local</code> 
 
 h1. Alternate Installation Style
 
-You can also install Homebrew into eg. <code>~/.homebrew</code> and then symlink the brew command into <code>/usr/local/bin</code>.
+You can also install Homebrew into eg. <code>~/Developer</code> (or <code>~/.homebrew</code>) and then symlink the brew command into <code>/usr/local/bin</code>.
+
+Everything will install into ~/Developer, but your brew command is still in the path.
 
 h1. Multiple installations
 
