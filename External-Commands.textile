@@ -43,16 +43,21 @@ h1. User-submitted commands
 
 h2. brew-more
 
-Scrapes a formula's homepage to get more information: "http://gist.github.com/475200":http://gist.github.com/475200
+Scrapes a formula's homepage to get more information: "https://gist.github.com/475200":https://gist.github.com/475200
 
 h2. brew-refresh
 
-Does brew update followed by brew outdated: "http://gist.github.com/514247":http://gist.github.com/514247
+Does brew update followed by brew outdated: "https://gist.github.com/514247":https://gist.github.com/514247
 
 h2. brew-rebase
 
-Does a rebase on "brew update" instead of a merge: "http://gist.github.com/493669":http://gist.github.com/493669
+Does a rebase on "brew update" instead of a merge: "https://gist.github.com/493669":https://gist.github.com/493669
 
 h2. brew-services
 
 Simple support to start formulas using launchctl, has out of the box support for any formula which defines <code>startup_plist</code> (like e.g. mysql, postgres, redis u.v.m.): "https://gist.github.com/766293":https://gist.github.com/766293
+
+h2. brew-gem
+
+Install any gem into a self-contained Homebrew cellar location:
+"https://github.com/josh/brew-gem":https://github.com/josh/brew-gem
