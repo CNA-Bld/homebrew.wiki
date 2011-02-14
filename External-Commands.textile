@@ -59,5 +59,4 @@ Simple support to start formulas using launchctl, has out of the box support for
 
 h2. brew-gem
 
-Install any gem into a self-contained Homebrew cellar location:
-"https://github.com/josh/brew-gem":https://github.com/josh/brew-gem
+Install any gem into a self-contained Homebrew cellar location: "https://github.com/josh/brew-gem":https://github.com/josh/brew-gem
