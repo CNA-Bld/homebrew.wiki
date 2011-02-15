@@ -1,6 +1,6 @@
 h2. How do I update my local packages.
 
-First update the formulas and homebrew itself: <pre>brew update</pre> afterwards install newer versions of updated packages with <pre>brew install `brew outdated`</pre>
+First update the formulas and homebrew itself: <pre>brew update</pre> afterwards install newer versions of updated packages with <pre>brew install $(brew outdated)</pre>
 
 h2. How do I contribute to Homebrew?
 
@@ -25,5 +25,5 @@ Gentoo Prefix seems pretty cool, but it isn't optimised specfically for Mac user
 h2. How do I get a formula from someone else's branch?
 
 <pre>gem install github
-cd `brew --prefix`
+cd $(brew --prefix)
 github pull someone_else</pre>
