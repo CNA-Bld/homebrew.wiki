@@ -511,3 +511,14 @@ Check out what macports and fink do:
 <code>brew -S --fink foo</code>
 
 Please don't copy what they don't unless you need to. We're stricter on patching upstream than they are.
+
+----
+h2. Comments
+
+h3. Variables for directory locations - missing etc, var?!
+
+The list of variables misses the commonly used variables var and etc defined in formula.rb:
+
+| Name | Default | E.g. |
+| etc | #{HOMEBREW_PREFIX}/etc | /usr/local/etc |
+| var | #{HOMEBREW_PREFIX}/var | /usr/local/var |
