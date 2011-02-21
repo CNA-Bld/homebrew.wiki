@@ -459,7 +459,7 @@ h3. File level operations
 
 You can use the file utilities provided by Ruby.
 
-They are documented "here":http://www.ruby-doc.org/core/classes/FileUtils.html
+They are documented "here":http://www.ruby-doc.org/stdlib/libdoc/fileutils/rdoc/index.html
 
 
 h2. Troubleshooting for people writing new formulae
