@@ -38,7 +38,7 @@ Apple's changed it's Java packages to no longer install all necessary headers. P
 
 h2. Uninstall MacPorts and Fink
 
-Building C/C++ is ridiculously complicated, any number of things can go wrong and it's pretty common to get conflicts between different versions of the same library. Or for a build tool to use the wrong version of a library. For example, CouchDB will look in the MacPorts directory even if it isn't in the path and this will brew installation.
+Building C/C++ is ridiculously complicated, any number of things can go wrong and it's pretty common to get conflicts between different versions of the same library. Or for a build tool to use the wrong version of a library. For example, CouchDB will look in the MacPorts directory even if it isn't in the path, and this will break the brew installation.
 
 Homebrew may still work, just be aware of the risks.
 
