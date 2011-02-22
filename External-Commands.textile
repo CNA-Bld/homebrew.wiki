@@ -60,3 +60,7 @@ Simple support to start formulas using launchctl, has out of the box support for
 h2. brew-gem
 
 Install any gem into a self-contained Homebrew cellar location: "https://github.com/josh/brew-gem":https://github.com/josh/brew-gem
+
+h2. brew-desc
+
+Get short descriptions for Homebrew formulas or search formulas by description: "https://github.com/telemachus/brew-desc":https://github.com/telemachus/brew-desc
