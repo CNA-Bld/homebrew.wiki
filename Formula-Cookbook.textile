@@ -510,7 +510,7 @@ Check out what macports and fink do:
 
 <code>brew -S --fink foo</code>
 
-Please don't copy what they don't unless you need to. We're stricter on patching upstream than they are.
+Please don't copy what they do unless you need to. We're stricter on patching upstream than they are.
 
 ----
 h2. Comments
