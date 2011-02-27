@@ -1,5 +1,8 @@
 The following branches and forks are of note.
 
+* Homebrew-alt: [[https://github.com/adamv/homebrew-alt]]
+  * Repository for formulae that are not accepted into core. Does not contain the Homebrew code itself, just formulae.
+
 * adamv/duplicates: [[http://github.com/adamv/homebrew/commits/duplicates]]
   * Semi-official branch containing formulae that duplicate system-provided software
 
