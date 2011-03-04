@@ -381,7 +381,7 @@ class Foo < Formula
 end
 </pre>
 
-Specifying download strategies can be useful when used with a local repo, where a plain url would not let you specify how to access it.  For example:
+Specifying download strategies can be useful when used with a local repo, where a plain url would not let you specify how to access it. For example:
 
 <pre>
 class Bar < Formula
