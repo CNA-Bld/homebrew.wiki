@@ -7,5 +7,6 @@ For cross-compilers based on GCC, these brews will typically be "keg-only", and 
 Rather than merging in brews for either of these cases at this time, we're listing them on this wiki page. If you come up with a brew for a new version of GCC or cross-compiler suite, please link it in here.
 
 * [[GCC 4.5.1|http://github.com/mxcl/homebrew/issues/issue/374]]
+* [[Homebrew-alt|https://github.com/adamv/homebrew-alt]] provides a GCC duplicate. `brew` can install directly from [[this link|https://github.com/adamv/homebrew-alt/raw/master/duplicates/gcc.rb]]
 * [[MSP430 development|http://github.com/mxcl/homebrew/issues/issue/2336]]
 
