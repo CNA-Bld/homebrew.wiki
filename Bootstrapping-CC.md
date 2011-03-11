@@ -15,7 +15,7 @@ LLVM or GCC 4.2 or GCC 4.5?
 
 Homebrew as a policy doesn't dupe, because it's a PITA to support. So deviating from what Apple provide would hurt us. So we should go with LLVM. But half of open source software has LLVM compile issues so we should go with GCC. Not picking the latest GCC seems ridiculous, but open source software is tweaked to build with 4.2 on OS X and may have issues if we go with 4.5
 
-* if we boot strap then this is pretty much a nonissue i'd say since we can just choose to use 4.2 (kaste)
+* I'd say deviating on the compiler is not an issue, since we probably have different requirements (first and foremost as you mentioned that apple doesn't care about FOSS packages). I may not be representative but I use gcc-4.6 and used 4.5 before with less issues than 4.2. Does Apple do any customization or special build flags for it's gcc? (kaste)
 
 Bootstrapping
 =============
