@@ -1,5 +1,4 @@
 Since Xcode is no longer free, but Homebrew is, we need a way to provide the CC toolchain to Homebrew users without them having to pay (no cost arguments here please). 
-* Is this really an issue since you can just enroll as a developer for free? (kaste)
 
 Tools we need:
 
