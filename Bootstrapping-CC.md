@@ -26,7 +26,12 @@ Stealing the relevant PKGs from the Xcode DMG
 We can remove 5 or 6 of the .pkgs from the Xcode DMG and stick them as a torrent on some torrent sites. Apple prolly don't care, it's not Xcode it's just the unix tools. This is the best option if we don't mind being dirty thieves.
 
 * Not a wise idea, Steve's hobby is suing, remember. (kaste)
-* Probably won't work as they switched completely to llvm afaik. (m_schneider) 
+* Probably won't work as they switched completely to llvm afaik. (m_schneider)
+** No, the XCode 4 install still includes gcc. In fact, it's even the same version as before. For what it's worth, though:
+```
+da38f4b894a079f842798d102ed3d3d963925e53  gcc4.2.pkg
+1a4e2d982fc07525caaaf830a904cae238c9eebd  llvm-gcc4.2.pkg
+```
 
 Distribute binaries compiled from Apple's open source code
 ==========================================================
