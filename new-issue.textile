@@ -6,7 +6,6 @@ h1. Things to check before filing a new issue
 * Do you have X11 installed?
 * Have you installed the "Java Developer Update":https://connect.apple.com?
 * Have you completely removed Macports and/or Fink?
-* Have you deleted everything in <code>/usr/local</code> that isn't from Homebrew?
 * Did you install everything without <code>sudo</code>?
 * Did you <code>sudo chown -R `whoami` /usr/local</code>?
 
