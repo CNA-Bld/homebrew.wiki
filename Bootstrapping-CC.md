@@ -6,6 +6,7 @@ Tools we need:
 * GNUMake
 * Bison/yacc
 * binutils
+* dlcompat (possibly and only if we go for LLVM)
 
 Which GCC?
 ==========
@@ -25,7 +26,7 @@ Stealing the relevant PKGs from the Xcode DMG
 =============================================
 We can remove 5 or 6 of the .pkgs from the Xcode DMG and stick them as a torrent on some torrent sites. Apple prolly don't care, it's not Xcode it's just the unix tools. This is the best option if we don't mind being dirty thieves.
 
-* Not a wise idea, Steve's hobby is suing, remember. (kaste)
+* Not a wise idea, Steve's hobby is suing, remember. (kaste) - Header files are usually considered fair use under things like the DMCA / EUCD (IANAL, leepa)
 
 Distribute binaries compiled from Apple's open source code
 ==========================================================
