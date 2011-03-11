@@ -15,11 +15,14 @@ Homebrew as a policy doesn't dupe, because it's a PITA to support. So deviating 
 
 * I'd say deviating on the compiler is not an issue, since we probably have different requirements (first and foremost as you mentioned that apple doesn't care about FOSS packages). I may not be representative but I use gcc-4.6 and used 4.5 before with less issues than 4.2. Does Apple do any customization or special build flags for it's gcc? (kaste)
 
+* Major issue with using a compiler other than Apple's GCC is that `-arch` flags will not be supported which could cause a significant amount of havoc.
+
 Bootstrapping
 =============
 Build binaries and host them somewhere. You can't build CC without a CC.
 
 * we could utilize the prebuilt gcc from [high performance computing](http://hpc.sourceforge.net) and build our own but that is not the only thing required for bootstrapping, so we'd need to build the smaller ones ourselves (kaste)
+
 
 Stealing the relevant PKGs from the Xcode DMG
 =============================================
