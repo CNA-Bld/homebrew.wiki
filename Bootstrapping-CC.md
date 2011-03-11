@@ -1,4 +1,4 @@
-Since Xcode is no longer free, but Homebrew is, we need a way to provide the CC toolchain to Homebrew users without them having to pay (no cost arguments here please). 
+Since Xcode is <strike>no longer free</strike> not updatable for free till Lion, but Homebrew is, we need a way to provide the CC toolchain to Homebrew users without them having to pay (no cost arguments here please). 
 
 Tools we need:
 
