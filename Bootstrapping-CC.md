@@ -6,8 +6,6 @@ Tools we need:
 * GNUMake
 * Bison/yacc
 * binutils
-* gas?
-* ld
 
 Which GCC?
 ==========
