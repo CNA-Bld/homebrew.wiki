@@ -28,3 +28,8 @@ Stealing the relevant PKGs from the Xcode DMG
 We can remove 5 or 6 of the .pkgs from the Xcode DMG and stick them as a torrent on some torrent sites. Apple prolly don't care, it's not Xcode it's just the unix tools. This is the best option if we don't mind being dirty thieves.
 
 * Not a wise idea, Steve's hobby is suing, remember. (kaste)
+
+Distribute binaries compiled from Apple's open source code
+==========================================================
+Apple has to distribute the source code used to create their gcc binaries, to follow the GPL.
+For instance, the source of the gcc version included in Xcode 3.2.4 seems to be [available here](http://www.opensource.apple.com/source/gcc/gcc-5664/) (the version number matches gcc --version: Apple Inc. build 5664).
