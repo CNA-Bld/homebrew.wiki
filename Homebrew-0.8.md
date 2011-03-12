@@ -9,4 +9,6 @@ The guts of Homebrew, utility modules and whatnot, have also be reorganized and 
 Also pushed with this release is some improvements in support for Fortran-based projects, including "R".
 
 ### Issues
+If you do have Xcode 4 installed, and brews are failing due to llvm-gcc, there are new "--use-gcc" and "HOMEBREW_USE_GCC" flags to force use of GCC 4.2 while we work on an integrated solution.
+
 If you have modified core Homebrew files, chances are this change won't merge or rebase cleanly for you. We apologize for this, but feel that it was important to do a "big bang cleanup" prior to any "1.0" release.
