@@ -7,3 +7,7 @@ In addition, external commands can now override core commands, so if you have an
 The guts of Homebrew, utility modules and whatnot, have also be reorganized and cleaned up, for the better we think. Xcode detection in particular has been redone, which should make it easier to support Xcode 4 / Lion, which is a very high priority for the project.
 
 Also pushed with this release is some improvements in support for Fortran-based projects, including "R".
+
+h3. Issues
+
+If you have modified core Homebrew files, chances are this change won't merge or rebase cleanly for you. We apologize for this, but feel that it was important to do a "big bang cleanup" prior to any "1.0" release.
