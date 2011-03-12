@@ -35,3 +35,8 @@ h2. Arenas for Discussion
 "irc://irc.freenode.net/#machomebrew":irc://irc.freenode.net/#machomebrew
 mailto:"homebrew@librelist.com":http://librelist.com
 "http://twitter.com/machomebrew":http://twitter.com/machomebrew
+
+
+h2. News
+
+* [[Homebrew 0.8]] has been released, including the "refactor" branch and some improved support for Fortran-based software.
