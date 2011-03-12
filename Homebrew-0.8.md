@@ -14,9 +14,7 @@ Homebrew still tries not to duplicate system-provided functionality. There are c
 Software that requires patching to build on OS X is OK, but patches should (A) be properly sourced and documented and (B) every attempt should be made to get the upstream project to take the OS X patch upstream. MacPorts is a useful starting point for patches, but remember that they often patch more heavily than Homebrew-based formulae need to, so do try to create a minimal version of any patch sourced from MacPorts.
 
 ### External Repos
-Note that Homebrew (prior to 0.8) can install brews from URLs and absolute path names, so it is no longer necessary for all brews to live in the core Library. The previous "duplicates" branch maintained by adamv has been deprecated and replaced with the "Homebrew-Alt" repository here:
-
-    https://github.com/adamv/homebrew-alt
+Note that Homebrew (prior to 0.8) can install brews from URLs and absolute path names, so it is no longer necessary for all brews to live in the core Library. The previous "duplicates" branch maintained by adamv has been deprecated and replaced with the [Homebrew-Alt](https://github.com/adamv/homebrew-alt) repository.
 
 Homebrew-Alt has a more liberal formula acceptance policy, and we may direct pull requests to this repository instead in some cases.
 
