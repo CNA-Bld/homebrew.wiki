@@ -27,9 +27,11 @@ If you have modified core Homebrew files, chances are this change won't merge or
 The future is unwritten.
 
 But current priorities include:
+
 * Proper Xcode 4 support, along with maintaining Xcode 3.2.x support for the time being
 * Proper Lion support, when it releases, including handling its new and updated system-provided libraries
 * Multi-repo support, to allow file-only repos including dependency resolution
 
 Other avenues of exploration include:
+
 * Providing (mostly) stable textual outputs on some commands, like git does, so external tools can have stable outputs to parse
