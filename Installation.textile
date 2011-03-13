@@ -95,13 +95,17 @@ h1. Uninstallation
 cd `brew --prefix`
 rm -rf Cellar
 brew prune
-rm -rf Library .git .gitignore bin/brew README.md share/man/man1/brew
+rm `git ls-files`
+rmdir Library/Homebrew Library/Aliases Library/Formula Library/Contributions
+rm -rf .git
 rm -rf ~/Library/Caches/Homebrew
 </pre>
 
+*DON’T JUST RUN THAT WITHOUT UNDERSTANDING IT AND CHECKING IT’S OK FIRST!*
+
 It is worth noting that if you installed somewhere like <code>/usr/local</code> then these uninstallation steps will leave that directory exactly like it was before Homebrew was installed. Unless you manually (ie. without brew) added new stuff there, in which case those things will still be there too.
 
-h1. Alternate Installation Style
+h1. Alternate Installation Styles
 
 You can also install Homebrew into eg. <code>~/Developer</code> (or <code>~/.homebrew</code>) and then symlink the brew command into <code>/usr/local/bin</code>.
 
