@@ -43,7 +43,7 @@ And opens it in your $EDITOR. It'll look like:
 class Foo < Formula
   url 'http://example.com/foo-0.1.tar.gz'
   homepage ''
-  md5 ''
+  md5 '1234567890ABCDEF1234567890ABCDEF'
 
 # depends_on 'cmake'
 
@@ -55,19 +55,13 @@ class Foo < Formula
 end
 </pre>
 
+(Note:  If brew said <code>Warning: Version cannot be determined from URL</code> when doing the <code>create</code> step, you'll need to explicitly add the correct version to the formula with <code>version 'foo'</code> *and then save the formula*. <code>brew install</code> should then proceed without any trouble.)
+
 h3. Fill in the Homepage
 
 We don't accept formulae without homepages!
 
 Homebrew doesn't have a description field because the homepage is always up to date, and Homebrew is not. Thus it's less maintenance for us. To satisfy the description we're going to invent a new packaging microformat and persuade everyone to publish it on their homepage.
-
-h3. Fill in the MD5
-
-<pre> brew install -i foo</pre>
-
-This downloads the formula and extracts it to a sandbox. Homebrew tells you the MD5 as it does this. Fill the formula in.
-
-(Note:  If brew said <code>Warning: Version cannot be determined from URL</code> when doing the <code>create</code> step, you'll need to explicitly add the correct version to the formula with <code>version 'foo'</code> *and then save the formula*. <code>brew install</code> should then proceed without any trouble.)
 
 h3. Check the build system
 
