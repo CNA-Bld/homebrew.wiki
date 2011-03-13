@@ -27,9 +27,6 @@ h2. Extending Homebrew
 
 Either fork, add features, commit, push and "open a ticket":http://github.com/mxcl/homebrew/issues _or_ create a new external command.
 
-In depth: [[External Commands]].
-
-
 h2. Arenas for Discussion
 
 "irc://irc.freenode.net/#machomebrew":irc://irc.freenode.net/#machomebrew
