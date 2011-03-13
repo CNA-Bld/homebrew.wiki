@@ -2,12 +2,7 @@ The following branches and forks are of note.
 
 * Homebrew-alt: [[https://github.com/adamv/homebrew-alt]]
   * Repository for formulae that are not accepted into core. Does not contain the Homebrew code itself, just formulae.
-
-* adamv/duplicates: [[http://github.com/adamv/homebrew/commits/duplicates]]
-  * Semi-official branch containing formulae that duplicate system-provided software
-
-* adamv/versions: [[http://github.com/adamv/homebrew/commits/versions]]
-  * Formulae for selected "previous versions" of software
+  * Contains the "duplicates" and "versions" repos that used to be forks of Homebrew itself.
 
 * sceaga/tiger: [[http://github.com/sceaga/homebrew/commits/tiger]]
    * Provides some support for OS X 10.4
