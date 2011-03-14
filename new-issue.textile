@@ -8,7 +8,6 @@ h1. Things to check before filing a new issue
 * Have you completely removed Macports and/or Fink?
 * Did you install everything without <code>sudo</code>?
 * Did you <code>sudo chown -R `whoami` /usr/local</code>?
-* Did you <code>cd /usr/local; git stash; git stash drop</code> to revert any local changes (WARNING: This will discard any local-only additions you've made- such as formulas)?
 
 If you promise you've done *all of the above* then you should "Gist":https://gist.github.com/ your <code>brew install -v $FORMULA</code> output, your <code>brew doctor</code> output and then "file an issue":https://github.com/mxcl/homebrew/issues with all of this information.
 
