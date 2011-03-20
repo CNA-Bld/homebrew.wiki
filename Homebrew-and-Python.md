@@ -6,6 +6,10 @@ work-in-progress
 * scripts folder
 * distutils.cfg
 
+## Overview
+
+Homebrew provides a formula for Python 2.7.1. This is somewhat counter to the "no system duplicates" policy, but 
+
 ## Issues
 
 Assuming a standard Homebrew install, the Prefix will be `/usr/local` and the Cellar will be `/usr/local/Cellar`.
@@ -30,3 +34,6 @@ Second, a distutils.cfg file is written ( [[http://docs.python.org/install/index
 These changes allow Homebrew to play along with distutils, which is the basis for distribute and pip as well.
 
 Because of these changes, the separate `distribute` and `pip` formulae are no longer needed, and have been removed.
+
+## Distribute, Pip, etc.
+
