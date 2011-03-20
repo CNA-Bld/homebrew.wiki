@@ -13,6 +13,7 @@ Assuming a standard Homebrew install, the Prefix will be `/usr/local` and the Ce
 Homebrew installs Python to the Cellar, using the standard `./configure --prefix=#{prefix}`.
 
 This sets up:
+
 * the "site-packages" folder as `/usr/local/Cellar/python/2.7.1/lib/python2.7/site-packages`.
 * the "install-scripts" folder as `/usr/local/Cellar/python/2.7.1/bin`.
 
