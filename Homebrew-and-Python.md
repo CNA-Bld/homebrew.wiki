@@ -37,3 +37,8 @@ Because of these changes, the separate `distribute` and `pip` formulae are no lo
 
 ## Distribute, Pip, etc.
 
+*Assuming the Python brew installs Distribute, does this work?*
+
+* distribute provides easy_install in `/usr/local/share/python`.
+* `easy_install pip` to get pip
+* `pip install --upgrade distribute` to update distribute
