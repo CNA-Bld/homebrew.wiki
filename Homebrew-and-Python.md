@@ -8,7 +8,7 @@ work-in-progress
 
 Assuming a standard Homebrew install, the Prefix will be `/usr/local` and the Cellar will be `/usr/local/Cellar`.
 
-Homebrew installs Python to the Cellar, using the standard `./configure --prefix=...`.
+Homebrew installs Python to the Cellar, using the standard `./configure --prefix=#{prefix}`.
 
 This sets up:
 * the "site-packages" folder as `/usr/local/Cellar/python/2.7.1/lib/python2.7/site-packages`.
