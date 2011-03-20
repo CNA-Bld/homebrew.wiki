@@ -6,7 +6,7 @@ work-in-progress
 * scripts folder
 * distutils.cfg
 
-# Issues
+## Issues
 
 Assuming a standard Homebrew install, the Prefix will be `/usr/local` and the Cellar will be `/usr/local/Cellar`.
 
@@ -19,7 +19,7 @@ This sets up:
 
 If `site-packages` lives in Python's Cellar, then user installed packages will be wiped between Python updates. Same for `install-scripts`, with the added problem that users have to manually add Python's cellar bin folder to the path.
 
-# Solution
+## Solution
 
 Homebrew performs two actions on install to address these issues.
 
