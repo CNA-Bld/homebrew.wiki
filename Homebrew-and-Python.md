@@ -1,11 +1,5 @@
 *Note:* This page describes Homebrew's Python formula as it will be after this Issue is resolved: [[https://github.com/mxcl/homebrew/issues/4226]]
 
-work-in-progress
-
-* site-packages
-* scripts folder
-* distutils.cfg
-
 ## Overview
 
 Homebrew provides a formula for Python 2.7.1. This is somewhat counter to the "no system duplicates" policy, but Leopard comes with 2.5.x, Snow Leopard comes with 2.6.x, and it is useful to be able to get the latest Python 2 in an easy way.
@@ -29,16 +23,20 @@ Homebrew performs two actions on install to address these issues.
 
 First, the Cellar site-packages folder is removed, and a symlink to `/usr/local/lib/python2.7/site-packages` in the Prefix is created. This will allow site-packages to persist between Python updates, as Homebrew has special handling for some languages that use `lib` for user-installable libraries.
 
-Second, a distutils.cfg file is written ( [[http://docs.python.org/install/index.html#distutils-configuration-files]] ) to set the `install-scripts` folder to `/usr/local/share/python`. Users can add `/usr/local/share/python` to the PATH to pick up installed scripts.
+Second, a [distutils.cfg file](http://docs.python.org/install/index.html#distutils-configuration-files) is written to set the `install-scripts` folder to `/usr/local/share/python`. Users can add `/usr/local/share/python` to the PATH to pick up installed scripts.
 
-These changes allow Homebrew to play along with distutils, which is the basis for distribute and pip as well.
+These changes allow Homebrew to play along with distutils (which is the basis for distribute and pip).
 
-Because of these changes, the separate `distribute` and `pip` formulae are no longer needed, and have been removed.
+Standard python installers can be run as `python setup.py install` and the proper paths will be selected.
 
 ## Distribute, Pip, etc.
 
-*Assuming the Python brew installs Distribute, does this work?*
+The Python formula installs [Distribute 0.6.15](http://pypi.python.org/pypi/distribute), which provides `easy_install`. `pip` can then be installed with:
 
-* distribute provides easy_install in `/usr/local/share/python`.
-* `easy_install pip` to get pip
-* `pip install --upgrade distribute` to update distribute
+  `easy_install pip`
+
+Distribute can be updated without re-brewing Python using pip:
+
+  `pip install --upgrade distribute`
+
+The separate `distribute` and `pip` formulae have been removed.
