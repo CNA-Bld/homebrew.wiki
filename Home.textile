@@ -4,6 +4,8 @@ h2. Installing and Configuring your Homebrew System
 
 Homebrew doesn't install gems and that, if you want them you should read this: [[Gems, Eggs and Perl Modules]]
 
+More questions? Maybe the [[FAQ]] can help.
+
 h2. Dealing With the Terror of Errors
 
 Something just blow up?  A formula not working correctly?  We have [[a checklist|new-issue]] that can help resolve most problems.
