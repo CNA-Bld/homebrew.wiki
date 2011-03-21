@@ -270,7 +270,9 @@ end</pre>
 
 h3. Patches
 
-We prefer to not patch wherever possible. Please submit patches upstream at the same time as adding the patch to the formula. We prefer accepted patches from an upstream version control system when possible.
+Patching kinda sucks, we aren't the experts of these softwares. The guys who wrote it are. So if you find yourself patching, you should probably tell them about it and try to get the fix merged upstream.
+
+Having said this what we ultimately want is working software, so do what you must. But do explain what the patch does in the commit and surrounding comments. We don't want to break things or worse.
 
 Return an array or string from your re-implemented patches function:
 
@@ -503,8 +505,6 @@ Check out what macports and fink do:
 <code>brew -S --macports foo</code>
 
 <code>brew -S --fink foo</code>
-
-Please don't copy what they do unless you need to. We're stricter on patching upstream than they are.
 
 ----
 h2. Comments
