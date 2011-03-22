@@ -207,7 +207,7 @@ git push git@github.com:myname/homebrew.git
 
 Now all that remains is to tell a Homebrew collaborator about your formula so it can be merged.
 
-We prefer that you create a Pull Request for new and changed brews. **Do not open both an issue and a Pull Request**; Pull Requests automagically create their own issues. One formula to a commit, one commit to a formula. Keep merge commits out of the request. If you have any or fixed up commits then please "squash":http://www.gitready.com/advanced/2009/02/10/squashing-commits-with-rebase.html your commits.  If more than one file is touched in a commit, and the commit isn't one logical bug fix, or the same file is touched in multiple commits then we will probably ask you to rebase your commits. For this reason you should a new remote branch in your fork for each pull request rather than using your fork's master branch. You can delete it after we have pulled your commit.
+We prefer that you create a Pull Request for new and changed brews. **Do not open both an issue and a Pull Request**; Pull Requests automagically create their own issues. One formula to a commit, one commit to a formula. Keep merge commits out of the request. If you have any or fixed up commits then please "squash":http://www.gitready.com/advanced/2009/02/10/squashing-commits-with-rebase.html your commits.  If more than one file is touched in a commit, and the commit isn't one logical bug fix, or the same file is touched in multiple commits then we will probably ask you to rebase your commits. For this reason you should create a new remote branch in your fork for each pull request rather than using your fork's master branch. You can delete it after we have pulled your commit.
 
 (Keep Issues for reporting bugs, problems and suggestions.)
 
