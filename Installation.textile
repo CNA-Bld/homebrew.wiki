@@ -20,7 +20,7 @@ fn2. Not all brews have CPU or OS requirements, but you can assume you will have
 
 fn3. Homebrew itself does not depend on Xcode and not all formulae require Xcode. Homebrew will still attempt to install formulae if Xcode is not installed; this is so people can create custom Homebrew installations that eg. only install binaries.
 
-fn4. Software that tries to build Java bindings (Subversion, Berkeley-DB, Cmake, etc.) will require an additional JDK download if using Apple's 1.6.0_22 JRE update. The latest versions are "Update 4" for 10.6 and "Update 9" for 10.5.
+fn4. Software that tries to build Java bindings (Subversion, Berkeley-DB, Cmake, etc.) will require an additional JDK download if using Apple's 1.6.0_22 JRE update. The latest versions are "Update 4" for 10.6 and "Update 9" for 10.5. Try: [[http://connect.apple.com/cgi-bin/WebObjects/MemberSite.woa/wa/getSoftware?bundleID=20719]]
 
 h1. We recommend you delete <code>/usr/local/include</code> and <code>/usr/local/lib</code>
 
