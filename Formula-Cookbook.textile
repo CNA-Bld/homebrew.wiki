@@ -160,7 +160,7 @@ Name the formula like the project markets the product. So it is pkg-config not p
 
 If you're not sure about the name check the homepage, and check the wikipedia page. If you're still not sure then just commit I'll apply some arbitrary rule and make a decision ;)
 
-When importing classes Homebrew will require the formula file and then create an instance of the class. It does this by assuming the formula name can be directly converted the the Class name using a regexp. The rules are simple:
+When importing classes Homebrew will require the formula file and then create an instance of the class. It does this by assuming the formula name can be directly converted to the Class name using a regexp. The rules are simple:
 
 | foo-bar.rb | FooBar |
 | foobar.rb | Foobar |
