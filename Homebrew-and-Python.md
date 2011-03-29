@@ -1,5 +1,3 @@
-*Note:* This page describes Homebrew's Python formula as it will be after this Issue is resolved: [[https://github.com/mxcl/homebrew/issues/4226]]
-
 ## Overview
 
 Homebrew provides a formula for Python 2.7.1. This is somewhat counter to the "no system duplicates" policy, but Leopard comes with 2.5.x, Snow Leopard comes with 2.6.x, and it is useful to be able to get the latest Python 2 in an easy way.
