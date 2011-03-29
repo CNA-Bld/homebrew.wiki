@@ -60,17 +60,11 @@ If you install via tarball and would like to track the upstream source repositor
 <pre>brew install git</pre>
 Note you have to already have Git installed for these steps to work:
 
-<pre>git clone http://github.com/mxcl/homebrew.git /tmp/homebrew</pre>
+<pre>git clone --bare http://github.com/mxcl/homebrew.git /usr/local/.git</pre>
 
 You should actually create a fork of the homebrew repository and maintain your own fork
 
-<pre>git clone http://github.com/YOURGITHUBUSERNAME/homebrew.git /tmp/homebrew</pre>
-<pre>
-mv /tmp/homebrew/.git /usr/local/
-rm -rf /tmp/homebrew
-cd /usr/local
-git status
-</pre>
+<pre>git clone --bare http://github.com/YOURGITHUBUSERNAME/homebrew.git /usr/local/.git</pre>
 
 h2. Installing anywhere else
 
