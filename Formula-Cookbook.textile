@@ -340,6 +340,14 @@ end
 
 Homebrew understands git, svn, and hg URLs, and has a way to specify cvs repositories as a URL as well. You can test whether the head is being build with <code>ARGV.build_head?</code>.
 
+To use a specific commit from a git repository, specify head with the :tag option, like so:
+
+<pre>
+class Foo < Formula
+  head 'git://github.com/some/package.git.', :tag => '090930930295adslfknsdfsdaffnasd13'
+end
+</pre>
+
 h3. Specifying the Download Strategy explicitly
 
 To use one of Homebrew's built in download strategies, specify the @:using =>@ flag on a @url@ or @head@.  For example:
