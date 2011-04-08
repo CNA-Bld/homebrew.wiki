@@ -33,7 +33,7 @@ We need X11 installed for a lot of formulas for the libraries it provides (e.g. 
 
 h2. Java Developer Update
 
-Apple's changed it's Java packages to no longer install all necessary headers. Please install the "Java Developer Update":https://connect.apple.com from Apple. If you see an error referencing "<code>jni.h</code>" this is probably because you haven't done this yet.
+Apple's changed its Java packages to no longer install all necessary headers. Please install the "Java Developer Update":https://connect.apple.com from Apple. If you see an error referencing "<code>jni.h</code>" this is probably because you haven't done this yet.
 
 h2. Uninstall MacPorts and Fink
 
