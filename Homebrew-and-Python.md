@@ -23,6 +23,8 @@ First, the Cellar site-packages folder is removed, and a symlink to `/usr/local/
 
 Second, a [distutils.cfg file](http://docs.python.org/install/index.html#distutils-configuration-files) is written to set the `install-scripts` folder to `/usr/local/share/python`. Users can add `/usr/local/share/python` to the PATH to pick up installed scripts.
 
+Note: you need to prepend `/usr/local/share/python` to PATH otherwise you'll still pick-up OS X's easy_install. Thus you can't set it through `~/.MacOSX/environment.plist` as that will always include `/usr/bin` first. You need to set it either per user (`~/.profile` / `~/.bashrc`) or systemwide by editing `/etc/paths` and adding `/usr/local/share/python` to the top of that file (the latter is not recommended as that overrides OS X defaults on a global level, which might break stuff).
+
 These changes allow Homebrew to play along with distutils (which is the basis for distribute and pip).
 
 Standard python installers can be run as `python setup.py install` and the proper paths will be selected.
