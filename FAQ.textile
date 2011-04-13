@@ -1,6 +1,10 @@
-h2. How do I update my local packages.
+h2. How do I update my local packages?
 
 First update the formulas and homebrew itself: <pre>brew update</pre> afterwards install newer versions of updated packages with <pre>brew install $(brew outdated)</pre> or upgrade all formulas with <pre>brew upgrade</pre>
+
+h2. Having trouble running 'brew update' after a fresh install?
+
+See [[https://github.com/mxcl/homebrew/issues/5128]]
 
 h2. Where does stuff get downloaded?
 
