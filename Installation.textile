@@ -16,7 +16,7 @@ h1. Requirements
 * "Xcode":https://connect.apple.com *with X11*[3]
 * "Java Developer Update":https://connect.apple.com [4]
 
-fn2. Not all brews have CPU or OS requirements, but you can assume you will have trouble if you don't conform. Also, you can find PowerPC and Tiger branches from other users in the fork tree.
+fn2. Not all brews have CPU or OS requirements, but you can assume you will have trouble if you don't conform. Also, you can find PowerPC and Tiger branches from other users in the fork tree. See [[Interesting Branches]].
 
 fn3. Homebrew itself does not depend on Xcode and not all formulae require Xcode. Homebrew will still attempt to install formulae if Xcode is not installed; this is so people can create custom Homebrew installations that eg. only install binaries.
 
