@@ -4,6 +4,7 @@ Use @man brew@ to view the manpage.
 | @brew install foo@ | Installs foo |
 | @brew install --HEAD foo@ | Installs the HEAD version of foo, if foo defines such a version. |
 | @brew install --force --HEAD foo@ | Installs a newer HEAD version of foo. |
+| @brew fetch --force -v --HEAD foo@ | Download the source package for the given formula. For tarballs, also prints MD5 and SHA1 checksums. |
 | @brew search@ | Lists all formula that you can install |
 | @brew search foo@ | Searches for foo in formula available to install |
 | @brew search /foo/@ | Same as above but parses /foo/ as a regex |
