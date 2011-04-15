@@ -65,12 +65,12 @@ Note you have to already have Git installed for these steps to work:
 You should actually create a fork of the homebrew repository and maintain your own fork
 
 <pre>git clone http://github.com/YOURGITHUBUSERNAME/homebrew.git /tmp/homebrew</pre>
-<pre>
-mv /tmp/homebrew/.git /usr/local/
+
+Then:
+<pre>mv /tmp/homebrew/.git /usr/local/
 rm -rf /tmp/homebrew
 cd /usr/local
-git status
-</pre>
+git status</pre>
 
 h2. Installing anywhere else
 
