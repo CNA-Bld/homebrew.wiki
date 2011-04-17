@@ -46,3 +46,5 @@ h2. How do I get a formula from someone else's branch?
 <pre>gem install github
 cd $(brew --prefix)
 github pull someone_else</pre>
+
+someone_else is the github username. it assumes a branch named master, if you want a different branch then do <pre>github pull someone_else/branch_name </pre>
