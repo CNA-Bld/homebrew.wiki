@@ -3,6 +3,8 @@ The default and recommended installation:
 1. @ruby -e "$(curl -fsSLk https://gist.github.com/raw/323731/install_homebrew.rb)"@
 2. "Install Xcode3":http://developer.apple.com/technologies/xcode.html. [1]
 
+([Does the order matter?](http://serverfault.com/questions/260807/can-i-install-homebrew-after-xcode))
+
 NOTE: This method might not work for machines managed with Directory Services.
 
 You should read the rest of this wiki, but it's up to you.
