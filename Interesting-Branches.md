@@ -4,17 +4,20 @@ The following branches and forks are of note.
   * Repository for formulae that are not accepted into core. Does not contain the Homebrew code itself, just formulae.
   * Contains the "duplicates" and "versions" repos that used to be forks of Homebrew itself.
 
-* sceaga/tiger: [[http://github.com/sceaga/homebrew/commits/tiger]]
+* sceaga/tiger: [[https://github.com/sceaga/homebrew/commits/tiger]]
    * Provides some support for OS X 10.4
 
-* sceaga/powerpc: [[http://github.com/sceaga/homebrew/commits/powerpc]]
+* sceaga/powerpc: [[https://github.com/sceaga/homebrew/commits/powerpc]]
    * Provides some support for PPC
 
-* codebutler: [[http://github.com/codebutler/homebrew/commits/master]]
+* codebutler: [[https://github.com/codebutler/homebrew/commits/master]]
    * Preliminary support for GTK+ using the Quartz (native OS X) back-end
 
-* rgabo: [[http://github.com/rgabo/homebrew/commits/master]]
+* rgabo: [[https://github.com/rgabo/homebrew/commits/master]]
    * Experimental support for download-and-install for non-source software
 
-* paxan/linux: [[http://github.com/paxan/homebrew/commits/linux]]
+* paxan/linux: [[https://github.com/paxan/homebrew/commits/linux]]
    * Experimental Linux version
+
+* rmyers/homebrew: [[https://github.com/rmyers/homebrew]]
+   * Experimental Solaris version
