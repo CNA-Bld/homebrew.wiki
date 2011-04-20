@@ -1,4 +1,3 @@
-
 h2. How do I update my local packages?
 
 First update the formulas and homebrew itself:
@@ -56,4 +55,4 @@ h2. How do I get a formula from someone else's branch?
 cd $(brew --prefix)
 github pull someone_else</pre>
 
-@someone_else@ is the github username. it assumes a branch named master, if you want a different branch then do @github pull someone_else/branch_name@.
+@someone_else@ is the github username. It assumes a branch named master, if you want a different branch then do @github pull someone_else/branch_name@.
