@@ -7,7 +7,7 @@ NOTE: (1) The order of the above steps doesn't matter. (2) This method might not
 
 You should read the rest of this wiki, but it's up to you.
 
-fn1. Xcode4 is fine too. But Xcode3 is still free.
+fn1. Xcode4 is fine too, but Xcode3 is still free.
 
 h1. Requirements
 
