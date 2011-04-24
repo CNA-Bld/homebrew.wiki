@@ -10,6 +10,7 @@ or upgrade all formulas with:
 <pre>brew upgrade</pre>
 
 You can find out what changed by:
+
 <pre>cd `brew --prefix`
 git remote add origin https://github.com/mxcl/homebrew.git
 git fetch origin
