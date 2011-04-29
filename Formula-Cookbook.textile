@@ -281,7 +281,7 @@ Return an array or string from your re-implemented patches function:
   "http://gist.github.com/623/my.patch/raw/"
 end</pre>
 
-Patches can gzipped or not. If the patches are not p1 return a Hash:
+Patches can be gzipped or not. If the patches are not p1 return a Hash:
 
 <pre>def patches
   # back ported fix for memory leak in drawing functions
