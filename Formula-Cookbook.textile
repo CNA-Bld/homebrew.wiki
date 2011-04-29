@@ -412,9 +412,11 @@ h3. Variables for directory locations
 | HOMEBREW_PREFIX | /usr/local ||
 | prefix | #{HOMEBREW_PREFIX}/Cellar/#{name}/#{version} | /usr/local/Cellar/foo/0.1 |
 | bin | #{prefix}/bin | /usr/local/Cellar/foo/0.1/bin |
-| lib | #{prefix}/lib | etc. |
-| share | #{prefix}/share ||
-| man | #{prefix}/share/man ||
+| lib | #{prefix}/lib | /usr/local/Cellar/foo/0.1/lib |
+| share | #{prefix}/share |/usr/local/Cellar/foo/0.1/share |
+| man | #{prefix}/share/man | /usr/local/Cellar/foo/0.1/share/man |
+| etc | #{HOMEBREW_PREFIX}/etc | /usr/local/etc |
+| var | #{HOMEBREW_PREFIX}/var | /usr/local/var |
 
 These can be used, for instance, in code such as
 
@@ -513,14 +515,3 @@ Check out what macports and fink do:
 <code>brew -S --macports foo</code>
 
 <code>brew -S --fink foo</code>
-
-----
-h2. Comments
-
-h3. Variables for directory locations - missing etc, var?!
-
-The list of variables misses the commonly used variables var and etc defined in formula.rb:
-
-| Name | Default | E.g. |
-| etc | #{HOMEBREW_PREFIX}/etc | /usr/local/etc |
-| var | #{HOMEBREW_PREFIX}/var | /usr/local/var |
