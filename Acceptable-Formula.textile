@@ -14,10 +14,12 @@ We currently have a few exceptions:
 | Python | People need version 2.7 and 3.1 |
 | Bash | Version 4 is cool |
 | Subversion | For some tasks Homebrew requires a newer version than OS X 10.5 provides |
-| Curl | For some tasks Homebrew requires a newer version than OS X 10.5 provides |
 | Zsh | This was a mistake, but it's a bit late to remove it |
+| libcurl | Some formulae require a newer version than OS X 10.5 provides |
+| openssl | Some formulae require a newer version than OS X 10.5 provides |
 | libpng | The version that is bundled with OS X has some notable crash bugs |
 | libxml2 | The version that is bundled with OS X has some notable crash bugs |
+| cairo | Cairo is not provided by OS X 10.5, and some formulae require a newer version on 10.6 as well |
 
 If you find other dupes they should be reported and removed.
 
