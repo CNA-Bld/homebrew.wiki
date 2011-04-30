@@ -1,6 +1,10 @@
-**NOTE:** Homebrew only officially supports Xcode 3.1.4 on 10.5 (no earlier versions) and 3.2.x on 10.6. Xcode 4 is *not* supported while it is in preview mode. When it gets an official release, rest assured that we will get right on top of it.
+**NOTE:** Homebrew only officially supports Xcode 3.1.4 on 10.5 (no earlier versions) and 3.2.x on 10.6. 
 
-For those who don't want to install the whole of Xcode, the Xcode DMG actually contains many many individual .pkg installers (this is Xcode 4 preview 5 iOS DMG):
+<del>Xcode 4 is *not* supported while it is in preview mode. When it gets an official release, rest assured that we will get right on top of it.</del> 
+
+<ins>[Xcode 4](http://developer.apple.com/xcode/) has been released.</ins>
+
+For those who don't want to install the whole of Xcode, the Xcode DMG actually contains many many individual `.pkg` installers.  This is Xcode 4 preview 5 iOS DMG:
 
 <pre>
 ApplicationLoader.pkg
@@ -64,7 +68,9 @@ llvm-gcc4.2.pkg
 xcrun.pkg
 </pre>
 
-Which ones of those does Homebrew actually need? Someone needs to figure that out. Here's my initial (untested) guess:
+**HELP WANTED:** Which ones of those does Homebrew actually need? Someone needs to figure that out. 
+
+Here's my initial (untested) guess:
 
 <pre>
 DeveloperTools.pkg
