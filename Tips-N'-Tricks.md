@@ -1,0 +1,56 @@
+
+## Quickly remove something from PATH
+
+`brew unlink foo`
+
+This can be useful if a package can't build against the version of something you have linked into `/usr/local`.  
+
+And of course, you can simply `brew link foo` again afterwards!
+
+  
+  
+## Install into Homebrew without formulas
+
+`./configure --prefix=/usr/local/Cellar/foo/1.2 && make && make install && brew link foo`
+
+  
+  
+## Command tab-completion in `bash`
+
+Add to your `~/.bashrc`:
+
+<code>
+source `brew --prefix`/Library/Contributions/brew_bash_completion.sh
+</code>
+
+  
+  
+## Pre-downloading a file for a formula
+
+Sometimes it's faster to download a file via means other than those strategies that are available as part of Homebrew.  For example, Erlang provides a Torrent that'll let you download at 4–5× the normal HTTP method.  Download the file and drop it in `~/Library/Caches/Homebrew`, but watch the file name.  Homebrew downloads files as <code>{{ formula name }}-{{ version }}</code>.  In the case of Erlang, this requires renaming the file from <code>otp_src_R13B03</code> to <code>erlang-R13B03</code>.
+
+**New:** <code>mv the_tarball `brew --cache formula-name`</code>
+
+You can also pre-cache the download by using the external command `brew fetch formula` which also displays the MD5. This can be useful for updating formulae to new versions.
+
+
+## Using Homebrew behind a proxy
+
+Behind the scenes, Homebrew uses several commands for downloading files (e.g. curl, git, svn).  Many of these tools can download via a proxy.  It's a common (though not universal) convention for these command-line tools to observe getting the proxy parameters from environment variables (e.g. http_proxy).  Unfortunately, most tools are inconsistent in their use of these environment parameters (e.g. curl supports http_proxy, HTTPS_PROXY, FTP_PROXY, GOPHER_PROXY, ALL_PROXY, NO_PROXY).
+
+Luckily, for the majority of cases setting http_proxy is enough.  You can set this environment variable in several ways (search on the internet for details), but the way I prefer is:
+
+<code>$ http_proxy=http://<proxyhost>:<proxyport>  brew install foo</code>
+
+  
+
+### Proxy Authentication
+
+<code>$ http_proxy=http://<user>:<password>@<proxyhost>:<proxyport>  brew install foo</code>
+
+  
+
+**NB:** this technique will also work if you prefer to use `sudo` with Homebrew.  But as `sudo` clears the environment before executing Homebrew, your proxy settings may get lost.  
+
+**Workaround:**
+<code>$ http_proxy=http://<proxyhost>:<proxyport>  sudo -E brew install foo</code>
