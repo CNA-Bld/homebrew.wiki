@@ -39,6 +39,5 @@ da38f4b894a079f842798d102ed3d3d963925e53  gcc4.2.pkg
 
 Distribute binaries compiled from Apple's open source code
 ==========================================================
-Apple has to distribute the source code used to create their gcc binaries, to follow the GPL.
-For instance, the source of the toolchain included in Xcode 3.2.4 is [available here](http://www.opensource.apple.com/release/developer-tools-324/).
-Though the most recently released version of Xcode was 3.2.6 this includes all GPL
+Apple distributes the source code used to create their gcc binaries in accordance with the GPL.
+For instance, the source of the toolchain included in Xcode 3.2.6 is [available here](http://www.opensource.apple.com/release/developer-tools-326/).
