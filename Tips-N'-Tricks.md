@@ -1,4 +1,3 @@
-
 ## Quickly remove something from PATH
 
 `brew unlink foo`
@@ -20,7 +19,7 @@ And of course, you can simply `brew link foo` again afterwards!
 Add to your `~/.bashrc`:
 
 <code>
-source `brew --prefix`/Library/Contributions/brew_bash_completion.sh
+source \`brew --prefix\`/Library/Contributions/brew_bash_completion.sh
 </code>
 
   
@@ -29,7 +28,7 @@ source `brew --prefix`/Library/Contributions/brew_bash_completion.sh
 
 Sometimes it's faster to download a file via means other than those strategies that are available as part of Homebrew.  For example, Erlang provides a Torrent that'll let you download at 4–5× the normal HTTP method.  Download the file and drop it in `~/Library/Caches/Homebrew`, but watch the file name.  Homebrew downloads files as <code>{{ formula name }}-{{ version }}</code>.  In the case of Erlang, this requires renaming the file from <code>otp_src_R13B03</code> to <code>erlang-R13B03</code>.
 
-**New:** <code>mv the_tarball `brew --cache formula-name`</code>
+**New:** <code>mv the_tarball \`brew --cache formula-name\`</code>
 
 You can also pre-cache the download by using the external command `brew fetch formula` which also displays the MD5. This can be useful for updating formulae to new versions.
 
