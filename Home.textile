@@ -1,16 +1,18 @@
-h2. Installing and Configuring your Homebrew System
+Homebrew is the easiest and most flexible way to install the UNIX tools Apple didn't include with OS X. Please head over to the [[instructions|Installation]], to get you started.
 
-[[Installing Homebrew|Installation]].
-
-Homebrew doesn't install gems and that, if you want them you should read this: [[Gems, Eggs and Perl Modules]]
+Homebrew doesn't install gems, etc., if you want them, you should read this: [[Gems, Eggs and Perl Modules]]
 
 More questions? Maybe the [[FAQ]] can help.
+
+h3. Report Bugs
+
+If you encounter errors, please report them over at the "tracker":https://github.com/mxcl/homebrew/issues. To make sure you submit a good report, a good start can be to read ""How To File A Bug Report"":http://allanmcrae.com/2011/05/how-to-file-a-bug-report/.
 
 h2. Dealing With the Terror of Errors
 
 Something just blow up?  A formula not working correctly?  We have [[a checklist|new-issue]] that can help resolve most problems.
 
-h2. Using Homebrew
+h2. Words about Homebrew
 
 Find a nice blog entry on using Homebrew and link it here.
 
