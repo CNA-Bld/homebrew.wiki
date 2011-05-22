@@ -11,6 +11,12 @@ h1. Things to check before filing a new issue
 
 If you promise you've done *all of the above* then you should "Gist":https://gist.github.com/ your <code>brew install -v $FORMULA</code> output, your <code>brew doctor</code> output and then "file an issue":https://github.com/mxcl/homebrew/issues with all of this information.
 
+An easy way to capture all the output of <code>brew install -v</code> is:
+
+```bash
+brew install -v $FORMULA 2>&1 | pbcopy
+```
+
 If we find out you didn't actually do *all the above* because you thought *you knew better* or you *really like sudo* then you give us permission to *tell your mother* that you are a *mean person*.
 
 You can read about each of these points in more detail below:
