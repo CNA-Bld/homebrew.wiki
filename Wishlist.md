@@ -39,6 +39,9 @@ Examples:
  * May be worth adding a super class for linux (`os/linux.rb`) for (most) other OS files to inherit from
  * A file called `os.rb` in the homebrew source root would determine which OS is being used, and include the file needed
 
+> I disagree with this one. Homebrew was made for OS X because it doesn't have a package manager built-in. Ubuntu (and pretty much every Linux distro) already does.
+> -- mrman208
+
 
 ## Aliases
 **Done:** Aliases have been supported for a while.  They're currently implemented as relative symlinks from `Library/Alias` to `Library/Formula`.
