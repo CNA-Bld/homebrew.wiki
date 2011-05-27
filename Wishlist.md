@@ -31,6 +31,7 @@ Examples:
  
 > Some hooks like `before_install` would be nice as they would let one do things such as set up the environment, then do debugging and testing with `@brew install -i@` without worrying about duplicating the homebrew environment settings. <br> **--Sharpie** 
 
+> @mxcl : Could you elaborate on why you disagree?  (I’m neutral, but I think the details are important in this case.) <br> **--Zearin**
 
 ## Multiple OS integration
 * Split out code that's tied to Mac into something like `os/mac.rb`.  (Other things like determining cores, memory, arch types, etc. will be different.)
