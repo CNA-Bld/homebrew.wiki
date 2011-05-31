@@ -65,3 +65,13 @@ h2. Using sudo and fixing permissions
 Running Homebrew or installed programs as @sudo@ may cause permission problems, please try reinstalling and packages that seem to be mentioned without using @sudo@.
 
 Regardless, you might have still broken your permissions somehow. Fix them by running <code>sudo chown -R $USER /usr/local</code>.
+
+h2. launchd/launchctl errors
+
+Formulae that include launchd plist files often include instructions for loading them via launchctl. However, sometimes launchctl doesn't play nice with iTerm (and possibly other terminal emulators), resulting in an error similar to this:
+
+```
+Bug: launchctl.c:2325 (23930):13: (dbfd = open(g_job_overrides_db_path, [...]
+launch_msg(): Socket is not connected
+```
+In most cases, the solution is to use Terminal.app to run the <code>launchctl</code> command.
