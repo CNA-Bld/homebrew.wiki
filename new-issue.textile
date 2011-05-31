@@ -9,6 +9,8 @@ h1. Things to check before filing a new issue
 * Did you install everything without <code>sudo</code>?
 * Did you <code>sudo chown -R `whoami` /usr/local</code>?
 
+Launchctl issues? Skip to the end of the page.
+
 If you promise you've done *all of the above* then you should "Gist":https://gist.github.com/ your <code>brew install -v $FORMULA</code> output, your <code>brew doctor</code> output and then "file an issue":https://github.com/mxcl/homebrew/issues with all of this information.
 
 An easy way to capture all the output of <code>brew install -v</code> is:
