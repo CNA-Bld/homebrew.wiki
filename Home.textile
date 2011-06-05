@@ -21,6 +21,7 @@ Find a nice blog entry on using Homebrew and link it here.
 * "Installing the homebrew package manager for OS X":http://userprimary.net/posts/2010/08/19/installing-homebrew-for-OSX/
 * "Conheça o Homebrew, o Melhor Gerenciador de Pacotes para Mac OS":http://pedromenezes.com/conheca-o-homebrew-o-melhor-gerenciador-de-pacotes-para-mac-os (pt-BR)
 * "Homebrew on The Unofficial Apple Weblog (Homebrew, the perfect gift for command line lovers)":http://www.tuaw.com/2009/12/25/homebrew-the-perfect-gift-for-command-line-lovers/ (Dec, 2009)
+* "Homebrew":http://blog.secondplanetanimation.com/2011/04/16/homebrew/
 
 h2. Contributing Formulae
 
