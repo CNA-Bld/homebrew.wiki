@@ -1,0 +1,93 @@
+h1. Checklist before filing a new issue
+
+h2. Checklist
+* Did you <code>brew update</code>?
+* Did you <code>brew doctor</code>?
+* Are you running the latest stable version of "XCode":https://connect.apple.com?
+* Do you have X11 installed?
+* Have you installed the "Java Developer Update":https://connect.apple.com?
+* Have you completely removed Macports and/or Fink?
+* Did you install everything *without* <code>sudo</code>?
+* Did you <code>sudo chown -R `whoami` /usr/local</code>?
+
+Launchctl issues? Skip to the end of the page.
+
+
+h2. Open A New Issue
+
+If you promise you've done *all of the above* then:
+
+# "Gist":https://gist.github.com/ your <code>brew install -v $FORMULA</code> output
+# "Gist":https://gist.github.com/ your <code>brew doctor</code> output
+# "file an issue":https://github.com/mxcl/homebrew/issues with all of this information.
+
+An easy way to capture all the output of <code>brew install -v</code> is:
+
+```bash
+brew install -v $FORMULA 2>&1 | pbcopy
+```
+
+h3. Don't be tricksies!
+
+If we find out you didn't actually do *all the above* because you thought *you knew better* or you *really like sudo*, then you give us permission to *tell your mother you're a mean person*.
+
+
+h2. The Finer Details…
+
+h3. Up to date?
+
+We might have already fixed the problem. Please run <code>brew update</code> again.
+
+h3. `brew doctor`
+
+Run the <code>brew doctor</code> command to do a sanity check on your configuration.
+
+h3. Xcode version
+
+Newer beta (and older stable) versions of Xcode have issues with many formulae. Make sure you are running Apple's latest stable release for your version of OSX.
+
+h3. X11
+
+We need X11 installed for a lot of formulas for the libraries it provides (e.g. @libpng@). If you don't have it installed, please do so from your OS X disc.
+
+h3. Java Developer Update
+
+Apple's changed its Java packages to no longer install all necessary headers. Please install the "Java Developer Update":https://connect.apple.com from Apple. If you see an error referencing "<code>jni.h</code>" this is probably because you haven't done this yet.
+
+h3. Uninstall MacPorts and Fink
+
+Building C/C++ is ridiculously complicated.  Any number of things can go wrong, and it's pretty common to get conflicts between different versions of the same library…or for a build tool to use the wrong version of a library. 
+
+For example, CouchDB will look in the MacPorts directory even if it isn't in the path, and this will break the brew installation.
+
+Homebrew may still work, just be aware of the risks.
+
+h3. Clear out @/usr/local@ of stuff you installed without a package manager before installing Homebrew
+
+<code>brew list --unbrewed | egrep '^(lib|include)'</code>
+
+If anything shows up, you should consider deleting these files *especially* if they are common libraries like libexpat.
+
+h3. Installing Homebrew in a FileVault-enabled @$HOME@ may cause problems with permissions
+
+If Homebrew is installed in a user directory and FileVault is enabled for this user, the following formulae have reported issues:
+
+* @htop@ (need to be run as @sudo@ to see all processes)
+* @mysql@ (if ran in a @screen@, must be restarted after logout/login)
+
+h3. Using @sudo@ and fixing permissions
+
+Running Homebrew or installed programs as @sudo@ may cause permission problems.  Please try reinstalling problematic formulae without using @sudo@.
+
+Regardless, you might have still broken your permissions somehow. Fix them by running `sudo chown -R $USER /usr/local`.
+
+h3. `launchd`/`launchctl` errors
+
+Formulae that include @launchd@ plist files often include instructions for loading them via @launchctl@. However, sometimes @launchctl@ doesn't play nice with iTerm (and possibly other terminal emulators), resulting in an error similar to this:
+
+```bash
+Bug: launchctl.c:2325 (23930):13: (dbfd = open(g_job_overrides_db_path, [...]
+launch_msg(): Socket is not connected
+```
+
+In most cases, the solution is to use Terminal.app to run the <code>launchctl</code> command.
