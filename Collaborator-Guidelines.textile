@@ -1,5 +1,5 @@
 <big>
-*This guide is for collaborators.* These special people have @write access@ to mxcl's repository and help merge the contributions of others. You may find what is written here interesting, but it's definitely not a beginner's guide. 
+*This guide is for collaborators.* These special people have *write access* to mxcl's repository and help merge the contributions of others. You may find what is written here interesting, but it's definitely not a beginner's guide. 
 
 Maybe you were looking for the [[Formula Cookbook]]?
 </big>
@@ -34,11 +34,11 @@ We don't allow versions in formula names (e.g. @python3.rb@). This is sometimes 
 
 For now, if someone submits a formula like this, we'll leave them in their own tree.
 
-h1. Merging, rebasing, cherry-picking
+h2. Merging, rebasing, cherry-picking
 
 Merging is mainly useful when new work is being done. Feel free to @rebase@ or cherry-pick contributions rather than fill our tree up with noisy merge commits. 
 
-Don't @rebase@ until you finally @push@. Once @push@ed, you can't @rebase@ : *you're a collaborator now!*
+Don't @rebase@ until you finally @push@. Once pushed, you can't @rebase@ : *you're a collaborator now!*
 
 Cherry-picking changes the date of the commit, which kind of sucks.
 
