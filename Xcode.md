@@ -68,7 +68,9 @@ llvm-gcc4.2.pkg
 xcrun.pkg
 </pre>
 
-**HELP WANTED:** Which ones of those does Homebrew actually need? Someone needs to figure that out. 
+h1. HELP WANTED
+
+Which ones of those does Homebrew actually need? Someone needs to figure that out. 
 
 Here's my initial (untested) guess:
 
