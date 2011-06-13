@@ -10,7 +10,7 @@ If you encounter errors, please report them over at the "tracker":https://github
 
 h2. Dealing With the Terror of Errors
 
-Something just blow up?  A formula not working correctly?  We have [[a checklist|new-issue]] that can help resolve most problems.
+Something just blow up?  A formula not working correctly?  We have [[a checklist|Checklist-before-filing-a-new-issue]] that can help resolve most problems.
 
 h2. Words about Homebrew
 
