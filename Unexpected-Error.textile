@@ -2,6 +2,7 @@ I am getting an unexpected error while trying to use homebrew to install a gem (
 
 Below are the output from my console
 
+@
 ==> Downloading https://github.com/defunkt/hub/tarball/v1.6.0
 File already downloaded and cached to /Users/berinle/Library/Caches/Homebrew
 ==> rake install prefix=/usr/local/Cellar/hub/1.6.0
@@ -39,3 +40,4 @@ MAKEFLAGS: -j8
 
 Error: Failed executing: rake install prefix=/usr/local/Cellar/hub/1.6.0
 Please report this bug: https://github.com/mxcl/homebrew/wiki/new-issue
+@
