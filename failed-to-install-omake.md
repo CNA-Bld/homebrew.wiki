@@ -1,6 +1,6 @@
 I tried to install omake by using homebrew, but I couldn't install it because of bug.
 
-
+<pre>
 ==> Downloading http://omake.metaprl.org/downloads/omake-0.9.8.5-3.tar.gz
 File already downloaded in /Users/ytakano/Library/Caches/Homebrew
 ==> Downloading patches
@@ -537,3 +537,4 @@ Please report this bug: https://github.com/mxcl/homebrew/wiki/new-issue
 Also try:
   `brew doctor` to check your setup for common problems.
   `brew missing` to check installed packages for missing deps.
+</pre>
