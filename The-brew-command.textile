@@ -8,31 +8,31 @@ Use @man brew@ to view the manpage.
 | @brew --prefix [formula]@ | Print where @formula@ is installed |
 | @brew --prefix@ | Print the real path to your Homebrew prefix (usually @/usr/local@) |
 | @brew audit@ | Audit all formulae for common code and style issues |
-| @brew cleanup [foo]@ | Remove older versions from the Cellar for all (or specific) formulae  [1] |
-| @brew create [url]@ | Generate formula for downloadable file at @url@, then open it in @$BREW_EDITOR@ or @$EDITOR@ [2] |
-| @brew create tarball-url --cache@ | Generate a formula (including MD5), then download the tarball |
-| @brew create --macports foo@ | Open MacPorts’ search page in your browser, so you can see how they do @foo@ |
-| @brew create --fink foo@ | Open Fink’s search page in your browser, so you can see how they do @foo@ |
+| @brew cleanup [formula]@ | Remove older versions from the Cellar for all (or specific) formulae[1] |
+| @brew create [url]@ | Generate formula for downloadable file at @url@, then open it in @$BREW_EDITOR@ or @$EDITOR@[2] |
+| @brew create tarball-url --cache@ | Generate formula (including MD5), then download the tarball |
+| @brew create --fink formula@ | Open Fink’s search page in your browser, so you can see how they do @formula@ |
+| @brew create --macports [formula]@ | Open MacPorts’ search page in your browser, so you can see how they do @formula@ |
 | @brew doctor@ | Check your Homebrew installation for common issues |
-| @brew edit foo@ | Open formula in @$HOMEBREW_EDITOR@ or @$EDITOR@ |
-| @brew fetch --force -v --HEAD foo@ | Download the source package for @foo@. For tarballs, also prints MD5 and SHA1 checksums. |
+| @brew edit formula@ | Open formula in @$HOMEBREW_EDITOR@ or @$EDITOR@ |
+| @brew fetch --force -v --HEAD formula@ | Download the source package for @formula@. For tarballs, also prints MD5 and SHA1(Secure Hash Algorithm) checksums. |
 | @brew home@ | Open Homebrew’s homepage in your browser |
-| @brew home foo@ | Opens @foo@ ’s homepage in your browser |
+| @brew home formula@ | Opens @formula@ ’s homepage in your browser |
 | @brew info@ | Summarize all installed packages |
-| @brew info foo@ | Print all available info @foo@ (regardless of whether @foo@ is installed) |
-| @brew info --github foo@ | Open Github’s History page for @foo@ in your browser |
-| @brew install foo@ | Install @foo@ |
-| @brew install --HEAD foo@ | Install the @HEAD@ version of @foo@ (if its formula defines @HEAD@) |
-| @brew install --force --HEAD foo@ | Install a newer @HEAD@ version of @foo@ (if its formula defines @HEAD@) |
-| @brew link foo@ | Symlink all installed files for @foo@ into the Homebrew prefix [3] |
-| @brew list [foo]@ | List all installed files for @foo@ (or all installed formulae with no arguments ) |
-| @brew outdated@ | List formulae that have an updated version available (@brew install foo@ will install the newer version)|
-| @brew prune@ | Remove dead symlinks from Homebrew’s prefix [4] |
-| @brew remove foo@ | Uninstall @foo@ |
+| @brew info [formula]@ | Print all available info @formula@ (regardless of whether @formula@ is installed) |
+| @brew info --github [formula]@ | Open Github’s History page for @formula@ in your browser |
+| @brew install [formula]@ | Install @formula@ |
+| @brew install --HEAD formula@ | Install the @HEAD@ version of @formula@ (if its formula defines @HEAD@) |
+| @brew install --force --HEAD formula@ | Install a newer @HEAD@ version of @formula@ (if its formula defines @HEAD@) |
+| @brew link formula@ | Symlink all installed files for @formula@ into the Homebrew prefix[3] |
+| @brew list [formula]@ | List all installed files for @formula@ (or all installed formulae with no arguments ) |
+| @brew outdated@ | List formulae that have an updated version available (@brew install formula@ will install the newer version)|
+| @brew prune@ | Remove dead symlinks from Homebrew’s prefix[4] |
+| @brew remove formula@ | Uninstall @formula@ |
 | @brew search@ | List all available formula |
-| @brew search foo@ | Search for @foo@ in all available formula |
-| @brew search /foo/@ | Search for the regex @/foo/@ in all available formula |
-| @brew unlink foo@ | Unsymlink @foo@ from Homebrew’s prefix |
+| @brew search formula@ | Search for @formula@ in all available formula |
+| @brew search /formula/@ | Search for the regex @/formula/@ in all available formula |
+| @brew unlink formula@ | Unsymlink @formula@ from Homebrew’s prefix |
 | @brew update@ | Update formulae and Homebrew itself |
 | @brew upgrade@ | Install newer versions of outdated packages |
 
@@ -48,4 +48,3 @@ fn2. Homebrew tries to guess the formula name and version.  If it fails, you’l
 fn3. Symlinking is automatically performed when installing formulae. It’s useful for DIY installation, or swapping out versions of a package you have multiple installs of.
 
 fn4. This is generally not needed. However, it can be useful if you are doing DIY installations.
-
