@@ -1,49 +1,49 @@
 Use @man brew@ to view the manpage.
 
-|_. Command |_. Consequence |
-| @brew --cache@ | Display the real path to where Homebrew caches downloads (usually @~/Library/Caches/Homebrew@)  |
-| @brew --cellar@ | Display the real path to your Homebrew Cellar (usually @/usr/local/Cellar@)  |
+|_. Command |_. Description |
+| @brew --cache@ | Print the real path to where Homebrew caches downloads (usually @~/Library/Caches/Homebrew@)  |
+| @brew --cellar@ | Print the real path to your Homebrew Cellar (usually @/usr/local/Cellar@)  |
 | @brew --config@ | Print some useful system configuration to the console |
-| @brew --prefix [formula]@ | Display the path where this formula is installed |
-| @brew --prefix@ | Display the real path to your Homebrew prefix (usually @/usr/local@) |
-| @brew audit@ | Audits all formulae for common code and style issues |
-| @brew cleanup foo@ | For all installed or specific formulae, removes any older versions from the cellar [4] |
-| @brew create --fink foo@ | Same thing, but for Fink |
-| @brew create --macports foo@ | In default browser, open the MacPorts package search page, so you can see how they do @foo@ |
-| @brew create [url]@ | Generates a formula for the downloadable file at @url@ and opens it in @$BREW_EDITOR@ or @$EDITOR@ [1] |
-| @brew create url-of-tarball --cache@ | Generates a formula (including MD5), then downloads the tarball |
-| @brew doctor@ | Checks your installation for common issues |
-| @brew edit foo@ | Opens the formula in @$HOMEBREW_EDITOR@ or @$EDITOR@ |
-| @brew fetch --force -v --HEAD foo@ | Download the source package for the given formula. For tarballs, also prints MD5 and SHA1 checksums. |
-| @brew home foo@ | Opens @foo@ ’s homepage in your default browser |
-| @brew home@ | Opens Homebrew’s homepage in your default browser |
-| @brew info --github foo@ | Open your browser at the Github History page for @foo@ |
-| @brew info foo@ | Gives all available info @foo@ (regardless of whether @foo@ is installed) |
-| @brew info@ | Summarises all installed Homebrew packages |
-| @brew install --force --HEAD foo@ | Installs a newer @HEAD@ version of @foo@ |
-| @brew install --HEAD foo@ | Installs the @HEAD@ version of @foo@ (if defined in its recipe) |
-| @brew install foo@ | Installs @foo@ |
-| @brew link foo@ | Symlinks all installed files for @foo@ into the Homebrew prefix [2] |
-| @brew list foo@ | Lists the installed files for @foo@ |
-| @brew list@ | Lists all installed formulae |
-| @brew outdated@ | Shows formula that have an updated version available (@brew install foo@ will install the newer version)|
-| @brew prune@ | Removes dead symlinks from the Homebrew prefix [3] |
-| @brew remove foo@ | Uninstalls @foo@ |
-| @brew search /foo/@ | Same as above but parses @/foo/@ as a regex |
-| @brew search foo@ | Searches for @foo@ in formula available to install |
-| @brew search@ | Lists all formula you can install |
-| @brew unlink foo@ | Unsymlinks @foo@ from the Homebrew prefix |
-| @brew update@ | Update homebrew formulae and Homebrew itself |
+| @brew --prefix [formula]@ | Print where @formula@ is installed |
+| @brew --prefix@ | Print the real path to your Homebrew prefix (usually @/usr/local@) |
+| @brew audit@ | Audit all formulae for common code and style issues |
+| @brew cleanup [foo]@ | Remove older versions from the Cellar for all (or specific) formulae  [4] |
+| @brew create [url]@ | Generate formula for downloadable file at @url@, then open it in @$BREW_EDITOR@ or @$EDITOR@ [1] |
+| @brew create tarball-url --cache@ | Generate a formula (including MD5), then download the tarball |
+| @brew create --macports foo@ | Open MacPorts’ search page in your browser, so you can see how they do @foo@ |
+| @brew create --fink foo@ | Open Fink’s search page in your browser, so you can see how they do @foo@ |
+| @brew doctor@ | Check your Homebrew installation for common issues |
+| @brew edit foo@ | Open formula in @$HOMEBREW_EDITOR@ or @$EDITOR@ |
+| @brew fetch --force -v --HEAD foo@ | Download the source package for @foo@. For tarballs, also prints MD5 and SHA1 checksums. |
+| @brew home@ | Open Homebrew’s homepage in your browser |
+| @brew home foo@ | Opens @foo@ ’s homepage in your browser |
+| @brew info@ | Summarize all installed packages |
+| @brew info foo@ | Print all available info @foo@ (regardless of whether @foo@ is installed) |
+| @brew info --github foo@ | Open Github’s History page for @foo@ in your browser |
+| @brew install foo@ | Install @foo@ |
+| @brew install --HEAD foo@ | Install the @HEAD@ version of @foo@ (if its formula defines @HEAD@) |
+| @brew install --force --HEAD foo@ | Install a newer @HEAD@ version of @foo@ (if its formula defines @HEAD@) |
+| @brew link foo@ | Symlink all installed files for @foo@ into the Homebrew prefix [2] |
+| @brew list [foo]@ | List all installed files for @foo@ (or all installed formulae with no arguments ) |
+| @brew outdated@ | List formulae that have an updated version available (@brew install foo@ will install the newer version)|
+| @brew prune@ | Remove dead symlinks from Homebrew’s prefix [3] |
+| @brew remove foo@ | Uninstall @foo@ |
+| @brew search@ | List all available formula |
+| @brew search foo@ | Search for @foo@ in all available formula |
+| @brew search /foo/@ | Search for the regex @/foo/@ in all available formula |
+| @brew unlink foo@ | Unsymlink @foo@ from Homebrew’s prefix |
+| @brew update@ | Update formulae and Homebrew itself |
+| @brew upgrade@ | Install newer versions of updated packages |
 
-You can update outdated packages like so:
+*You can update outdated packages like so:*
 
 @brew install `brew outdated`@ (or @brew outdated | xargs brew install@ (or @brew upgrade@))
 
 
-fn1. Homebrew will attempt to automatically derive the formula name and version, if it fails, you'll have to make your own template. I suggest copying wget's.
+fn1. Homebrew tries to guess the formula name and version.  If it fails, you’ll have to make your own template. I suggest copying @wget@ ’s.
 
-fn2. This is done automatically when you install formula. It is useful for DIY installation, or in cases where you want to swap out different versions of the same package that you have installed at the same time.
+fn2. Symlinking is automatically performed when installing formulae. It’s useful for DIY installation, or swapping out versions of a package you have multiple installs of.
 
 fn3. This is generally not needed. However, it can be useful if you are doing DIY installations.
 
-fn4. To delete only a specific out of date version, just go to the folder in the Cellar and "rm -rf" it, or drag it to the trash in Finder.
+fn4. To delete a specific version, just go to the folder in the Cellar and @rm -rf@ it; alternatively, drag it to the trash in Finder.
