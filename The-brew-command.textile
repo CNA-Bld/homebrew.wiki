@@ -34,7 +34,7 @@ Use @man brew@ to view the manpage.
 | @brew search /foo/@ | Search for the regex @/foo/@ in all available formula |
 | @brew unlink foo@ | Unsymlink @foo@ from Homebrew’s prefix |
 | @brew update@ | Update formulae and Homebrew itself |
-| @brew upgrade@ | Install newer versions of updated packages |
+| @brew upgrade@ | Install newer versions of outdated packages |
 
 *You can update outdated packages like so:*
 
