@@ -1,9 +1,10 @@
 Use @man brew@ to view the manpage.
 
 |_. Command |_. Description |
-| @brew --cache@ | Print the real path to where Homebrew caches downloads (usually @~/Library/Caches/Homebrew@)  |
+| @brew --cache@ | Print the path where Homebrew caches downloads (usually @~/Library/Caches/Homebrew@)  |
 | @brew --cellar@ | Print the real path to your Homebrew Cellar (usually @/usr/local/Cellar@)  |
-| @brew --config@ | Print some useful system configuration to the console |
+| @brew --config@ | Print some useful system configuration |
+| @brew --env@ | Print Homebrew’s environment |
 | @brew --prefix [formula]@ | Print where @formula@ is installed |
 | @brew --prefix@ | Print the real path to your Homebrew prefix (usually @/usr/local@) |
 | @brew audit@ | Audit all formulae for common code and style issues |
