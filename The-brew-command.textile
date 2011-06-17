@@ -7,8 +7,8 @@ Use @man brew@ to view the manpage.
 | @brew --prefix [formula]@ | Print where @formula@ is installed |
 | @brew --prefix@ | Print the real path to your Homebrew prefix (usually @/usr/local@) |
 | @brew audit@ | Audit all formulae for common code and style issues |
-| @brew cleanup [foo]@ | Remove older versions from the Cellar for all (or specific) formulae  [4] |
-| @brew create [url]@ | Generate formula for downloadable file at @url@, then open it in @$BREW_EDITOR@ or @$EDITOR@ [1] |
+| @brew cleanup [foo]@ | Remove older versions from the Cellar for all (or specific) formulae  [1] |
+| @brew create [url]@ | Generate formula for downloadable file at @url@, then open it in @$BREW_EDITOR@ or @$EDITOR@ [2] |
 | @brew create tarball-url --cache@ | Generate a formula (including MD5), then download the tarball |
 | @brew create --macports foo@ | Open MacPorts’ search page in your browser, so you can see how they do @foo@ |
 | @brew create --fink foo@ | Open Fink’s search page in your browser, so you can see how they do @foo@ |
@@ -23,10 +23,10 @@ Use @man brew@ to view the manpage.
 | @brew install foo@ | Install @foo@ |
 | @brew install --HEAD foo@ | Install the @HEAD@ version of @foo@ (if its formula defines @HEAD@) |
 | @brew install --force --HEAD foo@ | Install a newer @HEAD@ version of @foo@ (if its formula defines @HEAD@) |
-| @brew link foo@ | Symlink all installed files for @foo@ into the Homebrew prefix [2] |
+| @brew link foo@ | Symlink all installed files for @foo@ into the Homebrew prefix [3] |
 | @brew list [foo]@ | List all installed files for @foo@ (or all installed formulae with no arguments ) |
 | @brew outdated@ | List formulae that have an updated version available (@brew install foo@ will install the newer version)|
-| @brew prune@ | Remove dead symlinks from Homebrew’s prefix [3] |
+| @brew prune@ | Remove dead symlinks from Homebrew’s prefix [4] |
 | @brew remove foo@ | Uninstall @foo@ |
 | @brew search@ | List all available formula |
 | @brew search foo@ | Search for @foo@ in all available formula |
@@ -40,10 +40,11 @@ Use @man brew@ to view the manpage.
 @brew install `brew outdated`@ (or @brew outdated | xargs brew install@ (or @brew upgrade@))
 
 
-fn1. Homebrew tries to guess the formula name and version.  If it fails, you’ll have to make your own template. I suggest copying @wget@ ’s.
+fn1. To delete a specific version, just go to the folder in the Cellar and @rm -rf@ it; alternatively, drag it to the trash in Finder.
 
-fn2. Symlinking is automatically performed when installing formulae. It’s useful for DIY installation, or swapping out versions of a package you have multiple installs of.
+fn2. Homebrew tries to guess the formula name and version.  If it fails, you’ll have to make your own template. I suggest copying @wget@ ’s.
 
-fn3. This is generally not needed. However, it can be useful if you are doing DIY installations.
+fn3. Symlinking is automatically performed when installing formulae. It’s useful for DIY installation, or swapping out versions of a package you have multiple installs of.
 
-fn4. To delete a specific version, just go to the folder in the Cellar and @rm -rf@ it; alternatively, drag it to the trash in Finder.
+fn4. This is generally not needed. However, it can be useful if you are doing DIY installations.
+
