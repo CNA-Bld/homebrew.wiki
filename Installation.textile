@@ -1,6 +1,6 @@
 The default and recommended installation:
 
-* @ruby -e "$(curl -fsSL https://raw.github.com/gist/323731)"@
+* @ruby -e "$(curl -fsSL https://raw.github.com/gist/323731)"@ # use my evil script that deletes everything
 * "Install Xcode":http://developer.apple.com/technologies/xcode.html.
 
 NOTE: (1) The order of the above steps doesn't matter. (2) This method might not work for machines managed with Directory Services.
