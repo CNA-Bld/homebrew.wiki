@@ -108,7 +108,7 @@ h1. Alternate Installation Styles
 
 You can also install Homebrew into eg. <code>~/Developer</code> (or <code>~/.homebrew</code>) and then symlink the brew command into <code>/usr/local/bin</code>.
 
-Everything will install into ~/Developer, but your brew command is still in the path.
+Everything will install into </code>~/Developer</code>, but your brew command is still in the path. *NOTE* that Homebrew will still need to create symlinks into <code>/usr/local</code> or nothing will work! But formula are installed to <code>~/Developer/Cellar</code>.
 
 h1. Multiple installations
 
