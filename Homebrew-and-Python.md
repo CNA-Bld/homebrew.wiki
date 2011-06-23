@@ -1,6 +1,6 @@
 ## Overview
 
-Homebrew provides a formula for Python 2.7.1. This is somewhat counter to the "no system duplicates" policy, but Leopard comes with 2.5.x, Snow Leopard comes with 2.6.x, and it is useful to be able to get the latest Python 2 in an easy way.
+Homebrew provides a formula for Python 2.7.x. This is somewhat counter to the "no system duplicates" policy, but Leopard comes with 2.5.x, Snow Leopard comes with 2.6.x, and it is useful to be able to get the latest Python 2 in an easy way.
 
 ## Issues
 
@@ -10,8 +10,8 @@ Homebrew installs Python to the Cellar, using the standard `./configure --prefix
 
 This sets up:
 
-* the "site-packages" folder as `/usr/local/Cellar/python/2.7.1/lib/python2.7/site-packages`.
-* the "install-scripts" folder as `/usr/local/Cellar/python/2.7.1/bin`.
+* the "site-packages" folder as `/usr/local/Cellar/python/2.7.2/lib/python2.7/site-packages`.
+* the "install-scripts" folder as `/usr/local/Cellar/python/2.7.2/bin`.
 
 If `site-packages` lives in Python's Cellar, then user installed packages will be wiped between Python updates. Same for `install-scripts`, with the added problem that users have to manually add Python's cellar bin folder to the path.
 
