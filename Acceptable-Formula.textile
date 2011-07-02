@@ -17,7 +17,6 @@ We currently have a few exceptions:
 | Zsh | This was a mistake, but it's a bit late to remove it |
 | libcurl | Some formulae require a newer version than OS X 10.5 provides |
 | openssl | Some formulae require a newer version than OS X 10.5 provides |
-| libpng | The version that is bundled with OS X has some notable crash bugs |
 | libxml2 | The version that is bundled with OS X has some notable crash bugs |
 | cairo | Cairo is not provided by OS X 10.5, and some formulae require a newer version on 10.6 as well |
 
