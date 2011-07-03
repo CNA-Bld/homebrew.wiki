@@ -9,7 +9,7 @@ Tools we need:
 
 Which GCC?
 ==========
-LLVM or GCC 4.2 or GCC 4.5?
+LLVM or GCC 4.2 or GCC 4.5 or gcc-apple-5666.3?
 
 Homebrew as a policy doesn't dupe, because it's a PITA to support. So deviating from what Apple provide would hurt us. So we should go with LLVM. 
 
@@ -20,6 +20,13 @@ Not picking the latest GCC seems ridiculous, but open source software is tweaked
 * I'd say deviating on the compiler is not an issue, since we probably have different requirements (first and foremost as you mentioned that apple doesn't care about FOSS packages). I may not be representative but I use gcc-4.6 and used 4.5 before with less issues than 4.2. Does Apple do any customization or special build flags for it's gcc? (kaste)
 
 * Major issue with using a compiler other than Apple's GCC is that `-arch` flags will not be supported which could cause a significant amount of havoc.
+
+* Despite the policy not to duplicate, the source for the [Xcode4 toolchain](http://www.opensource.apple.com/release/developer-tools-40/) _has_ been made available (ttilley)  
+  * GCC 4.2.1 as customized by apple [5666.3](http://www.opensource.apple.com/source/gcc/gcc-5666.3/)
+  * GNU make 3.81 as customized by apple [126.2](http://www.opensource.apple.com/source/gnumake/gnumake-126.2/)
+  * Apple cctools (not binutils) for as/ld/ar/otool [800](http://www.opensource.apple.com/source/cctools/cctools-800/) (the release notes lead to some confusion, however, as they mention xcode 3.2.1 and not 4.0.x)
+  * bison 2.3 as customized by apple [13](http://www.opensource.apple.com/source/bison/bison-13/)
+  * CoreOSMakefiles [63](http://www.opensource.apple.com/source/CoreOSMakefiles/CoreOSMakefiles-63/) as various apple-patched projects depend on them (like bison). The version for xcode4.0.x, however, doesn't appear to be newer than what is included in [OS X 10.6.8](http://opensource.apple.com/release/mac-os-x-1068/).
 
 Bootstrapping
 =============
