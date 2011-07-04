@@ -8,7 +8,7 @@ The mxcl fork doesn't dupe stuff that comes with OS X or stuff that is provided 
 2. Subtle bugs emerge with duplicate libraries, and to a lesser extent, duplicate tools
 3. We want you to try harder to make your formula work with what OS X comes with
 
-We currently have a few exceptions:
+There are exceptions. Mainly for stuff that is *very well designed to be installed in parallel to other versions of itself* or for stuff that people *really need*:
 
 | Ruby  | People need version 1.9 |
 | Python | People need version 2.7 and 3.1 |
