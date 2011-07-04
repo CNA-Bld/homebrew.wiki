@@ -468,6 +468,11 @@ You can use the file utilities provided by Ruby.
 They are documented "here":http://www.ruby-doc.org/stdlib/libdoc/fileutils/rdoc/index.html
 
 
+h3. Handling files that should persist over formula upgrades
+
+For example, Ruby 1.9’s gems should be installed to `var/lib/ruby/` so that gems don't need to be reinstalled when upgrading Ruby. You can usually do this with symlink trickery, or *better* a configure option.
+
+
 h2. Troubleshooting for people writing new formulae
 
 h3. Version detection fails
