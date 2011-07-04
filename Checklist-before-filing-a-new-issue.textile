@@ -8,7 +8,7 @@ h2. Checklist
 * Have you installed the "Java Developer Update":https://connect.apple.com?
 * Have you completely removed Macports and/or Fink?
 * Did you install everything *without* <code>sudo</code>?
-* Did you <code>sudo chown -R `whoami` /usr/local</code>?
+* Did you <code>sudo chown -R `whoami` /usr/local</code> and <code>sudo chown -R `whoami` /usr/local/.git</code>?
 
 Launchctl issues? Skip to the end of the page.
 
