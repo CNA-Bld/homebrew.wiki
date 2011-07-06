@@ -65,6 +65,8 @@ Homebrew doesn't have a description field because the homepage is always up to d
 
 h3. Check the build system
 
+@brew install -i foo@
+
 You're now at new prompt with the tarball extracted to a temporary sandbox.
 
 Check the package's README. Does the package install with autotools, cmake or something else? Delete the commented out cmake lines if the package uses autotools (ie. it has a configure script).
