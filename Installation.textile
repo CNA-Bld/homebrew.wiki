@@ -15,13 +15,13 @@ h1. Requirements
 
 fn2. Not all brews have CPU or OS requirements, but you can assume you will have trouble if you don't conform. Also, you can find PowerPC and Tiger branches from other users in the fork tree. See [[Interesting Branches]].
 
-fn3. Homebrew itself does not depend on Xcode and not all formulae require Xcode. Homebrew will still attempt to install formulae if Xcode is not installed; this is so people can create custom Homebrew installations that eg. only install binaries.
+fn3. Homebrew itself does not depend on Xcode and not all formulae require Xcode. Homebrew will still attempt to install formulae if Xcode is not installed; this is so people can create custom Homebrew installations, that e.g. only install binaries.
 
 fn4. Software that tries to build Java bindings (Subversion, Berkeley-DB, Cmake, etc.) require Apple's "Java Developer Update". The latest versions are "Update 10" for 10.5 and "Update 5" for 10.6.
 
 h1. We recommend you delete <code>/usr/local/include</code> and <code>/usr/local/lib</code>
 
-If you’ve ever installed stuff to @/usr/local@ or compiled your own version of eg. libxml etc. then you may have trouble building some formula. We get a lot of bug reports that come down to this kind of thing because Homebrew can't stop gcc and other build tools from using these libraries. Before you install any formula we recommend you delete the contents of <code>/usr/local/include</code> and <code>/usr/local/lib</code>.
+If you’ve ever installed stuff to @/usr/local@ or compiled your own version of something e.g. libxml, etc. then you may have trouble building some formula. We get a lot of bug reports that come down to this kind of thing because Homebrew can't stop gcc and other build tools from using these libraries. Before you install any formula we recommend you delete the contents of <code>/usr/local/include</code> and <code>/usr/local/lib</code>.
 
 If in doubt, don’t delete this stuff, but be aware that this may cause build issues.
 
@@ -101,14 +101,14 @@ rm -rf ~/Library/Caches/Homebrew
 
 *DON’T JUST RUN THAT WITHOUT UNDERSTANDING IT AND CHECKING IT’S OK FIRST!*
 
-It is worth noting that if you installed somewhere like <code>/usr/local</code> then these uninstallation steps will leave that directory exactly like it was before Homebrew was installed. Unless you manually (ie. without brew) added new stuff there, in which case those things will still be there too.
+It is worth noting that if you installed somewhere like <code>/usr/local</code> then these uninstallation steps will leave that directory exactly like it was before Homebrew was installed. Unless you manually (i.e., without brew) added new stuff there, in which case those things will still be there too.
 
 h1. Alternate Installation Styles
 
-You can also install Homebrew into eg. <code>~/Developer</code> (or <code>~/.homebrew</code>) and then symlink the brew command into <code>/usr/local/bin</code>.
+You can also install Homebrew into e.g. <code>~/Developer</code> (or <code>~/.homebrew</code>) and then symlink the brew command into <code>/usr/local/bin</code>.
 
 Everything will install into </code>~/Developer</code>, but your brew command is still in the path. *NOTE* that Homebrew will still need to create symlinks into <code>/usr/local</code> or nothing will work! But formula are installed to <code>~/Developer/Cellar</code>.
 
 h1. Multiple installations
 
-Create a Homebrew installation wherever you extract the tarball. Whichever brew command is called is where the packages will be installed. You can use this as you see fit, eg. a system set of libs in <code>/usr/local</code> and tweaked formulae for development in <code>~/homebrew</code>.
+Create a Homebrew installation wherever you extract the tarball. Whichever brew command is called is where the packages will be installed. You can use this as you see fit, e.g. a system set of libs in <code>/usr/local</code> and tweaked formulae for development in <code>~/homebrew</code>.
