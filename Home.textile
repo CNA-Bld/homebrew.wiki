@@ -1,33 +1,21 @@
-Homebrew is the easiest and most flexible way to install the UNIX tools Apple didn't include with OS X. Please head over to the [[instructions|Installation]], to get you started.
+Homebrew is the easiest and most flexible way to install the UNIX tools Apple didn't include with OS X. 
 
-Homebrew doesn't install gems, etc., if you want them, you should read this: [[Gems, Eggs and Perl Modules]]
+The [[installation instructions|Installation]] will get you started.
 
-More questions? Maybe the [[FAQ]] can help.
+After that, learn more with @brew help@ or @man brew@.
 
-h3. Report Bugs
+h2. Important Considerations
 
-If you encounter errors, please report them over at the "tracker":https://github.com/mxcl/homebrew/issues. To make sure you submit a good report, a good start can be to read ""How To File A Bug Report"":http://allanmcrae.com/2011/05/how-to-file-a-bug-report/.
+* Homebrew doesn't install gems, etc., if you want them, you should read this: [[Gems, Eggs and Perl Modules]]
+* Homebrew doesn’t install many “dupes”. But you can find all dupes in "adamv/homebrew-alt":https://github.com/adamv/homebrew-alt. Soon we’ll add tools to make it easier to get at formula in other repositories.
 
-h2. Dealing With the Terror of Errors
+h2. Reporting Bugs
 
-Something just blow up?  A formula not working correctly?  We have [[a checklist|Checklist-before-filing-a-new-issue]] that can help resolve most problems.
+Your issue may be known or have a common solution. [[Please check here before filing a report|Checklist-before-filing-a-new-issue]]. Otherwise, please report bugs to our "tracker":https://github.com/mxcl/homebrew/issues. Filing amazingly useful bug reports is a skill we should all have, so why not read Alan McRae’s: "“How To File A Bug Report”":http://allanmcrae.com/2011/05/how-to-file-a-bug-report/.
 
-h2. Words about Homebrew
+h2. Contributing Formula
 
-Find a nice blog entry on using Homebrew and link it here.
-
-* "Homebrew: OS X’s Missing Package Manager":http://www.engineyard.com/blog/2010/homebrew-os-xs-missing-package-manager/
-* "MacPorts to Homebrew : New Packaging system for Mac OS X":http://blog.abhiomkar.in/2010/01/02/macports-to-homebrew-new-packaging-system-for-mac-os-x/
-* "Installing the homebrew package manager for OS X":http://userprimary.net/posts/2010/08/19/installing-homebrew-for-OSX/
-* "Conheça o Homebrew, o Melhor Gerenciador de Pacotes para Mac OS":http://pedromenezes.com/conheca-o-homebrew-o-melhor-gerenciador-de-pacotes-para-mac-os (pt-BR)
-* "Homebrew on The Unofficial Apple Weblog (Homebrew, the perfect gift for command line lovers)":http://www.tuaw.com/2009/12/25/homebrew-the-perfect-gift-for-command-line-lovers/ (Dec, 2009)
-* "Homebrew":http://blog.secondplanetanimation.com/2011/04/16/homebrew/
-
-h2. Contributing Formulae
-
-To contribute a formula: @fork@, @clone@, @create@, @audit@, @commit@, @push@ and then create a pull request (from a new branch, not master). Please read the [[Formula Cookbook]] before your first contribution or you'll make us cry.
-
-Remember! We don't accept formulae into mxcl/master that dupes stuff already included with OS X. More details on that in the [[Formula Cookbook]].
+To contribute formula: @fork@, @clone@, @create@, @audit@, @commit@, @push@ and then create a pull request (from a new branch, not master). Please read the [[Formula Cookbook]] before your first contribution or you’ll make Mike McQuaid cry (though he is a big girly pants).
 
 h2. Extending Homebrew
 
@@ -39,7 +27,6 @@ h2. Arenas for Discussion
 "Mailing List":mailto:homebrew@librelist.com (homebrew@librelist.com)
 "Twitter":http://twitter.com/machomebrew (http://twitter.com/machomebrew)
 
-
-h2. News
+h1. News
 
 * [[Homebrew 0.8]] has been released, including the "refactor" branch and some improved support for Fortran-based software.
