@@ -1,16 +1,15 @@
-The default and recommended installation:
+Our installation script installs Homebrew to @/usr/local@. It is very careful and prompts for confirmation before it does anything. Just paste this at a terminal prompt and press enter:
 
-* @ruby -e "$(curl -fsSL https://raw.github.com/gist/323731)"@
-* "Install Xcode":http://developer.apple.com/technologies/xcode.html.
+@ruby -e "$(curl -fsSL https://raw.github.com/gist/323731)"@
 
-NOTE: (1) The order of the above steps doesn't matter. (2) This method might not work for machines managed with Directory Services.
+You will also need to "install Xcode":http://developer.apple.com/technologies/xcode.html before many (but not all) of the formula can be installed.
 
-You should read the rest of this wiki, but it's up to you.
+The rest of this wiki is not required reading.
 
 h1. Requirements
 
 * An Intel CPU[2]
-* OS X Leopard or higher
+* OS X 10.5 or higher
 * "Xcode":https://connect.apple.com *with X11*[3]
 * "Java Developer Update":https://connect.apple.com [4]
 
@@ -22,16 +21,16 @@ fn4. Software that tries to build Java bindings (Subversion, Berkeley-DB, Cmake,
 
 h1. We recommend you delete <code>/usr/local/include</code> and <code>/usr/local/lib</code>
 
-Most likely you've done a bit of "homebrew" installation already. We've had a *lot* of bug reports that are first inexplicable and later it turns out that it's because the user has some of their own libs and headers in <code>/usr/local</code>. Homebrew can't stop gcc and other build tools from using these libraries. Before you install we *strongly* recommend you delete the contents of these two directories.
+If you’ve ever installed stuff to @/usr/local@ or compiled your own version of eg. libxml etc. then you may have trouble building some formula. We get a lot of bug reports that come down to this kind of thing because Homebrew can't stop gcc and other build tools from using these libraries. Before you install any formula we recommend you delete the contents of <code>/usr/local/include</code> and <code>/usr/local/lib</code>.
 
-If in doubt, don't delete this stuff, but be aware that this may cause build issues.
+If in doubt, don’t delete this stuff, but be aware that this may cause build issues.
 
 h1. Location
 
 You can put Homebrew anywhere, but some choices are better than others:
 
-# *Avoid directories that contain spaces*<br>Homebrew tries to make this work, but some build scripts that formulae execute don't like spaces.
-# *Avoid <code>/opt/local</code> and <code>/sw</code>*<br>These directories are already used by MacPorts and Fink. Some tools and build scripts expect to find things there and get confused if something else is there instead.
+# *Avoid directories that contain spaces*<br>Homebrew tries to make this work, but some build scripts don't like spaces.
+# *Avoid <code>/opt/local</code> and <code>/sw</code>*<br>These directories are already used by MacPorts and Fink. Some tools and build scripts expect to find MacPorts or Fink there and get confused if something else is there instead.
 
 h2. Do yourself a favour and pick <code>/usr/local</code>
 
