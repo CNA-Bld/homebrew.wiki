@@ -8,7 +8,7 @@ h2. Checklist
 * Have you installed the "Java Developer Update":https://connect.apple.com?
 * Have you completely removed Macports and/or Fink?
 * Did you install everything *without* <code>sudo</code>?
-* Did you <code>sudo chown -R `whoami` /usr/local</code> and <code>sudo chown -R `whoami` /usr/local/.git</code>?
+* Do you need to <code>sudo chown -R `whoami` /usr/local</code> and <code>sudo chown -R `whoami` /usr/local/.git</code>?
 
 Launchctl issues? Skip to the end of the page.
 
@@ -44,7 +44,7 @@ Run the <code>brew doctor</code> command to do a sanity check on your configurat
 
 h3. Xcode version
 
-Newer beta (and older stable) versions of Xcode have issues with many formulae. Make sure you are running Apple's latest stable release for your version of OSX.
+Newer beta (and older stable) versions of Xcode have issues with many formulae. Make sure you are running Apple's latest stable release for your version of OSX. Note that we support the latest versions of both Xcode 3 *and* 4.
 
 h3. X11
 
@@ -56,7 +56,7 @@ Apple's changed its Java packages to no longer install all necessary headers. Pl
 
 h3. Uninstall MacPorts and Fink
 
-Building C/C++ is ridiculously complicated.  Any number of things can go wrong, and it's pretty common to get conflicts between different versions of the same library…or for a build tool to use the wrong version of a library. 
+Building C/C++ is ridiculously complicated.  Any number of things can go wrong, and it's pretty common to get conflicts between different versions of the same library… or for a build tool to use the wrong version of a library. 
 
 For example, CouchDB will look in the MacPorts directory even if it isn't in the path, and this will break the brew installation.
 
@@ -77,9 +77,9 @@ If Homebrew is installed in a user directory and FileVault is enabled for this u
 
 h3. Using @sudo@ and fixing permissions
 
-Running Homebrew or installed programs as @sudo@ may cause permission problems.  Please try reinstalling problematic formulae without using @sudo@.
+Running brew or installed programs as @sudo@ may cause permission problems.  Please try reinstalling problematic formulae without using @sudo@.
 
-Regardless, you might have still broken your permissions somehow. Fix them by running `sudo chown -R $USER /usr/local`.
+Regardless, you might have still broken your permissions somehow. Fix them by running @sudo chown -R $USER `brew --prefix`@.
 
 h3. `launchd`/`launchctl` errors
 
