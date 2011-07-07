@@ -1,9 +1,9 @@
 On a fresh OS X installation there are three empty directories:
 
 <pre>
-/Library/Ruby
-/Library/Python
-/Library/Perl
+/Cellar/Ruby
+/Cellar/Python
+/Cellar/Perl
 </pre>
 
 When you @gem install@, @cpan -i@ or @easy_install@ stuff gets installed to these directories in a nicely segregated fashion similar to Homebrew.
