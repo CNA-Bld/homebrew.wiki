@@ -36,7 +36,8 @@ First check that eg. rubygems doesn't provide the bindings already.
 
 If not, then put bindings in the formula they bind to. This is more useful to people. Just install the stuff! Having to faff around with foo-ruby foo-perl etc. sucks.
 
-h1. <a name="Niche_Stuff">Niche Stuff</a>
+<a name="Niche_Stuff"></a>
+h1. Niche Stuff
 
 The software in question must be 1) maintained 2) known 3) used and 4) have a homepage.
 
