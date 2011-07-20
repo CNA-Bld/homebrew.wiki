@@ -2,9 +2,11 @@ Our installation script installs Homebrew to @/usr/local@. It is very careful an
 
 @ruby -e "$(curl -fsSL https://raw.github.com/gist/323731)"@
 
-You will also need to "install Xcode":http://developer.apple.com/technologies/xcode.html before many (but not all) of the formula can be installed.
+You will also need to "install Xcode":http://itunes.apple.com/us/app/xcode/id448457090 [1] before many (but not all) of the formula can be installed.
 
 The rest of this wiki is not required reading.
+
+fn1. Installing via the App Store only works for Lion users. For other versions of Mac OS X, "see here":http://developer.apple.com/technologies/xcode.html.
 
 h1. Requirements
 
