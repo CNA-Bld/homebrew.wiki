@@ -1,5 +1,7 @@
 Crisis averted, right?
 
+ * Even if XCode is still free, it would be a good idea to have alternative tools and be able to bootstrap the CC toolchain (ColinHebert)
+
 <strike>Since Xcode is no longer free not updatable for free till Lion, but Homebrew is, we need a way to provide the CC toolchain to Homebrew users without them having to pay (no cost arguments here please).</strike>
 
 Tools we need:
