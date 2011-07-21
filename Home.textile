@@ -2,7 +2,7 @@ Homebrew is the easiest and most flexible way to install the UNIX tools Apple di
 
 The [[installation instructions|Installation]] will get you started.
 
-After that, learn more with @brew help@ or @man brew@.
+After that, learn more with @brew help@, @man brew@ or the [[FAQ]].
 
 h2. Important Considerations
 
