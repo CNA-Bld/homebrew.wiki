@@ -10,9 +10,9 @@ fn1. Installing via the App Store only works for Lion users. For other versions 
 
 h1. Requirements
 
-* An Intel CPU[2]
+* An Intel CPU [2]
 * OS X 10.5 or higher
-* "Xcode":https://connect.apple.com *with X11*[3]
+* "Xcode":https://connect.apple.com *with X11* [3]
 * "Java Developer Update":https://connect.apple.com [4]
 
 fn2. Not all brews have CPU or OS requirements, but you can assume you will have trouble if you don't conform. Also, you can find PowerPC and Tiger branches from other users in the fork tree. See [[Interesting Branches]].
