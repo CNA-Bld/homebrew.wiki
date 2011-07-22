@@ -6,7 +6,7 @@ You will also need to "install Xcode":http://itunes.apple.com/us/app/xcode/id448
 
 The rest of this wiki is not required reading.
 
-fn1. Installing via the App Store only works for Lion users. For other versions of Mac OS X, "see here":http://developer.apple.com/technologies/xcode.html. If you do install via the App Store, you will need to run the "Xcode Installer" app that is placed in /Applications.
+fn1. Installing via the App Store only works for Lion users. For other versions of Mac OS X, "see here":http://developer.apple.com/technologies/xcode.html. If you do install via the App Store, you will need to run the "Xcode Installer" app that is placed in @/Applications@.
 
 h1. Requirements
 
