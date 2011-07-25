@@ -1,4 +1,4 @@
-will:~$ brew install macvim --no-icons
+<pre>will:~$ brew install macvim --no-icons
 ==> Downloading https://github.com/b4winckler/macvim/tarball/snapshot-57
 File already downloaded and cached to /Users/will/Library/Caches/Homebrew
 ==> ./configure --with-macsdk=10.6 --with-features=huge --with-macarchs=x86_64 --enable-perlinterp --enable-pythoninterp --enable-rubyinterp --enable-tclinterp
@@ -58,4 +58,4 @@ Please report this bug: https://github.com/mxcl/homebrew/wiki/new-issue
 Also try:
   `brew doctor` to check your setup for common problems.
   `brew missing` to check installed packages for missing deps.
-will:~$ 
+will:~$ </pre>
