@@ -10,7 +10,7 @@ When you @gem install@, @cpan -i@ or @easy_install@ stuff gets installed to thes
 
 These directories start empty — **you are meant to fill them with your stuff and not worry about it**.
 
-On fresh OS X installing to these three directories *doesn't* require sudo. *Please note that since Lion these directories are no longer staff-group writable. As yet we are not sure what to suggest as a fix.*
+On fresh OS X installing to these three directories *doesn't* require sudo. __Please note that since Lion these directories are no longer staff-group writable. As yet we are not sure what to suggest as an alternative.__
 
 h3. So why was I using sudo?
 
@@ -43,6 +43,8 @@ Just install everything into the Homebrew prefix like this:
 @echo "export GEM_HOME='$(brew --prefix)'" >> ~/.bashrc@
 
 h2. It doesn't work! I get some "permissions" error when I try to install stuff!
+
+__Note, maybe you shouldn't do this on Lion, since Apple have decided it is not a good default.__
 
 If you ever did a @sudo gem@, etc. before then a lot of files will have been created chown root. Fix with:
 
