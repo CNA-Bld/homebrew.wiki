@@ -1,0 +1,57 @@
+h2. How do I update my local packages?
+
+First update the formulas and homebrew itself:
+<pre>brew update</pre> 
+
+Afterwards install newer versions of updated packages with:
+<pre>brew install $(brew outdated)</pre>
+
+or upgrade all formulas with:
+<pre>brew upgrade</pre>
+
+You can find out what changed by:
+
+<pre>cd `brew --prefix`
+git remote add origin https://github.com/mxcl/homebrew.git
+git fetch origin
+git diff HEAD..origin/master --summary</pre>
+
+h2. Having trouble running brew update after a fresh install?
+
+See [[https://github.com/mxcl/homebrew/issues/5128]]
+
+h2. Where does stuff get downloaded?
+
+<pre>`brew --cache`</pre>
+
+Which is usually: @~/Library/Caches/Homebrew@
+
+h2. My GUI .apps don't find /usr/local/bin utilities!
+
+GUI apps on OS X don't have @/usr/local/bin@ in their @PATH@ by default. You fix this by following these instructions: [[http://developer.apple.com/library/mac/#qa/qa1067/_index.html]].
+
+*Note* that you should put @/usr/local/bin@ *after* @/usr/bin@ because some programs will expect to get the system version of eg. @ruby@, and break if they get the newer Homebrew version.
+
+h2. How do I contribute to Homebrew?
+
+See the [[Formula Cookbook]].
+
+h2. bad interpreter: /usr/bin/ruby^M: no such file or directory
+
+You cloned with git, and your git configuration is set to use Windows line endings. Don't do that.
+
+h2. bad interpreter: /usr/bin/ruby
+
+You don't have a @/usr/bin/ruby@ or it is not executable. It's not recommended to let this persist, you'd be surprised how many .apps, tools and scripts expect your OS X provided files and directories to be *unmodified* since OS X was installed.
+
+h2. Why are you compiling everything?
+
+Projects distribute source tarballs, generally, but if they provide a good binary, we’ll use it. Though we don’t always, because Homebrew is about *homebrewing*, it’s half the point that you can just @brew edit foo@ and change how the formula is compiled to your own specification.
+
+h2. How do I get a formula from someone else's branch?
+
+<pre>gem install github
+cd $(brew --prefix)
+github pull someone_else</pre>
+
+@someone_else@ is the github username. It assumes a branch named master, if you want a different branch then do @github pull someone_else/branch_name@.
