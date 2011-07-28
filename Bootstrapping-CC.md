@@ -15,7 +15,7 @@ Which GCC?
 ==========
 LLVM or GCC 4.2 or GCC 4.5 or gcc-apple-5666.3?
 
-Homebrew as a policy doesn't dupe, because it's a PITA to support. So deviating from what Apple provide would hurt us. So we should go with LLVM. 
+Homebrew as a policy doesn't dupe, because it's a PITA to support. So deviating from what Apple provides would hurt us. So we should go with LLVM. 
 
 But half of open source software has LLVM compile issues.  So we should go with GCC. 
 
