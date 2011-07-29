@@ -10,7 +10,7 @@ You will also need to "install Xcode":http://itunes.apple.com/us/app/xcode/id448
 
 fn1. Installing via the App Store only works for Lion users. For other versions of Mac OS X, "see here":http://developer.apple.com/technologies/xcode.html. If you do install via the App Store, you will need to run the "Xcode Installer" app that is placed in @/Applications@.
 
-h1. Requirements
+h2. Requirements
 
 * An Intel CPU [2]
 * OS X 10.5 or higher
@@ -27,7 +27,7 @@ h2. Alternate Installs
 
 h3. Untar anywhere
 
-Just extract (or @git clone@) Homebrew where ever you want. Just avoid:
+Just extract (or @git clone@) Homebrew wherever you want. Just avoid:
 
 * Directories with spaces in them because build scripts are dumb and can't handle spaces.
 * @/sw@ and @/opt/local@ because build scripts get confused when Homebrew is there instead of Macports or Fink.
