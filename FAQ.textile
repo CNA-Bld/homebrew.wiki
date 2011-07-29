@@ -70,7 +70,7 @@ github pull someone_else</pre>
 
 @someone_else@ is the github username. It assumes a branch named master, if you want a different branch then do @github pull someone_else/branch_name@.
 
-h2. Why does Homebrew insist I install to @/usr/local@ with such vehemence?
+h2(#usrlocal). Why does Homebrew insist I install to @/usr/local@ with such vehemence?
 
 # *It's easier*<br><code>/usr/local/bin</code> is already in your <code>PATH</code>.
 # *It's easier*<br>Tons of build scripts break if their dependencies aren't in either <code>/usr</code> or <code>/usr/local</code>. We fix this for Homebrew formulae (although we don't always test for it), but you'll find that many RubyGems and Python setup scripts break which is something outside our control.
@@ -80,7 +80,7 @@ h2. Why does Homebrew insist I install to @/usr/local@ with such vehemence?
 
 It is not trivial to tell gem to look in non-standard directories for headers and dylibs. If you choose <code>/usr/local</code>, everything “just works!”
 
-h2. Why does Homebrew say sudo is bad?
+h2(#sudo). Why does Homebrew say sudo is bad?
 
 *tl;dr* Sudo is dangerous, and you installed TextMate.app without sudo anyway.
 
