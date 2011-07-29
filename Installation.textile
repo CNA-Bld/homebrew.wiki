@@ -1,10 +1,12 @@
-Our installation script installs Homebrew to @/usr/local@. It is very careful and prompts for confirmation before it does anything. Just paste this at a terminal prompt and press enter:
+Paste this at a terminal prompt:
 
 @ruby -e "$(curl -fsSL https://raw.github.com/gist/323731)"@
 
-You will also need to "install Xcode":http://itunes.apple.com/us/app/xcode/id448457090 [1] before many (but not all) of the formula can be installed.
+Read the script first if you like: https://gist.github.com/323731.
 
-The rest of this wiki is not required reading.
+The script installs Homebrew to @/usr/local@ so that [[you don’t need sudo|sudo]] when you @brew install@. It is a careful script, it can be run even if you have stuff installed to @/usr/local@ already. It tells you exactly what it will do before it does it too. And you have to confirm you like everything it will do before it starts.
+
+You will also need to "install Xcode":http://itunes.apple.com/us/app/xcode/id448457090 [1] before many (but not all) of the formula can be installed.
 
 fn1. Installing via the App Store only works for Lion users. For other versions of Mac OS X, "see here":http://developer.apple.com/technologies/xcode.html. If you do install via the App Store, you will need to run the "Xcode Installer" app that is placed in @/Applications@.
 
@@ -21,96 +23,23 @@ fn3. Homebrew itself does not depend on Xcode and not all formulae require Xcode
 
 fn4. Software that tries to build Java bindings (Subversion, Berkeley-DB, Cmake, etc.) require Apple's "Java Developer Update". The latest versions are "Update 10" for 10.5 and "Update 5" for 10.6.
 
-h1. We recommend you delete <code>/usr/local/include</code> and <code>/usr/local/lib</code>
+h2. Alternate Installs
 
-If you’ve ever installed stuff to @/usr/local@ or compiled your own version of something e.g. libxml, etc. then you may have trouble building some formula. We get a lot of bug reports that come down to this kind of thing because Homebrew can't stop gcc and other build tools from using these libraries. Before you install any formula we recommend you delete the contents of <code>/usr/local/include</code> and <code>/usr/local/lib</code>.
+h3. Untar anywhere
 
-If in doubt, don’t delete this stuff, but be aware that this may cause build issues.
+Just extract (or @git clone@) Homebrew where ever you want. Just avoid:
 
-h1. Location
+* Directories with spaces in them because build scripts are dumb and can't handle spaces.
+* @/sw@ and @/opt/local@ because build scripts get confused when Homebrew is there instead of Macports or Fink.
 
-You can put Homebrew anywhere, but some choices are better than others:
+However do yourself a favor and install to @/usr/local@. One of the reasons Homebrew just works relative to the competition is *because* we recommend installing to @/usr/local@. __Pick another prefix at your peril!__
 
-# *Avoid directories that contain spaces*<br>Homebrew tries to make this work, but some build scripts don't like spaces.
-# *Avoid <code>/opt/local</code> and <code>/sw</code>*<br>These directories are already used by MacPorts and Fink. Some tools and build scripts expect to find MacPorts or Fink there and get confused if something else is there instead.
-
-h2. Do yourself a favour and pick <code>/usr/local</code>
-
-# *It's easier*<br><code>/usr/local/bin</code> is already in your <code>PATH</code>.
-# *It's easier*<br>Tons of build scripts break if their dependencies aren't in either <code>/usr</code> or <code>/usr/local</code>. We fix this for Homebrew formulae (although we don't always test for it), but you'll find that many RubyGems and Python setup scripts break which is something outside our control.
-# *It's safe*<br>Apple has conformed to POSIX and left this directory for us. Which means there is no <code>/usr/local</code> directory by default, so there is no need to worry about messing up existing tools.
-
-<center><big style='color:red'><b>If you plan to install gems that depend on brews then save yourself a bunch of hassle and install to <code>/usr/local</code>!</b></big></center>
-
-It is not trivial to tell gem to look in non-standard directories for headers and dylibs. If you choose <code>/usr/local</code>, everything “just works!”
-
-h2. Installing to <code>/usr/local</code> for Developers
-
-Homebrew will happily coexist with any existing stuff you have installed in <code>/usr/local</code>.
-
-"This script":http://gist.github.com/323731 is the recommended way to install to <code>/usr/local</code>. It does a lot of checks, and makes the minimum of permissions changes to ensure you can brew without sudo.
-
-If you're the DIY sort and know what you are doing then you can just run this:
-
-<pre>sudo mkdir -p /usr/local
-sudo chown -R $USER /usr/local
-curl -Lsf http://github.com/mxcl/homebrew/tarball/master | tar xz --strip 1 -C/usr/local</pre>
-
-If you install via tarball and would like to track the upstream source repository via git after the fact you can do so easily. This works even if you chose to use brew to install git.
-<pre>brew install git</pre>
-Note you have to already have Git installed for these steps to work:
-
-<pre>git clone http://github.com/mxcl/homebrew.git /tmp/homebrew</pre>
-
-You should actually create a fork of the homebrew repository and maintain your own fork
-
-<pre>git clone http://github.com/YOURGITHUBUSERNAME/homebrew.git /tmp/homebrew</pre>
-
-Then:
-<pre>mv /tmp/homebrew/.git /usr/local/
-rm -rf /tmp/homebrew
-cd /usr/local
-git status</pre>
-
-h2. Installing anywhere else
-
-Just grab the master tarball and extract it *anywhere* you like. Homebrew is self-contained and will install its brews into its extracted directory. Just make sure you add the bin directory to your <code>PATH</code>, or always call the brew tool via its full path.
-
-h1(#sudo). Sudo
-
-*tl;dr* Sudo is dangerous, and you installed TextMate.app without sudo anyway.
-
-Homebrew is designed to work without using sudo. You can decide to use it but we strongly recommend not to do so. If you have used sudo and run into a bug then it is likely to be the cause. Please don't file a bug report unless you can reproduce it after reinstalling Homebrew from scratch without using sudo.
-
-You should only ever sudo a tool you trust. Of course, you can trust Homebrew ;) But do you trust the multi-megabyte Makefile that Homebrew runs? Developers often understand C++ far better than they understand make syntax. It's too high a risk to sudo such stuff. It could break your base system, or alter it subtly.
-
-And indeed, I have seen some build scripts try to modify <code>/usr</code> even when the prefix was specified as something else entirely.
-
-Did you <code>chown root /Applications/TextMate.app</code>? Probably not. So is it that important to <code>chown root wget</code>?
-
-
-h1. Uninstallation
-
-<pre>
-cd `brew --prefix`
-rm -rf Cellar
-brew prune
-rm `git ls-files`
-rm -r Library/Homebrew Library/Aliases Library/Formula Library/Contributions
-rm -rf .git
-rm -rf ~/Library/Caches/Homebrew
-</pre>
-
-*DON’T JUST RUN THAT WITHOUT UNDERSTANDING IT AND CHECKING IT’S OK FIRST!*
-
-It is worth noting that if you installed somewhere like <code>/usr/local</code> then these uninstallation steps will leave that directory exactly like it was before Homebrew was installed. Unless you manually (i.e., without brew) added new stuff there, in which case those things will still be there too.
-
-h1. Alternate Installation Styles
+h3. Untar anywhere and then symlink the @brew@ command elsewhere
 
 You can also install Homebrew into e.g. <code>~/Developer</code> (or <code>~/.homebrew</code>) and then symlink the brew command into <code>/usr/local/bin</code>.
 
-Everything will install into </code>~/Developer</code>, but your brew command is still in the path. *NOTE* that Homebrew will still need to create symlinks into <code>/usr/local</code> or nothing will work! But formula are installed to <code>~/Developer/Cellar</code>.
+Everything will install into </code>~/Developer</code>, but your brew command is still in the path. *NOTE* that Homebrew will still need to create symlinks into <code>/usr/local</code> or nothing will work! But the actual files are installed to <code>~/Developer/Cellar</code>.
 
-h1. Multiple installations
+h3. Multiple installations
 
 Create a Homebrew installation wherever you extract the tarball. Whichever brew command is called is where the packages will be installed. You can use this as you see fit, e.g. a system set of libs in <code>/usr/local</code> and tweaked formulae for development in <code>~/homebrew</code>.
