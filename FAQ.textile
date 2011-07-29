@@ -16,9 +16,23 @@ git remote add origin https://github.com/mxcl/homebrew.git
 git fetch origin
 git diff HEAD..origin/master --summary</pre>
 
-h2. Having trouble running brew update after a fresh install?
+h2. How do I uninstall Homebrew?
 
-See [[https://github.com/mxcl/homebrew/issues/5128]]
+Generally just delete the directory Homebrew is in. If you installed to @/usr/local@ then you may prefer the following steps:
+
+<pre>
+cd `brew --prefix`
+rm -rf Cellar
+brew prune
+rm `git ls-files`
+rm -r Library/Homebrew Library/Aliases Library/Formula Library/Contributions
+rm -rf .git
+rm -rf ~/Library/Caches/Homebrew
+</pre>
+
+*DON’T JUST RUN THAT WITHOUT UNDERSTANDING IT AND CHECKING IT’S OK FIRST!*
+
+It is worth noting that if you installed somewhere like @/usr/local@ then these uninstallation steps will leave that directory exactly like it was before Homebrew was installed. Unless you manually (i.e., without brew) added new stuff there, in which case those things will still be there too.
 
 h2. Where does stuff get downloaded?
 
