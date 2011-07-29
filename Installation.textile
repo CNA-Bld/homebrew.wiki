@@ -2,9 +2,9 @@ Paste this at a terminal prompt:
 
 @ruby -e "$(curl -fsSL https://raw.github.com/gist/323731)"@
 
-Read the script first if you like: https://gist.github.com/323731.
+"Read the script first if you like":https://gist.github.com/323731.
 
-The script installs Homebrew to @/usr/local@ so that [[you don’t need sudo|sudo]] when you @brew install@. It is a careful script, it can be run even if you have stuff installed to @/usr/local@ already. It tells you exactly what it will do before it does it too. And you have to confirm you like everything it will do before it starts.
+The script installs Homebrew to @/usr/local@ so that [[you don’t need sudo|FAQ#sudo]] when you @brew install@. It is a careful script, it can be run even if you have stuff installed to @/usr/local@ already. It tells you exactly what it will do before it does it too. And you have to confirm you like everything it will do before it starts.
 
 You will also need to "install Xcode":http://itunes.apple.com/us/app/xcode/id448457090 [1] before many (but not all) of the formula can be installed.
 
