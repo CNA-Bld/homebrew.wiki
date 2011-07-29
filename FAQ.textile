@@ -55,3 +55,25 @@ cd $(brew --prefix)
 github pull someone_else</pre>
 
 @someone_else@ is the github username. It assumes a branch named master, if you want a different branch then do @github pull someone_else/branch_name@.
+
+h2. Why does Homebrew insist I install to @/usr/local@ with such vehemence?
+
+# *It's easier*<br><code>/usr/local/bin</code> is already in your <code>PATH</code>.
+# *It's easier*<br>Tons of build scripts break if their dependencies aren't in either <code>/usr</code> or <code>/usr/local</code>. We fix this for Homebrew formulae (although we don't always test for it), but you'll find that many RubyGems and Python setup scripts break which is something outside our control.
+# *It's safe*<br>Apple has conformed to POSIX and left this directory for us. Which means there is no <code>/usr/local</code> directory by default, so there is no need to worry about messing up existing tools.
+
+<center><big style='color:red'><b>If you plan to install gems that depend on brews then save yourself a bunch of hassle and install to <code>/usr/local</code>!</b></big></center>
+
+It is not trivial to tell gem to look in non-standard directories for headers and dylibs. If you choose <code>/usr/local</code>, everything “just works!”
+
+h2. Why does Homebrew say sudo is bad?
+
+*tl;dr* Sudo is dangerous, and you installed TextMate.app without sudo anyway.
+
+Homebrew is designed to work without using sudo. You can decide to use it but we strongly recommend not to do so. If you have used sudo and run into a bug then it is likely to be the cause. Please don't file a bug report unless you can reproduce it after reinstalling Homebrew from scratch without using sudo.
+
+You should only ever sudo a tool you trust. Of course, you can trust Homebrew ;) But do you trust the multi-megabyte Makefile that Homebrew runs? Developers often understand C++ far better than they understand make syntax. It's too high a risk to sudo such stuff. It could break your base system, or alter it subtly.
+
+And indeed, we’ve seen some build scripts try to modify <code>/usr</code> even when the prefix was specified as something else entirely.
+
+Did you <code>chown root /Applications/TextMate.app</code>? Probably not. So is it that important to <code>chown root wget</code>?
