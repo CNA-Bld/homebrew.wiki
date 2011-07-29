@@ -1,6 +1,6 @@
 Paste this at a terminal prompt:
 
-@ruby -e "$(curl -fsSL https://raw.github.com/gist/323731)"@
+@/usr/bin/ruby -e "$(curl -fsSL https://raw.github.com/gist/323731)"@
 
 "Read the script first if you like":https://gist.github.com/323731.
 
