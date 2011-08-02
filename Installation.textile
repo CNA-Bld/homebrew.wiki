@@ -43,3 +43,5 @@ Everything will install into </code>~/Developer</code>, but your brew command is
 h3. Multiple installations
 
 Create a Homebrew installation wherever you extract the tarball. Whichever brew command is called is where the packages will be installed. You can use this as you see fit, e.g. a system set of libs in <code>/usr/local</code> and tweaked formulae for development in <code>~/homebrew</code>.
+
+Let's say you are developing an app that must distribute Taglib. Add Homebrew as a git submodule for your project and then make Xcode `$PROJECT_ROOT/homebrew/bin/brew install taglib` as part of the build process. This way you can easily build Taglib, tweak its build options as you like (`brew edit taglib`) and let the Homebrew community worry about keeping Taglib up to date for you.
