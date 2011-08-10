@@ -88,3 +88,38 @@ clang.pkg
 gcc4.2.pkg
 llvm-gcc4.2.pkg
 </pre>
+
+h2. Update by cr0t (testing results):
+
+Additionally to packages listed above I had to install staff listed below:
+
+<pre>
+DevSDK.pkg     # contains crt1.10.5.o and crt1.10.6.o which is needed for C compiler
+MacOSX10.6.pkg # without this package
+MacOSX10.7.pkg # and this it also can be worked, but I've installed them when searching for crt library
+</pre>
+
+After that I tested my cutted XCode installation on nmap homebrew formula:
+
+<pre>
+bender:bin $ brew remove nmap
+Uninstalling /usr/local/Cellar/nmap/5.51...
+bender:bin $ brew install nmap
+Warning: Xcode is not installed! Builds may fail!
+==> Downloading http://nmap.org/dist/nmap-5.51.tar.bz2
+File already downloaded in /Users/cr0t/Library/Caches/Homebrew
+==> ./configure --prefix=/usr/local/Cellar/nmap/5.51 --without-zenmap
+==> make
+==> make install
+/usr/local/Cellar/nmap/5.51: 283 files, 13M, built in 2.9 minutes
+bender:bin $ which nmap
+/usr/local/bin/nmap
+bender:bin $ nmap -v
+
+Starting Nmap 5.51 ( http://nmap.org ) at 2011-08-10 17:41 VOLST
+Read data files from: /usr/local/Cellar/nmap/5.51/share/nmap
+WARNING: No targets were specified, so 0 hosts scanned.
+Nmap done: 0 IP addresses (0 hosts up) scanned in 0.06 seconds
+</pre>
+
+It compiled and installed successfully.
