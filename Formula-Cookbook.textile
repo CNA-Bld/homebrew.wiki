@@ -1,6 +1,6 @@
 h1. Formula Cookbook
 
-Making formula is easy. Just `brew create URL` and then `brew install FOO`. If you want mxcl/master to merge your new formula then you should read the rest of this document because we want your formula to be awesome, and the cookbook will tell you how.
+Making formula is easy. Just @brew create URL@ and then @brew install FOO@. If you want mxcl/master to merge your new formula then you should read the rest of this document because we want your formula to be awesome, and the cookbook will tell you how.
 
 h2. Terminology
 
@@ -8,7 +8,17 @@ h2. Terminology
 | Keg | The installation prefix of a Formula | /usr/local/Cellar/foo/0.1 |
 | Cellar | All kegs are installed in here | /usr/local/Cellar |
 
+h2. Homebrew: An Introduction
+
+Did you see @/usr/local/.git@? Homebrew is built on Git (as long as you did @brew update@ at least once). This means you can just do your work in /usr/local and merge in upstream updates as you go.
+
+Homebrew installs to the @Cellar@, it then symlinks some of the installation into @/usr/local@ so that other programs can see what's going on. We suggest you @ls@ a few of the kegs in your Cellar to see how it is all arranged.
+
+Packages are installed by the instructions in Formula. The formula are all in @/usr/local/Library/Formula@. Check some out. You can view any formula at anytime with eg. @brew edit wget@.
+
 h2. Basic Instructions
+
+Ensure you've run `brew update` at least once ever before you start. This will turn your homebrew prefix into a git repository. Homebrew is built on top of Git you know.
 
 Before contributing, check that the package you are about to create isn't waiting to be merged by doing a search at the "issue tracker":http://github.com/mxcl/homebrew/issues.
 
