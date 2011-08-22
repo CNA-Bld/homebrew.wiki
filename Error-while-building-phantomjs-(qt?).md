@@ -12,8 +12,10 @@ make[2]: *** [.obj/release-shared/qcocoapanel_mac.o] Error 1
 make[2]: *** Waiting for unfinished jobs....
 make[1]: *** [release] Error 2
 make: *** [sub-gui-make_default-ordered] Error 2
+
 ==> Exit Status: 2
 http://github.com/mxcl/homebrew/blob/master/Library/Formula/qt.rb#L69
+
 ==> Environment
 HOMEBREW_VERSION: 0.8
 HEAD: 670a84d5f88efd5b18882052d0a342b6ef1107a2
@@ -32,6 +34,7 @@ GCC-4.2: build 5666
 LLVM: build 2335 
 MacPorts or Fink? false
 X11 installed? true
+
 ==> Build Flags
 CC: /usr/bin/cc => /usr/llvm-gcc-4.2/bin/llvm-gcc-4.2
 CXX: /usr/bin/c++ => /usr/llvm-gcc-4.2/bin/llvm-g++-4.2
