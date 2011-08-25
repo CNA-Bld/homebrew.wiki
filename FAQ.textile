@@ -62,6 +62,23 @@ h2. Why are you compiling everything?
 
 Projects distribute source tarballs, generally, but if they provide a good binary, we’ll use it. Though we don’t always, because Homebrew is about *homebrewing*, it’s half the point that you can just @brew edit foo@ and change how the formula is compiled to your own specification.
 
+Homebrew does provide pre-compiled versions for some formula that take a long time to compile (such as Qt which can take many hours to build). These pre-compiled versions are referred to as *bottles* and are available at:
+
+<pre><code>https://sourceforge.net/projects/machomebrew/files</code></pre>
+
+If available, bottled binaries will be used by default except under the following conditions:
+
+  * Options were passed to the the install command. I.E. <code>brew install foo</code> will use a bottled version of foo, but <code>brew install foo --enable-bar</code> will trigger a source build.
+
+  * The <code>--build-from-source</code> option is invoked.
+
+  * The environment variable <code>HOMEBREW_BUILD_FROM_SOURCE</code> is set.
+
+  * The machine is not running OS X 10.7.x as all bottled builds are generated on Lion.
+
+In order to completely disable bottled builds, simply add a value for the environment variable <code>HOMEBREW_BUILD_FROM_SOURCE</code> to your profile.
+
+
 h2. How do I get a formula from someone else's branch?
 
 <pre>gem install github
