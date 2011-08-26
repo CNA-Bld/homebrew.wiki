@@ -1,20 +1,16 @@
 h2. How do I update my local packages?
 
-First update the formulas and homebrew itself:
-<pre>brew update</pre> 
+First update the formula and Homebrew itself:
+<pre>brew update</pre>
 
-Afterwards install newer versions of updated packages with:
-<pre>brew install $(brew outdated)</pre>
+You can now find out what is outdated with:
+<pre>brew outdated</pre>
 
-or upgrade all formulas with:
+Upgrade everything with:
 <pre>brew upgrade</pre>
 
-You can find out what changed by:
-
-<pre>cd `brew --prefix`
-git remote add origin https://github.com/mxcl/homebrew.git
-git fetch origin
-git diff HEAD..origin/master --summary</pre>
+Or specific formula with:
+<pre>brew upgrade foo</pre>
 
 h2. How do I uninstall Homebrew?
 
