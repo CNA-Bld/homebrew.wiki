@@ -12,25 +12,18 @@ h2. Checklist
 
 Launchctl issues? Skip to the end of the page.
 
-
 h2. Open A New Issue
 
-If you promise you've done *all of the above* then:
+If you've done *all of the above* then:
 
 # "Gist":https://gist.github.com/ your <code>brew install -v $FORMULA</code> output
-# "Gist":https://gist.github.com/ your <code>brew doctor</code> output
-# "file an issue":https://github.com/mxcl/homebrew/issues with all of this information.
+# "File an issue":https://github.com/mxcl/homebrew/issues linking to the gist and noting any @brew doctor@ output.
 
 An easy way to capture all the output of <code>brew install -v</code> is:
 
 ```bash
 brew install -v $FORMULA 2>&1 | pbcopy
 ```
-
-h3. Don't be tricksies!
-
-If we find out you didn't actually do *all the above* because you thought *you knew better* or you *really like sudo*, then you give us permission to *tell your mother you're a mean person*.
-
 
 h2. The Finer Details…
 
