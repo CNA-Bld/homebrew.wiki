@@ -4,7 +4,6 @@ h2. Checklist
 * Did you <code>brew update</code>?
 * Did you <code>brew doctor</code>?
 * Are you running the latest stable version of "XCode":https://connect.apple.com?
-* Do you have X11 installed?
 * Have you installed the "Java Developer Update":https://connect.apple.com?
 * Have you completely removed Macports and/or Fink?
 * Do you need to <code>sudo chown -R $USER /usr/local</code> and <code>sudo chown -R $USER /usr/local/.git</code>?
@@ -37,10 +36,6 @@ Run the <code>brew doctor</code> command to do a sanity check on your configurat
 h3. Xcode version
 
 Newer beta (and older stable) versions of Xcode have issues with many formulae. Make sure you are running Apple's latest stable release for your version of OSX. Note that we support the latest versions of both Xcode 3 *and* 4.
-
-h3. X11
-
-We need X11 installed for a lot of formulas for the libraries it provides (e.g. @libpng@). If you don't have it installed, please do so from your OS X disc.
 
 h3. Java Developer Update
 
