@@ -7,7 +7,6 @@ h2. Checklist
 * Do you have X11 installed?
 * Have you installed the "Java Developer Update":https://connect.apple.com?
 * Have you completely removed Macports and/or Fink?
-* Did you install everything *without* <code>sudo</code>?
 * Do you need to <code>sudo chown -R $USER /usr/local</code> and <code>sudo chown -R $USER /usr/local/.git</code>?
 
 Launchctl issues? Skip to the end of the page.
@@ -70,7 +69,7 @@ If Homebrew is installed in a user directory and FileVault is enabled for this u
 
 h3. Using @sudo@ and fixing permissions
 
-Running brew or installed programs as @sudo@ may cause permission problems.  Please try reinstalling problematic formulae without using @sudo@.
+Running @brew install@ or installed programs as root may cause permission problems.  Please try reinstalling problematic formulae without using @sudo@.
 
 Regardless, you might have still broken your permissions somehow. Fix them by running @sudo chown -R $USER `brew --prefix`@.
 
