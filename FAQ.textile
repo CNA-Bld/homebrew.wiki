@@ -9,7 +9,7 @@ You can now find out what is outdated with:
 Upgrade everything with:
 <pre>brew upgrade</pre>
 
-Or specific formula with:
+Or upgrade a specific formula with:
 <pre>brew upgrade foo</pre>
 
 h2. How do I uninstall Homebrew?
