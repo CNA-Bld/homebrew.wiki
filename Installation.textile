@@ -36,6 +36,10 @@ Just extract (or @git clone@) Homebrew wherever you want. Just avoid:
 
 However do yourself a favor and install to @/usr/local@. One of the reasons Homebrew just works relative to the competition is *because* we recommend installing to @/usr/local@. __Pick another prefix at your peril!__
 
+Here's a one-liner:
+
+@mkdir homebrew && curl -L https://github.com/mxcl/homebrew/tarball/master | tar xz --strip 1 -C homebrew@
+
 h3. Untar anywhere and then symlink the @brew@ command elsewhere
 
 You can also install Homebrew into e.g. <code>~/Developer</code> (or <code>~/.homebrew</code>) and then symlink the brew command into <code>/usr/local/bin</code>.
