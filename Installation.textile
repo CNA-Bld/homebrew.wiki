@@ -32,7 +32,7 @@ Just extract [4] (or @git clone@) Homebrew wherever you want. Just avoid:
 
 However do yourself a favor and install to @/usr/local@. One of the reasons Homebrew just works relative to the competition is *because* we recommend installing to @/usr/local@. __Pick another prefix at your peril!__
 
-.fn4 Here's a one-liner:
+fn4. Here's a one-liner:
 
 @mkdir homebrew && curl -L https://github.com/mxcl/homebrew/tarball/master | tar xz --strip 1 -C homebrew@
 
