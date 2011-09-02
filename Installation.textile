@@ -8,35 +8,31 @@ _(Make sure to run this inside a stand-alone terminal, not something like Emacs 
 
 The script installs Homebrew to @/usr/local@ so that [[you don’t need sudo|FAQ#sudo]] when you @brew install@. It is a careful script, it can be run even if you have stuff installed to @/usr/local@ already. It tells you exactly what it will do before it does it too. And you have to confirm you like everything it will do before it starts.
 
-You will also need to "install Xcode":http://itunes.apple.com/us/app/xcode/id448457090 [1] before many (but not all) of the formula can be installed.
-
-fn1. Installing via the App Store only works for Lion users. For other versions of Mac OS X, "see here":http://connect.apple.com/. If you do install via the App Store, you will need to run the "Install Xcode" app that is placed in @/Applications@.
-
 h2. Requirements
 
-* An Intel CPU [2]
+* An Intel CPU [1]
 * OS X 10.5 or higher
-* "Xcode":https://connect.apple.com *with X11* [3]
-* "Java Developer Update":https://connect.apple.com [4]
+* "Xcode":http://itunes.apple.com/us/app/xcode/id448457090 *with X11* [2]
+* "Java Developer Update":https://connect.apple.com [3]
 
-fn2. Not all brews have CPU or OS requirements, but you can assume you will have trouble if you don't conform. Also, you can find PowerPC and Tiger branches from other users in the fork tree. See [[Interesting Branches]].
+fn1. Not all brews have CPU or OS requirements, but you can assume you will have trouble if you don't conform. Also, you can find PowerPC and Tiger branches from other users in the fork tree. See [[Interesting Branches]].
 
-fn3. Homebrew itself does not depend on Xcode and not all formulae require Xcode. Homebrew will still attempt to install formulae if Xcode is not installed; this is so people can create custom Homebrew installations, that e.g. only install binaries. The X11 components are automatically installed if you installed Xcode via the App Store.
+fn2. Homebrew itself does not depend on Xcode and not all formulae require Xcode. Homebrew will still attempt to install formulae if Xcode is not installed; this is so people can create custom Homebrew installations, that e.g. only install binaries. The X11 components are automatically installed if you installed Xcode via the App Store. If you are not on Lion you will have to register with "Apple Connect":http://connect.apple.com and then download Xcode. If you do install via the App Store, you will need to run the "Install Xcode" app that is placed in @/Applications@.
 
-fn4. Software that tries to build Java bindings (Subversion, Berkeley-DB, Cmake, etc.) require Apple's "Java Developer Update". The latest versions are "Update 10" for 10.5 and "Update 5" for 10.6.
+fn3. Software that tries to build Java bindings (Subversion, Berkeley-DB, Cmake, etc.) require Apple's "Java Developer Update". The latest versions are "Update 10" for 10.5 and "Update 5" for 10.6.
 
 h2. Alternate Installs
 
 h3. Untar anywhere
 
-Just extract (or @git clone@) Homebrew wherever you want. Just avoid:
+Just extract [4] (or @git clone@) Homebrew wherever you want. Just avoid:
 
 * Directories with spaces in them because build scripts are dumb and can't handle spaces.
 * @/sw@ and @/opt/local@ because build scripts get confused when Homebrew is there instead of Macports or Fink.
 
 However do yourself a favor and install to @/usr/local@. One of the reasons Homebrew just works relative to the competition is *because* we recommend installing to @/usr/local@. __Pick another prefix at your peril!__
 
-Here's a one-liner:
+.fn4 Here's a one-liner:
 
 @mkdir homebrew && curl -L https://github.com/mxcl/homebrew/tarball/master | tar xz --strip 1 -C homebrew@
 
