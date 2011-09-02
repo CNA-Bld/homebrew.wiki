@@ -56,6 +56,9 @@ Sometimes it might be necessary to hook into various parts of the installation p
 > i'm not an active homebrew contributor, but once people are working on the multiversion stuff, I'd really like to help out with the version constraint solver stuff if other folks deem it worth including. <br>
 > **--Cartazio**
 
+> +1! <br>
+> **--rweng**
+
 
 ----
 
