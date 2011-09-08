@@ -17,6 +17,8 @@ If you've done *all of the above* then:
 # "Gist":https://gist.github.com/ your <code>brew install -v $FORMULA</code> output
 # "File an issue":https://github.com/mxcl/homebrew/issues linking to the gist and noting any @brew doctor@ output.
 
+If you do not mention your @brew doctor@ output when you create the ticket we will take it as proof that you didn't read this paragraph and we *will mock you mercilessly!* Like seriously, do you have any idea how many tickets people file a day? Most of them sadly would be solved just be running `brew doctor`. PLEASE DON’T MAKE US CRY!
+
 An easy way to capture all the output of <code>brew install -v</code> is:
 
 ```bash
