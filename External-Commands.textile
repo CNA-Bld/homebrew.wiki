@@ -10,7 +10,7 @@ h1. Command Types
 
 External commands come in two flavors, Ruby commands and shell scripts.
 
-In both cases, the command file should be <code>+x</code> (executable) and live somewhere in your <code>$PATH</code>.
+In both cases, the command file should be <code>chmod +x</code> (executable) and live somewhere in your <code>$PATH</code>.
 
 Internally, Homebrew finds commands with <code>/usr/bin/which</code>.
 
@@ -27,9 +27,9 @@ A shell script for an command named <code>foo</code> should be named <code>brew-
 | *Variable*  | *Description* |
 | HOMEBREW_CACHE | Where Homebrew caches downloaded tarballs to, typically <code>~/Library/Caches/Homebrew</code>. |
 | HOMEBREW_CELLAR | The location of the Homebrew Cellar, where software is built to. |
-| HOMEBREW_LIBRARY_PATH | The folder containing Homebrew's own application code. |
+| HOMEBREW_LIBRARY_PATH | The directory containing Homebrew's own application code. |
 | HOMEBREW_PREFIX | Where Homebrew installs software to, usually <code>/usr/local</code>. |
-| HOMEBREW_REPOSITORY | If installed from a Git clone, the repo folder. (That is, where Homebrew's <code>.git</code> folder lives.) |
+| HOMEBREW_REPOSITORY | If installed from a Git clone, the repo directory. (That is, where Homebrew's <code>.git</code> directory lives.) |
 
 Note that the script itself can use any suitable <code>#!</code> line, so an external "shell script" can be written for sh, bash, Ruby, or anything else.
 
