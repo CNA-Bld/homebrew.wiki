@@ -35,7 +35,7 @@ Note that the script itself can use any suitable <code>#!</code> line, so an ext
 
 h1. Examples
 
-Homebrew comes with some sample commands in <code>Library/Contributions/examples</code>.
+Homebrew comes with some sample commands in <code>Library/Contributions/examples</code>. They are documented in the "External Commands Manual":https://github.com/mxcl/homebrew/wiki/External-Commands-Manual.
 
 h1. User-submitted commands
 
