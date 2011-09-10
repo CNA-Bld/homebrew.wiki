@@ -49,7 +49,7 @@ A shell script for an command named `foo` should be named `brew-foo`. This file 
 Note that the script itself can use any suitable shebang (`#!`) line, so an external “shell script” can be written for sh, bash, Ruby, or anything else.
 
 ## EXAMPLE COMMANDS
-Some example commands ship with Homebrew and are enabled by default. You can list them by doing
+Some example external commands ship with Homebrew and are enabled by default. You can list them by doing
 
     $ ls `brew --repository`/Library/Contributions/examples
 
@@ -100,7 +100,8 @@ Some commands in the example commands directory are documented in the `brew`(1) 
 >Unpack the source code of `<formulae>` for inspection. Formulae archives will be extracted to subdirectories inside the current working directory or a directory specified by `--destdir`.
   
 ## USER-SUBMITTED COMMANDS
-*NOTE:* These commands are largely untested, and as always, be careful about running untested code on your machine.
+These commands have been contributed by Homebrew users, but are not included in the main Homebrew repository, nor are they installed by the installer script.
+*NOTE:* They are largely untested, and as always, be careful about running untested code on your machine.
 
 ### brew-more
 >Scrapes a formula's homepage to get more information: [https://gist.github.com/475200](https://gist.github.com/475200)
