@@ -100,8 +100,8 @@ Some commands in the example commands directory are documented in the `brew`(1) 
 >Unpack the source code of `<formulae>` for inspection. Formulae archives will be extracted to subdirectories inside the current working directory or a directory specified by `--destdir`.
   
 ## USER-SUBMITTED COMMANDS
-These commands have been contributed by Homebrew users, but are not included in the main Homebrew repository, nor are they installed by the installer script.
-*NOTE:* They are largely untested, and as always, be careful about running untested code on your machine.
+These commands have been contributed by Homebrew users but are not included in the main Homebrew repository, nor are they installed by the installer script. You can install them manually, as outlined above.
+>*NOTE:* They are largely untested, and as always, be careful about running untested code on your machine.
 
 ### brew-more
 >Scrapes a formula's homepage to get more information: [https://gist.github.com/475200](https://gist.github.com/475200)
