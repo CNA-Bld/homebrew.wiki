@@ -2,7 +2,7 @@ Some example commands ship with Homebrew and are enabled by default. You can lis
 
     $ ls `brew --repository`/Library/Contributions/examples
 
-Some commands in the example commands directory are documented in the `brew`(1) man page. For documentation on the `man`, `missing`, `server`, and `which` commands, see `man brew`.
+Some commands in the example commands directory are documented in the `brew`(1) man page. For documentation on the `missing`, `server`, and `which` commands, see `man brew`.
 
 ## USAGE
 `brew` command [options] [formula]
@@ -37,6 +37,16 @@ List all installed formulae that are not dependencies of other installed formula
 
 Link any Mac OS X applications (###.app) found in the kegs of installed formulae into ~/Applications.
 
+### `man [--verbose|-v] [--link|-l] [--server|-s]`
+
+[Re]generate man pages for Homebrew using `ronn`(1).
+
+If `--verbose` is passed, run `man brew` after generating man pages.
+
+If `--link` is passed, symlink generated man pages to `HOMEBREW_PREFIX/share/man`. This is useful when Homebrew is not installed directly into `/usr/local`.
+
+If `--server` is passed, start the `ronn`(1) test server.
+
 ### `pull <URLish> [--install]`
 
 Get a patch from a GitHub commit or pull request and apply it to Homebrew. <URLish> may be the URL of a GitHub commit or pull request, or the issue number of a pull request.
@@ -59,4 +69,4 @@ Unpack the source code of `<formulae>` for inspection. Formulae archives will be
 
 Homebrew Wiki: <http://wiki.github.com/mxcl/homebrew/>
 
-`brew`(1), `brew-man`(1), `grep`(1)
+`brew`(1), `grep`(1), `ronn`(1)
