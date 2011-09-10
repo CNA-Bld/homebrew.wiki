@@ -1,13 +1,60 @@
+# External Commands
+Homebrew, like Git, supports *external commands*. This lets you create new commands that can be run like:
+
+    $ `brew mycommand --option1 --option3 formula`
+
+without modifying Homebrew's internals.
+
+## COMMAND TYPES
+External commands come in two flavors: Ruby commands and shell scripts.
+
+In both cases, the command file should be `chmod +x` (executable) and live somewhere in `$PATH`.
+
+Internally, Homebrew finds commands with `which`(1).
+
+### RUBY COMMANDS
+An external command `foo` implemented as a Ruby command should be named `brew-foo.rb`. The command is executed by doing a `require` on the full pathname. As the command is `require`d, it has full access to the Homebrew "environment", i.e. all global variables and modules that any internal command has access to.
+
+The command may `Kernel.exit` with a status code if it needs to; if it doesn't explicitly exit then Homebrew will return 0.
+
+### SHELL SCRIPTS
+A shell script for an command named `foo` should be named `brew-foo`. This file will be run via `exec` with some Homebrew variables set as environmental variables, and passed any additional command-line arguments.
+
+<table>
+  <tr>
+    <td><strong>Variable</strong></td>
+    <td><strong>Description</strong></td>
+	</tr>
+  <tr>
+    <td>HOMEBREW_CACHE</td>
+		<td>Where Homebrew caches downloaded tarballs to, typically `~/Library/Caches/Homebrew`. </td>
+	</tr>
+  <tr>
+    <td>HOMEBREW_CELLAR</td>
+		<td>The location of the Homebrew Cellar, where software is staged.</td>
+  </tr>
+  <tr>
+    <td>HOMEBREW_LIBRARY_PATH</td>
+		<td>The directory containing Homebrew’s own application code.</td>
+	</tr>
+  <tr>
+    <td>HOMEBREW_PREFIX</td>
+		<td>Where Homebrew installs software to, usually `/usr/local`.</td>
+	</tr>
+  <tr>
+    <td>HOMEBREW_REPOSITORY</td>
+		<td>If installed from a Git clone, the repo directory (that is, where Homebrew’s `.git` directory lives).</td>
+  </tr>
+</table>
+
+Note that the script itself can use any suitable shebang (`#!`) line, so an external “shell script” can be written for sh, bash, Ruby, or anything else.
+
+## EXAMPLE COMMANDS
 Some example commands ship with Homebrew and are enabled by default. You can list them by doing
 
     $ ls `brew --repository`/Library/Contributions/examples
 
 Some commands in the example commands directory are documented in the `brew`(1) man page. For documentation on the `missing`, `server`, and `which` commands, see `man brew`.
-
-## USAGE
-`brew command [options] [formula]`
-
-## COMMANDS
 
 ### `bottle <formulae>`
 >Build a binary package (bottle) from the keg(s) of `<formulae>`.
@@ -52,9 +99,33 @@ Some commands in the example commands directory are documented in the `brew`(1) 
 
 ### `unpack [--destdir=path/to/extract/in] <formulae>`
 >Unpack the source code of `<formulae>` for inspection. Formulae archives will be extracted to subdirectories inside the current working directory or a directory specified by `--destdir`.
+  
+## USER-SUBMITTED COMMANDS
+*NOTE:* These commands are largely untested, and as always, be careful about running untested code on your machine.
+
+### brew-more
+>Scrapes a formula's homepage to get more information: [https://gist.github.com/475200](https://gist.github.com/475200)
+
+### brew-refresh
+>Does brew update followed by brew outdated: [https://gist.github.com/514247](https://gist.github.com/514247)
+
+### brew-rebase
+>Does a rebase on "brew update" instead of a merge: [https://gist.github.com/493669](https://gist.github.com/493669)
+
+### brew-services
+>Simple support to start formulas using launchctl, has out of the box support for any formula which defines `startup_plist` (e.g. mysql, postgres, redis u.v.m.): [https://gist.github.com/766293](https://gist.github.com/766293)
+
+### brew-gem and brew-pip
+>Install any gem pip package into a self-contained Homebrew cellar location
+>
+>[https://github.com/josh/brew-gem](https://github.com/josh/brew-gem), [https://github.com/josh/brew-pip](https://github.com/josh/brew-pip)
+>
+>*Note:* These can also be installed with `brew install brew-gem` and `brew install brew-pip`
+
+### brew-desc
+>Get short descriptions for Homebrew formulas or search formulas by description: [https://github.com/telemachus/brew-desc](https://github.com/telemachus/brew-desc)
 
 ## SEE ALSO
-
 Homebrew Wiki: <http://wiki.github.com/mxcl/homebrew/>
 
-`brew`(1), `grep`(1), [`ronn`(1)](http://rtomayko.github.com/ronn/)
+`brew`(1), `which`(1), `grep`(1), [`ronn`(1)](http://rtomayko.github.com/ronn/)
