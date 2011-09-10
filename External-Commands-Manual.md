@@ -57,4 +57,4 @@ Some commands in the example commands directory are documented in the `brew`(1) 
 
 Homebrew Wiki: <http://wiki.github.com/mxcl/homebrew/>
 
-`brew`(1), `grep`(1), `ronn`(1)
+`brew`(1), `grep`(1), [`ronn`(1)](http://rtomayko.github.com/ronn/)
