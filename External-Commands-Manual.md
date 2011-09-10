@@ -1,7 +1,7 @@
 # External Commands
 Homebrew, like Git, supports *external commands*. This lets you create new commands that can be run like:
 
-    $ `brew mycommand --option1 --option3 formula`
+    $ brew mycommand --option1 --option3 formula
 
 without modifying Homebrew's internals.
 
@@ -27,7 +27,7 @@ A shell script for an command named `foo` should be named `brew-foo`. This file 
 	</tr>
   <tr>
     <td>HOMEBREW_CACHE</td>
-		<td>Where Homebrew caches downloaded tarballs to, typically `~/Library/Caches/Homebrew`. </td>
+		<td>Where Homebrew caches downloaded tarballs to, typically <code>~/Library/Caches/Homebrew</code>. </td>
 	</tr>
   <tr>
     <td>HOMEBREW_CELLAR</td>
@@ -39,11 +39,11 @@ A shell script for an command named `foo` should be named `brew-foo`. This file 
 	</tr>
   <tr>
     <td>HOMEBREW_PREFIX</td>
-		<td>Where Homebrew installs software to, usually `/usr/local`.</td>
+		<td>Where Homebrew installs software to, usually <code>/usr/local</code>.</td>
 	</tr>
   <tr>
     <td>HOMEBREW_REPOSITORY</td>
-		<td>If installed from a Git clone, the repo directory (that is, where Homebrew’s `.git` directory lives).</td>
+		<td>If installed from a Git clone, the repo directory (i.e., where Homebrew’s <code>.git</code> directory lives).</td>
   </tr>
 </table>
 
