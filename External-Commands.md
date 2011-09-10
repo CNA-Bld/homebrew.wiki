@@ -101,6 +101,7 @@ Some commands in the example commands directory are documented in the `brew`(1) 
   
 ## USER-SUBMITTED COMMANDS
 These commands have been contributed by Homebrew users but are not included in the main Homebrew repository, nor are they installed by the installer script. You can install them manually, as outlined above.
+
 >*NOTE:* They are largely untested, and as always, be careful about running untested code on your machine.
 
 ### brew-more
