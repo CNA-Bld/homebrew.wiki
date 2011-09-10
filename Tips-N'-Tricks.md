@@ -38,7 +38,7 @@ Sometimes it's faster to download a file via means other than those strategies t
 mv the_tarball `brew --cache formula-name`
 ```
 
-You can also pre-cache the download by using the external command `brew fetch formula` which also displays the MD5. This can be useful for updating formulae to new versions.
+You can also pre-cache the download by using the command `brew fetch formula` which also displays the MD5. This can be useful for updating formulae to new versions.
 
 
 ## Using Homebrew behind a proxy
