@@ -1,4 +1,4 @@
-Homebrew is the easiest and most flexible way to install the UNIX tools Apple didn't include with OS X. 
+Homebrew is the easiest and most flexible way to install the UNIX tools Apple didn't include with OS X. 
 
 The [[installation instructions|Installation]] will get you started.
 
@@ -8,8 +8,8 @@ Note that version is not 1.0 yet. We may break some stuff and some things may be
 
 h2. Important Considerations
 
-* Homebrew doesn't install gems, etc., if you want them, you should read this: [[Gems, Eggs and Perl Modules]]
-* Homebrew doesn’t install most “dupes”, though we do package them separately in "adamv/homebrew-alt":https://github.com/adamv/homebrew-alt. Soon we’ll add tools to make it easier to get at formula in other repositories.
+* Homebrew doesn't install gems, eggs, etc.  If you want them, read: [[Gems, Eggs and Perl Modules]]
+* Homebrew doesn’t install most “dupes”, though we do package them separately in "adamv/homebrew-alt":https://github.com/adamv/homebrew-alt. Soon we’ll add tools to make it easier to get at formulae in other repositories.
 
 h2. Reporting Bugs
 
@@ -17,13 +17,19 @@ Your issue may be known or have a common solution. [[Please check here before fi
 
 h2. Contributing/Revising Formula
 
-Contributing to Homebrew is easy and encouraged. In essence: fork Homebrew, @brew create http://example.com/foo-0.1.tar.gz@, @git commit Library/Formula/foo.rb@, @git push@ and then "open a pull request":https://github.com/mxcl/homebrew/pulls.
+Contributing to Homebrew is easy and encouraged! 
 
-Having said this, please read the [[Formula Cookbook]] before you send the pull request or kittens may die[1].
+# fork Homebrew
+# @brew create http://example.com/foo-0.1.tar.gz@
+# @git commit Library/Formula/foo.rb@
+# @git push@
+# and then "open a pull request":https://github.com/mxcl/homebrew/pulls.
+
+Having said this, please read the [[Formula Cookbook]] before you send the pull request…or kittens may die[1].
 
 If Homebrew doesn’t have the version of the tool you need, @brew edit foo@ and fix it yourself!
 
-fn1. This statement is an empty threat, Homebrew does not kill kittens nor condone the killing of kittens.
+fn1. This statement is an empty threat. Homebrew neither engages in or condones the killing of kittens.
 
 h2. Arenas for Discussion
 
