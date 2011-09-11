@@ -126,6 +126,10 @@ These commands have been contributed by Homebrew users but are not included in t
 ### brew-desc
 >Get short descriptions for Homebrew formulas or search formulas by description: [https://github.com/telemachus/brew-desc](https://github.com/telemachus/brew-desc)
 
+### brew-growl
+
+>Get Growl notifications for Homebrew https://github.com/secondplanet/brew-growl
+
 ## SEE ALSO
 Homebrew Wiki: <http://wiki.github.com/mxcl/homebrew/>
 
