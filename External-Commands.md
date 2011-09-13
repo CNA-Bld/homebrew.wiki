@@ -96,8 +96,9 @@ Some commands in the example commands directory are documented in the `brew`(1) 
 ### `switch <formula> <version>`
 >Switch between installed versions of `<formula>`. If you have multiple versions of a formula installed, the standard `brew link` command will fail. `switch` tries to unlink all versions from `HOMEBREW_PREFIX`, then [re]links the requested version.
 
-### `unpack [--destdir=path/to/extract/in] <formulae>`
->Unpack the source code of `<formulae>` for inspection. Formulae archives will be extracted to subdirectories inside the current working directory or a directory specified by `--destdir`.
+### `unpack [--patch] [--destdir=path/to/extract/in] <formulae>`
+>Unpack the source code of `<formulae>` for inspection. Formulae archives will be extracted to subdirectories inside the current working directory or a directory specified by `--destdir`. If the `--patch` option is
+supplied, patches will also be downloaded and applied.
   
 ## USER-SUBMITTED COMMANDS
 These commands have been contributed by Homebrew users but are not included in the main Homebrew repository, nor are they installed by the installer script. You can install them manually, as outlined above.
