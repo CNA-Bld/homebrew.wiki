@@ -29,7 +29,7 @@ Having said this, please read the [[Formula Cookbook]] before you send the pull 
 
 If Homebrew doesn’t have the version of the tool you need, @brew edit foo@ and fix it yourself!
 
-fn1. This statement is an empty threat. Homebrew neither engages in or condones the killing of kittens.
+fn1. This statement is an empty threat. Homebrew neither engages in nor condones the killing of kittens.
 
 h2. Arenas for Discussion
 
