@@ -1,4 +1,4 @@
-Homebrew depends on having a relatively recent version of Xcode. This means 3.1.4 on Leopard and 3.2.x on Snow Leopard. Xcode comes with specific versions of `GCC` and `autotools`, as well as `LLVM`.
+Homebrew depends on having a relatively recent version of Xcode. This means 3.1.4 on Leopard and 3.2.x on Snow Leopard. Xcode comes with specific versions of `GCC` and `autotools`, as well as `LLVM-GCC` and `Clang`.
 
 Installing a custom version of `GCC` or `autotools` into the `$PATH` has the potential to break lots of compiles. So we stick to the Apple-provided compilers. There is an `LLVM` formula, but Homebrew (no longer) uses LLVM by default for compiles.
 
