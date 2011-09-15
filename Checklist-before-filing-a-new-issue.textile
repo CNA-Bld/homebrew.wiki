@@ -7,6 +7,7 @@ h2. Checklist
 * Have you installed the "Java Developer Update":https://connect.apple.com?
 * Have you completely removed Macports and/or Fink?
 * Do you need to <code>sudo chown -R $USER /usr/local</code> and <code>sudo chown -R $USER /usr/local/.git</code>?
+* Did you run <code>git reset --hard FETCH_HEAD</code>? (This is especially something to think about if you have tons of untracked and modified files that you didn't not intentionally create or modify and following suggestions in <code>brew doctor</code> did not help.)
 
 Launchctl issues? Skip to the end of the page.
 
