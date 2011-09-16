@@ -7,9 +7,7 @@ h2. Checklist
 * Have you installed the "Java Developer Update":https://connect.apple.com?
 * Have you completely removed Macports and/or Fink?
 * Do you need to <code>sudo chown -R $USER /usr/local</code> and <code>sudo chown -R $USER /usr/local/.git</code>?
-* Did you run <code>git reset --hard FETCH_HEAD</code>? (This is especially something to think about if you have tons of untracked and modified files that you didn't not intentionally create or modify and following suggestions in <code>brew doctor</code> did not help.)
-
-Launchctl issues? Skip to the end of the page.
+* Did you read through the "Common Problems":https://github.com/mxcl/homebrew/wiki/Common-Problems page?
 
 h2. Open A New Issue
 
@@ -70,14 +68,3 @@ h3. Using @sudo@ and fixing permissions
 Running @brew install@ or installed programs as root may cause permission problems.  Please try reinstalling problematic formulae without using @sudo@.
 
 Regardless, you might have still broken your permissions somehow. Fix them by running @sudo chown -R $USER `brew --prefix`@.
-
-h3. `launchd`/`launchctl` errors
-
-Formulae that include @launchd@ plist files often include instructions for loading them via @launchctl@. However, sometimes @launchctl@ doesn't play nice with iTerm (and possibly other terminal emulators), resulting in an error similar to this:
-
-```bash
-Bug: launchctl.c:2325 (23930):13: (dbfd = open(g_job_overrides_db_path, [...]
-launch_msg(): Socket is not connected
-```
-
-In most cases, the solution is to use Terminal.app to run the <code>launchctl</code> command.
