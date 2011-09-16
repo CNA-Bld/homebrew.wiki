@@ -117,6 +117,28 @@ These commands have been contributed by Homebrew users but are not included in t
 ### brew-services
 >Simple support to start formulas using launchctl, has out of the box support for any formula which defines `startup_plist` (e.g. mysql, postgres, redis u.v.m.): [https://gist.github.com/766293](https://gist.github.com/766293)
 
+### brew-tap
+
+> Multi-repository support for Homebrew implemented as an external command. Aims to make it easy to access and install formulae that are not in the master repository without having to switch branches. Code is available in pull request [#6086](https://github.com/mxcl/homebrew/pull/6086).
+
+The best way to get started with `brew-tap` is:
+
+  1. Fork [Homebrew-alt](https://github.com/adamv/homebrew-alt), as `brew-tap` uses the fork network of that repository to seed the list of available external repositories.
+  2. If you want to start from scratch, clean out the master branch of your Homebrew-alt fork by `git reset --hard aa06758` followed by a `git push -f origin master`.
+  3. Commit your customized formulae to the Homebrew-alt fork---organize however you want. Currently, the only rules are that formula files must end in `.rb` and that any file ending in `.rb` must be a valid formula (no odd ruby scripts floating around).
+
+Then, other people can use `brew-tap` to access your repository of customized formulae by doing the following:
+
+  1. Go to the Homebrew prefix using ```cd `brew --prefix` ```.
+  2. Check out a new branch into which `brew tap` will be merged using `git checkout -b brew-tap` so that the history of `master` stays clean.
+  3. Add `brew-tap` into this new branch by running `brew pull https://github.com/mxcl/homebrew/pull/6086`.
+  4. Add external repositories via `brew tap add <GitHub username that forked Homebrew-alt>`.
+  5. Install stuff from external repositories via `brew tap install <formula> [options]` or, for cases where Homebrew already has a formula, `brew tap install <GitHub username that forked Homebrew-alt>/<formula> [options]`.
+  6. Keep the `brew-tap` branch up to date with changes to Homebrew master by `git checkout brew-tap && git rebase master`.
+
+The above steps should simplify to just 4 and 5 once multi-repository support becomes a core Homebrew feature. Work is ongoing in pull request [#7643](https://github.com/mxcl/homebrew/pull/7643). Also see the `brew-tap` [manpage](https://github.com/Sharpie/homebrew/blob/brew-tap/Library/Contributions/manpages/brew-tap.1.md) which can be viewed via `man brew-tap`.
+
+ 
 ### brew-gem and brew-pip
 >Install any gem pip package into a self-contained Homebrew cellar location
 >
