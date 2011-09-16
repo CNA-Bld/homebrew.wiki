@@ -7,7 +7,7 @@ h2. Checklist
 * Have you installed the "Java Developer Update":https://connect.apple.com?
 * Have you completely removed Macports and/or Fink?
 * Do you need to <code>sudo chown -R $USER /usr/local</code> and <code>sudo chown -R $USER /usr/local/.git</code>?
-* Did you read through the "Common Problems":https://github.com/mxcl/homebrew/wiki/Common-Problems page?
+* Did you read through the [[Common Issues]] page?
 
 h2. Open A New Issue
 
