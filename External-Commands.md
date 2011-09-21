@@ -85,6 +85,10 @@ Some commands in the example commands directory are documented in the `brew`(1) 
 >
 >If `--server` is passed, start the `ronn`(1) test server.
 
+### `mirror-check <formula...>`
+
+> Cycle through mirror lists for each formula, attempt a download and validate MD5 sums.
+
 ### `pull <URLish> [--install]`
 >Get a patch from a GitHub commit or pull request and apply it to Homebrew. `<URLish>` may be the URL of a GitHub commit or pull request, or the issue number of a pull request.
 >
