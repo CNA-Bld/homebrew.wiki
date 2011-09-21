@@ -109,6 +109,20 @@ These commands have been contributed by Homebrew users but are not included in t
 
 >*NOTE:* They are largely untested, and as always, be careful about running untested code on your machine.
 
+### brew-desc
+>Get short descriptions for Homebrew formulas or search formulas by description: [https://github.com/telemachus/brew-desc](https://github.com/telemachus/brew-desc)
+
+### brew-gem and brew-pip
+>Install any gem pip package into a self-contained Homebrew cellar location
+>
+>[https://github.com/josh/brew-gem](https://github.com/josh/brew-gem), [https://github.com/josh/brew-pip](https://github.com/josh/brew-pip)
+>
+>*Note:* These can also be installed with `brew install brew-gem` and `brew install brew-pip`
+
+### brew-growl
+
+>Get Growl notifications for Homebrew https://github.com/secondplanet/brew-growl
+
 ### brew-more
 >Scrapes a formula's homepage to get more information: [https://gist.github.com/475200](https://gist.github.com/475200)
 
@@ -141,21 +155,6 @@ Then, other people can use `brew-tap` to access your repository of customized fo
   6. Keep the `brew-tap` branch up to date with changes to Homebrew master by `git checkout brew-tap && git rebase master`.
 
 The above steps should simplify to just 4 and 5 once multi-repository support becomes a core Homebrew feature. Work is ongoing in pull request [#7643](https://github.com/mxcl/homebrew/pull/7643). Also see the `brew-tap` [manpage](https://github.com/Sharpie/homebrew/blob/brew-tap/Library/Contributions/manpages/brew-tap.1.md) which can be viewed via `man brew-tap`.
-
- 
-### brew-gem and brew-pip
->Install any gem pip package into a self-contained Homebrew cellar location
->
->[https://github.com/josh/brew-gem](https://github.com/josh/brew-gem), [https://github.com/josh/brew-pip](https://github.com/josh/brew-pip)
->
->*Note:* These can also be installed with `brew install brew-gem` and `brew install brew-pip`
-
-### brew-desc
->Get short descriptions for Homebrew formulas or search formulas by description: [https://github.com/telemachus/brew-desc](https://github.com/telemachus/brew-desc)
-
-### brew-growl
-
->Get Growl notifications for Homebrew https://github.com/secondplanet/brew-growl
 
 ## SEE ALSO
 Homebrew Wiki: <http://wiki.github.com/mxcl/homebrew/>
