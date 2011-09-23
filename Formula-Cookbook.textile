@@ -426,6 +426,7 @@ h3. Variables for directory locations
 | bin | #{prefix}/bin | /usr/local/Cellar/foo/0.1/bin |
 | lib | #{prefix}/lib | /usr/local/Cellar/foo/0.1/lib |
 | share | #{prefix}/share |/usr/local/Cellar/foo/0.1/share |
+| info | #{prefix}/share/info | /usr/local/Cellar/foo/0.1/share/info |
 | man | #{prefix}/share/man | /usr/local/Cellar/foo/0.1/share/man |
 | etc | #{HOMEBREW_PREFIX}/etc | /usr/local/etc |
 | var | #{HOMEBREW_PREFIX}/var | /usr/local/var |
