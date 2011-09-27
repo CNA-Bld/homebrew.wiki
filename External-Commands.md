@@ -171,6 +171,9 @@ Then, other people can use `brew-tap` to access your repository of customized fo
 
 The above steps should simplify to just 4 and 5 once multi-repository support becomes a core Homebrew feature. Work is ongoing in pull request [#7643](https://github.com/mxcl/homebrew/pull/7643). Also see the `brew-tap` [manpage](https://github.com/Sharpie/homebrew/blob/brew-tap/Library/Contributions/manpages/brew-tap.1.md) which can be viewed via `man brew-tap`.
 
+### brew-whatchanged
+>Show a summary of changes since the last time you `brew update`d: [https://gist.github.com/1242881](https://gist.github.com/1242881)
+
 ## SEE ALSO
 Homebrew Wiki: <http://wiki.github.com/mxcl/homebrew/>
 
