@@ -67,8 +67,9 @@ In order to completely disable bottled builds, simply add a value for the enviro
 
 h2. How do I get a formula from someone else's branch?
 
-<pre>gem install github
-cd $(brew --prefix)
+<pre>sudo gem install github
+brew update
+cd $(brew --repository)
 github pull someone_else</pre>
 
 @someone_else@ is the github username. It assumes a branch named master, if you want a different branch then do @github pull someone_else/branch_name@.
