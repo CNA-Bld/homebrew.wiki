@@ -7,7 +7,6 @@ h2. Checklist
 * Have you installed the "Java Developer Update":https://connect.apple.com?
 * Have you completely removed Macports and/or Fink?
 * Do you need to <code>sudo chown -R $USER /usr/local</code> and <code>sudo chown -R $USER /usr/local/.git</code>?
-  ** Change this from a question to an instruction. Tell the user if they need to or not (or how to determine if they need to). I followed these commands and mysql stopped working...
 * Did you read through the [[Common Issues]] page?
 
 h2. Open A New Issue
