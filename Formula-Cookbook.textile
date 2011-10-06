@@ -10,25 +10,26 @@ h2. Terminology
 
 h2. Homebrew: An Introduction
 
-Did you see @/usr/local/.git@? Homebrew is built on Git (as long as you did @brew update@ at least once). This means you can just do your work in /usr/local and merge in upstream updates as you go.
+Did you see @/usr/local/.git@? Homebrew is built on Git (as long as you did @brew update@ at least once). This means you can just do your work in /usr/local and @merge@ in upstream updates as you go.
 
 Homebrew installs to the @Cellar@, it then symlinks some of the installation into @/usr/local@ so that other programs can see what's going on. We suggest you @ls@ a few of the kegs in your Cellar to see how it is all arranged.
 
-Packages are installed by the instructions in Formula. The formula are all in @/usr/local/Library/Formula@. Check some out. You can view any formula at anytime with eg. @brew edit wget@.
+Packages are installed according to their formulae, which live in @/usr/local/Library/Formula@. Check some out. You can view any formula at anytime with eg. @brew edit wget@.
 
 h2. Basic Instructions
 
-Ensure you've run `brew update` at least once ever before you start. This will turn your homebrew prefix into a git repository. Homebrew is built on top of Git you know.
+Ensure you've run `brew update` at least once ever before you start. This turns your Homebrew prefix into a Git repository. (Homebrew is built on top of Git. You *did* know that, right?)
 
-Before contributing, check that the package you are about to create isn't waiting to be merged by doing a search at the "issue tracker":http://github.com/mxcl/homebrew/issues.
+Before contributing, make sure your package isn't:
 
-Naturally check it already isn't in Homebrew with a search: <code>brew search foo</code>
+ - already waiting to be merged  (check the "issue tracker":http://github.com/mxcl/homebrew/issues)
+ - already isn't in Homebrew (check <code>brew search foo</code>)
 
 Make sure you search thoroughly (all aliases!) We don't want you to waste your time.
 
 h3. Will we merge your formula?
 
-Probably, but we have rules to keep the quality and goals of Homebrew intact. Please read the [[Acceptable Formula]] wiki.
+Probably.  But we have rules to keep the quality and goals of Homebrew intact: Please read [[Acceptable Formula]].
 
 h3. Some Quick Examples Before You Get Started
 
@@ -40,15 +41,15 @@ h3. Grab the URL
 
 All you need to make a formula is a URL to the tarball.
 
-<pre>brew create http://example.com/foo-0.1.tar.gz</pre>
+<code>brew create http://example.com/foo-0.1.tar.gz</code>
 
 This creates:
 
-<pre>/usr/local/Library/Formula/foo.rb</pre>
+<code>/usr/local/Library/Formula/foo.rb</code>
 
-And opens it in your $EDITOR. It'll look like:
+And opens it in your @$EDITOR@. It'll look like:
 
-<pre>require 'formula'
+<pre><code>require 'formula'
 
 class Foo < Formula
   url 'http://example.com/foo-0.1.tar.gz'
@@ -63,27 +64,27 @@ class Foo < Formula
     system "make install"
   end
 end
-</pre>
+</code></pre>
 
-(Note:  If brew said <code>Warning: Version cannot be determined from URL</code> when doing the <code>create</code> step, you'll need to explicitly add the correct version to the formula with <code>version 'foo'</code> *and then save the formula*. <code>brew install</code> should then proceed without any trouble.)
+(*Note:*  If brew said <code>Warning: Version cannot be determined from URL</code> when doing the <code>create</code> step, you'll need to explicitly add the correct version to the formula with <code>version 'foo'</code> *and then save the formula*. <code>brew install</code> should then proceed without any trouble.)
 
 h3. Fill in the Homepage
 
-We don't accept formulae without homepages!
+*We don't accept formulae without homepages!*
 
-Homebrew doesn't have a description field because the homepage is always up to date, and Homebrew is not. Thus it's less maintenance for us. To satisfy the description we're going to invent a new packaging microformat and persuade everyone to publish it on their homepage.
+Homebrew doesn't have a description field because the homepage is always up to date, and Homebrew is not. That's way less maintenance for us. To satisfy the description, we're going to invent a new packaging microformat and persuade everyone to publish it on their homepage.
 
 h3. Check the build system
 
-@brew install -i foo@
+<code>brew install -i foo</code>
 
 You're now at new prompt with the tarball extracted to a temporary sandbox.
 
-Check the package's README. Does the package install with autotools, cmake or something else? Delete the commented out cmake lines if the package uses autotools (ie. it has a configure script).
+Check the package's README. Does the package install with autotools, cmake or something else? Delete the commented out cmake lines if the package uses autotools (i.e. if it has a @configure@ script).
 
 h3. Check for dependencies
 
-The README probably tells you about dependencies. Homebrew or OS X probably already has them. You can check for Homebrew deps with brew search. These are the common deps that OS X comes with:
+The README probably tells you about dependencies. Homebrew or OS X probably already has them. You can check for Homebrew deps with brew search. These are the common deps that OS X comes with:
 
 | Freetype |
 | libexpat |
@@ -96,9 +97,9 @@ The README probably tells you about dependencies. Homebrew or OS X probably alre
 | Ruby |
 | X11 |
 
-There are plenty of others. Check /usr/lib, /usr/X11/lib to see.
+There are plenty of others. Check @/usr/lib@, @/usr/X11/lib@ to see.
 
-We try to never duplicate libraries and complicated tools. We dupe some common tools (eg scons). But generally we avoid dupes because it is a foundation of Homebrew, and because it causes build and usage problems.
+We try to never duplicate libraries and complicated tools. We dupe some common tools (e.g. @scons@). But generally we avoid dupes because it's one of Homebrew's foundations.  (And it causes build and usage problems!)
 
 We encourage you to maintain your own fork with dupes as you require them.
 
@@ -109,11 +110,12 @@ class Foo < Formula
   depends_on 'jpeg'
 end
 </pre>
-Note that you cannot (yet) depend on specific versions of a formula or it being built with certain options. There is the concept of an optional dependency but it has not been implemented yet even though some formulae already sport them.
+
+Note that you cannot (yet) depend on *specific* versions of a formula, or building with certain options. There is the concept of an optional dependency, but it's not implemented yet (even though some formulae already sport them).
 
 h3. Double-check for dependencies
 
-When you already have a lot of brews installed, its easy to miss a common dependency like glib or gettext.
+When you already have a lot of brews installed, its easy to miss a common dependency like @glib@ or @gettext@.
 
 You can double-check which libraries a binary links to with the <code>otool</code> command:
 <pre>$ otool -L /usr/local/bin/ldapvi
@@ -134,7 +136,7 @@ You can double-check which libraries a binary links to with the <code>otool</cod
 
 h3. Specifying gems, etc. as dependencies
 
-Homebrew doesn't package the already packaged. If your formula needs a gem or egg, you'll need to check for these external dependencies:
+Homebrew doesn't package the already-packaged. If your formula needs a gem or egg, you'll need to check for these external dependencies:
 
 <pre>
 class Foo < Formula
@@ -145,7 +147,7 @@ end
 
 h3. Check your "system" calls
 
-If you call OS X provided binaries, such as <code>bsdmake</code>, be sure to use the full system path:
+If you call OS X provided binaries, such as <code>bsdmake</code>, be sure to use the full system path:
     <code>system "/usr/bin/bsdmake"</code>
 
 This will help prevent errors in case another version of the same tool appears in the user's PATH.
@@ -156,30 +158,34 @@ Exit out of the interactive shell.
 
 <pre>brew install -vd foo</pre>
 
-The v is for verbose, the d debug. Debug mode dumps you to an interactive shell if the build fails so you can try to figure out what went wrong.
+The @v@ is for verbose, the @d@ debug. Debug mode dumps you to an interactive shell if the build fails so you can try to figure out what went wrong.
 
-Check the top of the <code>./configure</code> output, if applicable! Some configure scripts do not recognize <code>--disable-debug</code>. If you see a warning about it, remove the option from the formula.
+Check the top of the <code>./configure</code> output (if applicable)! Some configure scripts do not recognize <code>--disable-debug</code>. If you see a warning about it, remove the option from the formula.
 
 h2. Manuals
 
 Homebrew expects to find man pages in <code>[prefix]/share/man/...</code> and not in <code>[prefix]/man/...</code>.
 
-Some software installs to man instead of share/man, so check the outputs and add a <code>"--mandir=#{man}"</code> to the <code>./configure</code> line if needed.
+Some software installs to man instead of @share/man@, so check the outputs and add a <code>"--mandir=#{man}"</code> to the <code>./configure</code> line if needed.
 
 h3. A Quick Word on Naming
 
-Name the formula like the project markets the product. So it is pkg-config not pkgconfig, it is sdl_mixer not sdl-mixer or sdlmixer. The exception is eg. Apache Ant. Apache stick Apache in front of everything, but we use the formula name "ant". We only include the prefix in cases like: GNUplot and GNU Go. The former because it is part of the name. The latter is because everyone calls it GNU go, nobody refers to GNU's Go as merely Go. The word Go is too common and there are too many implementations of it.
+Name the formula like the project markets the product. So it's @pkg-config@, not @pkgconfig@—@sdl_mixer@, not @sdl-mixer@ or @sdlmixer@. 
 
-If you're not sure about the name check the homepage, and check the wikipedia page. If you're still not sure then just commit I'll apply some arbitrary rule and make a decision ;)
+The only exception is stuff like “Apache Ant”. Apache stick Apache in front of everything, but we use the formula name "ant". We only include the prefix in cases like *GNUplot* (because it's part of the name) and *GNU Go* (because everyone calls it “GNU go”—nobody just calls it “Go”). The word “Go” is too common and there are too many implementations of it.
+
+If you're not sure about the name check the homepage, and check the WikiPedia page. 
+
+If you're *still* not sure, just commit. I'll apply some arbitrary rule and make a decision ;)
 
 When importing classes Homebrew will require the formula file and then create an instance of the class. It does this by assuming the formula name can be directly converted to the Class name using a regexp. The rules are simple:
 
 | foo-bar.rb | FooBar |
 | foobar.rb | Foobar |
 
-Thus if you change the name of the class you must also rename the file. Filenames should be all lowercase.
+Thus, if you change the name of the class, you must also rename the file. Filenames should be all lowercase.
 
-Add aliases by creating symlinks in Library/Aliases.
+Add aliases by creating symlinks in @Library/Aliases@.
 
 h3. Audit the formula
 
@@ -187,7 +193,7 @@ You can run <code>brew audit</code> to test formulae for adherence to Homebrew h
 
 h3. Commit
 
-Everything is built on git, so contribution is easy:
+Everything is built on Git, so contribution is easy:
 
 <pre>
 brew install git # if you already have git installed, skip this command
@@ -197,11 +203,15 @@ git add Library/Formula/foo.rb
 git commit
 </pre>
 
-The established standard with Git is for commit messages to have a first line that is *50 characters or less* and then add two newlines, and then explain the commit throughly.
+The established standard for Git commit messages is:
 
-This may seem crazy short, but you'll find that forcing yourself to summarise the commit encourages you to be atomic and concise. If you can't summarise it in 50-80 characters, you probably are trying to commit two commits as one. For a more thorough explanation, please read Tim Pope's excellent blog post, "A Note About Git Commit Messages":http://tbaggery.com/2008/04/19/a-note-about-git-commit-messages.html.
+ - the first line is a commit summary of *50 characters or less*, then
+ - two newlines, then
+ - explain the commit throughly
 
-Ensure you reference any GitHub tickets if relevant in the commit message. Homebrew's history is the first thing future contributors will look to when they are trying to understand the current state of formulae they are interested in.
+This may seem crazy short, but you'll find that forcing yourself to summarise the commit encourages you to be atomic and concise. If you can't summarise it in 50-80 characters, you're probably trying to commit two commits as one. For a more thorough explanation, please read Tim Pope's excellent blog post, "A Note About Git Commit Messages":http://tbaggery.com/2008/04/19/a-note-about-git-commit-messages.html.
+
+Ensure you reference any relevant GitHub tickets in the commit message. Homebrew's history is the first thing future contributors will look to when trying to understand the current state of formulae they're interested in.
 
 <a name="push"> </a>
 
@@ -217,9 +227,15 @@ If you have already forked Homebrew on Github, then you can manually push (just 
 git push git@github.com:myname/homebrew.git
 </pre>
 
-Now all that remains is to tell a Homebrew collaborator about your formula so it can be merged.
+Now, simply tell a Homebrew collaborator about your formula so it can be merged!
 
-We prefer that you create a Pull Request for new and changed brews. **Do not open both an issue and a Pull Request**; Pull Requests automagically create their own issues. One formula to a commit, one commit to a formula. Keep merge commits out of the request. If you have any or fixed up commits then please "squash":http://www.gitready.com/advanced/2009/02/10/squashing-commits-with-rebase.html your commits.  If more than one file is touched in a commit, and the commit isn't one logical bug fix, or the same file is touched in multiple commits then we will probably ask you to rebase your commits. For this reason you should create a new remote branch in your fork for each pull request rather than using your fork's master branch. You can delete it after we have pulled your commit.
+We prefer that you create a Pull Request for new and changed brews. (**Do not open both an issue and a Pull Request**! Pull Requests automagically create their own issues.) 
+
+ - One formula to a commit, one commit to a formula. 
+ - Keep merge commits out of the request. 
+ - If you have any or fixed up commits then please "squash":http://www.gitready.com/advanced/2009/02/10/squashing-commits-with-rebase.html your commits.  
+
+If a commit touches multiple files, or isn't one logical bug fix, or a file is touched in multiple commits, we'll probably ask you to @rebase@ your commits. For this reason, you should create a new remote branch in your fork for each pull request, rather than using your fork's master branch. You can delete it after we have pulled your commit.
 
 (Keep Issues for reporting bugs, problems and suggestions.)
 
