@@ -22,8 +22,8 @@ Ensure you've run `brew update` at least once ever before you start. This turns 
 
 Before contributing, make sure your package isn't:
 
- - already waiting to be merged  (check the "issue tracker":http://github.com/mxcl/homebrew/issues)
- - already isn't in Homebrew (check <code>brew search foo</code>)
+* already waiting to be merged  (check the "issue tracker":http://github.com/mxcl/homebrew/issues)
+* already isn't in Homebrew (check <code>brew search foo</code>)
 
 Make sure you search thoroughly (all aliases!) We don't want you to waste your time.
 
@@ -205,9 +205,9 @@ git commit
 
 The established standard for Git commit messages is:
 
- - the first line is a commit summary of *50 characters or less*, then
- - two newlines, then
- - explain the commit throughly
+* the first line is a commit summary of *50 characters or less*, then
+* two newlines, then
+* explain the commit throughly
 
 This may seem crazy short, but you'll find that forcing yourself to summarise the commit encourages you to be atomic and concise. If you can't summarise it in 50-80 characters, you're probably trying to commit two commits as one. For a more thorough explanation, please read Tim Pope's excellent blog post, "A Note About Git Commit Messages":http://tbaggery.com/2008/04/19/a-note-about-git-commit-messages.html.
 
@@ -231,9 +231,9 @@ Now, simply tell a Homebrew collaborator about your formula so it can be merged!
 
 We prefer that you create a Pull Request for new and changed brews. (**Do not open both an issue and a Pull Request**! Pull Requests automagically create their own issues.) 
 
- - One formula to a commit, one commit to a formula. 
- - Keep merge commits out of the request. 
- - If you have any or fixed up commits then please "squash":http://www.gitready.com/advanced/2009/02/10/squashing-commits-with-rebase.html your commits.  
+* One formula to a commit, one commit to a formula. 
+* Keep merge commits out of the request. 
+* If you have any or fixed up commits then please "squash":http://www.gitready.com/advanced/2009/02/10/squashing-commits-with-rebase.html your commits.  
 
 If a commit touches multiple files, or isn't one logical bug fix, or a file is touched in multiple commits, we'll probably ask you to @rebase@ your commits. For this reason, you should create a new remote branch in your fork for each pull request, rather than using your fork's master branch. You can delete it after we have pulled your commit.
 
