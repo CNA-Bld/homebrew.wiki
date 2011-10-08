@@ -26,11 +26,7 @@ Ruby installs executables to @~/.gem/bin@ without sudo. This is non-ideal, so th
 
 We need to add @gem: -n/usr/local/bin@ to your @~/.gemrc@. It's YAML…so do it manually or use this:
 
-<pre>ruby -C$HOME -ryaml -e "
-gemrc = YAML::load_file('.gemrc') rescue {}
-gemrc['gem'] = '-n/usr/local/bin'
-YAML::dump(gemrc, File.new('.gemrc', 'w'))"
-</pre>
+<pre>ruby -C$HOME -ryaml -e "YAML::dump((YAML::load_file('.gemrc') rescue {}).update('gem' => '-n/usr/local/bin'), open('.gemrc', 'w'))"</pre>
 
 *However all versions of RubyGems before 1.3.6 are buggy* and ignore the above setting. Sadly a fresh install of Snow Leopard comes with 1.3.5. Currently the only known way to get round this is to upgrade rubygems as root:
 
