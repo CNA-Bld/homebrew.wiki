@@ -50,16 +50,4 @@ Let's say you are developing an app that must distribute Taglib. Add Homebrew as
 
 h3. Uninstallation
 
-<pre>
-cd `brew --prefix`
-rm -rf Cellar
-brew prune
-rm `git ls-files`
-rm -r Library/Homebrew
-rm -rf .git
-rm -rf ~/Library/Caches/Homebrew
-</pre>
-
-DON’T JUST RUN THAT WITHOUT UNDERSTANDING IT AND CHECKING IT’S OK FIRST!
-
-It is worth noting that if you installed somewhere like <code>/usr/local</code> then these uninstallation steps will leave that directory exactly like it was before Homebrew was installed. Unless you manually (ie. without brew) added new stuff there, in which case those things will still be there too.
+Uninstallation is documented in the [[FAQ]].
