@@ -47,3 +47,19 @@ h3. Multiple installations
 Create a Homebrew installation wherever you extract the tarball. Whichever brew command is called is where the packages will be installed. You can use this as you see fit, e.g. a system set of libs in <code>/usr/local</code> and tweaked formulae for development in <code>~/homebrew</code>.
 
 Let's say you are developing an app that must distribute Taglib. Add Homebrew as a git submodule for your project and then make Xcode @$PROJECT_ROOT/homebrew/bin/brew install taglib@ as part of the build process. This way you can easily build Taglib, tweak its build options as you like (@brew edit taglib@) and let the Homebrew community worry about keeping Taglib up to date for you.
+
+h3. Uninstallation
+
+<pre>
+cd `brew --prefix`
+rm -rf Cellar
+brew prune
+rm `git ls-files`
+rm -r Library/Homebrew
+rm -rf .git
+rm -rf ~/Library/Caches/Homebrew
+</pre>
+
+DON’T JUST RUN THAT WITHOUT UNDERSTANDING IT AND CHECKING IT’S OK FIRST!
+
+It is worth noting that if you installed somewhere like <code>/usr/local</code> then these uninstallation steps will leave that directory exactly like it was before Homebrew was installed. Unless you manually (ie. without brew) added new stuff there, in which case those things will still be there too.
