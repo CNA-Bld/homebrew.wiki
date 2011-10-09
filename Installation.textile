@@ -48,6 +48,6 @@ Create a Homebrew installation wherever you extract the tarball. Whichever brew 
 
 Let's say you are developing an app that must distribute Taglib. Add Homebrew as a git submodule for your project and then make Xcode @$PROJECT_ROOT/homebrew/bin/brew install taglib@ as part of the build process. This way you can easily build Taglib, tweak its build options as you like (@brew edit taglib@) and let the Homebrew community worry about keeping Taglib up to date for you.
 
-h3. Uninstallation
+h2. Uninstallation
 
 Uninstallation is documented in the [[FAQ]].
