@@ -130,7 +130,7 @@ h1. GCC/LLVM Version Database
 | 3.1.4 | 5493 | 5577 | 2064 | none provided |
 | 3.2.3 | 5494 | 5664 | 2326 | ? |
 | 3.2.4 | 5494 | 5664 | 2326.10 | Apple clang version 1.5 (tags/Apple/clang-60) |
-| 3.2.5 | 5494 | 5664 | 2333 | ? |
+| 3.2.5 | 5494 | 5664 | 2333.4 | Apple clang version 1.6 (tags/Apple/clang-70) |
 | 3.2.6 | 5494 | 5666 | 2335.6 | Apple clang version 1.7 (tags/Apple/clang-77) (based on LLVM 2.9svn) |
 | 4.0.0 | 5494 | 5666 | 2335.9 | Apple clang version 2.0 (tags/Apple/clang-137) (based on LLVM 2.9svn) |
 | 4.0.2 |      |      | 2335.9 | ? |
