@@ -126,15 +126,19 @@ It compiled and installed successfully.
 
 h1. GCC/LLVM Version Database
 
-| Xcode | GCC 4.0 | GCC 4.2 | LLVM-GCC | Clang |
-| 3.1.4 | 5493 | 5577 | 2064 | none provided |
-| 3.2.3 | 5494 | 5664 | 2326 | ? |
-| 3.2.4 | 5494 | 5664 | 2326.10 | Apple clang version 1.5 (tags/Apple/clang-60) |
-| 3.2.5 | 5494 | 5664 | 2333.4 | Apple clang version 1.6 (tags/Apple/clang-70) |
-| 3.2.6 | 5494 | 5666 | 2335.6 | Apple clang version 1.7 (tags/Apple/clang-77) (based on LLVM 2.9svn) |
-| 4.0.0 | 5494 | 5666 | 2335.9 | Apple clang version 2.0 (tags/Apple/clang-137) (based on LLVM 2.9svn) |
-| 4.0.2 |      |      | 2335.9 | ? |
-| 4.1.0 | —    | 5666 | 2335.15.00 | Apple clang version 2.1 (tags/Apple/clang-163.7.1) (based on LLVM 3.0svn) |
-| 4.2.0 | —    | 5666 | 2336.1.00 | Apple clang version 3.0 (tags/Apple/clang-211.9) (based on LLVM 3.0svn) |
+| Xcode | GCC 4.0 | GCC 4.2 | LLVM-GCC 4.2 | LLVM | Clang |
+| 2.5.0 | 5370 | — | — | — | — |
+| 3.1.4 | 5493 | 5577 | 5555 | 2064.3 | — |
+| 3.2.0 | 5493 | 5646 | 5646 | 2118 | — |
+| 3.2.1 | 5493 | 5646 (dot 1) | 5646 | 2206 | — |
+| 3.2.2 | 5493 | 5659 | 5646 | 2207.5 | clang version 1.0.2 (http://llvm.org/svn/llvm-project/cfe/tags/Apple/clang-32 exported) |
+| 3.2.3 | 5494 | 5664 | 5658 | 2326.10 | Apple clang version 1.5 (tags/Apple/clang-60) |
+| 3.2.4 | 5494 | 5664 | 5658 | 2326.10 | Apple clang version 1.5 (tags/Apple/clang-60) |
+| 3.2.5 | 5494 | 5664 | 5658 | 2333.4 | Apple clang version 1.6 (tags/Apple/clang-70) |
+| 3.2.6 | 5494 | 5666 (dot 3) | 5658 | 2335.6 | Apple clang version 1.7 (tags/Apple/clang-77) (based on LLVM 2.9svn) |
+| 4.0.0 | 5494 | 5666 | 5658 | 2335.9 | Apple clang version 2.0 (tags/Apple/clang-137) (based on LLVM 2.9svn) |
+| 4.0.2 |      |      | 5658 | 2335.9 | ? |
+| 4.1.0 | —    | 5666 | 5658 | 2335.15.00 | Apple clang version 2.1 (tags/Apple/clang-163.7.1) (based on LLVM 3.0svn) |
+| 4.2.0 | —    | 5666 | 5658 | 2336.1.00 | Apple clang version 3.0 (tags/Apple/clang-211.9) (based on LLVM 3.0svn) |
 
 If possible please get the LLVM full version string using <code>llvm-gcc --version</code>. Thanks.
