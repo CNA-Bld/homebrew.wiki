@@ -48,6 +48,10 @@ Create a Homebrew installation wherever you extract the tarball. Whichever brew 
 
 Let's say you are developing an app that must distribute Taglib. Add Homebrew as a git submodule for your project and then make Xcode @$PROJECT_ROOT/homebrew/bin/brew install taglib@ as part of the build process. This way you can easily build Taglib, tweak its build options as you like (@brew edit taglib@) and let the Homebrew community worry about keeping Taglib up to date for you.
 
+h3. Corporate Installs
+
+If you use Homebrew at your company, you probably have your own fork with modifications relevant to your coworkers. Fortunately it is very easy to make Homebrew use a company fork rather than mxcl's. Just change the origin remote of the git clone and Homebrew will continue to use that origin instead of the normal one. It is then up to you to update your fork as often as you see fit so that updates propagate. Feel free to fork the installation script to make it install your fork by default.
+
 h2. Uninstallation
 
 Uninstallation is documented in the [[FAQ]].
