@@ -457,6 +457,8 @@ to install binaries into their correct location into the cellar, and
 
 to create the directory structure to the man location.
 
+To install man pages into specific locations, use <code>man1.install ['foo.1']</code>, <code>man2.install ['foo.2']</code>, etc.
+
 h3. Installation without linking to /usr/local
 
 If you only need a program for a dependency and it does not need to be linked for public use in /usr/local, specify
