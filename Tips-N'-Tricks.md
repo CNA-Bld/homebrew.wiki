@@ -18,12 +18,27 @@ And of course, you can simply `brew link foo` again afterwards!
 
   
   
-## Command tab-completion in `bash`
+## Command tab-completion
 
+### Bash
 Add to your `~/.bashrc`:
 
 ```bash
 source `brew --prefix`/Library/Contributions/brew_bash_completion.sh
+```
+
+### ZSH
+Run in terminal:
+```zsh
+mkdir -p ~/.zsh/func
+ln -s "$(brew --prefix)/Library/Contributions/brew_zsh_completion.zsh" ~/.zsh/func/_brew
+```
+
+Add to you `~/.zshrc`:
+
+```zsh
+fpath=($HOME/.zsh/func $fpath)
+typeset -U fpath
 ```
 
   
