@@ -8,17 +8,18 @@ This can be useful if a package can't build against the version of something you
 
 And of course, you can simply `brew link foo` again afterwards!
 
-  
-  
+
+
 ## Install into Homebrew without formulas
 
 ```bash
 ./configure --prefix=/usr/local/Cellar/foo/1.2 && make && make install && brew link foo
 ```
 
-  
-  
+
+
 ## Command tab-completion
+
 
 ### Bash
 Add to your `~/.bashrc`:
@@ -26,6 +27,7 @@ Add to your `~/.bashrc`:
 ```bash
 source `brew --prefix`/Library/Contributions/brew_bash_completion.sh
 ```
+
 
 ### ZSH
 Run in terminal:
@@ -41,19 +43,19 @@ fpath=($HOME/.zsh/func $fpath)
 typeset -U fpath
 ```
 
-  
-  
+
+
 ## Pre-downloading a file for a formula
 
 Sometimes it's faster to download a file via means other than those strategies that are available as part of Homebrew.  For example, Erlang provides a Torrent that'll let you download at 4–5× the normal HTTP method.  Download the file and drop it in `~/Library/Caches/Homebrew`, but watch the file name.  Homebrew downloads files as <code>{{ formula name }}-{{ version }}</code>.  In the case of Erlang, this requires renaming the file from <code>otp_src_R13B03</code> to <code>erlang-R13B03</code>.
 
 **New:** 
-
 ```bash
 mv the_tarball `brew --cache formula-name`
 ```
 
 You can also pre-cache the download by using the command `brew fetch formula` which also displays the MD5. This can be useful for updating formulae to new versions.
+
 
 
 ## Using Homebrew behind a proxy
@@ -66,15 +68,12 @@ Luckily, for the majority of cases setting `http_proxy` is enough.  You can set 
 $ http_proxy=http://<proxyhost>:<proxyport>  brew install foo
 ```
 
-  
 
 ### Proxy Authentication
 
 ```bash
 $ http_proxy=http://<user>:<password>@<proxyhost>:<proxyport>  brew install foo
 ```
-
-  
 
 **NB:** this technique will also work if you prefer to use `sudo` with Homebrew.  But as `sudo` clears the environment before executing Homebrew, your proxy settings may get lost.  
 
