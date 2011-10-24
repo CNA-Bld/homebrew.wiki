@@ -440,10 +440,15 @@ h3. Variables for directory locations
 | HOMEBREW_PREFIX | /usr/local ||
 | prefix | #{HOMEBREW_PREFIX}/Cellar/#{name}/#{version} | /usr/local/Cellar/foo/0.1 |
 | bin | #{prefix}/bin | /usr/local/Cellar/foo/0.1/bin |
-| lib | #{prefix}/lib | /usr/local/Cellar/foo/0.1/lib |
-| share | #{prefix}/share |/usr/local/Cellar/foo/0.1/share |
+| doc | #{prefix}/share/doc/foo | /usr/local/Cellar/foo/0.1/share/doc/foo |
+| include | #{prefix}/include | /usr/local/Cellar/foo/0.1/include |
 | info | #{prefix}/share/info | /usr/local/Cellar/foo/0.1/share/info |
+| lib | #{prefix}/lib | /usr/local/Cellar/foo/0.1/lib |
+| libexec | #{prefix}/libexec | /usr/local/Cellar/foo/0.1/libexec |
 | man | #{prefix}/share/man | /usr/local/Cellar/foo/0.1/share/man |
+| man[1-8] | #{prefix/share/man[1-8] | /usr/local/Cellar/foo/0.1/share/man/man[1-8] |
+| sbin | #{prefix}/sbin | /usr/localCellar/foo/0.1/sbin |
+| share | #{prefix}/share |/usr/local/Cellar/foo/0.1/share |
 | etc | #{HOMEBREW_PREFIX}/etc | /usr/local/etc |
 | var | #{HOMEBREW_PREFIX}/var | /usr/local/var |
 
