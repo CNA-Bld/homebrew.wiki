@@ -18,7 +18,7 @@ Bug: launchctl.c:2325 (23930):13: (dbfd = open(g_job_overrides_db_path, [...]
 launch_msg(): Socket is not connected
 ```
 
-This is likely due to one of two issues.  Either:
+This is likely due to one of two issues:
 
 1. You are using iTerm. The solution is to use Terminal.app when interacting with `launchctl`.
 2. You are attempting to run `launchctl` while logged in remotely.  You should enable screen sharing on the remote machine and issue the command using Terminal.app running on that machine. 
