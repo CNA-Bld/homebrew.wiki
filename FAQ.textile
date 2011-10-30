@@ -18,8 +18,6 @@ Homebrew doesn't write files outside its prefix. So generally you can just `rm -
 
 If you installed to @/usr/local@ then you may prefer the script in "this gist":https://gist.github.com/1173223 because it will only remove Homebrew and the stuff Homebrew installed leaving anything else in @/usr/local@ alone.
 
-You will probably also want to wipe the cache: @rm -r ~/Library/Caches/Homebrew@
-
 h2. Where does stuff get downloaded?
 
 <pre>`brew --cache`</pre>
