@@ -22,3 +22,28 @@ This is likely due to one of two issues:
 
 1. You are using iTerm. The solution is to use Terminal.app when interacting with `launchctl`.
 2. You are attempting to run `launchctl` while logged in remotely.  You should enable screen sharing on the remote machine and issue the command using Terminal.app running on that machine. 
+
+## `brew upgrade` errors out
+When running `brew upgrade`, you see something like this:
+```text
+$ brew upgrade
+Error: undefined method `include?' for nil:NilClass
+Please report this bug:
+    https://github.com/mxcl/homebrew/wiki/checklist-before-filing-a-new-issue
+/usr/local/Library/Homebrew/formula.rb:393:in `canonical_name'
+/usr/local/Library/Homebrew/formula.rb:425:in `factory'
+/usr/local/Library/Contributions/examples/brew-upgrade.rb:7
+/usr/local/Library/Contributions/examples/brew-upgrade.rb:7:in `map'
+/usr/local/Library/Contributions/examples/brew-upgrade.rb:7
+/usr/local/bin/brew:46:in `require'
+/usr/local/bin/brew:46:in `require?'
+/usr/local/bin/brew:79
+```
+
+This happens because an old version of the upgrade command is hanging around for some reason. The fix:
+
+```
+$ cd $(brew --prefix)/Library/Contributions/examples
+$ git clean -n # if this doesn't list anything that you want to keep, then
+$ git clean -f # this will remove untracked files
+```
