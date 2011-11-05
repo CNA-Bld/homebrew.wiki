@@ -446,7 +446,7 @@ h3. Variables for directory locations
 | lib | #{prefix}/lib | /usr/local/Cellar/foo/0.1/lib |
 | libexec | #{prefix}/libexec | /usr/local/Cellar/foo/0.1/libexec |
 | man | #{prefix}/share/man | /usr/local/Cellar/foo/0.1/share/man |
-| man[1-8] | #{prefix/share/man[1-8] | /usr/local/Cellar/foo/0.1/share/man/man[1-8] |
+| man[1-8] | #{prefix}/share/man/man[1-8] | /usr/local/Cellar/foo/0.1/share/man/man[1-8] |
 | sbin | #{prefix}/sbin | /usr/localCellar/foo/0.1/sbin |
 | share | #{prefix}/share |/usr/local/Cellar/foo/0.1/share |
 | etc | #{HOMEBREW_PREFIX}/etc | /usr/local/etc |
