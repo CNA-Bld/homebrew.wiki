@@ -34,7 +34,6 @@ Use @man brew@ to view the manpage.
 | @brew search@ | List all available formula |
 | @brew search [formula]@ | Search for @formula@ in all available formulae |
 | @brew search /[formula]/@ | Search for @/formula/@ (as regex) in all available formulae |
-| @brew switch [formula] [version]@ | Switch between installed versions of @formula@ (Cleans all versions, then links to  @version@) |
 | @brew unlink [formula]@ | Unsymlink @formula@ from Homebrew’s prefix |
 | @brew update@ | Update formulae and Homebrew itself |
 | @brew upgrade@ | Install newer versions of outdated packages |
