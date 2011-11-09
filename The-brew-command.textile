@@ -37,6 +37,7 @@ Use @man brew@ to view the manpage.
 | @brew unlink [formula]@ | Unsymlink @formula@ from Homebrew’s prefix |
 | @brew update@ | Update formulae and Homebrew itself |
 | @brew upgrade@ | Install newer versions of outdated packages |
+| @brew versions [formula]@ | List previous versions of formulae, along with a command to checkout each version |
 
 *You can update outdated packages with any of the following:*
 
