@@ -136,3 +136,7 @@ $ make && make install
 $ brew link foo
 Linking /usr/local/Cellar/foo/0.1... 17 symlinks created
 ```
+
+h2. Why does the @versions@ command just tell me "fatal: Not a git repository (or any of the parent directories): .git"?
+
+If you are relatively new to brew and have not yet had an occasion to do this, run @git update@. The @versions@ command needs @/usr/local/.git@ in order to run, and it doesn't get initialized until you do your first @update@. If that doesn't fix it, you may have larger permissions or git-centric problems.
