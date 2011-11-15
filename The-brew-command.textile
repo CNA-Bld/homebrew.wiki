@@ -16,7 +16,7 @@ Use @man brew@ to view the manpage.
 | @brew doctor@ | Check your Homebrew installation for common issues |
 | @brew edit@ | Open all of Homebrew for editing in TextMate |
 | @brew edit [formula]@ | Open [formula] in @$HOMEBREW_EDITOR@ or @$EDITOR@ |
-| @brew fetch --force -v --HEAD [formula]@ | Download source package for @formula@; for tarballs, also prints MD5 and SHA1(Secure Hash Algorithm) checksums |
+| @brew fetch --force -v --HEAD [formula]@ | Download source package for @formula@; for tarballs, also prints MD5 and SHA1 checksums |
 | @brew home@ | Open Homebrew’s homepage in your browser |
 | @brew home [formula]@ | Opens @formula@ ’s homepage in your browser |
 | @brew info@ | Print summary of installed packages |
