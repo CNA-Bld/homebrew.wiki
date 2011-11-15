@@ -27,7 +27,7 @@ Use @man brew@ to view the manpage.
 | @brew install --force --HEAD [formula]@ | Install a newer @HEAD@ version of @formula@ (if its formula defines @HEAD@) |
 | @brew link [formula]@ | Symlink all installed files for @formula@ into the Homebrew prefix[3] |
 | @brew list [formula]@ | List all installed files for @formula@ (or all installed formulae with no arguments ) |
-| @brew options [formula]@ | Display install options specific to formula.|
+| @brew options [formula]@ | Display install options specific to formula |
 | @brew outdated@ | List formulae that have an updated version available (@brew install formula@ will install the newer version)|
 | @brew prune@ | Remove dead symlinks from Homebrew’s prefix[4] |
 | @brew remove [formula]@ | Uninstall @formula@ |
