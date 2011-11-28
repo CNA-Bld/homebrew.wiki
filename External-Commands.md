@@ -58,9 +58,6 @@ Some commands in the example commands directory are documented in the `brew`(1) 
 ### `bottle <formulae>`
 >Build a binary package (bottle) from the keg(s) of `<formulae>`.
 
-### `depstree <formulae>`
->Show the (recursive) dependency tree for the given `<formulae>`. 
-
 ### `dirty`
 >Like `brew list --versions`, but lists only formulae with multiple installed versions.
 
