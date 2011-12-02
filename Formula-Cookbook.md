@@ -298,9 +298,11 @@ end</pre>
 
 h3. Patches
 
-Patching kinda sucks, we aren't the experts of these softwares. The guys who wrote it are. So if you find yourself patching, you should probably tell them about it and try to get the fix merged upstream.
+While patches should generally be avoided, sometimes they are necessary.
 
-Having said this what we ultimately want is working software, so do what you must. But do explain what the patch does in the commit and surrounding comments. We don't want to break things or worse.
+Patches to make the software's build system respect Homebrew's installation hierarchy are usually fine and don't necessitate an upstream bug report, but if the patch is more complex (i.e. fixing header file inclusion, function return values, etc.), the first thing to do is check whether or not the upstream project is aware of the issue. If not, file a bug report and/or submit your patch for inclusion. We will normally still accept your patches, but by getting the ball rolling on fixing the upstream issue, you reduce the length of time we have to carry the patch around.
+
+*Always, always, always justify a patch with a comment!* Otherwise, nobody will know when it is safe to remove the patch, or safe to leave it in when updating the formula. The comment should include a link to the relevant upstream issue(s).
 
 Return an array or string from your re-implemented patches function:
 
@@ -334,8 +336,6 @@ index 643c60b..543379c 100644
 @@ -14,6 +14,7 @@
 …
 </pre>
-
-*Always, always, always justify the patch with a comment!* Otherwise nobody will ever know if it's safe to remove the patch, or if it's safe to leave it in when upgrading the formula.
 
 h3. Creating the diff
 
