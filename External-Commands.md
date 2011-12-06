@@ -30,7 +30,7 @@ A shell script for an command named `foo` should be named `brew-foo`. This file 
 	</tr>
   <tr>
     <td>HOMEBREW_CELLAR</td>
-		<td>The location of the Homebrew Cellar, where software is staged.</td>
+		<td>The location of the Homebrew Cellar, where software is staged, usually <code>/usr/local/Cellar</code>.</td>
   </tr>
   <tr>
     <td>HOMEBREW_LIBRARY_PATH</td>
