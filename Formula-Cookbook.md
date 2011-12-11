@@ -362,7 +362,7 @@ HEAD formulae have an alternate URL that users can choose with @--HEAD@. This UR
 
 <pre>
 class Foo < Formula
-  head 'git://github.com/mxcl/lastfm-cocoa.git'
+  head 'https://github.com/mxcl/lastfm-cocoa.git'
 end
 </pre>
 
