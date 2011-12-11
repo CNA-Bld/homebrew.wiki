@@ -372,7 +372,7 @@ To use a specific commit from a git repository, specify head with the :tag optio
 
 <pre>
 class Foo < Formula
-  head 'git://github.com/some/package.git.', :tag => '090930930295adslfknsdfsdaffnasd13'
+  head 'https://github.com/some/package.git.', :tag => '090930930295adslfknsdfsdaffnasd13'
 end
 </pre>
 
