@@ -84,7 +84,7 @@ Check the package's README. Does the package install with autotools, cmake or so
 
 h3. Check for dependencies
 
-The README probably tells you about dependencies. Homebrew or OS X probably already has them. You can check for Homebrew deps with brew search. These are the common deps that OS X comes with:
+The README probably tells you about dependencies. Homebrew or OS X probably already has them. You can check for Homebrew deps with <code>brew search</code>. These are the common deps that OS X comes with:
 
 | Freetype |
 | libexpat |
@@ -166,13 +166,13 @@ h2. Manuals
 
 Homebrew expects to find man pages in <code>[prefix]/share/man/...</code> and not in <code>[prefix]/man/...</code>.
 
-Some software installs to man instead of @share/man@, so check the outputs and add a <code>"--mandir=#{man}"</code> to the <code>./configure</code> line if needed.
+Some software installs to man instead of @share/man@, so check the output and add a <code>"--mandir=#{man}"</code> to the <code>./configure</code> line if needed.
 
 h3. A Quick Word on Naming
 
 Name the formula like the project markets the product. So it's @pkg-config@, not @pkgconfig@—@sdl_mixer@, not @sdl-mixer@ or @sdlmixer@. 
 
-The only exception is stuff like “Apache Ant”. Apache stick Apache in front of everything, but we use the formula name "ant". We only include the prefix in cases like *GNUplot* (because it's part of the name) and *GNU Go* (because everyone calls it “GNU go”—nobody just calls it “Go”). The word “Go” is too common and there are too many implementations of it.
+The only exception is stuff like “Apache Ant”. Apache stick "Apache" in front of everything, but we use the formula name "ant". We only include the prefix in cases like *GNUplot* (because it's part of the name) and *GNU Go* (because everyone calls it “GNU go”—nobody just calls it “Go”). The word “Go” is too common and there are too many implementations of it.
 
 If you're not sure about the name check the homepage, and check the WikiPedia page. 
 
@@ -197,7 +197,7 @@ Everything is built on Git, so contribution is easy:
 
 <pre>
 brew install git # if you already have git installed, skip this command
-brew update  # required in more ways than you think (initializes the brew git repository if you don't already have it)
+brew update # required in more ways than you think (initializes the brew git repository if you don't already have it)
 cd `brew --prefix`
 git add Library/Formula/foo.rb
 git commit
@@ -229,11 +229,11 @@ git push git@github.com:myname/homebrew.git
 
 Now, simply tell a Homebrew collaborator about your formula so it can be merged!
 
-We prefer that you create a Pull Request for new and changed brews. (**Do not open both an issue and a Pull Request**! Pull Requests automagically create their own issues.) 
+We prefer that you create a Pull Request for new and updated brews.
 
-* One formula to a commit, one commit to a formula. 
+* One formula per commit, one commit per formula.
 * Keep merge commits out of the request. 
-* If you have any or fixed up commits then please "squash":http://www.gitready.com/advanced/2009/02/10/squashing-commits-with-rebase.html your commits.  
+* If you have any merge or fixup commits then please "squash":http://www.gitready.com/advanced/2009/02/10/squashing-commits-with-rebase.html them.
 
 If a commit touches multiple files, or isn't one logical bug fix, or a file is touched in multiple commits, we'll probably ask you to @rebase@ your commits. For this reason, you should create a new remote branch in your fork for each pull request, rather than using your fork's master branch. You can delete it after we have pulled your commit.
 
@@ -497,11 +497,13 @@ And then to define the effects the options have:
     end
 </pre>
 
+Option names should usually be prefixed with one of the words "with", "without", "no", or a very in the imperative mood describing the action to be taken. For example, an option to run a test suite should be named "--with-test" or "--with-check" rather than "--test", and an option to enable a shared library should be named "--enable-shared" rather than "--shared".
+
 See the "emacs":http://github.com/mxcl/homebrew/tree/master/Library/Formula/emacs.rb formula for an example.
 
 h3. File level operations
 
-You can use the file utilities provided by Ruby.
+You can use the file utilities provided by Ruby (FileUtils). These are included in the Formula class, so you do not need the <code>FileUtils.</code> prefix to use them.
 
 They are documented "here":http://www.ruby-doc.org/stdlib/libdoc/fileutils/rdoc/index.html
 
@@ -515,7 +517,7 @@ h2. Troubleshooting for people writing new formulae
 
 h3. Version detection fails
 
-Homebrew tries to automatically determine the version from the url in order to save on duplication. If the tarball has a funny name though, you may have to assign the version member:
+Homebrew tries to automatically determine the version from the url in order to save on duplication. If the tarball has a funny name though, you may have to assign the version number:
 
 <pre>
 class Foobar
