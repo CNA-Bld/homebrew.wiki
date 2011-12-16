@@ -213,8 +213,6 @@ This may seem crazy short, but you'll find that forcing yourself to summarise th
 
 Ensure you reference any relevant GitHub tickets in the commit message. Homebrew's history is the first thing future contributors will look to when trying to understand the current state of formulae they're interested in.
 
-<a name="push"> </a>
-
 h3. Push
 
 Now you just need to push back to Github.
