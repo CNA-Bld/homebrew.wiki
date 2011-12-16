@@ -14,7 +14,7 @@ Did you see @/usr/local/.git@? Homebrew is built on Git (as long as you did @bre
 
 Homebrew installs to the @Cellar@, it then symlinks some of the installation into @/usr/local@ so that other programs can see what's going on. We suggest you @ls@ a few of the kegs in your Cellar to see how it is all arranged.
 
-Packages are installed according to their formulae, which live in @/usr/local/Library/Formula@. Check some out. You can view any formula at anytime with eg. @brew edit wget@.
+Packages are installed according to their formulae, which live in @/usr/local/Library/Formula@. Check some out. You can view any formula at anytime with e.g. @brew edit wget@.
 
 h2. Basic Instructions
 
@@ -242,9 +242,9 @@ If a commit touches multiple files, or isn't one logical bug fix, or a file is t
 h2. Overview of the Formula Install Process
 
 # The result of Formula.download_strategy is instantiated.
-# DownloadStrategy.fetch is called — eg. downloads tarball, checks out git repository, etc.
+# DownloadStrategy.fetch is called — e.g. downloads tarball, checks out git repository, etc.
 # A temporary sandbox is created in /tmp/homebrew
-# DownloadStrategy.stage is called — eg. extracts tarball to above sandbox, exports git repository to sandbox, etc.
+# DownloadStrategy.stage is called — e.g. extracts tarball to above sandbox, exports git repository to sandbox, etc.
 # Patches are applied
 # Current directory is changed to the stage root (so when you system "Make", it works)
 # Formula.install is called
@@ -277,7 +277,7 @@ You'll see stuff like that in other formulae. This installs the file foo into th
 
 h3. inreplace
 
-A convenience function that can edit files in-place. Eg:
+A convenience function that can edit files in-place. For example:
 
 <code>inreplace 'path', before, after</code>
 
@@ -401,7 +401,7 @@ The downloaders offered by Homebrew are:
 | :svn | SubversionDownloadStrategy |
 
 
-If you need more control over the way files are downloaded and staged, you can create a custom download strategy and specify it using the @Formula#download_strategy@ function. Return the class type. Eg:
+If you need more control over the way files are downloaded and staged, you can create a custom download strategy and specify it using the @Formula#download_strategy@ function. Return the class type. For example:
 
 <pre>
 class MyDownloadStrategy < SomeHomebrewDownloadStrategy
