@@ -6,7 +6,7 @@ On a fresh OS X installation there are three empty directories:
 /Library/Perl
 </pre>
 
-When you @gem install@, @cpan -i@ or @easy_install@ stuff gets installed to these directories in a nicely segregated fashion similar to Homebrew.
+When you @gem install@, @easy_install@ or @cpan -i@ stuff gets installed to these directories in a nicely segregated fashion similar to Homebrew.
 
 These directories start empty — **you are meant to fill them with your stuff and not worry about it**.
 
