@@ -9,6 +9,11 @@ This is caused by an old bug in in the `update` code that has long since been fi
 cd $(brew --prefix)
 git reset --hard FETCH_HEAD
 ```
+If `brew doctor` still complains about uncommitted modifications, also run this command:
+```bash
+cd $(brew --prefix)
+git clean -f
+```
 
 ## `launchctl` refuses to load launchd plist files
 When trying to load a plist file into launchctl, you receive an error that resembles
