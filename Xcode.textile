@@ -2,7 +2,7 @@ h2. Supported XCode Versions
 
 | *OS X Version* | *XCode Versions* |
 | 10.5 | 3.1.4 |
-| 10.6 | 3.2.x, 4.x |
+| 10.6 | 3.2.x (3.2.6 preferred), 4.x |
 | 10.7 | 4.1, 4.2 |
 
 Note that using an XCode older than 4.1 on 10.7 may cause build errors.
