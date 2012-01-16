@@ -2,7 +2,7 @@ h2. Supported XCode Versions
 
 | *OS X Version* | *XCode Versions* |
 | 10.5 | 3.1.4 |
-| 10.6 | 3.2.x, 4.0.x |
+| 10.6 | 3.2.x, 4.x |
 | 10.7 | 4.1, 4.2 |
 
 Note that using an XCode older than 4.1 on 10.7 may cause build errors.
@@ -141,5 +141,3 @@ h1. GCC/LLVM Version Database
 | 4.1.0 | — | 5666 | 5658 | 2335.15.00 | 2.1 (163.7.1) (based on LLVM 3.0svn) |
 | 4.2.0 | — | — | 5658 | 2336.1.00 | 3.0 (211.10.1) (based on LLVM 3.0svn) |
 | 4.3.0 | — | — |  |  |  |
-
-If possible please get the LLVM full version string using <code>llvm-gcc --version</code>. Thanks.
