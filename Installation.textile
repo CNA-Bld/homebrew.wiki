@@ -1,6 +1,6 @@
 Paste this at a shell prompt:
 
-@/usr/bin/ruby -e "$(curl -fsSLk https://raw.github.com/gist/323731)"@
+@/usr/bin/ruby -e "$(curl -fsSL https://raw.github.com/gist/323731)"@
 
 _(Make sure to run this inside a stand-alone terminal, not something like Emacs Shell.)_
 
