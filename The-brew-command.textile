@@ -45,8 +45,8 @@ Use @man brew@ to view the manpage.
 *You can update outdated packages with any of the following:*
 
 * @brew upgrade@
-* @brew install `brew outdated`@
-* @brew outdated | xargs brew install@ 
+* @brew upgrade `brew outdated`@
+* @brew outdated | xargs brew upgrade@ 
 
 fn1. To delete a specific version, just go to the folder in the Cellar and @rm -rf@ it; alternatively, drag it to the trash in Finder.
 
