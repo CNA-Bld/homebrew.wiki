@@ -57,4 +57,4 @@ Distribute binaries compiled from Apple's open source code
 Apple distributes the source code used to create their gcc binaries in accordance with the GPL.
 For instance, the source of the toolchain included in Xcode 3.2.6 is [available here](http://www.opensource.apple.com/release/developer-tools-326/).
 
-**Update:** Installers have been created! https://github.com/kennethreitz/osx-gcc-installer
+**Update:** Installers have been created! https://github.com/kennethreitz/osx-gcc-installer (Note that you should *not* use this on top of an Xcode install to get gcc back. For that, use the apple-gcc42 formula from [homebrew_alt](https://github.com/adamv/homebrew-alt).
