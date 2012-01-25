@@ -6,8 +6,10 @@ For cross-compilers based on `GCC`, these brews will typically be "keg-only", an
 
 Rather than merging in brews for either of these cases at this time, we're listing them on this page. If you come up with a formula for a new version of GCC or cross-compiler suite, please link it in here.
 
+* [[Homebrew-alt|https://github.com/adamv/homebrew-alt]] provides a binary gcc-4.2 formula for use with Xcode 4.2+. It can be installed with:
+      `brew install https://raw.github.com/adamv/homebrew-alt/master/duplicates/apple-gcc42.rb`
 * [[GCC 4.5.1|http://github.com/mxcl/homebrew/issues/issue/374]]
-* [[Homebrew-alt|https://github.com/adamv/homebrew-alt]] provides a GCC duplicate. Homebrew can install directly from a URL:
+* [[Homebrew-alt|https://github.com/adamv/homebrew-alt]] also provides an up to date GCC duplicate. Homebrew can install directly from a URL:
       `brew install https://github.com/adamv/homebrew-alt/raw/master/duplicates/gcc.rb`
 * [[MSP430 development|http://github.com/mxcl/homebrew/issues/issue/2336]]
 
