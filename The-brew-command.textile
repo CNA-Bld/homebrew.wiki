@@ -42,12 +42,6 @@ Use @man brew@ to view the manpage.
 | @brew upgrade [formula]@ | Install newer version of @formula@ |
 | @brew versions [formula]@ | List previous versions of formulae, along with a command to checkout each version |
 
-*You can update outdated packages with any of the following:*
-
-* @brew upgrade@
-* @brew upgrade `brew outdated`@
-* @brew outdated | xargs brew upgrade@ 
-
 fn1. To delete a specific version, just go to the folder in the Cellar and @rm -rf@ it; alternatively, drag it to the trash in Finder.
 
 fn2. Homebrew tries to guess the formula name and version. If it fails, you’ll have to make your own template. I suggest copying @wget@ ’s.
