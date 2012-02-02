@@ -71,3 +71,5 @@ h3. Using @sudo@ and fixing permissions
 Running @brew install@ or installed programs as root may cause permission problems.  Please try reinstalling problematic formulae without using @sudo@.
 
 Regardless, you might have still broken your permissions somehow. Fix them by running @sudo chown -R $USER `brew --prefix`@.
+
+Keep in mind that some software, especially non-Homebrew installations of things like MySQL, expect certain permissions or ownership on some directories and recursively changing ownership of these directories may break things. If you have non-Homebrew things installed alongside Homebrew in /usr/local, you should avoid `chown -R` and instead `chown` only the things that Homebrew needs, i.e. the Cellar, Library, and the normal UNIX software directories: bin, etc, include, lib, sbin, share, and var.
