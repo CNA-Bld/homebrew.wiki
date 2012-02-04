@@ -354,9 +354,13 @@ h2. Advanced Formula Tricks
 
 If anything isn't clear you can usually figure it out with some grep and the Library/Formula directory. Please amend this wiki page if you think it will help!
 
-h3. HEAD formula
+h3. Unstable versions (HEAD, devel)
 
-HEAD formulae have an alternate URL that users can choose with @--HEAD@. This URL points to trunk/master/HEAD. It will build the development cutting edge. Specifying it is easy:
+Formulae can specify alternate downloads for the upstream project's 'devel' release (unstable but not trunk) or HEAD (master, trunk).
+
+h4. HEAD
+
+HEAD URLs (activated by passing @--HEAD@) build the development cutting edge. Specifying it is easy:
 
 <pre>
 class Foo < Formula
@@ -373,6 +377,19 @@ class Foo < Formula
   head 'https://github.com/some/package.git.', :tag => '090930930295adslfknsdfsdaffnasd13'
 end
 </pre>
+
+h4. devel
+
+The 'devel' spec (activated by passing @--devel@) is used for a project's unstable releases. It is specified in a block:
+
+<pre>
+devel do
+  head 'https://foo.com/foo-0.1.tar.gz'
+  sha1 'deadbeefdeadbeefdeadbeafdeadbeefdeadbeef'
+end
+</pre>
+
+You can test if the 'devel' spec is un use with <code>ARGV.build_devel?</code>.
 
 h3. Specifying the Download Strategy explicitly
 
@@ -510,6 +527,9 @@ h3. Handling files that should persist over formula upgrades
 
 For example, Ruby 1.9’s gems should be installed to `var/lib/ruby/` so that gems don't need to be reinstalled when upgrading Ruby. You can usually do this with symlink trickery, or *better* a configure option.
 
+h3. launchd plist files
+
+Homebrew provides two Formula methods for launchd plist files. @plist_name@ will return @homebrew.mxcl.<formula>@, and @plist_path@ will return, for example, @/usr/local/Cellar/foo/0.1/homebrew.mxcl.foo.plist@.
 
 h2. Troubleshooting for people writing new formulae
 
