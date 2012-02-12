@@ -36,7 +36,7 @@ mkdir -p ~/.zsh/func
 ln -s "$(brew --prefix)/Library/Contributions/brew_zsh_completion.zsh" ~/.zsh/func/_brew
 ```
 
-Add to you `~/.zshrc`:
+Add to your `~/.zshrc`:
 
 ```zsh
 fpath=($HOME/.zsh/func $fpath)
