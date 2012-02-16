@@ -1,16 +1,3 @@
-Crisis averted, right?
-
- * Even if XCode is still free, it would be a good idea to have alternative tools and be able to bootstrap the CC toolchain (ColinHebert)
-
-<strike>Since Xcode is no longer free not updatable for free till Lion, but Homebrew is, we need a way to provide the CC toolchain to Homebrew users without them having to pay (no cost arguments here please).</strike>
-
-Tools we need:
-
-* CC
-* GNUMake
-* Bison/yacc
-* binutils
-
 Which GCC?
 ==========
 LLVM or GCC 4.2 or GCC 4.5 or gcc-apple-5666.3?
@@ -37,20 +24,6 @@ Bootstrapping
 Build binaries and host them somewhere. You can't build CC without a CC.
 
 * we could utilize the prebuilt gcc from [high performance computing](http://hpc.sourceforge.net) and build our own but that is not the only thing required for bootstrapping, so we'd need to build the smaller ones ourselves (kaste)
-
-
-Stealing the relevant PKGs from the Xcode DMG
-=============================================
-We can remove 5 or 6 of the .pkgs from the Xcode DMG and stick them as a torrent on some torrent sites. Apple prolly don't care, it's not Xcode it's just the unix tools. This is the best option if we don't mind being dirty thieves.
-
-* Not a wise idea, Steve's hobby is suing, remember. (kaste)
-* Probably won't work as they switched completely to llvm afaik. (m_schneider)
-* No, the XCode 4 install still includes gcc. In fact, it's even the same version as before. For what it's worth, though: (duskwuff)
-
-```
-da38f4b894a079f842798d102ed3d3d963925e53  gcc4.2.pkg
-1a4e2d982fc07525caaaf830a904cae238c9eebd  llvm-gcc4.2.pkg
-```
 
 Distribute binaries compiled from Apple's open source code
 ==========================================================
