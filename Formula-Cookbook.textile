@@ -321,7 +321,7 @@ Small patches should be put in the formula:
 <pre>
 class Foo < Formula
   def patches
-    # fixes your mum (she was b0rked)
+    # fixes something small
     DATA
   end
 end
