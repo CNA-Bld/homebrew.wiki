@@ -170,7 +170,7 @@ Some software installs to man instead of @share/man@, so check the output and ad
 
 h3. A Quick Word on Naming
 
-Name the formula like the project markets the product. So it's @pkg-config@, not @pkgconfig@—@sdl_mixer@, not @sdl-mixer@ or @sdlmixer@. 
+Name the formula like the project markets the product. So it's @pkg-config@, not @pkgconfig@; @sdl_mixer@, not @sdl-mixer@ or @sdlmixer@. 
 
 The only exception is stuff like “Apache Ant”. Apache sticks "Apache" in front of everything, but we use the formula name "ant". We only include the prefix in cases like *GNUplot* (because it's part of the name) and *GNU Go* (because everyone calls it “GNU go”—nobody just calls it “Go”). The word “Go” is too common and there are too many implementations of it.
 
