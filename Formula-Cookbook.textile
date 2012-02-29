@@ -388,7 +388,7 @@ The 'devel' spec (activated by passing @--devel@) is used for a project's unstab
 
 <pre>
 devel do
-  head 'https://foo.com/foo-0.1.tar.gz'
+  url 'https://foo.com/foo-0.1.tar.gz'
   sha1 'deadbeefdeadbeefdeadbeafdeadbeefdeadbeef'
 end
 </pre>
