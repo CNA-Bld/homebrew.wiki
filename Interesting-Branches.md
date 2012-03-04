@@ -4,6 +4,10 @@ The following branches and forks are of note.
   * Repository for formulae that are not accepted into core. Does not contain the Homebrew code itself, just formulae.
   * Contains the "duplicates" and "versions" repos that used to be forks of Homebrew itself.
 
+* Homebrew-php: [[https://github.com/josegonzalez/homebrew-php]]
+  * Repository for php-related formulae. Does not contain the Homebrew code itself, just formulae.
+  * This should be preferred when writing php extension, tool, and app formulae.
+
 * sceaga/tiger: [[https://github.com/sceaga/homebrew/commits/tiger]]
    * Provides some support for OS X 10.4
 
