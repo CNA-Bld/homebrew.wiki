@@ -1,27 +1,27 @@
-Paste this at a shell prompt:
+Paste this at a shell prompt [1]:
 
 @/usr/bin/ruby -e "$(/usr/bin/curl -fsSL https://raw.github.com/mxcl/homebrew/master/Library/Contributions/install_homebrew.rb)"@
-
-_(Make sure to run this inside a stand-alone terminal, not something like Emacs Shell.)_
 
 "Read the script first if you like":https://github.com/mxcl/homebrew/blob/master/Library/Contributions/install_homebrew.rb.
 
 The script installs Homebrew to @/usr/local@ so that [[you don’t need sudo|FAQ#sudo]] when you @brew install@. It is a careful script, it can be run even if you have stuff installed to @/usr/local@ already. It tells you exactly what it will do before it does it too. And you have to confirm everything it will do before it starts.
 
+.fn1 Run this at a real prompt (ie. Terminal.app), not in eg. an Emacs-shell.
+
 h2. Requirements
 
-* An Intel CPU [1]
+* An Intel CPU [2]
 * OS X 10.5 or higher
-* "Command Line Tools for Xcode":https://developer.apple.com/downloads or "Xcode":http://itunes.apple.com/us/app/xcode/id448457090 [2]  *with X11* [3]
-* "Java Developer Update":https://connect.apple.com [4]
+* "Command Line Tools for Xcode":https://developer.apple.com/downloads or "Xcode":http://itunes.apple.com/us/app/xcode/id448457090 [3]  *with X11* [4]
+* "Java Developer Update":https://connect.apple.com [5]
 
-fn1. Not all brews have CPU or OS requirements, but you can assume you will have trouble if you don't conform. Also, you can find PowerPC and Tiger branches from other users in the fork tree. See [[Interesting Branches]].
+fn2. Not all brews have CPU or OS requirements, but you can assume you will have trouble if you don't conform. Also, you can find PowerPC and Tiger branches from other users in the fork tree. See [[Interesting Branches]].
 
-fn2. XCode 4.3: Command Lines Tools is now an optional install. You'll need to enable under Preferences > Downloads.
+fn3. XCode 4.3: Command Lines Tools is now an optional install. You'll need to enable under Preferences > Downloads.
 
-fn3. Most formula require a compiler. But not all of them. The command line tools are just as good as Xcode for Homebrew and take up far less disk-space, so get those unless you already have Xcode installed. Yes, you do need an Apple ID to download the packages, sorry about that.
+fn4. Most formula require a compiler. But not all of them. The command line tools are just as good as Xcode for Homebrew and take up far less disk-space, so get those unless you already have Xcode installed. Yes, you do need an Apple ID to download the packages, sorry about that.
 
-fn4. Homebrew itself does not depend on Java. However software that tries to build Java bindings (Subversion, Berkeley-DB, Cmake, etc.) require Apple's "Java Developer Update". The latest versions are "Update 10" for 10.5 and "Update 5" for 10.6.
+fn5. Homebrew itself does not depend on Java. However software that tries to build Java bindings (Subversion, Berkeley-DB, Cmake, etc.) require Apple's "Java Developer Update". The latest versions are "Update 10" for 10.5 and "Update 5" for 10.6.
 
 h2. Alternate Installs
 
