@@ -6,7 +6,7 @@ Paste this at a shell prompt [1]:
 
 The script installs Homebrew to @/usr/local@ so that [[you don’t need sudo|FAQ#sudo]] when you @brew install@. It is a careful script, it can be run even if you have stuff installed to @/usr/local@ already. It tells you exactly what it will do before it does it too. And you have to confirm everything it will do before it starts.
 
-.fn1 Run this at a real prompt (ie. Terminal.app), not in eg. an Emacs-shell.
+fn1. Run this at a real prompt (ie. Terminal.app), not in eg. an Emacs-shell.
 
 h2. Requirements
 
