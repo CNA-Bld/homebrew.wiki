@@ -10,7 +10,7 @@ We are planning to remove some of the longtail and move it into the new Homebrew
 
 `brew search` has been adapted to search over the common taps. So movement of formula will not cause you to not find the formula you are looking for.
 
-Tap has many possibilities; for example, does your organization have its own Homebrew fork that applies modifications to various formula? Well now you can just have a tap and stop having to merge mxcl/master with your own fork all the time.
+Tap has many possibilities; for example, does your organization have its own Homebrew fork with its own custom formula? Well now you can just have a tap and stop having to merge mxcl/master with your own fork all the time.
 
 This also means we will have a dedicated dupes tap so that people can stop asking us to put dupes in mxcl/master. Perhaps you want a formula for every ruby gem? Now you can make a tap!
 
