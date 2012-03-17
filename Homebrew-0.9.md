@@ -18,7 +18,7 @@ Formula in mxcl/master cannot be overwritten, so to install a "conflict" you can
 
     brew install adamv/alt/gcc
 
-To untap, use `brew untag`.
+To untap, use `brew untap`.
 
 Formula can depend on formula from other taps:
 
