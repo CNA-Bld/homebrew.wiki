@@ -11,7 +11,7 @@ Use @man brew@ to view the manpage.
 | @brew cleanup [formula]@ | Remove older versions from the Cellar for all (or specific) formulae[1] |
 | @brew create [url]@ | Generate formula for downloadable file at @url@ and open it in @$HOMEBREW_EDITOR@ or @$EDITOR@[2] |
 | @brew create [tarball-url]@ | Generate formula (including MD5), then download the tarball |
-| @brew create [--fink|--macports] [formula]@ | Open the Fink/MacPorts search page in your browser, so you can see how they do @formula@ |
+| @brew create [--fink] [--macports] [formula]@ | Open the Fink/MacPorts search page in your browser, so you can see how they do @formula@ |
 | @brew deps [formula]@ | List dependencies for @formula@ |
 | @brew doctor@ | Check your Homebrew installation for common issues |
 | @brew edit@ | Open all of Homebrew for editing in TextMate |
