@@ -3,7 +3,7 @@ h1. Checklist before filing a new issue
 h2. Checklist
 * Did you <code>brew update</code>?
 * Did you <code>brew doctor</code>?
-* Are you running the latest stable version of "XCode":https://connect.apple.com?
+* Are you running the latest stable version of "Xcode":https://connect.apple.com?
 * Have you installed the "Java Developer Update":https://connect.apple.com?
 * Have you completely removed Macports and/or Fink?
 * Do you need to <code>sudo chown -R $USER /usr/local</code> and <code>sudo chown -R $USER /usr/local/.git</code>?
