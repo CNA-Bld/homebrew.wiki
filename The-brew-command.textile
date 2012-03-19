@@ -1,46 +1,47 @@
 Use @man brew@ to view the manpage.
 
 |_{width:40%}. Command |_. Description |
-| @brew --cache@ | Print path to Homebrew’s download cache (usually @~/Library/Caches/Homebrew@)  |
+| @brew --cache@ | Print path to Homebrew’s download cache (usually @/Library/Caches/Homebrew@)  |
 | @brew --cellar@ | Print path to Homebrew’s Cellar (usually @/usr/local/Cellar@)  |
 | @brew --config@ | Print system configuration info |
 | @brew --env@ | Print Homebrew’s environment |
 | @brew --prefix@ | Print path to Homebrew’s prefix (usually @/usr/local@) |
-| @brew --prefix [formula]@ | Print where @formula@ is installed |
-| @brew audit@ | Audit all formulae for common code and style issues |
-| @brew cleanup [formula]@ | Remove older versions from the Cellar for all (or specific) formulae[1] |
-| @brew create [url]@ | Generate formula for downloadable file at @url@ and open it in @$HOMEBREW_EDITOR@ or @$EDITOR@[2] |
-| @brew create [tarball-url]@ | Generate formula (including MD5), then download the tarball |
-| @brew create [--fink] [--macports] [formula]@ | Open the Fink/MacPorts search page in your browser, so you can see how they do @formula@ |
-| @brew deps [formula]@ | List dependencies for @formula@ |
+| @brew --prefix <formula>@ | Print where @formula@ is installed |
+| @brew audit [<formula>]@ | Audit @formula@ (or all formulae) for common code and style issues |
+| @brew cleanup <formula>@ | Remove older versions from the Cellar for all (or specific) formulae[1] |
+| @brew create <url>@ | Generate formula for downloadable file at @url@ and open it in @$HOMEBREW_EDITOR@ or @$EDITOR@[2] |
+| @brew create [--fink] [--macports] <formula>@ | Open the Fink/MacPorts search page in your browser, so you can see how they do @formula@ |
+| @brew deps <formula>@ | List dependencies for @formula@ |
 | @brew doctor@ | Check your Homebrew installation for common issues |
 | @brew edit@ | Open all of Homebrew for editing in TextMate |
-| @brew edit [formula]@ | Open [formula] in @$HOMEBREW_EDITOR@ or @$EDITOR@ |
-| @brew fetch --force [--HEAD] [formula]@ | Download source package for @formula@; for tarballs, also prints MD5, SHA1, and SHA256 checksums |
+| @brew edit <formula>@ | Open <formula> in @$HOMEBREW_EDITOR@ or @$EDITOR@ |
+| @brew fetch [--force] [--HEAD] <formula>@ | Download source package for @formula@; for tarballs, also prints MD5, SHA1, and SHA256 checksums |
 | @brew home@ | Open Homebrew’s homepage in your browser |
-| @brew home [formula]@ | Opens @formula@ ’s homepage in your browser |
+| @brew home <formula>@ | Opens @formula@ ’s homepage in your browser |
 | @brew info@ | Print summary of installed packages |
-| @brew info [formula]@ | Print info for @formula@ (regardless of whether @formula@ is installed) |
-| @brew info --github [formula]@ | Open Github’s History page for @formula@ in your browser |
-| @brew install [formula]@ | Install @formula@ |
-| @brew install --HEAD [formula]@ | Install the @HEAD@ version of @formula@ (if its formula defines @HEAD@) |
-| @brew link [formula]@ | Symlink all installed files for @formula@ into the Homebrew prefix[3] |
-| @brew list [formula]@ | List all installed files for @formula@ (or all installed formulae with no arguments ) |
-| @brew options [formula]@ | Display install options specific to formula |
-| @brew outdated@ | List formulae that have an updated version available (@brew install formula@ will install the newer version)|
+| @brew info <formula>@ | Print info for @formula@ (regardless of whether @formula@ is installed) |
+| @brew info --github <formula>@ | Open Github’s history page for @formula@ in your browser |
+| @brew install <formula>@ | Install @formula@ |
+| @brew install --HEAD <formula>@ | Install the @HEAD@ version of @formula@ (if its formula defines @HEAD@) |
+| @brew link <formula>@ | Symlink all installed files for @formula@ into the Homebrew prefix[3] |
+| @brew list [<formula>]@ | List all installed files for @formula@ (or all installed formulae with no arguments) |
+| @brew options <formula>@ | Display install options specific to @formula@ |
+| @brew outdated@ | List formulae that have an updated version available |
 | @brew prune@ | Remove dead symlinks from Homebrew’s prefix[4] |
-| @brew remove [formula]@ | Uninstall @formula@ |
+| @brew remove <formula>@ | Uninstall @formula@ |
 | @brew search@ | List all available formula |
-| @brew search [formula]@ | Search for @formula@ in all available formulae |
-| @brew search /[formula]/@ | Search for @/formula/@ (as regex) in all available formulae |
-| @brew test [formula]@ | If @formula@ defines a test, run it |
-| @brew unlink [formula]@ | Unsymlink @formula@ from Homebrew’s prefix |
+| @brew search <formula>@ | Search for @formula@ in all available formulae |
+| @brew search /<formula>/@ | Search for @/formula/@ (as a regexp) in all available formulae |
+| @brew tap [<tap>]@ | Tap a new formula repository from GitHub, or list existing taps. |
+| @brew test <formula>@ | If @formula@ defines a test, run it |
+| @brew untap <tap>@ | Remove a tapped repository. |
+| @brew unlink <formula>@ | Unsymlink @formula@ from Homebrew’s prefix |
 | @brew update@ | Update formulae and Homebrew itself |
 | @brew upgrade@ | Install newer versions of outdated packages |
-| @brew upgrade [formula]@ | Install newer version of @formula@ |
-| @brew versions [formula]@ | List previous versions of formulae, along with a command to checkout each version |
+| @brew upgrade <formula>@ | Install newer version of @formula@ |
+| @brew versions <formula>@ | List previous versions of formulae, along with a command to checkout each version |
 
-fn1. To delete a specific version, just go to the folder in the Cellar and @rm -rf@ it; alternatively, drag it to the trash in Finder.
+fn1. To remove a specific version, just @cd@ to the directory in the Cellar and @rm -rf@ it.
 
 fn2. Homebrew tries to guess the formula name and version. If it fails, you’ll have to make your own template. I suggest copying @wget@ ’s.
 
