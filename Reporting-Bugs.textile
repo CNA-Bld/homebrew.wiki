@@ -1,4 +1,3 @@
-h1. Checklist before filing a new issue
 
 h2. Checklist
 * Did you <code>brew update</code>?
