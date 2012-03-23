@@ -22,4 +22,5 @@ h2. GCC/LLVM Version Database
 | 4.1.0 | — | 5666 | 5658 | 2335.15.00 | 2.1 (163.7.1) (based on LLVM 3.0svn) |
 | 4.2.0 | — | — | 5658 | 2336.1.00 | 3.0 (211.10.1) (based on LLVM 3.0svn) |
 | 4.3.0 | — | — | 5658 | 2336.9.00 | 3.1 (tags/Apple/clang-318.0.45) (based on LLVM 3.1svn) |
-| 4.3.1 | — | — | 5658 | 2336.9.00 | 3.1 (tags/Apple/clang-318.0.54) (based on LLVM 3.1svn) | 
+| 4.3.1 | — | — | 5658 | 2336.9.00 | 3.1 (tags/Apple/clang-318.0.54) (based on LLVM 3.1svn) |
+| 4.3.2 | — | — | 5658 | 2336.9.00 | 3.1 (tags/Apple/clang-318.0.58) (based on LLVM 3.1svn) |
