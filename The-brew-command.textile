@@ -7,6 +7,7 @@ Use @man brew@ to view the manpage.
 | @brew --env@ | Print Homebrew’s environment |
 | @brew --prefix@ | Print path to Homebrew’s prefix (usually @/usr/local@) |
 | @brew --prefix <formula>@ | Print where @formula@ is installed |
+| @brew --version@ | Print Homebrew's version number |
 | @brew audit [<formula>]@ | Audit @formula@ (or all formulae) for common code and style issues |
 | @brew cleanup <formula>@ | Remove older versions from the Cellar for all (or specific) formulae[1] |
 | @brew create <url>@ | Generate formula for downloadable file at @url@ and open it in @$HOMEBREW_EDITOR@ or @$EDITOR@[2] |
