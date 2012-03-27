@@ -8,6 +8,9 @@ The following branches and forks are of note.
   * Repository for php-related formulae. Does not contain the Homebrew code itself, just formulae.
   * This should be preferred when writing php extension, tool, and app formulae.
 
+* Homebrew-avr: [[https://github.com/larsimmisch/homebrew-avr]]
+  * Repository for formulae related to the GNU AVR toolchain (avr-gcc etc. for Arduino hackers).
+
 * sceaga/tiger: [[https://github.com/sceaga/homebrew/commits/tiger]]
    * Provides some support for OS X 10.4
 
