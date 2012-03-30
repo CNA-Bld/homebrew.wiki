@@ -43,7 +43,7 @@ The software in question must be 1) maintained 2) known 3) used and 4) have a ho
 
 We will reject formulae that seem too obscure, partly because they won't get maintained and partly because we have to draw the line somewhere.
 
-We generally frown on authors submitting their own work unless it is suitably notable.
+We generally frown on authors submitting their own work, unless they can bring a claque of sparkly hipsters to spam the issue page until we relent.
 
 Don't forget Homebrew is all git underneath! Maintain your own fork if you have to!
 
