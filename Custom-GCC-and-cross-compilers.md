@@ -12,4 +12,4 @@ Rather than merging in brews for either of these cases at this time, we're listi
 * [[Homebrew-dupes|https://github.com/Homebrew/homebrew-dupes]] also provides an up to date GCC duplicate. Homebrew can install directly from a URL:
       `brew install https://raw.github.com/Homebrew/homebrew-dupes/master/gcc.rb`
 * [[MSP430 development|http://github.com/mxcl/homebrew/issues/issue/2336]]
-
+* [[OS161 development|https://github.com/maxpow4h/homebrew-os161]] Your university probably uses a different version, replacing the URLs with your university's URLs will probably work.
