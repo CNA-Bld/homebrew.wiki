@@ -37,6 +37,8 @@ Sometimes it might be necessary to hook into various parts of the installation p
 > I disagree with this one. Homebrew was made for OS X because it doesn't have a package manager built-in. Ubuntu (and pretty much every Linux distro) already does.<br>
 > **-- mrman208**
 
+> Actually having a distinction between system and user packages is also something desirable on Ubuntu. System packages are often quite old and require sysadmin rights to be installed. As for OSX, you get new versions trough security updates or release updates. Developers often need fresher packages.<br>
+> **--zimbatm**
 
 ## Multiple Version Support 
 * Add support for installing multiple versions of a formula.
