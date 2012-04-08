@@ -9,7 +9,7 @@ Note that version is not 1.0 yet. We may break some stuff and some things may be
 h2. Important Considerations
 
 * Homebrew doesn't install gems, eggs, etc.  If you want them, read: [[Gems, Eggs and Perl Modules]]
-* Homebrew doesn’t install most “dupes”, though we do package them separately in "adamv/homebrew-alt":https://github.com/adamv/homebrew-alt. These can be easily browsed and installed through the @brew tap@ tool, which lets you tap into external repositories.
+* Homebrew doesn’t install most “dupes” (programs of which some version already ships with OS X), though we do package them separately in "Homebrew/homebrew-dupes":https://github.com/Homebrew/homebrew-dupes. These can be easily browsed and installed through the @brew tap@ tool, which lets you tap into external repositories.
 
 h2. Reporting Bugs
 
