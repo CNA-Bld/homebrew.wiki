@@ -10,8 +10,8 @@ Homebrew installs Python to the Cellar, using the standard `./configure --prefix
 
 This sets up:
 
-* the "site-packages" folder as `/usr/local/Cellar/python/2.7.2/lib/python2.7/site-packages`.
-* the "install-scripts" folder as `/usr/local/Cellar/python/2.7.2/bin`.
+* the "site-packages" folder as `/usr/local/Cellar/python/2.7.3/lib/python2.7/site-packages`.
+* the "install-scripts" folder as `/usr/local/Cellar/python/2.7.3/bin`.
 
 If `site-packages` lives in Python's Cellar, then user installed packages will be wiped between Python updates. Same for `install-scripts`, with the added problem that users have to manually add Python's cellar bin folder to the path.
 
@@ -31,7 +31,7 @@ Standard python installers can be run as `python setup.py install` and the prope
 
 ## Distribute, Pip, etc.
 
-The Python formula installs [Distribute 0.6.15](http://pypi.python.org/pypi/distribute), which provides `easy_install`. `pip` can then be installed with:
+The Python formula installs [Distribute 0.6.26](http://pypi.python.org/pypi/distribute), which provides `easy_install`. `pip` can then be installed with:
 
   `easy_install pip`
 
