@@ -31,6 +31,7 @@ source `brew --prefix`/Library/Contributions/brew_bash_completion.sh
 
 ### ZSH
 Run in terminal:
+
 ```zsh
 mkdir -p ~/.zsh/func
 ln -s "$(brew --prefix)/Library/Contributions/brew_zsh_completion.zsh" ~/.zsh/func/_brew
