@@ -388,6 +388,26 @@ end
 
 You can test if the 'devel' spec is un use with <code>ARGV.build_devel?</code>.
 
+h3. Compiler selection
+
+Sometimes a package fails to build when using a certain compiler. Since recent Xcode no longer includes a vanilla GCC compiler, we cannot simply force the use of GCC. Instead, the correct way to declare this is the @fails_with@ DSL method. A properly constructed @fails_with@ block documents the latest compiler build version known to cause compilation to fail, and the cause of the failure. For example:
+
+<pre>
+fails_with :llvm do
+  build 2335
+  cause <<-EOS.undent
+    The 'cause' field should include a short summary of the error. Include
+    the URLs of any relevant information, such as upstream bug reports. Wrap
+    the text at a sensible boundary (~72-80 characters), but do not break
+    URLs over multiple lines.
+    EOS
+end
+</pre>
+
+@build@ takes a Fixnum (you can find this number in your @brew --config@ output). @cause@ takes a string, and the use of heredocs is encouraged to improve readability and allow for more comprehensive documentation.
+
+@fails_with@ declarations can be used with any of @:gcc@, @:llvm@, and @:clang@. Homebrew will use this information to select a working compiler (if one is available).
+
 h3. Specifying the Download Strategy explicitly
 
 To use one of Homebrew's built in download strategies, specify the @:using =>@ flag on a @url@ or @head@.  For example:
@@ -439,7 +459,7 @@ When your code in the install function is run, the current working directory is 
 
 So it is easy to just copy some files:
 
-<code>prefix.install ['file1', 'file2']</code>
+<code>prefix.install 'file1', 'file2'</code>
 
 Or everything:
 
