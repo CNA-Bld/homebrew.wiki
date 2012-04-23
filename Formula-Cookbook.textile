@@ -145,13 +145,6 @@ class Foo < Formula
 end
 </pre>
 
-h3. Check your "system" calls
-
-If you call OS X provided binaries, such as <code>bsdmake</code>, be sure to use the full system path:
-    <code>system "/usr/bin/bsdmake"</code>
-
-This will help prevent errors in case another version of the same tool appears in the user's PATH.
-
 h3. Test the formula
 
 Exit out of the interactive shell.
@@ -337,7 +330,7 @@ index 643c60b..543379c 100644
 …
 </pre>
 
-The magic variable `HOMEBREW_PREFIX` is expanded to whatever the Homebrew prefix is before the patch is applied.
+The magic variable @HOMEBREW_PREFIX@ is expanded to whatever the Homebrew prefix is before the patch is applied.
 
 h3. Creating the diff
 
