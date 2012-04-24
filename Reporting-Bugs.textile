@@ -1,4 +1,3 @@
-
 h2. Checklist
 * Did you <code>brew update</code>?
 * Did you <code>brew doctor</code>?
@@ -12,8 +11,9 @@ h2. Open A New Issue
 
 If you've done *all of the above* then:
 
-# "Gist":https://gist.github.com your <code>brew install -v $FORMULA</code> output
-# "File an issue":https://github.com/mxcl/homebrew/issues with a link to the "gist":https://gist.github.com and note any @brew doctor@ warnings.
+# "Gist":https://gist.github.com your @brew install -v $FORMULA@, your @brew --config@, and @brew doctor@ outputs.
+# "Gist":https://gist.github.com your configure log if it refers to the formula you can't install <code>cat ~/Library/Logs/Homebrew/config.log | pbcopy</code>
+# "File an issue":https://github.com/mxcl/homebrew/issues with a link to the "gists.":https://gist.github.com
 
 *Please, please do not just paste the install log into a new issue!*
 Really long posts make it difficult to navigate the thread. Additionally, since GitHub issue posts are parsed as Markdown, chances are the log will be rendered incorrectly anyway.
