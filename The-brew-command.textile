@@ -33,6 +33,7 @@ Use @man brew@ to view the manpage.
 | @brew search@ | List all available formula |
 | @brew search <formula>@ | Search for @formula@ in all available formulae |
 | @brew search /<formula>/@ | Search for @/formula/@ (as a regexp) in all available formulae |
+| @brew switch <formula> <version>@ | Switch between installed versions of a formula |
 | @brew tap [<tap>]@ | Tap a new formula repository from GitHub, or list existing taps. |
 | @brew test <formula>@ | If @formula@ defines a test, run it |
 | @brew untap <tap>@ | Remove a tapped repository. |
