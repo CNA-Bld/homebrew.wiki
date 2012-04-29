@@ -2,6 +2,7 @@ h2. Checklist
 * Did you <code>brew update</code>?
 * Did you <code>brew doctor</code>?
 * Are you running the latest stable version of "Xcode":https://connect.apple.com?
+** Are the Command Line Tools for Xcode up to date?
 * Have you installed the "Java Developer Update":https://connect.apple.com?
 * Have you completely removed Macports and/or Fink?
 * Do you need to <code>sudo chown -R $USER /usr/local</code> and <code>sudo chown -R $USER /usr/local/.git</code>?
@@ -40,7 +41,9 @@ h3. Xcode version
 
 Newer beta (and older stable) versions of Xcode cause issues with many formulae. Make sure you are running Apple's latest stable release for your version of OS X. More information on Xcode and Homebrew can be found "here":https://github.com/mxcl/homebrew/wiki/Xcode.
 
-Note that other methods of installing compilers, such as the osx-gcc-installer, are unsupported. Software that require headers and other resources that are normally provided by Xcode will fail to compile, and as such we recommend you install Xcode.
+As of Xcode 4.3, you can choose to install only the Command Line Tools for Xcode or the full Xcode suite from the App Store. Note that you must still install the command line tools from within Xcode if you choose the latter.
+
+Other methods of installing compilers, such as the osx-gcc-installer, are unsupported. Software that require headers and other resources that are normally provided by Xcode will fail to compile, and as such we recommend you install Xcode or the standalone Command Line Tools package.
 
 h3. Java Developer Update
 
