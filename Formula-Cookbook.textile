@@ -4,9 +4,10 @@ Making formula is easy. Just @brew create URL@ and then @brew install FOO@. If y
 
 h2. Terminology
 
-| Formula | The package description | /usr/local/Library/Formula/foo.rb |
-| Keg | The installation prefix of a Formula | /usr/local/Cellar/foo/0.1 |
-| Cellar | All kegs are installed in here | /usr/local/Cellar |
+| Formula | The package description              | /usr/local/Library/Formula/foo.rb |
+| Keg     | The installation prefix of a Formula | /usr/local/Cellar/foo/0.1         |
+| Cellar  | All kegs are installed in here       | /usr/local/Cellar                 |
+| Tap     | An optional collection of Formulae   | /usr/local/Library/Taps           |
 
 h2. Homebrew: An Introduction
 
