@@ -34,11 +34,14 @@ Sometimes it might be necessary to hook into various parts of the installation p
  * May be worth adding a super class for Linux (`os/linux.rb`) for (most) other OS files to inherit from
  * A file called `os.rb` in the homebrew source root would determine which OS is being used, and include the file needed
 
-> I disagree with this one. Homebrew was made for OS X because it doesn't have a package manager built-in. Ubuntu (and pretty much every Linux distro) already does.<br>
+> I disagree with this one. Homebrew was made for OS X because it doesn't have a package manager built-in. Ubuntu (and pretty much every Linux distro) already does.  
 > **-- mrman208**
 
-> Actually having a distinction between system and user packages is also something desirable on Ubuntu. System packages are often quite old and require sysadmin rights to be installed. As for OSX, you get new versions trough security updates or release updates. Developers often need fresher packages.<br>
-> **--zimbatm**
+> Actually having a distinction between system and user packages is also something desirable on Ubuntu. System packages are often quite old and require sysadmin rights to be installed. As for OSX, you get new versions trough security updates or release updates. Developers often need fresher packages.  
+> **-- zimbatm**
+
+> Also, the biggest reason I hesitate to switch to Ubuntu from OSX right now is because Homebrew is so elegant and simple and fast and easy compared to Aptitude. `brew install postgresql`. Done! Whereas with Aptitude you have to at least `sudo aptitude install postgresql postgresql-client postgresql-contrib` ("at least" because it's _still_ not working on my Ubuntu VM!).  
+> **-- chadoh**
 
 ## Multiple Version Support 
 * Add support for installing multiple versions of a formula.
@@ -72,4 +75,3 @@ The following items from this page have been completed:
 
 ### ✔ Aliases
 **Done:** Aliases have been supported for a while.  They're implemented as relative symlinks from `Library/Alias` to `Library/Formula`.
-
