@@ -19,7 +19,7 @@ If you've done *all of the above* then:
 *Please, please do not just paste the install log into a new issue!*
 Really long posts make it difficult to navigate the thread. Additionally, since GitHub issue posts are parsed as Markdown, chances are the log will be rendered incorrectly anyway.
 
-If you do not mention your @brew doctor@ output when you create the ticket. We will take it as proof that you didn't read this paragraph and we *will mock you mercilessly!* Like seriously, do you have any idea how many tickets people file a day? Most of them sadly would be solved just be running `brew doctor`. PLEASE DON’T MAKE US CRY!
+If you do not mention your @brew doctor@ output when you create the ticket we will take it as proof that you didn't read this paragraph and we *will mock you mercilessly!* Like seriously, do you have any idea how many tickets people file a day? Most of them sadly would be solved just be running `brew doctor`. PLEASE DON’T MAKE US CRY!
 
 An easy way to capture all the output of <code>brew install -v</code> is:
 
