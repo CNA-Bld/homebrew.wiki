@@ -1,5 +1,7 @@
 The following is a list of outdated formulae, current as of June 1, 2012.
 
+See https://github.com/mxcl/homebrew/issues/12564
+
 Updating formulae is an easy way to contribute to Homebrew. If you decide to help out, please be sure to compile and test the formula you are updating, and verify that it builds with Clang, LLVM-GCC, and GCC if you have the cycles to spare. Compiler failures can be documented using @fails_with@ annotations.
 
 When a formula on this list has been updated, its name should be marked by strikethrough. This document is composed in Textile, so the strikethrough markup is simply @-text-@.
