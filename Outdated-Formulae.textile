@@ -1,0 +1,507 @@
+The following is a list of outdated formulae, current as of June 1, 2012.
+
+Updating formulae is an easy way to contribute to Homebrew. If you decide to help out, please be sure to compile and test the formula you are updating, and verify that it builds with Clang, LLVM-GCC, and GCC if you have the cycles to spare. Compiler failures can be documented using @fails_with@ annotations.
+
+When a formula on this list has been updated, its name should be marked by strikethrough. This document is composed in Textile, so the strikethrough markup is simply @-text-@.
+
+
+| *Name* | *Notes* |
+| ace | |
+| activemq | |
+| adns | |
+| adobe-air-sdk | |
+| adol-c | |
+| aldo | |
+| algol68g | |
+| apgdiff | |
+| aplus | |
+| arabica (at sf.net) | |
+| arm | |
+| arping | |
+| ascii | |
+| atf | |
+| autogen | |
+| avanor | (move not upgrade, is a game) |
+| aws-elasticache | |
+| bbcp | |
+| bcpp | |
+| bibtool | |
+| bibtex2html | |
+| bigloo | |
+| bind | |
+| bindfs | |
+| blast | |
+| bmon | (2005 tgz on kernel.org, but 2011 git only repo) |
+| boost-build | (broken, points to boost-1.49.0) |
+| bowtie | |
+| browser | |
+| bsdconv | |
+| bulk_extractor | (only fix homepage) |
+| bwa | |
+|cabocha | |
+| camlp5 | |
+| cast | (website doesn't exist, remove) |
+| cdo | |
+| center-im | (cim4 is obsolete and abandoned. cim5 is coming slowly.) |
+| cgal | |
+| cheops | (move only, is a chess game) |
+| classads | |
+| cliweather | (possibly dead, alt app is https://github.com/AaronFoltz/cliweather) |
+| cloog | |
+| clucene | (switch from 2008 stable to 2011 unstable, or just upgrade to 0.9.21b) |
+| clustal-w | |
+| clutter | |
+| cminpack | |
+| colorcode | (move only, is a MasterMind game) |
+| colormake | |
+| colortail | |
+| colpack | |
+| concurrencykit | |
+| cppcheck | |
+| cpputest | |
+| cracklib | |
+| cfr++ | |
+| css-crush | |
+| csv-fix | |
+| csvprintf | |
+| cufflinks | |
+| cups-pdf | (we are 2.6.1, they say the current is 3.0beta1 ugh) |
+| daemonize | |
+| dar | http://sourceforge.net/projects/dar/files/dar/ |
+| dcled | http://www.jeffrika.com/~malakai/dcled/index.html |
+| devtodo | https://github.com/alecthomas/devtodo2/tags |
+| df-util | http://dfu-util.gnumonks.org/ |
+| dircproxy | http://dircproxy.googlecode.com/files/dircproxy-1.2.0-RC1.tar.gz (Jan 2009) |
+| disco | https://github.com/discoproject/disco/tags |
+| djvulibre | http://downloads.sourceforge.net/djvu/djvulibre-3.5.25.tar.gz |
+| docbook | http://sourceforge.net/projects/docbook/files/docbook-xsl/1.77.0/docbook-xsl-1.77.0.tar.bz2/download |
+| dovecot | http://dovecot.org/releases/2.1/dovecot-2.1.6.tar.gz |
+| dwarf | http://code.autistici.org/trac/dwarf/browser/tags/dwarf-0.3.0 |
+| dxflib | moved to https://github.com/mkernel/DXFLib |
+| e2fsprogs | http://prdownloads.sourceforge.net/e2fsprogs/e2fsprogs-1.42.3.tar.gz |
+| ec2-ami-tools | http://s3.amazonaws.com/ec2-downloads/ec2-ami-tools-1.4.0.7.zip |
+| ec2-api-tools | http://ec2-downloads.s3.amazonaws.com/ec2-api-tools-1.5.3.1.zip |
+| echoprint-codegen | https://github.com/echonest/echoprint-codegen/tarball/v4.12 |
+| ecl | http://sourceforge.net/projects/ecls/files/ecls/12.2/ecl-12.2.1.tgz/download |
+| ecm | http://www.neillcorlett.com/downloads/cmdpack-1.03-src.tar.gz |
+| eet | http://download.enlightenment.org/releases/eet-1.6.0.tar.gz |
+| eina | http://download.enlightenment.org/releases/eina-1.2.0.tar.gz |
+| embryo | http://download.enlightenment.org/releases/embryo-1.2.0.tar.gz |
+| eprover | http://www4.in.tum.de/~schulz/WORK/E_DOWNLOAD/V_1.5/E.tgz |
+| esniper | http://downloads.sourceforge.net/project/esniper/esniper/2.27.0/esniper-2-27-0.tgz |
+| etl | http://downloads.sourceforge.net/project/synfig/ETL/0.04.15/ETL-0.04.15.tar.gz |
+| exif | http://downloads.sourceforge.net/project/libexif/exif/0.6.20/exif-0.6.20.tar.bz2 |
+| exiv2 | http://www.exiv2.org/exiv2-0.23.tar.gz |
+| expat | http://downloads.sourceforge.net/project/expat/expat/2.1.0/expat-2.1.0.tar.gz |
+| eye-d3 | http://eyed3.nicfit.net/releases/eyeD3-0.6.18.tar.gz |
+| ezpublish | https://github.com/downloads/ezsystems/ezpublish/ezpublish_community_project-2012.4-with_ezc.tar.bz2 |
+| fast-statistical-alignment | http://downloads.sourceforge.net/project/fsa/fsa-1.15.7.tar.gz |
+| fastri | maybe dead. see also https://github.com/dakrone/fastri |
+| fastx_toolkit | http://hannonlab.cshl.edu/fastx_toolkit/fastx_toolkit-0.0.13.2.tar.bz2 |
+| feh | http://feh.finalrewind.org/feh-2.5.tar.bz2 |
+| finch | http://sourceforge.net/projects/pidgin/files/Pidgin/2.10.4/pidgin-2.10.4.tar.bz2 (why not called pidgin?) |
+| findbugs | http://downloads.sourceforge.net/project/findbugs/findbugs/2.0.1/findbugs-2.0.1-rc2.tar.gz |
+| fio | http://brick.kernel.dk/snaps/fio-2.0.7.tar.bz2 |
+| fits | http://fits.googlecode.com/files/fits-0.6.1.zip |
+| fiwalk | has been integrated into sleuthkit @ https://github.com/kfairbanks/sleuthkit |
+| fleet | https://github.com/mmcgrana/fleetdb/tarball/0.3.1 |
+| flume | moved to https://cwiki.apache.org/FLUME/ get v1.1.0 |
+| -flvtool++- | is dead |
+| fontconfig | http://www.freedesktop.org/software/fontconfig/release/fontconfig-2.9.0.tar.gz |
+| fox | ftp://ftp.fox-toolkit.org/pub/fox-1.6.45.tar.gz |
+| freeimage | http://downloads.sourceforge.net/project/freeimage/Source%20Distribution/3.15.3/FreeImage3153.zip |
+| ftimes | http://downloads.sourceforge.net/project/ftimes/ftimes/3.9.0/ftimes-3.9.0.tgz |
+| fuego | http://downloads.sourceforge.net/project/fuego/fuego/1.1/fuego-1.1.tar.gz |
+| gabedit | http://sourceforge.net/projects/gabedit/files/GabeditDevloppment/Gabedit242/GabeditSrc242.tar.gz/download |
+| gambit-scheme | http://www.iro.umontreal.ca/~gambit/download/gambit/v4.6/source/gambc-v4_6_6.tgz |
+| ganglia | http://downloads.sourceforge.net/project/ganglia/ganglia%20monitoring%20core/3.3.7/ganglia-3.3.7.tar.gz |
+| gant | http://dist.codehaus.org/gant/distributions/gant-1.9.7-_groovy-1.8.4.tgz |
+| gbdfed | http://sofia.nmsu.edu/~mleisher/Software/gbdfed/gbdfed-1.6.tar.bz2 |
+| gconf | ftp://ftp.gnome.org/pub/GNOME/sources/GConf/3.2/GConf-3.2.5.tar.xz |
+| getmail | http://pyropus.ca/software/getmail/old-versions/getmail-4.27.0.tar.gz |
+| gifsicle | http://www.lcdf.org/gifsicle/gifsicle-1.67.tar.gz |
+| git-diffall | https://github.com/thenigan/git-diffall/tarball/v1.2.0 (may not be needed if included into git) |
+| git-now | https://github.com/iwata/git-now/tarball/v0.1.1.0 |
+| git-subtree | remove. It has been merged into git. |
+| giter8 | https://github.com/n8han/giter8/tarball/0.4.5 |
+| gitslave | http://downloads.sourceforge.net/project/gitslave/gitslave-2.0.2.tar.gz |
+| glm | http://sourceforge.net/projects/ogl-math/files/glm-0.9.3.3/glm-0.9.3.3.zip/download Github repo still on 0.9.3.2 |
+| global | http://tamacom.com/global/global-6.2.2.tar.gz |
+| gmap-gsnap | http://research-pub.gene.com/gmap/src/gmap-gsnap-2012-05-23.tar.gz |
+| gmime | http://ftp.acc.umu.se/pub/GNOME/sources/gmime/2.6/gmime-2.6.9.tar.xz |
+| gmock | http://googlemock.googlecode.com/files/gmock-1.6.0.zip |
+| gnome-common | http://ftp.acc.umu.se/pub/gnome/sources/gnome-common/3.4/gnome-common-3.4.0.1.tar.xz possibly. Don't know dep or api caveats here. |
+| gnome-doc-utils | http://ftp.acc.umu.se/pub/gnome/sources/gnome-doc-utils/0.20/gnome-doc-utils-0.20.10.tar.xz |
+| gnu-smalltalk | ftp://ftp.gnu.org/gnu/smalltalk/smalltalk-3.2.4.tar.xz |
+| gnu-typist | http://ftp.gnu.org/gnu/gtypist/gtypist-2.9.1.tar.xz |
+| -gnunet- | ftp://ftp.gnu.org/gnu/gnunet/gnunet-0.9.2.tar.gz |
+| -gnutls- | http://ftpmirror.gnu.org/gnutls/gnutls-2.12.19.tar.bz2 |
+| goffice | http://ftp.gnome.org/pub/GNOME/sources/goffice/0.9/goffice-0.9.3.tar.xz |
+| gperftools | http://gperftools.googlecode.com/files/gperftools-2.0.tar.gz |
+| gsparsehash | (rename to sparsehash) http://sparsehash.googlecode.com/files/sparsehash-2.0.2.tar.gz |
+| gosu | http://gosu-lang.org/downloads/gosu-0.9-14/gosu-0.9-14-full.tar.gz |
+| gphoto | http://downloads.sourceforge.net/project/gphoto/gphoto/2.4.14/gphoto2-2.4.14.tar.bz2 |
+| gpsim | http://sourceforge.net/projects/gpsim/files/gpsim/0.26.0/gpsim-0.26.1.tar.gz |
+| gptfdisk | http://sourceforge.net/projects/gptfdisk/files/gptfdisk/0.8.4/gptfdisk-0.8.4.tar.gz |
+| gputils | http://downloads.sourceforge.net/project/gputils/gputils/0.14.1/gputils-0.14.1.tar.gz |
+| gqlplus | http://downloads.sourceforge.net/project/gqlplus/gqlplus/1.15/gqlplus-1.15.tar.gz |
+| graphicsmagick | http://downloads.sourceforge.net/project/graphicsmagick/graphicsmagick/1.3.15/GraphicsMagick-1.3.15.tar.xz |
+| groovyserv | http://github.com/downloads/kobo/groovyserv/groovyserv-0.10-src.zip |
+| gsoap | http://downloads.sourceforge.net/project/gsoap2/gSOAP/gsoap_2.8.8.zip |
+| gsutil | v3.9 http://commondatastorage.googleapis.com/pub/gsutil.tar.gz |
+| gtest | http://googletest.googlecode.com/files/gtest-1.6.0.zip |
+| guile | ftp://ftp.gnu.org/gnu/guile/guile-2.0.5.tar.gz |
+| guilt | remove is dead |
+| gwenhywfar | http://www2.aquamaniac.de/sites/download/download.php?package=01&release=67&file=01&dummy=gwenhywfar-4.3.3.tar.gz |
+| haproxy | http://haproxy.1wt.eu/download/1.4/src/haproxy-1.4.21.tar.gz |
+| hg-flow | https://bitbucket.org/yinwm/hgflow/get/0.4.tar.gz |
+| hiredis | https://github.com/antirez/hiredis/tarball/v0.10.1 |
+| hive | http://www.motorlogy.com/apache/hive/hive-0.9.0/hive-0.9.0.tar.gz |
+| hornetq | http://downloads.jboss.org/hornetq/hornetq-2.2.14.Final.tar.gz |
+| ht | http://sourceforge.net/projects/hte/files/ht-source/ht-2.0.20.tar.bz2 |
+| html-xml-utils | http://www.w3.org/Tools/HTML-XML-utils/html-xml-utils-6.1.tar.gz |
+| htmlcompressor | http://htmlcompressor.googlecode.com/files/htmlcompressor-1.5.3.zip |
+| htmlcxx | http://downloads.sourceforge.net/project/htmlcxx/htmlcxx/0.85/htmlcxx-0.85.tar.gz |
+| htpdate | http://www.clevervest.com/htp/archive/c/htpdate-1.0.4.tar.bz2 |
+| httpry | http://dumpsterventures.com/jason/httpry/httpry-0.1.7.tar.gz |
+| hydra | http://www.thc.org/releases/hydra-7.3.tar.gz |
+| icalbuddy | http://hasseg.org/icalBuddy/1.8.2/icalBuddy-v1.8.2.zip |
+| ice | http://www.zeroc.com/download/Ice/3.4/Ice-3.4.2.tar.gz |
+| icu4c | http://download.icu-project.org/files/icu4c/49.1.1/icu4c-49_1_1-src.tgz (test for api breakage, 6 APR 2012) |
+| idnits | http://tools.ietf.org/tools/idnits/idnits-2.12.13.tgz |
+| idutils | http://ftp.gnu.org/gnu/idutils/idutils-4.6.tar.xz |
+| ii | http://dl.suckless.org/tools/ii-1.6.tar.gz |
+| imagemagick | http://sourceforge.net/projects/imagemagick/files/6.7.7-sources/ImageMagick-6.7.7-0.tar.xz/download |
+| imake | http://xorg.freedesktop.org/releases/individual/util/imake-1.0.5.tar.bz2 |
+| imapfilter | https://github.com/lefcha/imapfilter/tarball/v2.5.2 |
+| ipbt | http://www.chiark.greenend.org.uk/~sgtatham/ipbt/ipbt-r9487.tar.gz |
+| ipv6calc | ftp://ftp.deepspace6.net/pub/ds6/sources/ipv6calc/ipv6calc-0.93.1.tar.gz |
+| isc-dhcp | ftp://ftp.isc.org/isc/dhcp/4.2.3-P2/dhcp-4.2.3-P2.tar.gz |
+| iso-codes | http://pkg-isocodes.alioth.debian.org/downloads/iso-codes-3.35.tar.bz2 |
+| isync | http://downloads.sourceforge.net/project/isync/isync/1.0.5/isync-1.0.5.tar.gz |
+| ivy | http://www.motorlogy.com/apache//ant/ivy/2.3.0-rc1/apache-ivy-2.3.0-rc1-src.tar.gz |
+| jack | http://www.grame.fr/~letz/jack-1.9.8.tgz |
+| jags | http://sourceforge.net/projects/mcmc-jags/files/JAGS/3.x/Source/JAGS-3.2.0.tar.gz |
+| jansson | http://www.digip.org/jansson/releases/jansson-2.3.1.tar.bz2 |
+| jemalloc | http://www.canonware.com/download/jemalloc/jemalloc-3.0.0.tar.bz2 |
+| jenkins | http://mirrors.jenkins-ci.org/war/1.465/jenkins.war |
+| jsdoc-toolkit | http://jsdoc-toolkit.googlecode.com/files/jsdoc_toolkit-2.4.0.zip |
+| json_spirit | http://www.codeproject.com/KB/recipes/JSON_Spirit/json_spirit_v4_05.zip |
+| kelbt | http://www.complang.org/kelbt/kelbt-0.15.tar.gz |
+| kiwi | remove, dead |
+| konoha | http://code.google.com/p/konoha/downloads/detail?name=konoha-1.0.0-952.tar.gz |
+| ktoblzcheck | http://downloads.sourceforge.net/project/ktoblzcheck/ktoblzcheck-1.39.tar.gz |
+| kumofs | https://github.com/downloads/etolabo/kumofs/kumofs-0.4.13.tar.gz |
+| lablgtk | New home http://lablgtk.forge.ocamlcore.org/ |
+| languagetool | http://www.languagetool.org/download/LanguageTool-stable.oxt?1.7 |
+| lastfm_fplib | http://87.117.229.54/client/src/last.fm-fingerprinter-1.0.3.1.src.tar.bz2 |
+| lastfmfpclient | https://github.com/lastfm/Fingerprinter/tarball/d5870484bc9098db |
+| ldns | http://nlnetlabs.nl/downloads/ldns/ldns-1.6.13.tar.gz |
+| le | http://ftp.yar.ru/pub/source/le/le-1.14.7.tar.bz2 |
+| ledit | http://pauillac.inria.fr/~ddr/ledit/distrib/src/ledit-2.03.tgz |
+| lft | http://pwhois.org/dl/index.who?file=lft-3.33.tar.gz |
+| libcdio | http://ftpmirror.gnu.org/libcdio/libcdio-0.83.tar.gz |
+| libcmph | http://downloads.sourceforge.net/project/cmph/cmph/cmph-1.1/cmph-1.1.tar.gz |
+| libconfig | http://www.hyperrealm.com/libconfig/libconfig-1.4.8.tar.gz |
+| libcroco | http://ftp.acc.umu.se/pub/gnome/sources/libcroco/0.6/libcroco-0.6.5.tar.xz (Homepage is dead) |
+| libcsv | http://downloads.sourceforge.net/project/libcsv/libcsv/libcsv-3.0.2/libcsv-3.0.2.tar.gz |
+| libdbusmenu-qt | https://launchpad.net/libdbusmenu-qt/trunk/0.9.2/+download/libdbusmenu-qt-0.9.2.tar.bz2 (Homepage move: https://launchpad.net/libdbusmenu-qt) |
+| libdc1394 | http://downloads.sourceforge.net/project/libdc1394/libdc1394-2/2.2.0/libdc1394-2.2.0.tar.gz |
+| libdlna | http://libdlna.geexbox.org/releases/libdlna-0.2.4.tar.bz2 |
+| libdmtx | http://downloads.sourceforge.net/project/libdmtx/libdmtx/0.7.4/libdmtx-0.7.4.tar.bz2 |
+| libdrizzle | dead. Merged into drizzle. |
+| libdvbpsi | http://download.videolan.org/pub/libdvbpsi/0.2.2/libdvbpsi-0.2.2.tar.bz2 |
+| libexosip | dead |
+| libflowmanager | http://research.wand.net.nz/software/libflowmanager/libflowmanager-2.0.2.tar.gz |
+| libgadu | http://toxygen.net/libgadu/files/libgadu-1.11.1.tar.gz |
+| libgda | http://ftp.gnome.org/pub/GNOME/sources/libgda/5.0/libgda-5.0.3.tar.xz |
+| libgee | http://ftp.gnome.org/pub/GNOME/sources/libgee/0.6/libgee-0.6.4.tar.xz |
+| libgeotiff | ftp://ftp.remotesensing.org/pub/geotiff/libgeotiff/libgeotiff-1.4.0.tar.gz |
+| libgphoto | http://downloads.sourceforge.net/project/gphoto/libgphoto/2.4.14/libgphoto2-2.4.14.tar.bz2 |
+| libgsf | http://ftp.gnome.org/pub/GNOME/sources/libgsf/1.14/libgsf-1.14.23.tar.xz |
+| libgtextutils | http://hannonlab.cshl.edu/fastx_toolkit/libgtextutils-0.6.1.tar.bz2 |
+| libical | http://downloads.sourceforge.net/project/freeassociation/libical/libical-0.48/libical-0.48.tar.gz |
+| -libidn- | http://ftp.gnu.org/gnu/libidn/libidn-1.25.tar.gz |
+| libinfinity | fails_with :clang 318, non-void function should return a value |
+| liblockfile | http://mirrors.kernel.org/debian/pool/main/libl/liblockfile/liblockfile_1.09.orig.tar.gz |
+| liblunar | http://liblunar.googlecode.com/files/liblunar-2.2.5.tar.gz |
+| -libmemcached- | https://launchpad.net/libmemcached/1.0/1.0.8/+download/libmemcached-1.0.8.tar.gz |
+| libming | https://sourceforge.net/projects/ming/files/Releases/ming-0.4.4.tar.bz2 |
+| libmtp | http://downloads.sourceforge.net/project/libmtp/libmtp/1.1.3/libmtp-1.1.3.tar.gz |
+| libmusicbrainz | https://github.com/downloads/metabrainz/libmusicbrainz/libmusicbrainz-5.0.1.tar.gz |
+| libmxml | http://ftp.easysw.com/pub/mxml/2.7/mxml-2.7.tar.gz |
+| libnfc | http://libnfc.googlecode.com/files/libnfc-1.6.0-rc1.tar.gz |
+| libosip | http://ftp.gnu.org/gnu/osip/libosip2-3.6.0.tar.gz |
+| libpst | http://www.five-ten-sg.com/libpst/packages/libpst-0.6.54.tar.gz |
+| libpurple | http://downloads.sourceforge.net/project/pidgin/Pidgin/2.10.4/pidgin-2.10.4.tar.bz2 |
+| libqglviewer | http://www.libqglviewer.com/src/libQGLViewer-2.3.17.tar.gz |
+| libquicktime | http://downloads.sourceforge.net/project/libquicktime/libquicktime/1.2.4/libquicktime-1.2.4.tar.gz |
+| librets | http://www.crt.realtors.org/projects/rets/librets/files/librets-1.5.3.tar.gz |
+| librsvg | move homepage http://live.gnome.org/LibRsvg and http://ftp.acc.umu.se/pub/GNOME/sources/librsvg/2.36/librsvg-2.36.1.tar.xz |
+| libshout | http://downloads.xiph.org/releases/libshout/libshout-2.3.0.tar.gz |
+| -libspotify- | https://developer.spotify.com/download/libspotify/libspotify-12.1.45-Darwin-universal.zip |
+| libtermkey | http://www.leonerd.org.uk/code/libtermkey/libtermkey-0.15b.tar.gz |
+| libtorrent | http://libtorrent.rakshasa.no/downloads/libtorrent-0.13.2.tar.gz |
+| libtorrent-rasterbar | http://libtorrent.googlecode.com/files/libtorrent-rasterbar-0.16.0.tar.gz |
+| libupnp | http://downloads.sourceforge.net/project/pupnp/pupnp/libUPnP%201.6.17/libupnp-1.6.17.tar.bz2 |
+| -libusb- | http://downloads.sourceforge.net/project/libusb/libusb-1.0/libusb-1.0.9/libusb-1.0.9.tar.bz2 |
+| -libusb-compat- | http://downloads.sourceforge.net/project/libusb/libusb-compat-0.1/libusb-compat-0.1.4/libusb-compat-0.1.4.tar.bz2 |
+| libutf | use the versioned url http://swtch.com/plan9port/unix/libutf-20110530.tgz (same md5) |
+| libvorbis | http://downloads.xiph.org/releases/vorbis/libvorbis-1.3.3.tar.xz |
+| libwbxml | http://sourceforge.net/projects/libwbxml/files/libwbxml/0.11.1/libwbxml-0.11.1.tar.bz2 |
+| libwpd | http://downloads.sourceforge.net/libwpd/libwpd-0.9.4.tar.bz2 |
+| libwps | http://sourceforge.net/projects/libwps/files/libwps/libwps-0.2.6/libwps-0.2.6.tar.bz2 |
+| libxml++ | http://ftp.gnome.org/pub/GNOME/sources/libxml++/2.35/libxml++-2.35.2.tar.xz |
+| libxml2 | ftp://xmlsoft.org/libxml2/libxml2-2.8.0.tar.gz |
+| libzzip | http://downloads.sourceforge.net/project/zziplib/zziplib13/0.13.62/zziplib-0.13.62.tar.bz2 |
+| linkgrammar | http://www.abisource.com/downloads/link-grammar/4.7.6/link-grammar-4.7.6.tar.gz |
+| links | http://links.twibright.com/download/links-2.6.tar.bz2 |
+| liquidbase | https://github.com/downloads/liquibase/liquibase/liquibase-2.0.5-bin.tar.gz |
+| litmus | http://www.webdav.org/neon/litmus/litmus-0.13.tar.gz |
+| llvm | cf. https://github.com/mxcl/homebrew/issues/12441 |
+| lmutil | http://www.globes.com/products/utilities/v11.10.1/lmutil_universal_mac10.tar.gz |
+| log4cplus | http://sourceforge.net/projects/log4cplus/files/log4cplus-stable/1.0.4/log4cplus-1.0.4.1-rc2.tar.bz2 |
+| log4cpp | http://downloads.sourceforge.net/project/log4cpp/log4cpp-1.1.x%20%28new%29/log4cpp-1.1/log4cpp-1.1rc1.tar.gz |
+| log4shib | move url to http://shibboleth.net/downloads/log4shib/1.0.4/log4shib-1.0.4.tar.gz |
+| logtalk | http://logtalk.org/files/lgt2440.tar.bz2 |
+| loudmouth | 404. Probably move homepage to mcabber's site. DL still works. |
+| lout | move to http://savannah.nongnu.org/projects/lout & up to http://download.savannah.gnu.org/releases/lout/lout-3.39.tar.gz |
+| lpc21isp | http://sourceforge.net/projects/lpc21isp/files/lpc21isp/1.83/lpc21isp_183.tar.gz |
+| lrzip | http://ck.kolivas.org/apps/lrzip/lrzip-0.612.tar.bz2 |
+| lua | http://www.lua.org/ftp/lua-5.2.0.tar.gz |
+| luajit | http://luajit.org/download/LuaJIT-2.0.0-beta10.tar.gz |
+| lysp | http://www.piumarta.com/software/lysp/lysp-1.1.tar.gz |
+| mafft | http://mafft.cbrc.jp/alignment/software/mafft-6.903-with-extensions-src.tgz |
+| magit | https://github.com/downloads/magit/magit/magit-1.1.1.tar.gz |
+| makeicns | https://bitbucket.org/mkae/makeicns/get/1.4.10.tar.bz2 |
+| mapserver | http://download.osgeo.org/mapserver/mapserver-6.0.3.tar.gz |
+| mariadb | http://ftp.osuosl.org/pub/mariadb/mariadb-5.5.23/kvm-tarbake-jaunty-x86/mariadb-5.5.23.tar.gz |
+| mathgl | http://downloads.sourceforge.net/mathgl/mathgl-2.0.2.tar.gz |
+| mathomatic | http://mathomatic.org/mathomatic-15.8.5.tar.bz2 |
+| maxima | http://sourceforge.net/projects/maxima/files/Maxima-source/5.27.0-source/maxima-5.27.0.tar.gz |
+| mcl | http://micans.org/mcl/src/mcl-12-135.tar.gz |
+| mdf2iso | remove is deprecated in favor of iat, see the mdf2iso homepage |
+| mdxplayer | https://github.com/BouKiCHi/mdxplayer/tarball/aa55d9d3128f06aac4a15d5cefc083bd7b66d814 v20120115 |
+| meld | http://ftp.gnome.org/pub/GNOME/sources/meld/1.6/meld-1.6.0.tar.xz |
+| mesalib | ftp://ftp.freedesktop.org/pub/mesa/8.0.3/MesaLib-8.0.3.tar.bz2 |
+| metaproxy | http://ftp.indexdata.dk/pub/metaproxy/metaproxy-1.3.36.tar.gz |
+| mftrace | http://lilypond.org/download/sources/mftrace/mftrace-1.2.18.tar.gz |
+| midgard2 | https://github.com/midgardproject/midgard-core/tarball/10.05.6 |
+| minbif | https://symlink.me/attachments/download/148/minbif-1.0.5.tar.gz |
+| miniupnpc | http://miniupnp.free.fr/files/download.php?file=miniupnpc-1.7.tar.gz |
+| mksh | https://www.mirbsd.org/MirOS/dist/mir/mksh/mksh-R40f.cpio.gz |
+| mkvalidator | http://downloads.sourceforge.net/project/matroska/mkvalidator/mkvalidator-0.4.0.tar.bz2 |
+| mldonkey | http://downloads.sourceforge.net/project/mldonkey/mldonkey/3.1.2/mldonkey-3.1.2.tar.bz2 |
+| monetdb | http://dev.monetdb.org/downloads/sources/Latest/MonetDB-11.9.5.tar.bz2 |
+| monit | http://mmonit.com/monit/dist/monit-5.4.tar.gz |
+| mp3gain | http://downloads.sourceforge.net/project/mp3gain/mp3gain/1.5.2/mp3gain-1_5_2_r2-src.zip |
+| mp4v2 | http://mp4v2.googlecode.com/files/mp4v2-2.0.0.tar.bz2 cf. https://github.com/mxcl/homebrew/pull/11275 |
+| mpc | http://downloads.sourceforge.net/project/musicpd/mpc/0.22/mpc-0.22.tar.bz2 |
+| mpdas | http://www.50hz.ws/mpdas/mpdas-0.3.0.tar.bz2 |
+| mpg321 | http://downloads.sourceforge.net/project/mpg321/mpg321/0.3.2/mpg321_0.3.2.orig.tar.gz |
+| mr | http://ftp.de.debian.org/debian/pool/main/m/mr/mr_1.12.tar.gz |
+| mrfast | http://sourceforge.net/projects/mrfast/files/mrfast/mrfast-2.1.0.6.tar.gz |
+| mrtg | http://oss.oetiker.ch/mrtg/pub/mrtg-2.17.4.tar.gz |
+| multimarkdown | https://github.com/fletcher/peg-multimarkdown/tarball/3.5.1 |
+| multitail | http://www.vanheusden.com/multitail/multitail-5.2.9.tgz |
+| muparser | http://sourceforge.net/projects/muparser/files/muparser/Version%202.2.2/muparser_v2_2_2.zip |
+| mysql-proxy | https://launchpad.net/mysql-proxy/0.8/0.8.2/+download/mysql-proxy-0.8.2.tar.gz |
+| nasm | formula says --enable-nasm, but no `depends_on 'nasm'` |
+| ncmpc | http://downloads.sourceforge.net/musicpd/ncmpc-0.20.tar.bz2 |
+| ncmpcpp | http://unkart.ovh.org/ncmpcpp/ncmpcpp-0.5.10.tar.bz2 |
+| neko | http://nekovm.org/_media/neko-1.8.2.tar.gz |
+| neo4j | https://github.com/neo4j/community/tarball/1.7.1 |
+| net-nuclear | is a 404 game, dead, replaced by Total Fucking Psychopath at same homepage |
+| netpbm | suggest stable, not this newer super-stable: http://sourceforge.net/projects/netpbm/files/super_stable/10.35.84/netpbm-10.35.84.tgz |
+| netsed | update md5. uses unversioned taball that has a newer hash. |
+| nickle | http://www.nickle.org/release/nickle-2.75.tar.gz |
+| notmuch | http://notmuchmail.org/releases/notmuch-0.13.tar.gz |
+| nspr | https://ftp.mozilla.org/pub/mozilla.org/nspr/releases/v4.9/src/nspr-4.9.tar.gz |
+| nss | http://ftp.mozilla.org/pub/mozilla.org/security/nss/releases/NSS_3_13_4_RTM/src/nss-3.13.4.tar.gz |
+| omake | http://omake.metaprl.org/downloads/omake-0.9.8.6-0.rc1.tar.gz |
+| oath-toolkit | http://download.savannah.gnu.org/releases/oath-toolkit/oath-toolkit-1.12.2.tar.gz |
+| offline-imap | https://github.com/downloads/spaetz/offlineimap/offlineimap-v6.5.3.tar.gz |
+| oggz | http://downloads.xiph.org/releases/liboggz/liboggz-1.1.1.tar.gz (should be called liboggz, but w/e) |
+| omega | is a game |
+| oorexc | http://sourceforge.net/projects/oorexx/files/oorexx/4.1.0/ooRexx-4.1.0-source.tar.gz/download |
+| open-babel | http://sourceforge.net/projects/openbabel/files/openbabel/2.3.1/openbabel-2.3.1.tar.gz |
+| open-mesh | http://www.openmesh.org/fileadmin/openmesh-files/2.1.1/OpenMesh-2.1.1.tar.bz2 |
+| open-vcdiff | http://open-vcdiff.googlecode.com/files/open-vcdiff-0.8.3.tar.gz |
+| openconnect | ftp://ftp.infradead.org/pub/openconnect/openconnect-3.20.tar.gz |
+| opencore-amr | http://downloads.sourceforge.net/opencore-amr/opencore-amr-0.1.3.tar.gz |
+| openfst | dead |
+| opensaml | homepage moved, is available via svn only from http://svn.shibboleth.net/view/cpp-opensaml/tags/ |
+| ortp | http://download-mirror.savannah.gnu.org/releases/linphone/ortp/sources/ortp-0.20.0.tar.gz |
+| owfs | http://downloads.sourceforge.net/project/owfs/owfs/2.8p15/owfs-2.8p15.tar.gz |
+| p0f | http://lcamtuf.coredump.cx/p0f3/releases/p0f-3.05b.tgz |
+| p11-kit | http://p11-glue.freedesktop.org/releases/p11-kit-0.12.tar.gz |
+| parmetis | http://glaros.dtc.umn.edu/gkhome/fetch/sw/parmetis/parmetis-4.0.2.tar.gz |
+| parrot | ftp://ftp.parrot.org/pub/parrot/releases/supported/4.3.0/parrot-4.3.0.tar.bz2 |
+| patchutils | http://cyberelk.net/tim/data/patchutils/stable/patchutils-0.3.2.tar.bz2 |
+| pax-construct | http://repo1.maven.org/maven2/org/ops4j/pax/construct/scripts/1.5/scripts-1.5.zip |
+| pbc-sig | http://crypto.stanford.edu/pbc/sig/files/pbc_sig-0.0.8.tar.gz |
+| pdal | https://github.com/PDAL/PDAL/tarball/0.8.8 |
+| pdnsd | http://members.home.nl/p.a.rombouts/pdnsd/releases/pdnsd-1.2.9a-par.tar.gz |
+| pdsh | http://downloads.sourceforge.net/project/pdsh/pdsh/pdsh-2.26/pdsh-2.26.tar.bz2 |
+| pgpool | moved homepage to http://www.pgpool.net/ http://www.pgpool.net/download.php?f=pgpool-II-3.0.7.tar.gz |
+| pgtap | http://pgfoundry.org/frs/download.php/3183/pgtap-0.90.0.tar.bz2 |
+| phyml | http://phyml.googlecode.com/files/phyml-20120412.tar.gz |
+| picocom | http://picocom.googlecode.com/files/picocom-1.7.tar.gz |
+| pig | http://mirror.olnevhost.net/pub/apache/pig/pig-0.10.0/pig-0.10.0.tar.gz |
+| pincaster | http://download.pureftpd.org/pincaster/releases/pincaster-0.6.tar.bz2 |
+| pixman | http://cairographics.org/releases/pixman-0.26.0.tar.gz |
+| plowshare | http://plowshare.googlecode.com/files/plowshare-snapshot-git20120520.tar.gz |
+| plt-racket | https://github.com/plt/racket/tarball/v5.2.1 |
+| plustache | https://github.com/mrtazz/plustache/tarball/v0.2.1 |
+| pngcrush | http://downloads.sourceforge.net/project/pmt/pngcrush/1.7.28/pngcrush-1.7.28.tar.bz2 |
+| pngrewrite | http://entropymine.com/jason/pngrewrite/pngrewrite-1.4.0.zip |
+| poco | http://downloads.sourceforge.net/project/poco/sources/poco-1.4.3/poco-1.4.3p1-all.tar.bz2 |
+| polyml | http://downloads.sourceforge.net/project/polyml/polyml/5.4.1/polyml.5.4.1.tar.gz |
+| portmidi | http://downloads.sourceforge.net/project/portmedia/portmidi/217/portmidi-src-217.zip |
+| ppl | http://bugseng.com/products/ppl/download/ftp/releases/0.12.1/ppl-0.12.1.tar.bz2 |
+| primer3 | http://downloads.sourceforge.net/project/primer3/primer3/2.3.3/primer3-2.3.3.tar.gz |
+| primesieve | http://primesieve.googlecode.com/files/primesieve-3.6-src.zip |
+| prodigal | http://prodigal.googlecode.com/files/prodigal.v2_60.tar.gz |
+| proguard | http://downloads.sourceforge.net/project/proguard/proguard/4.8/proguard4.8.tar.gz |
+| pstoedit | http://downloads.sourceforge.net/project/pstoedit/pstoedit/3.60/pstoedit-3.60.tar.gz |
+| ptunnel | http://www.cs.uit.no/~daniels/PingTunnel/PingTunnel-0.72.tar.gz |
+| pure | http://pure-lang.googlecode.com/files/pure-0.54.tar.gz |
+| putty | http://the.earth.li/~sgtatham/putty/0.62/putty-0.62.tar.gz |
+| pygobject | either keep 2.28.4 or use http://ftp.gnome.org/pub/GNOME/sources/pygobject/2.90/pygobject-2.90.4.tar.xz |
+| pypy | https://bitbucket.org/pypy/pypy/get/release-1.8.tar.bz2 |
+| pyside | http://www.pyside.org/files/pyside-qt4.8+1.1.1.tar.bz2 |
+| qca | http://delta.affinix.com/download/qca/2.0/qca-2.0.3.tar.bz2 |
+| qcachegrind | why isn't this kcachegrind? |
+| qdbm | new home @ http://fallabs.com/qdbm & http://fallabs.com/qdbm/qdbm-1.8.78.tar.gz |
+| qemu | maybe http://wiki.qemu.org/download/qemu-1.1.0-rc3.tar.bz2 but it changes every 2weeks approx |
+| qhull | http://www.qhull.org/download/qhull-2012.1-src.tgz |
+| qrencode | http://fukuchi.org/works/qrencode/qrencode-3.3.1.tar.bz2 |
+| qrupdate | http://downloads.sourceforge.net/qrupdate/qrupdate-1.1.2.tar.gz |
+| quantlib | http://sourceforge.net/projects/quantlib/files/QuantLib/1.2/QuantLib-1.2.tar.gz |
+| quassel | http://www.quassel-irc.org/pub/quassel-0.8.0.tar.bz2 |
+| quex | http://downloads.sourceforge.net/project/quex/DOWNLOAD/quex-0.62.6.tar.gz |
+| quilt | http://download.savannah.gnu.org/releases/quilt/quilt-0.60.tar.gz |
+| quvi | http://sourceforge.net/projects/quvi/files/0.4/quvi-0.4.2.tar.bz2 |
+| rakudo | https://github.com/downloads/rakudo/rakudo/rakudo-2012.05.tar.gz |
+| ranger | http://nongnu.org/ranger/ranger-1.5.4.tar.gz |
+| readpst | Remove because it duplicates libpst.rb |
+| recutils | http://ftp.gnu.org/gnu/recutils/recutils-1.5.tar.gz |
+| redsocks | https://github.com/darkk/redsocks/tarball/release-0.4 |
+| regina-rexx | http://downloads.sourceforge.net/project/regina-rexx/regina-rexx/3.6/Regina-REXX-3.6.tar.gz |
+| renameutils | http://download.savannah.gnu.org/releases/renameutils/renameutils-0.12.0.tar.gz |
+| -repo- | http://git-repo.googlecode.com/files/repo-1.16 |
+| rfcmarkup | http://tools.ietf.org/tools/rfcmarkup/rfcmarkup-1.101.tgz |
+| riemann | http://aphyr.com/riemann/riemann-0.1.1.tar.bz2 |
+| ripmime | http://www.pldaniels.com/ripmime/ripmime-1.4.0.10.tar.gz |
+| rrdtool | http://oss.oetiker.ch/rrdtool/pub/rrdtool-1.4.7.tar.gz |
+| rsyslog | http://www.rsyslog.com/files/download/rsyslog/rsyslog-6.2.1.tar.gz |
+| rt-audio | Home is daed, http://sourceforge.net/projects/rtaudio/ works, is SVN only 4.0.10 |
+| rtorrent | http://libtorrent.rakshasa.no/downloads/rtorrent-0.9.2.tar.gz |
+| ruby-enterprise | http://rubyenterpriseedition.googlecode.com/files/ruby-enterprise-1.8.7-2012.02.tar.gz |
+| ruby-odbc | http://www.ch-werner.de/rubyodbc/ruby-odbc-0.99994.tar.gz |
+| rush | ftp://download.gnu.org.ua/pub/release/rush/rush-1.7.tar.bz2 |
+| s3backer | http://s3backer.googlecode.com/files/s3backer-1.3.3.tar.gz |
+| s3sync | development moved to https://github.com/ms4720/s3sync, no tags, maybe https://github.com/ms4720/s3sync/tarball/3ca8e752e3 |
+| sam2p | http://sam2p.googlecode.com/files/sam2p-0.49.1.tar.gz |
+| saxon | http://downloads.sourceforge.net/project/saxon/Saxon-HE/9.4/SaxonHE9-4-0-3J.zip |
+| sbcl | is now at v1.0.57, has bottle I guess… |
+| scantailor | stable: http://downloads.sourceforge.net/project/scantailor/scantailor/0.9.11.1/scantailor-0.9.11.1.tar.gz |
+| scantailor | devel: ttp://downloads.sourceforge.net/project/scantailor/scantailor-devel/enhanced/scantailor-enhanced-20120503.tar.gz |
+| -scm-manager- | http://maven.scm-manager.org/nexus/content/repositories/releases/sonia/scm/clients/scm-cli-client/1.15/scm-cli-client-1.15-jar-with-dependencies.jar |
+| -scm-manager- | http://maven.scm-manager.org/nexus/content/repositories/releases/sonia/scm/scm-server/1.15/scm-server-1.15-app.tar.gz |
+| scrotwm | https://opensource.conformal.com/snapshots/scrotwm/scrotwm-0.11.0.tgz |
+| scrub | http://diskscrub.googlecode.com/files/scrub-2.5.1.tar.gz |
+| sdcc | http://downloads.sourceforge.net/project/sdcc/sdcc/3.1.0/sdcc-src-3.1.0.tar.bz2 |
+| sdf | http://www.meta-environment.org/releases/sdf-bundle-2.6.2-precollected.tar.gz |
+| sdl_gfx | http://www.ferzkopp.net/Software/SDL_gfx-2.0/SDL_gfx-2.0.23.tar.gz |
+| sdl_image | http://www.libsdl.org/projects/SDL_image/release/SDL_image-1.2.12.tar.gz |
+| sdl_mixer | http://www.libsdl.org/projects/SDL_mixer/release/SDL_mixer-1.2.12.tar.gz |
+| sdl_net | http://www.libsdl.org/projects/SDL_net/release/SDL_net-1.2.8.tar.gz |
+| sdl_ttf | http://www.libsdl.org/projects/SDL_ttf/release/SDL_ttf-2.0.11.tar.gz |
+| sedna | http://www.modis.ispras.ru/FTPContent/sedna/current/sedna-3.5.161-src-darwin.tar.gz |
+| selenium-server | http://selenium.googlecode.com/files/selenium-server-standalone-2.22.0.jar |
+| ser2net | http://downloads.sourceforge.net/project/ser2net/ser2net/ser2net-2.8-rc2.tar.gz |
+| shapelib | http://download.osgeo.org/shapelib/shapelib-1.3.0.tar.gz |
+| shaper-probe | http://www.cc.gatech.edu/~partha/diffprobe/shaperprobe.tgz (v2012.01) |
+| shared-mime-info | http://freedesktop.org/~hadess/shared-mime-info-1.0.tar.xz |
+| shocco | 2011.12.10 or 20111210 or a5bddd08ec https://github.com/rtomayko/shocco/tarball/a5bddd08ec |
+| shocco | subformula: http://pypi.python.org/packages/source/P/Pygments/Pygments-1.5.tar.gz |
+| sickbeard | https://github.com/midgetspy/Sick-Beard/tarball/build-495 |
+| siege | http://www.joedog.org/pub/siege/siege-2.72.tar.gz |
+| silk | http://tools.netsa.cert.org/releases/silk-2.4.7.tar.gz |
+| simgrid | https://gforge.inria.fr/frs/download.php/30772/SimGrid-3.7.tar.gz |
+| ski | move, is a game, and upgrade http://www.catb.org/~esr/ski/ski-6.7.tar.gz |
+| skipfish | http://skipfish.googlecode.com/files/skipfish-2.07b.tgz |
+| skytools | http://pgfoundry.org/frs/download.php/3294/skytools-3.0.3.tar.gz |
+| snappy | http://snappy.googlecode.com/files/snappy-1.0.5.tar.gz |
+| snobol4 | ftp://ftp.ultimate.com/snobol/snobol4-1.4.1.tar.gz |
+| socat | http://www.dest-unreach.org/socat/download/socat-1.7.2.1.tar.gz |
+| sound-touch | http://www.surina.net/soundtouch/soundtouch-1.6.0.tar.gz |
+| source-highlight | http://ftp.gnu.org/gnu/src-highlite/source-highlight-3.1.6.tar.gz |
+| spin | http://spinroot.com/spin/Src/spin621.tar.gz |
+| sqsh | http://downloads.sourceforge.net/sourceforge/sqsh/sqsh-2.1.8/sqsh-2.1.8.tar.gz |
+| squashfs | http://sourceforge.net/projects/squashfs/files/squashfs/squashfs4.2/squashfs4.2.tar.gz |
+| srecord | http://srecord.sourceforge.net/srecord-1.60.tar.gz |
+| ssdeep | http://downloads.sourceforge.net/project/ssdeep/ssdeep-2.8/ssdeep-2.8.tar.gz |
+| -ssh-copy-id- | why isn't this called openssh? |
+| stanford-parser | is v2.0.2 http://nlp.stanford.edu/software/stanford-parser-2012-05-22.tgz |
+| stgit | http://download.gna.org/stgit/stgit-0.16.tar.gz |
+| stklos | http://www.stklos.net/download/stklos-1.10.tar.gz |
+| stormfs | https://github.com/downloads/benlemasurier/stormfs/stormfs-0.02.tar.gz |
+| stow | http://ftp.gnu.org/gnu/stow/stow-2.2.0.tar.bz2 |
+| suite-sparse | http://www.cise.ufl.edu/research/sparse/SuiteSparse/SuiteSparse-4.0.0.tar.gz |
+| sundials | https://computation.llnl.gov/casc/sundials/download/code/sundials-2.5.0.tar.gz |
+| swig | http://downloads.sourceforge.net/project/swig/swig/swig-2.0.7/swig-2.0.7.tar.gz |
+| symphony | http://www.coin-or.org/download/source/SYMPHONY/SYMPHONY-5.4.4.tgz |
+| synfig | http://downloads.sourceforge.net/project/synfig/synfig/0.63.05/synfig-0.63.05.tar.gz |
+| synfigstudio | http://downloads.sourceforge.net/project/synfig/synfigstudio/0.63.05/synfigstudio-0.63.05.tar.gz |
+| syslog-ng | http://www.balabit.com/downloads/files?path=/syslog-ng/sources/3.3.5/source/syslog-ng_3.3.5.tar.gz |
+| taglib | http://developer.kde.org/~wheeler/files/src/taglib-1.7.2.tar.gz |
+| tcpflow | https://github.com/downloads/simsong/tcpflow/tcpflow-1.2.7.tar.gz |
+| tcptrack | is dead - no response from server |
+| teapot | http://www.syntax-k.de/projekte/teapot/teapot-2.3.0.tar.gz |
+| the_silver_searcher | https://github.com/downloads/ggreer/the_silver_searcher/the_silver_searcher-0.7.2.tar.gz |
+| thrulay | homepage no response, use http://sourceforge.net/projects/thrulay/ |
+| tiger-vnc | http://downloads.sourceforge.net/project/tigervnc/tigervnc/1.2.0/tigervnc-1.2.0.tar.gz |
+| tmap | https://github.com/iontorrent/TMAP/tarball/tmap.2.3.2 |
+| tnef | http://downloads.sourceforge.net/project/tnef/tnef/tnef-1.4.9.tar.gz |
+| tofrodos | http://tofrodos.sourceforge.net/download/tofrodos-1.7.9.tar.gz |
+| toilet | http://caca.zoy.org/raw-attachment/wiki/toilet/toilet-0.3.tar.gz |
+| tophat | http://tophat.cbcb.umd.edu/downloads/tophat-2.0.3.tar.gz |
+| transmission | http://download.transmissionbt.com/files/transmission-2.52.tar.bz2 |
+| treeline | http://downloads.sourceforge.net/project/treeline/1.4.1/treeline-1.4.1.tar.gz |
+| tth | same url, new version 4.03, md5 51ce66dadc451e6c868496ef6071c42f |
+| uim | http://uim.googlecode.com/files/uim-1.8.1.tar.bz2 |
+| unafold | links are dead, use http://mfold.rna.albany.edu/ and http://mfold.rna.albany.edu/cgi-bin/UNAFold-download.cgi?unafold-3.8.tar.bz2 |
+| unbound | http://www.unbound.net/downloads/unbound-1.4.17.tar.gz |
+| ungif | 4.2.0 is an upgrade but it breaks 2:3 formula that use it. |
+| unison | http://www.seas.upenn.edu/~bcpierce/unison/download/releases/unison-2.40.65/unison-2.40.65.tar.gz |
+| unrar | www.rarlab.com/rar/unrarsrc-4.2.3.tar.gz |
+| uptimed | http://podgorny.cz/uptimed/releases/uptimed-0.3.17.tar.bz2 |
+| uriparser | http://downloads.sourceforge.net/project/uriparser/Sources/0.7.7/uriparser-0.7.7.tar.gz |
+| urweb | http://impredicative.com/ur/urweb-20120519.tgz |
+| uwsgi | http://projects.unbit.it/downloads/uwsgi-1.2.3.tar.gz |
+| vala | http://download.gnome.org/sources/vala/0.17/vala-0.17.0.tar.xz |
+| valgrind | http://www.valgrind.org/downloads/valgrind-3.7.0.tar.bz2 |
+| velvet | http://www.ebi.ac.uk/~zerbino/velvet/velvet_1.2.06.tgz |
+| vips | http://www.vips.ecs.soton.ac.uk/supported/current/vips-7.28.5.tar.gz |
+| vrpn | ftp://ftp.cs.unc.edu/pub/packages/GRIP/vrpn/vrpn_07_30.zip |
+| vsftpd | https://security.appspot.com/downloads/vsftpd-3.0.0.tar.gz |
+| vte | http://ftp.gnome.org/pub/gnome/sources/vte/0.30/vte-0.30.1.tar.bz2 |
+| vtk | http://www.vtk.org/files/release/5.10/vtk-5.10.0.tar.gz |
+| wp-cli | https://github.com/andreascreten/wp-cli/tarball/v0.4.0 |
+| writerperfect | http://downloads.sourceforge.net/libwpd/writerperfect-0.8.1.tar.bz2 |
+| xml-coreutils | http://www.lbreyer.com/gpl/xml-coreutils-0.8.1.tar.gz |
+| xmlrpc-c | http://downloads.sourceforge.net/sourceforge/xmlrpc-c/xmlrpc-c-1.16.41.tgz |
+| xplanet | http://sourceforge.net/projects/xplanet/files/xplanet/1.3.0/xplanet-1.3.0.tar.gz |
+| xqilla | http://downloads.sourceforge.net/project/xqilla/xqilla/2.3.0/XQilla-2.3.0.tar.gz |
+| xrootd | http://xrootd.slac.stanford.edu/download/v3.2.1/xrootd-3.2.1.tar.gz |
+| xspin | mothballed. With spin-6.2.1, use ispin-1.0.7: http://spinroot.com/spin/Src/ispin.tcl |
+| yaf | http://tools.netsa.cert.org/releases/yaf-2.2.2.tar.gz |
+| yaz | http://ftp.indexdata.dk/pub/yaz/yaz-4.2.33.tar.gz |
+| yazpp | http://ftp.indexdata.dk/pub/yazpp/yazpp-1.3.0.tar.gz |
+| yeti | https://github.com/mth/yeti/tarball/v0.9.5 |
+| ykpers | http://yubikey-personalization.googlecode.com/files/ykpers-1.6.4.tar.gz |
+| zebra | http://ftp.indexdata.dk/pub/zebra/idzebra-2.0.52.tar.gz |
+| zint | homepage migrate to http://zint.github.com/ |
+| znc | http://znc.in/releases/znc-0.206.tar.gz |  |
