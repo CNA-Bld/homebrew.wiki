@@ -254,7 +254,7 @@ When a formula on this list has been updated, its name should be marked by strik
 | libwpd | http://downloads.sourceforge.net/libwpd/libwpd-0.9.4.tar.bz2 |
 | libwps | http://sourceforge.net/projects/libwps/files/libwps/libwps-0.2.6/libwps-0.2.6.tar.bz2 |
 | libxml++ | http://ftp.gnome.org/pub/GNOME/sources/libxml++/2.35/libxml++-2.35.2.tar.xz |
-| libxml2 | ftp://xmlsoft.org/libxml2/libxml2-2.8.0.tar.gz |
+| -libxml2- | ftp://xmlsoft.org/libxml2/libxml2-2.8.0.tar.gz |
 | libzzip | http://downloads.sourceforge.net/project/zziplib/zziplib13/0.13.62/zziplib-0.13.62.tar.bz2 |
 | linkgrammar | http://www.abisource.com/downloads/link-grammar/4.7.6/link-grammar-4.7.6.tar.gz |
 | links | http://links.twibright.com/download/links-2.6.tar.bz2 |
