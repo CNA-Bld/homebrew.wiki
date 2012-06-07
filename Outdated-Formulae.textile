@@ -23,7 +23,7 @@ When a formula on this list has been updated, its name should be marked by strik
 | ascii | |
 | atf | |
 | autogen | |
-| avanor | (move not upgrade, is a game) |
+| -avanor- | (move not upgrade, is a game) |
 | aws-elasticache | |
 | bbcp | |
 | bcpp | |
@@ -46,7 +46,7 @@ When a formula on this list has been updated, its name should be marked by strik
 | cdo | |
 | center-im | (cim4 is obsolete and abandoned. cim5 is coming slowly.) |
 | cgal | |
-| cheops | (move only, is a chess game) |
+| -cheops- | (move only, is a chess game) |
 | classads | |
 | cliweather | (possibly dead, alt app is https://github.com/AaronFoltz/cliweather) |
 | cloog | |
@@ -54,7 +54,7 @@ When a formula on this list has been updated, its name should be marked by strik
 | clustal-w | |
 | clutter | |
 | cminpack | |
-| colorcode | (move only, is a MasterMind game) |
+| -colorcode- | (move only, is a MasterMind game) |
 | colormake | |
 | colortail | |
 | colpack | |
@@ -147,7 +147,7 @@ When a formula on this list has been updated, its name should be marked by strik
 | gptfdisk | http://sourceforge.net/projects/gptfdisk/files/gptfdisk/0.8.4/gptfdisk-0.8.4.tar.gz |
 | gputils | http://downloads.sourceforge.net/project/gputils/gputils/0.14.1/gputils-0.14.1.tar.gz |
 | gqlplus | http://downloads.sourceforge.net/project/gqlplus/gqlplus/1.15/gqlplus-1.15.tar.gz |
-| graphicsmagick | http://downloads.sourceforge.net/project/graphicsmagick/graphicsmagick/1.3.15/GraphicsMagick-1.3.15.tar.xz |
+| -graphicsmagick- | http://downloads.sourceforge.net/project/graphicsmagick/graphicsmagick/1.3.15/GraphicsMagick-1.3.15.tar.xz |
 | groovyserv | http://github.com/downloads/kobo/groovyserv/groovyserv-0.10-src.zip |
 | gsoap | http://downloads.sourceforge.net/project/gsoap2/gSOAP/gsoap_2.8.8.zip |
 | gsutil | v3.9 http://commondatastorage.googleapis.com/pub/gsutil.tar.gz |
@@ -173,7 +173,7 @@ When a formula on this list has been updated, its name should be marked by strik
 | idnits | http://tools.ietf.org/tools/idnits/idnits-2.12.13.tgz |
 | idutils | http://ftp.gnu.org/gnu/idutils/idutils-4.6.tar.xz |
 | ii | http://dl.suckless.org/tools/ii-1.6.tar.gz |
-| imagemagick | http://sourceforge.net/projects/imagemagick/files/6.7.7-sources/ImageMagick-6.7.7-0.tar.xz/download |
+| -imagemagick- | http://sourceforge.net/projects/imagemagick/files/6.7.7-sources/ImageMagick-6.7.7-0.tar.xz/download |
 | imake | http://xorg.freedesktop.org/releases/individual/util/imake-1.0.5.tar.bz2 |
 | imapfilter | https://github.com/lefcha/imapfilter/tarball/v2.5.2 |
 | ipbt | http://www.chiark.greenend.org.uk/~sgtatham/ipbt/ipbt-r9487.tar.gz |
@@ -324,7 +324,7 @@ When a formula on this list has been updated, its name should be marked by strik
 | oath-toolkit | http://download.savannah.gnu.org/releases/oath-toolkit/oath-toolkit-1.12.2.tar.gz |
 | offline-imap | https://github.com/downloads/spaetz/offlineimap/offlineimap-v6.5.3.tar.gz |
 | oggz | http://downloads.xiph.org/releases/liboggz/liboggz-1.1.1.tar.gz (should be called liboggz, but w/e) |
-| omega | is a game |
+| -omega- | is a game |
 | oorexc | http://sourceforge.net/projects/oorexx/files/oorexx/4.1.0/ooRexx-4.1.0-source.tar.gz/download |
 | open-babel | http://sourceforge.net/projects/openbabel/files/openbabel/2.3.1/openbabel-2.3.1.tar.gz |
 | open-mesh | http://www.openmesh.org/fileadmin/openmesh-files/2.1.1/OpenMesh-2.1.1.tar.bz2 |
@@ -432,7 +432,7 @@ When a formula on this list has been updated, its name should be marked by strik
 | siege | http://www.joedog.org/pub/siege/siege-2.72.tar.gz |
 | silk | http://tools.netsa.cert.org/releases/silk-2.4.7.tar.gz |
 | simgrid | https://gforge.inria.fr/frs/download.php/30772/SimGrid-3.7.tar.gz |
-| ski | move, is a game, and upgrade http://www.catb.org/~esr/ski/ski-6.7.tar.gz |
+| -ski- | move, is a game, and upgrade http://www.catb.org/~esr/ski/ski-6.7.tar.gz |
 | skipfish | http://skipfish.googlecode.com/files/skipfish-2.07b.tgz |
 | skytools | http://pgfoundry.org/frs/download.php/3294/skytools-3.0.3.tar.gz |
 | snappy | http://snappy.googlecode.com/files/snappy-1.0.5.tar.gz |
