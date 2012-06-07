@@ -505,5 +505,5 @@ When a formula on this list has been updated, its name should be marked by strik
 | yeti | https://github.com/mth/yeti/tarball/v0.9.5 |
 | ykpers | http://yubikey-personalization.googlecode.com/files/ykpers-1.6.4.tar.gz |
 | zebra | http://ftp.indexdata.dk/pub/zebra/idzebra-2.0.52.tar.gz |
-| zint | homepage migrate to http://zint.github.com/ |
+| -zint- | homepage migrate to http://zint.github.com/ |
 | znc | http://znc.in/releases/znc-0.206.tar.gz |  |
