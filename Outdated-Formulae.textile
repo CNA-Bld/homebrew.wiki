@@ -42,7 +42,6 @@ When a formula on this list has been updated, its name should be marked by strik
 | bwa | |
 |cabocha | |
 | camlp5 | |
-| cast | (website doesn't exist, remove) |
 | cdo | |
 | center-im | (cim4 is obsolete and abandoned. cim5 is coming slowly.) |
 | cgal | |
