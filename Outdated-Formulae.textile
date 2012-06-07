@@ -38,7 +38,7 @@ When a formula on this list has been updated, its name should be marked by strik
 | bowtie | |
 | browser | |
 | bsdconv | |
-| bulk_extractor | (only fix homepage) |
+| -bulk_extractor- | (only fix homepage) |
 | bwa | |
 |cabocha | |
 | camlp5 | |
