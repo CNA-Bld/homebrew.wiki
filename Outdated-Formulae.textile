@@ -236,7 +236,7 @@ When a formula on this list has been updated, its name should be marked by strik
 | libpst | http://www.five-ten-sg.com/libpst/packages/libpst-0.6.54.tar.gz |
 | libpurple | http://downloads.sourceforge.net/project/pidgin/Pidgin/2.10.4/pidgin-2.10.4.tar.bz2 |
 | libqglviewer | http://www.libqglviewer.com/src/libQGLViewer-2.3.17.tar.gz |
-| libquicktime | http://downloads.sourceforge.net/project/libquicktime/libquicktime/1.2.4/libquicktime-1.2.4.tar.gz |
+| -libquicktime- | http://downloads.sourceforge.net/project/libquicktime/libquicktime/1.2.4/libquicktime-1.2.4.tar.gz |
 | librets | http://www.crt.realtors.org/projects/rets/librets/files/librets-1.5.3.tar.gz |
 | librsvg | move homepage http://live.gnome.org/LibRsvg and http://ftp.acc.umu.se/pub/GNOME/sources/librsvg/2.36/librsvg-2.36.1.tar.xz |
 | libshout | http://downloads.xiph.org/releases/libshout/libshout-2.3.0.tar.gz |
