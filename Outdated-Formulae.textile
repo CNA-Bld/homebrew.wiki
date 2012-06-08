@@ -37,7 +37,7 @@ When a formula on this list has been updated, its name should be marked by strik
 | boost-build | (broken, points to boost-1.49.0) |
 | bowtie | |
 | browser | |
-| bsdconv | |
+| -bsdconv- | |
 | -bulk_extractor- | (only fix homepage) |
 | bwa | |
 |cabocha | |
@@ -67,10 +67,10 @@ When a formula on this list has been updated, its name should be marked by strik
 | csvprintf | |
 | cufflinks | |
 | cups-pdf | (we are 2.6.1, they say the current is 3.0beta1 ugh) |
-| daemonize | |
+| -daemonize- | |
 | dar | http://sourceforge.net/projects/dar/files/dar/ |
 | dcled | http://www.jeffrika.com/~malakai/dcled/index.html |
-| devtodo | https://github.com/alecthomas/devtodo2/tags |
+| devtodo | https://github.com/alecthomas/devtodo2/tags  (v2 requires go to compile)|
 | df-util | http://dfu-util.gnumonks.org/ |
 | dircproxy | http://dircproxy.googlecode.com/files/dircproxy-1.2.0-RC1.tar.gz (Jan 2009) |
 | disco | https://github.com/discoproject/disco/tags |
