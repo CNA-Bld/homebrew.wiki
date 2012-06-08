@@ -1,6 +1,6 @@
 The following is a list of outdated formulae, current as of June 1, 2012.
 
-See https://github.com/mxcl/homebrew/issues/12564
+See "the original issue":https://github.com/mxcl/homebrew/issues/12564 for more discussion.
 
 Updating formulae is an easy way to contribute to Homebrew. If you decide to help out, please be sure to compile and test the formula you are updating, and verify that it builds with Clang, LLVM-GCC, and GCC if you have the cycles to spare. Compiler failures can be documented using @fails_with@ annotations.
 
@@ -194,6 +194,7 @@ When a formula on this list has been updated, its name should be marked by strik
 | ktoblzcheck | http://downloads.sourceforge.net/project/ktoblzcheck/ktoblzcheck-1.39.tar.gz |
 | kumofs | https://github.com/downloads/etolabo/kumofs/kumofs-0.4.13.tar.gz |
 | lablgtk | New home http://lablgtk.forge.ocamlcore.org/ |
+| lame | formula says --enable-nasm, but no `depends_on 'nasm'` |
 | languagetool | http://www.languagetool.org/download/LanguageTool-stable.oxt?1.7 |
 | lastfm_fplib | http://87.117.229.54/client/src/last.fm-fingerprinter-1.0.3.1.src.tar.bz2 |
 | lastfmfpclient | https://github.com/lastfm/Fingerprinter/tarball/d5870484bc9098db |
@@ -307,7 +308,6 @@ When a formula on this list has been updated, its name should be marked by strik
 | multitail | http://www.vanheusden.com/multitail/multitail-5.2.9.tgz |
 | muparser | http://sourceforge.net/projects/muparser/files/muparser/Version%202.2.2/muparser_v2_2_2.zip |
 | mysql-proxy | https://launchpad.net/mysql-proxy/0.8/0.8.2/+download/mysql-proxy-0.8.2.tar.gz |
-| nasm | formula says --enable-nasm, but no `depends_on 'nasm'` |
 | ncmpc | http://downloads.sourceforge.net/musicpd/ncmpc-0.20.tar.bz2 |
 | ncmpcpp | http://unkart.ovh.org/ncmpcpp/ncmpcpp-0.5.10.tar.bz2 |
 | neko | http://nekovm.org/_media/neko-1.8.2.tar.gz |
