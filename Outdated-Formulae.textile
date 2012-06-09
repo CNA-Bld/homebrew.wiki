@@ -16,7 +16,7 @@ When a formula on this list has been updated, its name should be marked by strik
 | aldo | |
 | algol68g | |
 | apgdiff | |
-| aplus | |
+| -aplus- | New version won't curl properly http://www.aplusdev.org/Download/aplus-fsf-4.22-4.tar.gz |
 | arabica (at sf.net) | |
 | arm | |
 | arping | |
