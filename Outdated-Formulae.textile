@@ -8,8 +8,8 @@ When a formula on this list has been updated, its name should be marked by strik
 
 
 | *Name* | *Notes* |
-| ace | |
-| activemq | |
+| -ace- | |
+| -activemq- | |
 | adns | |
 | adobe-air-sdk | |
 | adol-c | |
