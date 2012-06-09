@@ -10,16 +10,16 @@ When a formula on this list has been updated, its name should be marked by strik
 | *Name* | *Notes* |
 | -ace- | |
 | -activemq- | |
-| adns | |
-| adobe-air-sdk | |
-| adol-c | |
-| aldo | |
-| algol68g | |
-| apgdiff | |
+| -adns- | |
+| -adobe-air-sdk- | |
+| -adol-c- | |
+| -aldo- | |
+| -algol68g- | |
+| -apgdiff- | |
 | -aplus- | New version won't curl properly http://www.aplusdev.org/Download/aplus-fsf-4.22-4.tar.gz |
-| arabica (at sf.net) | |
-| arm | |
-| arping | |
+| -arabica- | |
+| -arm- | |
+| -arping- | |
 | ascii | |
 | atf | |
 | autogen | |
@@ -56,7 +56,7 @@ When a formula on this list has been updated, its name should be marked by strik
 | -colorcode- | (move only, is a MasterMind game) |
 | colormake | |
 | colortail | |
-| colpack | |
+| -colpack- | |
 | concurrencykit | |
 | cppcheck | |
 | cpputest | |
