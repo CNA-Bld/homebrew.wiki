@@ -68,14 +68,14 @@ When a formula on this list has been updated, its name should be marked by strik
 | cufflinks | |
 | cups-pdf | (we are 2.6.1, they say the current is 3.0beta1 ugh) |
 | -daemonize- | |
-| dar | http://sourceforge.net/projects/dar/files/dar/ |
-| dcled | http://www.jeffrika.com/~malakai/dcled/index.html |
+| -dar- | http://sourceforge.net/projects/dar/files/dar/ |
+| -dcled- | http://www.jeffrika.com/~malakai/dcled/index.html |
 | devtodo | https://github.com/alecthomas/devtodo2/tags  (v2 requires go to compile)|
-| df-util | http://dfu-util.gnumonks.org/ |
-| dircproxy | http://dircproxy.googlecode.com/files/dircproxy-1.2.0-RC1.tar.gz (Jan 2009) |
+| -df-util- | http://dfu-util.gnumonks.org/ |
+| -dircproxy- | http://dircproxy.googlecode.com/files/dircproxy-1.2.0-RC1.tar.gz (Jan 2009) |
 | disco | https://github.com/discoproject/disco/tags |
-| djvulibre | http://downloads.sourceforge.net/djvu/djvulibre-3.5.25.tar.gz |
-| docbook | http://sourceforge.net/projects/docbook/files/docbook-xsl/1.77.0/docbook-xsl-1.77.0.tar.bz2/download |
+| djvulibre | compile error: http://downloads.sourceforge.net/djvu/djvulibre-3.5.25.tar.gz |
+| -docbook- | is ok as is. |
 | dovecot | http://dovecot.org/releases/2.1/dovecot-2.1.6.tar.gz |
 | dwarf | http://code.autistici.org/trac/dwarf/browser/tags/dwarf-0.3.0 |
 | dxflib | moved to https://github.com/mkernel/DXFLib |
@@ -203,7 +203,7 @@ When a formula on this list has been updated, its name should be marked by strik
 | ledit | http://pauillac.inria.fr/~ddr/ledit/distrib/src/ledit-2.03.tgz |
 | lft | http://pwhois.org/dl/index.who?file=lft-3.33.tar.gz |
 | libcdio | http://ftpmirror.gnu.org/libcdio/libcdio-0.83.tar.gz |
-| libcmph | http://downloads.sourceforge.net/project/cmph/cmph/cmph-1.1/cmph-1.1.tar.gz |
+| -libcmph- | http://downloads.sourceforge.net/project/cmph/cmph/cmph-1.1/cmph-1.1.tar.gz |
 | libconfig | http://www.hyperrealm.com/libconfig/libconfig-1.4.8.tar.gz |
 | libcroco | http://ftp.acc.umu.se/pub/gnome/sources/libcroco/0.6/libcroco-0.6.5.tar.xz (Homepage is dead) |
 | libcsv | http://downloads.sourceforge.net/project/libcsv/libcsv/libcsv-3.0.2/libcsv-3.0.2.tar.gz |
