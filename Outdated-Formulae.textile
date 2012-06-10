@@ -76,10 +76,10 @@ When a formula on this list has been updated, its name should be marked by strik
 | disco | https://github.com/discoproject/disco/tags |
 | djvulibre | compile error: http://downloads.sourceforge.net/djvu/djvulibre-3.5.25.tar.gz |
 | -docbook- | is ok as is. |
-| dovecot | http://dovecot.org/releases/2.1/dovecot-2.1.6.tar.gz |
-| dwarf | http://code.autistici.org/trac/dwarf/browser/tags/dwarf-0.3.0 |
-| dxflib | moved to https://github.com/mkernel/DXFLib |
-| e2fsprogs | http://prdownloads.sourceforge.net/e2fsprogs/e2fsprogs-1.42.3.tar.gz |
+| -dovecot- | http://dovecot.org/releases/2.1/dovecot-2.1.6.tar.gz |
+| -dwarf- | http://code.autistici.org/trac/dwarf/browser/tags/dwarf-0.3.0 |
+| dxflib | check if it moved to https://github.com/mkernel/DXFLib |
+| -e2fsprogs- | http://prdownloads.sourceforge.net/e2fsprogs/e2fsprogs-1.42.3.tar.gz |
 | ec2-ami-tools | http://s3.amazonaws.com/ec2-downloads/ec2-ami-tools-1.4.0.7.zip |
 | ec2-api-tools | http://ec2-downloads.s3.amazonaws.com/ec2-api-tools-1.5.3.1.zip |
 | echoprint-codegen | https://github.com/echonest/echoprint-codegen/tarball/v4.12 |
@@ -151,7 +151,7 @@ When a formula on this list has been updated, its name should be marked by strik
 | gsoap | http://downloads.sourceforge.net/project/gsoap2/gSOAP/gsoap_2.8.8.zip |
 | gsutil | v3.9 http://commondatastorage.googleapis.com/pub/gsutil.tar.gz |
 | gtest | http://googletest.googlecode.com/files/gtest-1.6.0.zip |
-| guile | ftp://ftp.gnu.org/gnu/guile/guile-2.0.5.tar.gz |
+| -guile- | is ok as is. |
 | guilt | remove is dead |
 | gwenhywfar | http://www2.aquamaniac.de/sites/download/download.php?package=01&release=67&file=01&dummy=gwenhywfar-4.3.3.tar.gz |
 | haproxy | http://haproxy.1wt.eu/download/1.4/src/haproxy-1.4.21.tar.gz |
