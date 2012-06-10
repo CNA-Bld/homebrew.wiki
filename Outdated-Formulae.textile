@@ -51,7 +51,7 @@ When a formula on this list has been updated, its name should be marked by strik
 | cloog | |
 | clucene | (switch from 2008 stable to 2011 unstable, or just upgrade to 0.9.21b) |
 | clustal-w | |
-| clutter | |
+| -clutter- | |
 | cminpack | |
 | -colorcode- | (move only, is a MasterMind game) |
 | colormake | |
@@ -350,7 +350,7 @@ When a formula on this list has been updated, its name should be marked by strik
 | picocom | http://picocom.googlecode.com/files/picocom-1.7.tar.gz |
 | pig | http://mirror.olnevhost.net/pub/apache/pig/pig-0.10.0/pig-0.10.0.tar.gz |
 | pincaster | http://download.pureftpd.org/pincaster/releases/pincaster-0.6.tar.bz2 |
-| pixman | http://cairographics.org/releases/pixman-0.26.0.tar.gz |
+| -pixman- | http://cairographics.org/releases/pixman-0.26.0.tar.gz |
 | plowshare | http://plowshare.googlecode.com/files/plowshare-snapshot-git20120520.tar.gz |
 | plt-racket | https://github.com/plt/racket/tarball/v5.2.1 |
 | plustache | https://github.com/mrtazz/plustache/tarball/v0.2.1 |
