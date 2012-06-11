@@ -430,7 +430,7 @@ When a formula on this list has been updated, its name should be marked by strik
 | -sickbeard- | https://github.com/midgetspy/Sick-Beard/tarball/build-495 |
 | -siege- | http://www.joedog.org/pub/siege/siege-2.72.tar.gz |
 | -silk- | http://tools.netsa.cert.org/releases/silk-2.4.7.tar.gz |
-| simgrid | https://gforge.inria.fr/frs/download.php/30772/SimGrid-3.7.tar.gz |
+| -simgrid- | Compile errors: https://gforge.inria.fr/frs/download.php/30772/SimGrid-3.7.tar.gz |
 | -ski- | move, is a game, and upgrade http://www.catb.org/~esr/ski/ski-6.7.tar.gz |
 | skipfish | http://skipfish.googlecode.com/files/skipfish-2.07b.tgz |
 | skytools | http://pgfoundry.org/frs/download.php/3294/skytools-3.0.3.tar.gz |
