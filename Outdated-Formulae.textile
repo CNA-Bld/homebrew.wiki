@@ -452,7 +452,7 @@ When a formula on this list has been updated, its name should be marked by strik
 | stow | http://ftp.gnu.org/gnu/stow/stow-2.2.0.tar.bz2 |
 | suite-sparse | http://www.cise.ufl.edu/research/sparse/SuiteSparse/SuiteSparse-4.0.0.tar.gz |
 | sundials | https://computation.llnl.gov/casc/sundials/download/code/sundials-2.5.0.tar.gz |
-| swig | http://downloads.sourceforge.net/project/swig/swig/swig-2.0.7/swig-2.0.7.tar.gz |
+| -swig- | http://downloads.sourceforge.net/project/swig/swig/swig-2.0.7/swig-2.0.7.tar.gz |
 | symphony | http://www.coin-or.org/download/source/SYMPHONY/SYMPHONY-5.4.4.tgz |
 | synfig | http://downloads.sourceforge.net/project/synfig/synfig/0.63.05/synfig-0.63.05.tar.gz |
 | synfigstudio | http://downloads.sourceforge.net/project/synfig/synfigstudio/0.63.05/synfigstudio-0.63.05.tar.gz |
