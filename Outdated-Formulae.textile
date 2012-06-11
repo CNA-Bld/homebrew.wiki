@@ -482,7 +482,7 @@ When a formula on this list has been updated, its name should be marked by strik
 | uriparser | http://downloads.sourceforge.net/project/uriparser/Sources/0.7.7/uriparser-0.7.7.tar.gz |
 | urweb | http://impredicative.com/ur/urweb-20120519.tgz |
 | uwsgi | http://projects.unbit.it/downloads/uwsgi-1.2.3.tar.gz |
-| vala | http://download.gnome.org/sources/vala/0.17/vala-0.17.0.tar.xz |
+| -vala- | vala-0.17.x is unstable.  Skip the odd numbered versions. |
 | valgrind | http://www.valgrind.org/downloads/valgrind-3.7.0.tar.bz2 |
 | velvet | http://www.ebi.ac.uk/~zerbino/velvet/velvet_1.2.06.tgz |
 | vips | http://www.vips.ecs.soton.ac.uk/supported/current/vips-7.28.5.tar.gz |
