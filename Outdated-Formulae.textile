@@ -189,7 +189,7 @@ When a formula on this list has been updated, its name should be marked by strik
 | jsdoc-toolkit | http://jsdoc-toolkit.googlecode.com/files/jsdoc_toolkit-2.4.0.zip |
 | json_spirit | http://www.codeproject.com/KB/recipes/JSON_Spirit/json_spirit_v4_05.zip |
 | kelbt | http://www.complang.org/kelbt/kelbt-0.15.tar.gz |
-| kiwi | remove, dead |
+| -kiwi- | remove, dead |
 | konoha | http://code.google.com/p/konoha/downloads/detail?name=konoha-1.0.0-952.tar.gz |
 | ktoblzcheck | http://downloads.sourceforge.net/project/ktoblzcheck/ktoblzcheck-1.39.tar.gz |
 | kumofs | https://github.com/downloads/etolabo/kumofs/kumofs-0.4.13.tar.gz |
