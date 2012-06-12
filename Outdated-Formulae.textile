@@ -74,7 +74,7 @@ When a formula on this list has been updated, its name should be marked by strik
 | -df-util- | http://dfu-util.gnumonks.org/ |
 | -dircproxy- | http://dircproxy.googlecode.com/files/dircproxy-1.2.0-RC1.tar.gz (Jan 2009) |
 | disco | https://github.com/discoproject/disco/tags |
-| djvulibre | compile error: http://downloads.sourceforge.net/djvu/djvulibre-3.5.25.tar.gz |
+| -djvulibre- | http://downloads.sourceforge.net/djvu/djvulibre-3.5.25.tar.gz |
 | -docbook- | is ok as is. |
 | -dovecot- | http://dovecot.org/releases/2.1/dovecot-2.1.6.tar.gz |
 | -dwarf- | http://code.autistici.org/trac/dwarf/browser/tags/dwarf-0.3.0 |
@@ -432,10 +432,10 @@ When a formula on this list has been updated, its name should be marked by strik
 | -silk- | http://tools.netsa.cert.org/releases/silk-2.4.7.tar.gz |
 | -simgrid- | Compile errors: https://gforge.inria.fr/frs/download.php/30772/SimGrid-3.7.tar.gz |
 | -ski- | move, is a game, and upgrade http://www.catb.org/~esr/ski/ski-6.7.tar.gz |
-| skipfish | http://skipfish.googlecode.com/files/skipfish-2.07b.tgz |
-| skytools | http://pgfoundry.org/frs/download.php/3294/skytools-3.0.3.tar.gz |
-| snappy | http://snappy.googlecode.com/files/snappy-1.0.5.tar.gz |
-| snobol4 | ftp://ftp.ultimate.com/snobol/snobol4-1.4.1.tar.gz |
+| -skipfish- | http://skipfish.googlecode.com/files/skipfish-2.07b.tgz |
+| -skytools- | http://pgfoundry.org/frs/download.php/3294/skytools-3.0.3.tar.gz |
+| -snappy- | http://snappy.googlecode.com/files/snappy-1.0.5.tar.gz |
+| -snobol4- | ftp://ftp.ultimate.com/snobol/snobol4-1.4.1.tar.gz |
 | socat | http://www.dest-unreach.org/socat/download/socat-1.7.2.1.tar.gz |
 | sound-touch | http://www.surina.net/soundtouch/soundtouch-1.6.0.tar.gz |
 | source-highlight | http://ftp.gnu.org/gnu/src-highlite/source-highlight-3.1.6.tar.gz |
