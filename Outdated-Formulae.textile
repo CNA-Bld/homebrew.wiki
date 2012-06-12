@@ -114,7 +114,7 @@ When a formula on this list has been updated, its name should be marked by strik
 | ftimes | http://downloads.sourceforge.net/project/ftimes/ftimes/3.9.0/ftimes-3.9.0.tgz |
 | fuego | http://downloads.sourceforge.net/project/fuego/fuego/1.1/fuego-1.1.tar.gz |
 | gabedit | http://sourceforge.net/projects/gabedit/files/GabeditDevloppment/Gabedit242/GabeditSrc242.tar.gz/download |
-| gambit-scheme | http://www.iro.umontreal.ca/~gambit/download/gambit/v4.6/source/gambc-v4_6_6.tgz |
+| -gambit-scheme- | http://www.iro.umontreal.ca/~gambit/download/gambit/v4.6/source/gambc-v4_6_6.tgz |
 | ganglia | http://downloads.sourceforge.net/project/ganglia/ganglia%20monitoring%20core/3.3.7/ganglia-3.3.7.tar.gz |
 | gant | http://dist.codehaus.org/gant/distributions/gant-1.9.7-_groovy-1.8.4.tgz |
 | gbdfed | http://sofia.nmsu.edu/~mleisher/Software/gbdfed/gbdfed-1.6.tar.bz2 |
