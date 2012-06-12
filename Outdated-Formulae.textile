@@ -132,7 +132,7 @@ When a formula on this list has been updated, its name should be marked by strik
 | gmime | http://ftp.acc.umu.se/pub/GNOME/sources/gmime/2.6/gmime-2.6.9.tar.xz |
 | gmock | http://googlemock.googlecode.com/files/gmock-1.6.0.zip |
 | gnome-common | http://ftp.acc.umu.se/pub/gnome/sources/gnome-common/3.4/gnome-common-3.4.0.1.tar.xz possibly. Don't know dep or api caveats here. |
-| gnome-doc-utils | http://ftp.acc.umu.se/pub/gnome/sources/gnome-doc-utils/0.20/gnome-doc-utils-0.20.10.tar.xz |
+| -gnome-doc-utils- | http://ftp.acc.umu.se/pub/gnome/sources/gnome-doc-utils/0.20/gnome-doc-utils-0.20.10.tar.xz |
 | gnu-smalltalk | ftp://ftp.gnu.org/gnu/smalltalk/smalltalk-3.2.4.tar.xz |
 | gnu-typist | http://ftp.gnu.org/gnu/gtypist/gtypist-2.9.1.tar.xz |
 | -gnunet- | ftp://ftp.gnu.org/gnu/gnunet/gnunet-0.9.2.tar.gz |
@@ -483,7 +483,6 @@ When a formula on this list has been updated, its name should be marked by strik
 | urweb | http://impredicative.com/ur/urweb-20120519.tgz |
 | uwsgi | http://projects.unbit.it/downloads/uwsgi-1.2.3.tar.gz |
 | -vala- | vala-0.17.x is unstable.  Skip the odd numbered versions. |
-| valgrind | http://www.valgrind.org/downloads/valgrind-3.7.0.tar.bz2 |
 | velvet | http://www.ebi.ac.uk/~zerbino/velvet/velvet_1.2.06.tgz |
 | vips | http://www.vips.ecs.soton.ac.uk/supported/current/vips-7.28.5.tar.gz |
 | vrpn | ftp://ftp.cs.unc.edu/pub/packages/GRIP/vrpn/vrpn_07_30.zip |
