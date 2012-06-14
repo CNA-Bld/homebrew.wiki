@@ -321,7 +321,7 @@ When a formula on this list has been updated, its name should be marked by strik
 | nss | http://ftp.mozilla.org/pub/mozilla.org/security/nss/releases/NSS_3_13_4_RTM/src/nss-3.13.4.tar.gz |
 | omake | http://omake.metaprl.org/downloads/omake-0.9.8.6-0.rc1.tar.gz |
 | oath-toolkit | http://download.savannah.gnu.org/releases/oath-toolkit/oath-toolkit-1.12.2.tar.gz |
-| offline-imap | https://github.com/downloads/spaetz/offlineimap/offlineimap-v6.5.3.tar.gz |
+| -offline-imap- | https://github.com/downloads/spaetz/offlineimap/offlineimap-v6.5.4.tar.gz |
 | oggz | http://downloads.xiph.org/releases/liboggz/liboggz-1.1.1.tar.gz (should be called liboggz, but w/e) |
 | -omega- | is a game |
 | oorexc | http://sourceforge.net/projects/oorexx/files/oorexx/4.1.0/ooRexx-4.1.0-source.tar.gz/download |
