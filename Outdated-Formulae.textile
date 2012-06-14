@@ -478,7 +478,7 @@ When a formula on this list has been updated, its name should be marked by strik
 | unbound | http://www.unbound.net/downloads/unbound-1.4.17.tar.gz |
 | ungif | 4.2.0 is an upgrade but it breaks 2:3 formula that use it. |
 | unison | http://www.seas.upenn.edu/~bcpierce/unison/download/releases/unison-2.40.65/unison-2.40.65.tar.gz |
-| unrar | www.rarlab.com/rar/unrarsrc-4.2.3.tar.gz |
+| -unrar- | www.rarlab.com/rar/unrarsrc-4.2.3.tar.gz |
 | uptimed | http://podgorny.cz/uptimed/releases/uptimed-0.3.17.tar.bz2 |
 | uriparser | http://downloads.sourceforge.net/project/uriparser/Sources/0.7.7/uriparser-0.7.7.tar.gz |
 | urweb | http://impredicative.com/ur/urweb-20120519.tgz |
