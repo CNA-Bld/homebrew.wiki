@@ -293,7 +293,7 @@ When a formula on this list has been updated, its name should be marked by strik
 | miniupnpc | http://miniupnp.free.fr/files/download.php?file=miniupnpc-1.7.tar.gz |
 | mksh | https://www.mirbsd.org/MirOS/dist/mir/mksh/mksh-R40f.cpio.gz |
 | mkvalidator | http://downloads.sourceforge.net/project/matroska/mkvalidator/mkvalidator-0.4.0.tar.bz2 |
-| mldonkey | http://downloads.sourceforge.net/project/mldonkey/mldonkey/3.1.2/mldonkey-3.1.2.tar.bz2 |
+| -mldonkey- | http://downloads.sourceforge.net/project/mldonkey/mldonkey/3.1.2/mldonkey-3.1.2.tar.bz2 |
 | monetdb | http://dev.monetdb.org/downloads/sources/Latest/MonetDB-11.9.5.tar.bz2 |
 | monit | http://mmonit.com/monit/dist/monit-5.4.tar.gz |
 | mp3gain | http://downloads.sourceforge.net/project/mp3gain/mp3gain/1.5.2/mp3gain-1_5_2_r2-src.zip |
