@@ -159,7 +159,7 @@ When a formula on this list has been updated, its name should be marked by strik
 | hiredis | https://github.com/antirez/hiredis/tarball/v0.10.1 |
 | hive | http://www.motorlogy.com/apache/hive/hive-0.9.0/hive-0.9.0.tar.gz |
 | hornetq | http://downloads.jboss.org/hornetq/hornetq-2.2.14.Final.tar.gz |
-| ht | http://sourceforge.net/projects/hte/files/ht-source/ht-2.0.20.tar.bz2 |
+| -ht- | http://sourceforge.net/projects/hte/files/ht-source/ht-2.0.20.tar.bz2 |
 | html-xml-utils | http://www.w3.org/Tools/HTML-XML-utils/html-xml-utils-6.1.tar.gz |
 | htmlcompressor | http://htmlcompressor.googlecode.com/files/htmlcompressor-1.5.3.zip |
 | htmlcxx | http://downloads.sourceforge.net/project/htmlcxx/htmlcxx/0.85/htmlcxx-0.85.tar.gz |
