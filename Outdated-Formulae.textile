@@ -292,7 +292,7 @@ When a formula on this list has been updated, its name should be marked by strik
 | minbif | https://symlink.me/attachments/download/148/minbif-1.0.5.tar.gz |
 | miniupnpc | http://miniupnp.free.fr/files/download.php?file=miniupnpc-1.7.tar.gz |
 | mksh | https://www.mirbsd.org/MirOS/dist/mir/mksh/mksh-R40f.cpio.gz |
-| mkvalidator | http://downloads.sourceforge.net/project/matroska/mkvalidator/mkvalidator-0.4.0.tar.bz2 |
+| -mkvalidator- | http://downloads.sourceforge.net/project/matroska/mkvalidator/mkvalidator-0.4.0.tar.bz2 |
 | -mldonkey- | http://downloads.sourceforge.net/project/mldonkey/mldonkey/3.1.2/mldonkey-3.1.2.tar.bz2 |
 | monetdb | http://dev.monetdb.org/downloads/sources/Latest/MonetDB-11.9.5.tar.bz2 |
 | monit | http://mmonit.com/monit/dist/monit-5.4.tar.gz |
@@ -304,7 +304,7 @@ When a formula on this list has been updated, its name should be marked by strik
 | mr | http://ftp.de.debian.org/debian/pool/main/m/mr/mr_1.12.tar.gz |
 | mrfast | http://sourceforge.net/projects/mrfast/files/mrfast/mrfast-2.1.0.6.tar.gz |
 | mrtg | http://oss.oetiker.ch/mrtg/pub/mrtg-2.17.4.tar.gz |
-| multimarkdown | https://github.com/fletcher/peg-multimarkdown/tarball/3.5.1 |
+| -multimarkdown- | https://github.com/fletcher/peg-multimarkdown/tarball/3.5.1 |
 | multitail | http://www.vanheusden.com/multitail/multitail-5.2.9.tgz |
 | muparser | http://sourceforge.net/projects/muparser/files/muparser/Version%202.2.2/muparser_v2_2_2.zip |
 | mysql-proxy | https://launchpad.net/mysql-proxy/0.8/0.8.2/+download/mysql-proxy-0.8.2.tar.gz |
