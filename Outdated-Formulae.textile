@@ -447,7 +447,7 @@ When a formula on this list has been updated, its name should be marked by strik
 | ssdeep | http://downloads.sourceforge.net/project/ssdeep/ssdeep-2.8/ssdeep-2.8.tar.gz |
 | -ssh-copy-id- | why isn't this called openssh? |
 | stanford-parser | is v2.0.2 http://nlp.stanford.edu/software/stanford-parser-2012-05-22.tgz |
-| stgit | http://download.gna.org/stgit/stgit-0.16.tar.gz |
+| -stgit- | http://download.gna.org/stgit/stgit-0.16.tar.gz |
 | stklos | http://www.stklos.net/download/stklos-1.10.tar.gz |
 | stormfs | https://github.com/downloads/benlemasurier/stormfs/stormfs-0.02.tar.gz |
 | stow | http://ftp.gnu.org/gnu/stow/stow-2.2.0.tar.bz2 |
