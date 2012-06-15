@@ -2,7 +2,7 @@ Some formula should not go in mxcl/master. But there are alternative forks for a
 
 h2. We really don't like dupes
 
-The mxcl fork doesn't dupe stuff that comes with OS X or stuff that is provided by "RubyGems, CPAN or PyPi":http://wiki.github.com/mxcl/homebrew/wiki/Gems,-Eggs-and-Perl-Modules. There are good reasons for this:
+The mxcl fork doesn't dupe stuff that comes with OS X or stuff that is provided by "RubyGems, CPAN or PyPi":http://github.com/mxcl/homebrew/wiki/Gems,-Eggs-and-Perl-Modules. There are good reasons for this:
 
 1. Duplicate libraries regularly break builds
 2. Subtle bugs emerge with duplicate libraries, and to a lesser extent, duplicate tools
