@@ -490,7 +490,7 @@ When a formula on this list has been updated, its name should be marked by strik
 | vsftpd | https://security.appspot.com/downloads/vsftpd-3.0.0.tar.gz |
 | vte | http://ftp.gnome.org/pub/gnome/sources/vte/0.30/vte-0.30.1.tar.bz2 |
 | -vtk- | http://www.vtk.org/files/release/5.10/vtk-5.10.0.tar.gz |
-| wp-cli | https://github.com/andreascreten/wp-cli/tarball/v0.4.0 |
+| -wp-cli- | may only work as HEAD, investigating. |
 | writerperfect | http://downloads.sourceforge.net/libwpd/writerperfect-0.8.1.tar.bz2 |
 | xml-coreutils | http://www.lbreyer.com/gpl/xml-coreutils-0.8.1.tar.gz |
 | xmlrpc-c | http://downloads.sourceforge.net/sourceforge/xmlrpc-c/xmlrpc-c-1.16.41.tgz |
