@@ -171,16 +171,16 @@ When a formula on this list has been updated, its name should be marked by strik
 | icu4c | http://download.icu-project.org/files/icu4c/49.1.1/icu4c-49_1_1-src.tgz (test for api breakage, 6 APR 2012) |
 | idnits | http://tools.ietf.org/tools/idnits/idnits-2.12.13.tgz |
 | -idutils- | http://ftp.gnu.org/gnu/idutils/idutils-4.6.tar.xz |
-| ii | http://dl.suckless.org/tools/ii-1.6.tar.gz |
+| -ii- | http://dl.suckless.org/tools/ii-1.6.tar.gz |
 | -imagemagick- | http://sourceforge.net/projects/imagemagick/files/6.7.7-sources/ImageMagick-6.7.7-0.tar.xz/download |
-| imake | http://xorg.freedesktop.org/releases/individual/util/imake-1.0.5.tar.bz2 |
-| imapfilter | https://github.com/lefcha/imapfilter/tarball/v2.5.2 |
-| ipbt | http://www.chiark.greenend.org.uk/~sgtatham/ipbt/ipbt-r9487.tar.gz |
-| ipv6calc | ftp://ftp.deepspace6.net/pub/ds6/sources/ipv6calc/ipv6calc-0.93.1.tar.gz |
-| isc-dhcp | ftp://ftp.isc.org/isc/dhcp/4.2.3-P2/dhcp-4.2.3-P2.tar.gz |
-| iso-codes | http://pkg-isocodes.alioth.debian.org/downloads/iso-codes-3.35.tar.bz2 |
-| isync | http://downloads.sourceforge.net/project/isync/isync/1.0.5/isync-1.0.5.tar.gz |
-| ivy | http://www.motorlogy.com/apache//ant/ivy/2.3.0-rc1/apache-ivy-2.3.0-rc1-src.tar.gz |
+| -imake- | http://xorg.freedesktop.org/releases/individual/util/imake-1.0.5.tar.bz2 |
+| -imapfilter- | https://github.com/lefcha/imapfilter/tarball/v2.5.2 |
+| -ipbt- | http://www.chiark.greenend.org.uk/~sgtatham/ipbt/ipbt-r9487.tar.gz |
+| -ipv6calc- | ftp://ftp.deepspace6.net/pub/ds6/sources/ipv6calc/ipv6calc-0.93.1.tar.gz |
+| -isc-dhcp- | ftp://ftp.isc.org/isc/dhcp/4.2.3-P2/dhcp-4.2.3-P2.tar.gz |
+| -iso-codes- | http://pkg-isocodes.alioth.debian.org/downloads/iso-codes-3.35.tar.bz2 |
+| -isync- | http://downloads.sourceforge.net/project/isync/isync/1.0.5/isync-1.0.5.tar.gz |
+| -ivy- | http://www.motorlogy.com/apache//ant/ivy/2.3.0-rc1/apache-ivy-2.3.0-rc1-src.tar.gz |
 | jack | http://www.grame.fr/~letz/jack-1.9.8.tgz |
 | -jags- | http://sourceforge.net/projects/mcmc-jags/files/JAGS/3.x/Source/JAGS-3.2.0.tar.gz |
 | -jansson- | http://www.digip.org/jansson/releases/jansson-2.3.1.tar.bz2 |
@@ -361,7 +361,7 @@ When a formula on this list has been updated, its name should be marked by strik
 | portmidi | http://downloads.sourceforge.net/project/portmedia/portmidi/217/portmidi-src-217.zip |
 | ppl | http://bugseng.com/products/ppl/download/ftp/releases/0.12.1/ppl-0.12.1.tar.bz2 |
 | primer3 | http://downloads.sourceforge.net/project/primer3/primer3/2.3.3/primer3-2.3.3.tar.gz |
-| primesieve | http://primesieve.googlecode.com/files/primesieve-3.6-src.zip |
+| -primesieve- | http://primesieve.googlecode.com/files/primesieve-3.6-src.zip |
 | prodigal | http://prodigal.googlecode.com/files/prodigal.v2_60.tar.gz |
 | proguard | http://downloads.sourceforge.net/project/proguard/proguard/4.8/proguard4.8.tar.gz |
 | pstoedit | http://downloads.sourceforge.net/project/pstoedit/pstoedit/3.60/pstoedit-3.60.tar.gz |
