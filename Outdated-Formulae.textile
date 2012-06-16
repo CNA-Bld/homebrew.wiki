@@ -158,7 +158,7 @@ When a formula on this list has been updated, its name should be marked by strik
 | hg-flow | https://bitbucket.org/yinwm/hgflow/get/0.4.tar.gz |
 | hiredis | https://github.com/antirez/hiredis/tarball/v0.10.1 |
 | hive | http://www.motorlogy.com/apache/hive/hive-0.9.0/hive-0.9.0.tar.gz |
-| hornetq | http://downloads.jboss.org/hornetq/hornetq-2.2.14.Final.tar.gz |
+| -hornetq- | http://downloads.jboss.org/hornetq/hornetq-2.2.14.Final.tar.gz |
 | -ht- | http://sourceforge.net/projects/hte/files/ht-source/ht-2.0.20.tar.bz2 |
 | html-xml-utils | http://www.w3.org/Tools/HTML-XML-utils/html-xml-utils-6.1.tar.gz |
 | htmlcompressor | http://htmlcompressor.googlecode.com/files/htmlcompressor-1.5.3.zip |
@@ -476,7 +476,7 @@ When a formula on this list has been updated, its name should be marked by strik
 | uim | http://uim.googlecode.com/files/uim-1.8.1.tar.bz2 |
 | unafold | links are dead, use http://mfold.rna.albany.edu/ and http://mfold.rna.albany.edu/cgi-bin/UNAFold-download.cgi?unafold-3.8.tar.bz2 |
 | unbound | http://www.unbound.net/downloads/unbound-1.4.17.tar.gz |
-| ungif | 4.2.0 is an upgrade but it breaks 2:3 formula that use it. |
+| -ungif- | 4.2.0 is an upgrade but it breaks 2:3 formula that use it. |
 | unison | http://www.seas.upenn.edu/~bcpierce/unison/download/releases/unison-2.40.65/unison-2.40.65.tar.gz |
 | -unrar- | www.rarlab.com/rar/unrarsrc-4.2.3.tar.gz |
 | uptimed | http://podgorny.cz/uptimed/releases/uptimed-0.3.17.tar.bz2 |
