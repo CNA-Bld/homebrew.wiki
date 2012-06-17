@@ -348,7 +348,7 @@ When a formula on this list has been updated, its name should be marked by strik
 | pgtap | http://pgfoundry.org/frs/download.php/3183/pgtap-0.90.0.tar.bz2 |
 | phyml | http://phyml.googlecode.com/files/phyml-20120412.tar.gz |
 | picocom | http://picocom.googlecode.com/files/picocom-1.7.tar.gz |
-| pig | http://mirror.olnevhost.net/pub/apache/pig/pig-0.10.0/pig-0.10.0.tar.gz |
+| -pig- | http://mirror.olnevhost.net/pub/apache/pig/pig-0.10.0/pig-0.10.0.tar.gz |
 | pincaster | http://download.pureftpd.org/pincaster/releases/pincaster-0.6.tar.bz2 |
 | -pixman- | http://cairographics.org/releases/pixman-0.26.0.tar.gz |
 | plowshare | http://plowshare.googlecode.com/files/plowshare-snapshot-git20120520.tar.gz |
