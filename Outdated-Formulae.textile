@@ -44,7 +44,7 @@ When a formula on this list has been updated, its name should be marked by strik
 | camlp5 | |
 | cdo | |
 | center-im | (cim4 is obsolete and abandoned. cim5 is coming slowly.) |
-| cgal | |
+| -cgal- | |
 | -cheops- | (move only, is a chess game) |
 | classads | |
 | cliweather | (possibly dead, alt app is https://github.com/AaronFoltz/cliweather) |
@@ -462,7 +462,7 @@ When a formula on this list has been updated, its name should be marked by strik
 | tcpflow | https://github.com/downloads/simsong/tcpflow/tcpflow-1.2.7.tar.gz |
 | tcptrack | is dead - no response from server |
 | teapot | http://www.syntax-k.de/projekte/teapot/teapot-2.3.0.tar.gz |
-| the_silver_searcher | https://github.com/downloads/ggreer/the_silver_searcher/the_silver_searcher-0.7.2.tar.gz |
+| -the_silver_searcher- | https://github.com/downloads/ggreer/the_silver_searcher/the_silver_searcher-0.7.2.tar.gz |
 | thrulay | homepage no response, use http://sourceforge.net/projects/thrulay/ |
 | tiger-vnc | http://downloads.sourceforge.net/project/tigervnc/tigervnc/1.2.0/tigervnc-1.2.0.tar.gz |
 | tmap | https://github.com/iontorrent/TMAP/tarball/tmap.2.3.2 |
