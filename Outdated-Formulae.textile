@@ -372,13 +372,13 @@ When a formula on this list has been updated, its name should be marked by strik
 | pygobject | either keep 2.28.4 or use http://ftp.gnome.org/pub/GNOME/sources/pygobject/2.90/pygobject-2.90.4.tar.xz |
 | pypy | https://bitbucket.org/pypy/pypy/get/release-1.8.tar.bz2 |
 | pyside | http://www.pyside.org/files/pyside-qt4.8+1.1.1.tar.bz2 |
-| qca | http://delta.affinix.com/download/qca/2.0/qca-2.0.3.tar.bz2 |
+| -qca- | http://delta.affinix.com/download/qca/2.0/qca-2.0.3.tar.bz2 |
 | qcachegrind | why isn't this kcachegrind? |
-| qdbm | new home @ http://fallabs.com/qdbm & http://fallabs.com/qdbm/qdbm-1.8.78.tar.gz |
-| qemu | maybe http://wiki.qemu.org/download/qemu-1.1.0-rc3.tar.bz2 but it changes every 2weeks approx |
-| qhull | http://www.qhull.org/download/qhull-2012.1-src.tgz |
-| qrencode | http://fukuchi.org/works/qrencode/qrencode-3.3.1.tar.bz2 |
-| qrupdate | http://downloads.sourceforge.net/qrupdate/qrupdate-1.1.2.tar.gz |
+| -qdbm- | new home @ http://fallabs.com/qdbm & http://fallabs.com/qdbm/qdbm-1.8.78.tar.gz |
+| -qemu- | maybe http://wiki.qemu.org/download/qemu-1.1.0-rc3.tar.bz2 but it changes every 2weeks approx |
+| -qhull- | http://www.qhull.org/download/qhull-2012.1-src.tgz |
+| -qrencode- | http://fukuchi.org/works/qrencode/qrencode-3.3.1.tar.bz2 |
+| -qrupdate- | http://downloads.sourceforge.net/qrupdate/qrupdate-1.1.2.tar.gz |
 | quantlib | http://sourceforge.net/projects/quantlib/files/QuantLib/1.2/QuantLib-1.2.tar.gz |
 | quassel | http://www.quassel-irc.org/pub/quassel-0.8.0.tar.bz2 |
 | quex | http://downloads.sourceforge.net/project/quex/DOWNLOAD/quex-0.62.6.tar.gz |
