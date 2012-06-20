@@ -198,7 +198,7 @@ When a formula on this list has been updated, its name should be marked by strik
 | languagetool | http://www.languagetool.org/download/LanguageTool-stable.oxt?1.7 |
 | lastfm_fplib | http://87.117.229.54/client/src/last.fm-fingerprinter-1.0.3.1.src.tar.bz2 |
 | lastfmfpclient | https://github.com/lastfm/Fingerprinter/tarball/d5870484bc9098db |
-| ldns | http://nlnetlabs.nl/downloads/ldns/ldns-1.6.13.tar.gz |
+| -ldns- | http://nlnetlabs.nl/downloads/ldns/ldns-1.6.13.tar.gz |
 | le | http://ftp.yar.ru/pub/source/le/le-1.14.7.tar.bz2 |
 | ledit | http://pauillac.inria.fr/~ddr/ledit/distrib/src/ledit-2.03.tgz |
 | lft | http://pwhois.org/dl/index.who?file=lft-3.33.tar.gz |
@@ -356,7 +356,7 @@ When a formula on this list has been updated, its name should be marked by strik
 | plustache | https://github.com/mrtazz/plustache/tarball/v0.2.1 |
 | pngcrush | http://downloads.sourceforge.net/project/pmt/pngcrush/1.7.28/pngcrush-1.7.28.tar.bz2 |
 | pngrewrite | http://entropymine.com/jason/pngrewrite/pngrewrite-1.4.0.zip |
-| poco | http://downloads.sourceforge.net/project/poco/sources/poco-1.4.3/poco-1.4.3p1-all.tar.bz2 |
+| -poco- | http://downloads.sourceforge.net/project/poco/sources/poco-1.4.3/poco-1.4.3p1-all.tar.bz2 |
 | polyml | http://downloads.sourceforge.net/project/polyml/polyml/5.4.1/polyml.5.4.1.tar.gz |
 | portmidi | http://downloads.sourceforge.net/project/portmedia/portmidi/217/portmidi-src-217.zip |
 | ppl | http://bugseng.com/products/ppl/download/ftp/releases/0.12.1/ppl-0.12.1.tar.bz2 |
@@ -475,7 +475,7 @@ When a formula on this list has been updated, its name should be marked by strik
 | tth | same url, new version 4.03, md5 51ce66dadc451e6c868496ef6071c42f |
 | uim | http://uim.googlecode.com/files/uim-1.8.1.tar.bz2 |
 | unafold | links are dead, use http://mfold.rna.albany.edu/ and http://mfold.rna.albany.edu/cgi-bin/UNAFold-download.cgi?unafold-3.8.tar.bz2 |
-| unbound | http://www.unbound.net/downloads/unbound-1.4.17.tar.gz |
+| -unbound- | http://www.unbound.net/downloads/unbound-1.4.17.tar.gz |
 | -ungif- | 4.2.0 is an upgrade but it breaks 2:3 formula that use it. |
 | unison | http://www.seas.upenn.edu/~bcpierce/unison/download/releases/unison-2.40.65/unison-2.40.65.tar.gz |
 | -unrar- | www.rarlab.com/rar/unrarsrc-4.2.3.tar.gz |
