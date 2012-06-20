@@ -379,9 +379,9 @@ When a formula on this list has been updated, its name should be marked by strik
 | -qhull- | http://www.qhull.org/download/qhull-2012.1-src.tgz |
 | -qrencode- | http://fukuchi.org/works/qrencode/qrencode-3.3.1.tar.bz2 |
 | -qrupdate- | http://downloads.sourceforge.net/qrupdate/qrupdate-1.1.2.tar.gz |
-| quantlib | http://sourceforge.net/projects/quantlib/files/QuantLib/1.2/QuantLib-1.2.tar.gz |
-| quassel | http://www.quassel-irc.org/pub/quassel-0.8.0.tar.bz2 |
-| quex | http://downloads.sourceforge.net/project/quex/DOWNLOAD/quex-0.62.6.tar.gz |
+| -quantlib- | http://sourceforge.net/projects/quantlib/files/QuantLib/1.2/QuantLib-1.2.tar.gz |
+| -quassel- | http://www.quassel-irc.org/pub/quassel-0.8.0.tar.bz2 |
+| -quex- | http://downloads.sourceforge.net/project/quex/DOWNLOAD/quex-0.62.6.tar.gz |
 | quilt | http://download.savannah.gnu.org/releases/quilt/quilt-0.60.tar.gz |
 | quvi | http://sourceforge.net/projects/quvi/files/0.4/quvi-0.4.2.tar.bz2 |
 | rakudo | https://github.com/downloads/rakudo/rakudo/rakudo-2012.05.tar.gz |
