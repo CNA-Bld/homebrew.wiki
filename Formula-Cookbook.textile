@@ -4,10 +4,10 @@ Making formula is easy. Just @brew create URL@ and then @brew install FOO@. If y
 
 h2. Terminology
 
-| Formula | The package description              | /usr/local/Library/Formula/foo.rb |
-| Keg     | The installation prefix of a Formula | /usr/local/Cellar/foo/0.1         |
-| Cellar  | All kegs are installed in here       | /usr/local/Cellar                 |
-| Tap     | An optional collection of Formulae   | /usr/local/Library/Taps           |
+| *Formula* | The package description              | @/usr/local/Library/Formula/foo.rb@ |
+| *Keg*     | The installation prefix of a Formula | @/usr/local/Cellar/foo/0.1@         |
+| *Cellar*  | All kegs are installed in here       | @/usr/local/Cellar@                 |
+| *Tap*     | An optional collection of Formulae   | @/usr/local/Library/Taps@           |
 
 h2. Homebrew: An Introduction
 
@@ -19,14 +19,14 @@ Packages are installed according to their formulae, which live in @/usr/local/Li
 
 h2. Basic Instructions
 
-Ensure you've run `brew update` at least once ever before you start. This turns your Homebrew prefix into a Git repository. (Homebrew is built on top of Git. You *did* know that, right?)
+Ensure you’ve run @brew update@ at least once ever before you start. This turns your Homebrew prefix into a Git repository. (Homebrew is built on top of Git. You *did* know that, right?)
 
-Before contributing, make sure your package isn't:
+Before contributing, make sure your package isn’t:
 
 * already waiting to be merged  (check the "issue tracker":http://github.com/mxcl/homebrew/issues)
-* already isn't in Homebrew (check <code>brew search foo</code>)
+* already isn’t in Homebrew (check <code>brew search foo</code>)
 
-Make sure you search thoroughly (all aliases!) We don't want you to waste your time.
+Make sure you search thoroughly (all aliases!) We don’t want you to waste your time.
 
 h3. Will we merge your formula?
 
@@ -34,7 +34,7 @@ Probably.  But we have rules to keep the quality and goals of Homebrew intact: P
 
 h3. Some Quick Examples Before You Get Started
 
-Formulae aren't that complicated. "etl":https://github.com/mxcl/homebrew/blob/master/Library/Formula/etl.rb and "browser":https://github.com/mxcl/homebrew/blob/master/Library/Formula/browser.rb are as simple as it gets.
+Formulae aren’t that complicated. "etl":https://github.com/mxcl/homebrew/blob/master/Library/Formula/etl.rb and "browser":https://github.com/mxcl/homebrew/blob/master/Library/Formula/browser.rb are as simple as it gets.
 
 And then "Git":http://github.com/mxcl/homebrew/tree/master/Library/Formula/git.rb and "flac":http://github.com/mxcl/homebrew/tree/master/Library/Formula/flac.rb show more advanced functionality.
 
@@ -46,7 +46,7 @@ All you need to make a formula is a URL to the tarball.
 
 This creates:
 
-<code>/usr/local/Library/Formula/foo.rb</code>
+@/usr/local/Library/Formula/foo.rb@
 
 And opens it in your @$EDITOR@. It'll look like:
 
@@ -67,40 +67,41 @@ class Foo < Formula
 end
 </code></pre>
 
-(*Note:*  If brew said <code>Warning: Version cannot be determined from URL</code> when doing the <code>create</code> step, you'll need to explicitly add the correct version to the formula with <code>version 'foo'</code> *and then save the formula*. <code>brew install</code> should then proceed without any trouble.)
+(*Note:*  If @brew@ said <code>Warning: Version cannot be determined from URL</code> when doing the <code>create</code> step, you’ll need to explicitly add the correct version to the formula with <code>version 'foo'</code> *and then save the formula*. <code>brew install</code> should then proceed without any trouble.)
 
 h3. Fill in the Homepage
 
-*We don't accept formulae without homepages!*
+*We don’t accept formulae without homepages!*
 
-Homebrew doesn't have a description field because the homepage is always up to date, and Homebrew is not. That's way less maintenance for us. To satisfy the description, we're going to invent a new packaging microformat and persuade everyone to publish it on their homepage.
+Homebrew doesn’t have a description field because the homepage is always up to date, and Homebrew is not. That’s way less maintenance for us. To satisfy the description, we’re going to invent a new packaging microformat and persuade everyone to publish it on their homepage.  ^(where?)^
+
 
 h3. Check the build system
 
 <code>brew install -i foo</code>
 
-You're now at new prompt with the tarball extracted to a temporary sandbox.
+You’re now at new prompt with the tarball extracted to a temporary sandbox.
 
-Check the package's README. Does the package install with autotools, cmake or something else? Delete the commented out cmake lines if the package uses autotools (i.e. if it has a @configure@ script).
+Check the package’s @README@. Does the package install with @autotools@, @cmake@, or something else? Delete the commented out cmake lines if the package uses autotools (i.e. if it has a @configure@ script).
 
 h3. Check for dependencies
 
-The README probably tells you about dependencies. Homebrew or OS X probably already has them. You can check for Homebrew deps with <code>brew search</code>. These are the common deps that OS X comes with:
+The @README@ probably tells you about dependencies. Homebrew or OS X probably already has them. You can check for Homebrew deps with <code>brew search</code>. These are the common deps that OS X comes with:
 
-| Freetype |
-| libexpat |
-| libGL |
-| libiconv |
-| libpcap |
-| libpng |
-| libxml2 |
-| Python |
-| Ruby |
-| X11 |
+* @Freetype@
+* @libexpat@
+* @libGL@
+* @libiconv@
+* @libpcap@
+* @libpng@
+* @libxml2@
+* @Python@
+* @Ruby@
+* @X11@
 
 There are plenty of others. Check @/usr/lib@, @/usr/X11/lib@ to see.
 
-We try to never duplicate libraries and complicated tools. We dupe some common tools (e.g. @scons@). But generally we avoid dupes because it's one of Homebrew's foundations.  (And it causes build and usage problems!)
+We try to never duplicate libraries and complicated tools. We dupe some common tools (e.g. @scons@). But generally we avoid dupes because it’s one of Homebrew’s foundations.  (And it causes build and usage problems!)
 
 We encourage you to maintain your own fork with dupes as you require them.
 
@@ -112,14 +113,14 @@ class Foo < Formula
 end
 </pre>
 
-Note that you cannot (yet) depend on *specific* versions of a formula, or building with certain options. There is the concept of an optional dependency, but it's not implemented yet (even though some formulae already sport them).
+Note that you cannot (yet) depend on *specific* versions of a formula, or building with certain options. There is the concept of an optional dependency, but it’s not implemented yet (even though some formulae already sport them).
 
 h3. Double-check for dependencies
 
 When you already have a lot of brews installed, its easy to miss a common dependency like @glib@ or @gettext@.
 
 You can double-check which libraries a binary links to with the <code>otool</code> command:
-<pre>$ otool -L /usr/local/bin/ldapvi
+<pre><code>$ otool -L /usr/local/bin/ldapvi
 /usr/local/bin/ldapvi:
 	/usr/lib/libssl.0.9.8.dylib (compatibility version 0.9.8, current version 0.9.8)
 	/usr/lib/libcrypto.0.9.8.dylib (compatibility version 0.9.8, current version 0.9.8)
@@ -132,47 +133,48 @@ You can double-check which libraries a binary links to with the <code>otool</cod
 	/System/Library/Frameworks/LDAP.framework/Versions/A/LDAP (compatibility version 1.0.0, current version 2.2.0)
 	/usr/lib/libresolv.9.dylib (compatibility version 1.0.0, current version 38.0.0)
 	/usr/lib/libSystem.B.dylib (compatibility version 1.0.0, current version 125.0.0)
-</pre>
+</code></pre>
 
 
 h3. Specifying gems, etc. as dependencies
 
-Homebrew doesn't package the already-packaged. If your formula needs a gem or egg, you'll need to check for these external dependencies:
+Homebrew doesn’t package the already-packaged. If your formula needs a gem or egg, you’ll need to check for these external dependencies:
 
-<pre>
+<pre><code>
 class Foo < Formula
   depends_on 'mg' => :ruby
   depends_on 'json' => :python
 end
-</pre>
+</code></pre>
 
 h3. Test the formula
 
 Exit out of the interactive shell.
 
-<pre>brew install -vd foo</pre>
+<pre><code>brew install -vd foo</code></pre>
 
 The @v@ is for verbose, the @d@ debug. Debug mode dumps you to an interactive shell if the build fails so you can try to figure out what went wrong.
 
-Check the top of the <code>./configure</code> output (if applicable)! Some configure scripts do not recognize <code>--disable-debug</code>. If you see a warning about it, remove the option from the formula.
+Check the top of the @./configure@ output (if applicable)! Some configure scripts do not recognize <code>--disable-debug</code>. If you see a warning about it, remove the option from the formula.
 
 h2. Manuals
 
-Homebrew expects to find man pages in <code>[prefix]/share/man/...</code> and not in <code>[prefix]/man/...</code>.
+Homebrew expects to find man pages in @[prefix]/share/man/...@, and not in @[prefix]/man/...@.
 
 Some software installs to man instead of @share/man@, so check the output and add a <code>"--mandir=#{man}"</code> to the <code>./configure</code> line if needed.
 
+
 h3. A Quick Word on Naming
 
-Name the formula like the project markets the product. So it's @pkg-config@, not @pkgconfig@; @sdl_mixer@, not @sdl-mixer@ or @sdlmixer@. 
+Name the formula like the project markets the product. So it’s @pkg-config@, not @pkgconfig@; @sdl_mixer@, not @sdl-mixer@ or @sdlmixer@. 
 
-The only exception is stuff like “Apache Ant”. Apache sticks "Apache" in front of everything, but we use the formula name "ant". We only include the prefix in cases like *GNUplot* (because it's part of the name) and *GNU Go* (because everyone calls it “GNU go”—nobody just calls it “Go”). The word “Go” is too common and there are too many implementations of it.
+The only exception is stuff like “Apache Ant”. Apache sticks “Apache” in front of everything, but we use the formula name @ant@. We only include the prefix in cases like *GNUplot* (because it’s part of the name) and *GNU Go* (because everyone calls it “GNU go”—nobody just calls it “Go”). The word “Go” is too common and there are too many implementations of it.
 
-If you're not sure about the name check the homepage, and check the WikiPedia page. 
+If you’re not sure about the name check the homepage, and check the WikiPedia page. 
 
-If you're *still* not sure, just commit. I'll apply some arbitrary rule and make a decision ;)
+If you’re *still* not sure, just commit. I’ll apply some arbitrary rule and make a decision ;)
 
-When importing classes Homebrew will require the formula file and then create an instance of the class. It does this by assuming the formula name can be directly converted to the Class name using a regexp. The rules are simple:
+When importing classes, Homebrew will require the formula and then create an instance of the class. It does this by assuming the formula name can be directly converted to the class name using a <code>regexp</code>. The rules are simple:
 
 | foo-bar.rb | FooBar |
 | foobar.rb | Foobar |
@@ -189,13 +191,13 @@ h3. Commit
 
 Everything is built on Git, so contribution is easy:
 
-<pre>
+<pre><code>
 brew install git # if you already have git installed, skip this command
 brew update # required in more ways than you think (initializes the brew git repository if you don't already have it)
 cd `brew --prefix`
 git add Library/Formula/foo.rb
 git commit
-</pre>
+</code></pre>
 
 The established standard for Git commit messages is:
 
@@ -203,45 +205,45 @@ The established standard for Git commit messages is:
 * two newlines, then
 * explain the commit throughly
 
-This may seem crazy short, but you'll find that forcing yourself to summarise the commit encourages you to be atomic and concise. If you can't summarise it in 50-80 characters, you're probably trying to commit two commits as one. For a more thorough explanation, please read Tim Pope's excellent blog post, "A Note About Git Commit Messages":http://tbaggery.com/2008/04/19/a-note-about-git-commit-messages.html.
+This may seem crazy short, but you’ll find that forcing yourself to summarise the commit encourages you to be atomic and concise. If you can’t summarise it in 50-80 characters, you’re probably trying to commit two commits as one. For a more thorough explanation, please read Tim Pope’s excellent blog post, "A Note About Git Commit Messages":http://tbaggery.com/2008/04/19/a-note-about-git-commit-messages.html.
 
-Ensure you reference any relevant GitHub tickets in the commit message. Homebrew's history is the first thing future contributors will look to when trying to understand the current state of formulae they're interested in.
+Ensure you reference any relevant GitHub tickets in the commit message. Homebrew’s history is the first thing future contributors will look to when trying to understand the current state of formulae they’re interested in.
 
 h3. Push
 
-Now you just need to push back to Github.
+Now you just need to push back to GitHub.
 
-If you haven't forked Homebrew yet, [[go to the repo and hit the fork button|http://github.com/mxcl/homebrew]].
+If you haven’t forked Homebrew yet, [[go to the repo and hit the fork button|http://github.com/mxcl/homebrew]].
 
 If you have already forked Homebrew on Github, then you can manually push (just make sure you have been pulling from the mxcl/homebrew master):
 
-<pre>
+<pre><code>
 git push git@github.com:myname/homebrew.git
-</pre>
+</code></pre>
 
 Now, simply tell a Homebrew collaborator about your formula so it can be merged!
 
 We prefer that you create a Pull Request for new and updated brews.
 
-* One formula per commit, one commit per formula.
-* Keep merge commits out of the request. 
-* If you have any merge or fixup commits then please "squash":http://www.gitready.com/advanced/2009/02/10/squashing-commits-with-rebase.html them.
+* One formula per commit; one commit per formula
+* Keep merge commits out of the request
+* If you have any merge or mixup commits, please "squash":http://www.gitready.com/advanced/2009/02/10/squashing-commits-with-rebase.html them.
 
-If a commit touches multiple files, or isn't one logical bug fix, or a file is touched in multiple commits, we'll probably ask you to @rebase@ your commits. For this reason, you should create a new remote branch in your fork for each pull request, rather than using your fork's master branch. You can delete it after we have pulled your commit.
+If a commit touches multiple files, or isn’t one logical bug fix, or a file is touched in multiple commits, we’ll probably ask you to @rebase@ your commits. For this reason, you should create a new remote branch in your fork for each pull request, rather than using your fork’s master branch. You can delete it after we pull your commit.
 
 (Keep Issues for reporting bugs, problems and suggestions.)
 
 h2. Overview of the Formula Install Process
 
-# The result of Formula.download_strategy is instantiated.
-# DownloadStrategy.fetch is called — e.g. downloads tarball, checks out git repository, etc.
-# A temporary sandbox is created in /tmp/homebrew
-# DownloadStrategy.stage is called — e.g. extracts tarball to above sandbox, exports git repository to sandbox, etc.
+# The result of <code>Formula.download_strategy</code> is instantiated.
+# <code>DownloadStrategy.fetch</code> is called (downloads tarball, checks out git repository, etc.)
+# A temporary sandbox is created in @/tmp/homebrew@
+# <code>DownloadStrategy.stage</code> is called (extracts tarball to above sandbox, exports git repository to sandbox, etc.)
 # Patches are applied
-# Current directory is changed to the stage root (so when you system "Make", it works)
-# Formula.install is called
+# Current directory is changed to the stage root (so when you <code>system make</code>, it works)
+# <code>Formula.install</code> is called
 # Anything installed to the keg is cleaned (see later)
-# The keg is symlinked into Homebrew's prefix
+# The keg is symlinked into Homebrew’s prefix
 # Caveats are displayed
 
 h2. Convenience Tools
@@ -265,7 +267,7 @@ end
 
 h3. bin.install('foo')
 
-You'll see stuff like that in other formulae. This installs the file foo into the Formula's bin directory (`/usr/local/Cellar/pkg/0.1/bin`).
+You’ll see stuff like that in other formulae. This installs the file foo into the Formula’s @bin@ directory (`/usr/local/Cellar/pkg/0.1/bin`).
 
 h3. inreplace
 
@@ -273,48 +275,56 @@ A convenience function that can edit files in-place. For example:
 
 <code>inreplace 'path', before, after</code>
 
-`before` and `after` can be strings or regexps. You can also use the block form:
+@before@ and @after@ can be strings or regexps. You can also use the block form:
 
-<pre>inreplace 'path' do |s| 
+<pre><code>
+inreplace 'path' do |s| 
   s.gsub! /foo/, 'bar'
-end</pre>
+end
+</code></pre>
 
-Make sure you modify `s` — this block ignores the returned value.
+Make sure you modify @s@! This block ignores the returned value.
 
-There are some special functions you can use inside the block that makes it easier to modify Makefiles:
+There are some special functions you can use inside the block that makes it easier to modify @Makefiles@:
 
-<pre>inreplace 'Makefile' do |s| 
+<pre><code>
+inreplace 'Makefile' do |s| 
   s.remove_make_var! %w[CFLAGS LDFLAGS CC LD]
   s.change_make_var! "CC", ENV.cc
-end</pre>
+end
+</code></pre>
 
-NOTE we really prefer that you use patches. Patches fail to apply if the code changes too much, this is good! inreplace could in theory continue to apply long after it has subtly broken the code.
+*NOTE*: We really prefer that you use patches. Patches fail to apply if the code changes too much, and this is good! <code>in replace</code> could theoretically continue to apply *long* after it has subtly broken the code.
 
 h3. Patches
 
 While patches should generally be avoided, sometimes they are necessary.
 
-Patches to make the software's build system respect Homebrew's installation hierarchy are usually fine and don't necessitate an upstream bug report, but if the patch is more complex (i.e. fixing header file inclusion, fixing compiler warnings, etc.), the first thing to do is check whether or not the upstream project is aware of the issue. If not, file a bug report and/or submit your patch for inclusion. We will normally still accept your patches, but by getting the ball rolling on fixing the upstream issue, you reduce the length of time we have to carry the patch around.
+Patches to make the software’s build system respect Homebrew’s installation hierarchy are usually fine and don’t necessitate an upstream bug report, but if the patch is more complex (i.e. fixing header file inclusion, fixing compiler warnings, etc.), the first thing to do is check whether or not the upstream project is aware of the issue. If not, file a bug report and/or submit your patch for inclusion. We will normally still accept your patches, but by getting the ball rolling on fixing the upstream issue, you reduce the length of time we have to carry the patch around.
 
 *Always, always, always justify a patch with a comment!* Otherwise, nobody will know when it is safe to remove the patch, or safe to leave it in when updating the formula. The comment should include a link to the relevant upstream issue(s).
 
 Return an array or string from your re-implemented patches function:
 
-<pre>def patches
+<pre><code>
+def patches
   # fixes doc install on OS X 10.6
   "http://gist.github.com/623/my.patch/raw/"
-end</pre>
+end
+</code></pre>
 
-Patches can be gzipped or not. If the patches are not p1 return a Hash:
+Patches can be @gzipped@...or not. If the patches are not p1, return a Hash:
 
-<pre>def patches
+<pre><code>
+def patches
   # back ported fix for memory leak in drawing functions
   { :p0 => "http://gist.github.com/623/my.patch/raw/" }
-end</pre>
+end
+</code></pre>
 
 Small patches should be put in the formula:
 
-<pre>
+<pre><code>
 class Foo < Formula
   def patches
     # fixes something small
@@ -329,63 +339,63 @@ index 643c60b..543379c 100644
 +++ b/foo/showfigfonts
 @@ -14,6 +14,7 @@
 …
-</pre>
+</code></pre>
 
-The magic variable @HOMEBREW_PREFIX@ is expanded to whatever the Homebrew prefix is before the patch is applied.
+The magic variable <code>HOMEBREW_PREFIX</code> is expanded to whatever the Homebrew prefix is before the patch is applied.
 
 h3. Creating the diff
 
-We use git for everything don't you know?
+We use git for everything...Didn’t you know?
 
-<pre>
+<pre><code>
 brew install -i --git foo
 …
 (make some edits)
 …
 git diff | pbcopy
 brew edit foo
-</pre>
+</code></pre>
 
 Now just paste into the formula after <code>__END__</code>.
 
 h2. Advanced Formula Tricks
 
-If anything isn't clear you can usually figure it out with some grep and the Library/Formula directory. Please amend this wiki page if you think it will help!
+If anything isn’t clear, you can usually figure it out with some <code>grep</code> and the @Library/Formula@ directory. Please amend this wiki page if you think it will help!
 
-h3. Unstable versions (HEAD, devel)
+h3. Unstable versions (@HEAD@, @devel@)
 
-Formulae can specify alternate downloads for the upstream project's 'devel' release (unstable but not trunk) or HEAD (master, trunk).
+Formulae can specify alternate downloads for the upstream project’s @devel@ release (unstable but not @trunk@) or @HEAD@ (@master@/@trunk@).
 
 h4. HEAD
 
-HEAD URLs (activated by passing @--HEAD@) build the development cutting edge. Specifying it is easy:
+HEAD URLs (activated by passing <code>--HEAD</code>) build the development cutting edge. Specifying it is easy:
 
-<pre>
+<pre><code>
 class Foo < Formula
   head 'https://github.com/mxcl/lastfm-cocoa.git'
 end
-</pre>
+<code></pre>
 
-Homebrew understands git, svn, and hg URLs, and has a way to specify cvs repositories as a URL as well. You can test whether the head is being built with <code>ARGV.build_head?</code>.
+Homebrew understands <code>git</code>, <code>svn</code>, and <code>hg</code> URLs, and has a way to specify <code>cvs</code> repositories as a URL as well. You can test whether the @HEAD@ is being built with <code>ARGV.build_head?</code>.
 
-To use a specific commit from a git repository, specify head with the :tag option, like so:
+To use a specific commit from a git repository, specify head with the <code>:tag</code> option, like so:
 
-<pre>
+<pre><code>
 class Foo < Formula
   head 'https://github.com/some/package.git.', :tag => '090930930295adslfknsdfsdaffnasd13'
 end
-</pre>
+</code></pre>
 
 h4. devel
 
-The 'devel' spec (activated by passing @--devel@) is used for a project's unstable releases. It is specified in a block:
+The 'devel' spec (activated by passing <code>--devel</code>) is used for a project’s unstable releases. It is specified in a block:
 
-<pre>
+<pre><code>
 devel do
   url 'https://foo.com/foo-0.1.tar.gz'
   sha1 'deadbeefdeadbeefdeadbeafdeadbeefdeadbeef'
 end
-</pre>
+</code></pre>
 
 You can test if the 'devel' spec is un use with <code>ARGV.build_devel?</code>.
 
@@ -393,7 +403,7 @@ h3. Compiler selection
 
 Sometimes a package fails to build when using a certain compiler. Since recent Xcode no longer includes a vanilla GCC compiler, we cannot simply force the use of GCC. Instead, the correct way to declare this is the @fails_with@ DSL method. A properly constructed @fails_with@ block documents the latest compiler build version known to cause compilation to fail, and the cause of the failure. For example:
 
-<pre>
+<pre><code>
 fails_with :llvm do
   build 2335
   cause <<-EOS.undent
@@ -403,7 +413,7 @@ fails_with :llvm do
     URLs over multiple lines.
     EOS
 end
-</pre>
+</code></pre>
 
 @build@ takes a Fixnum (you can find this number in your @brew --config@ output). @cause@ takes a string, and the use of heredocs is encouraged to improve readability and allow for more comprehensive documentation.
 
@@ -411,32 +421,32 @@ end
 
 h3. Specifying the Download Strategy explicitly
 
-To use one of Homebrew's built in download strategies, specify the @:using =>@ flag on a @url@ or @head@.  For example:
+To use one of Homebrew’s built-in download strategies, specify the @:using =>@ flag on a @url@ or @head@.  For example:
 
-<pre>
+<pre><code>
 class Sip < Formula
   url 'http://www.riverbankcomputing.co.uk/hg/sip/archive/4.11'
   md5 'dbafd7101a4e7caee6f529912a1356e5'
   head 'http://www.riverbankcomputing.co.uk/hg/sip', :using => :hg
   homepage 'http://www.riverbankcomputing.co.uk/software/sip'
-</pre>
+</code></pre>
 
 The downloaders offered by Homebrew are:
 
 | Value of @:using@ | Corresponds To |
-| :bzr | BazaarDownloadStrategy |
-| :curl | CurlDownloadStrategy |
-| :cvs | CVSDownloadStrategy |
-| :git | GitDownloadStrategy |
-| :hg | MercurialDownloadStrategy |
-| :nounzip | NoUnzipCurlDownloadStrategy |
-| :post | CurlPostDownloadStrategy |
-| :svn | SubversionDownloadStrategy |
+| @:bzr@ | BazaarDownloadStrategy |
+| @:curl@ | CurlDownloadStrategy |
+| @:cvs@ | CVSDownloadStrategy |
+| @:git@ | GitDownloadStrategy |
+| @:hg@ | MercurialDownloadStrategy |
+| @:nounzip@ | NoUnzipCurlDownloadStrategy |
+| @:post@ | CurlPostDownloadStrategy |
+| @:svn@ | SubversionDownloadStrategy |
 
 
 If you need more control over the way files are downloaded and staged, you can create a custom download strategy and specify it using the @Formula#download_strategy@ function. Return the class type. For example:
 
-<pre>
+<pre><code>
 class MyDownloadStrategy < SomeHomebrewDownloadStrategy
   # Does something cool
 end
@@ -444,15 +454,15 @@ end
 class Foo < Formula
   url "something", :using => MyDownloadStrategy
 end
-</pre>
+</code></pre>
 
-Specifying download strategies can be useful when used with a local repo, where a plain url would not let you specify how to access it. For example:
+Specifying download strategies can be useful when used with a local repo, where a plain URL would not let you specify how to access it. For example:
 
-<pre>
+<pre><code>
 class Bar < Formula
   head '/users/abc/src/git.git', :using => :git
 end
-</pre>
+</code></pre>
 
 h3. Just copying some files
 
@@ -460,11 +470,15 @@ When your code in the install function is run, the current working directory is 
 
 So it is easy to just copy some files:
 
-<code>prefix.install 'file1', 'file2'</code>
+<pre><code>
+prefix.install 'file1', 'file2'
+</code></pre>
 
 Or everything:
 
-<code>prefix.install Dir['*']</code>
+<pre><code>
+prefix.install Dir['*']
+</code></pre>
 
 h3. Variables for directory locations
 
@@ -499,7 +513,7 @@ To install man pages into specific locations, use <code>man1.install ['foo.1']</
 
 Note that in the context of Homebrew, <code>libexec</code> is reserved for private use by the formula and therefore is not symlinked into <code>HOMEBREW_PREFIX</code>.
 
-h3. Installation without linking into `/usr/local` (keg-only)
+h3. Installation without linking into @/usr/local@ (keg-only)
 
 If you only need a program for a dependency and it does not need to be linked for public use in /usr/local, specify
 
@@ -511,7 +525,7 @@ h3. Adding optional steps
 
 If you want to add an option:
 
-<pre>
+<pre><code>
 class Yourformula < Formula
   ...
   def options
@@ -520,30 +534,30 @@ class Yourformula < Formula
       ['--another-option', "Another description"]
     ]
   end
-</pre>
+</code></pre>
 
 And then to define the effects the options have:
 
-<pre>
+<pre><code>
     if ARGV.include? '--option-name'
       ...
     end
-</pre>
+</code></pre>
 
-Option names should usually be prefixed with one of the words "with", "without", "no", or a very in the imperative mood describing the action to be taken. For example, an option to run a test suite should be named "--with-test" or "--with-check" rather than "--test", and an option to enable a shared library should be named "--enable-shared" rather than "--shared".
+Option names should usually be prefixed with one of the words @with@, @without@, @no@, or a very in the imperative mood describing the action to be taken. For example, an option to run a test suite should be named @--with-test@ or @--with-check@ rather than @--test@, and an option to enable a shared library should be named @--enable-shared@ rather than @--shared@.
 
 See the "emacs":http://github.com/mxcl/homebrew/tree/master/Library/Formula/emacs.rb formula for an example.
 
 h3. File level operations
 
-You can use the file utilities provided by Ruby (FileUtils). These are included in the Formula class, so you do not need the <code>FileUtils.</code> prefix to use them.
+You can use the file utilities provided by Ruby (@FileUtils@). These are included in the @Formula@ class, so you do not need the <code>FileUtils.</code> prefix to use them.
 
 They are documented "here":http://www.ruby-doc.org/stdlib/libdoc/fileutils/rdoc/index.html
 
 
 h3. Handling files that should persist over formula upgrades
 
-For example, Ruby 1.9’s gems should be installed to `var/lib/ruby/` so that gems don't need to be reinstalled when upgrading Ruby. You can usually do this with symlink trickery, or *better* a configure option.
+For example, Ruby 1.9’s gems should be installed to @var/lib/ruby/@ so that gems don’t need to be reinstalled when upgrading Ruby. You can usually do this with symlink trickery, or *better* a configure option.
 
 h3. launchd plist files
 
@@ -553,13 +567,13 @@ h2. Troubleshooting for people writing new formulae
 
 h3. Version detection fails
 
-Homebrew tries to automatically determine the version from the url in order to save on duplication. If the tarball has a funny name though, you may have to assign the version number:
+Homebrew tries to automatically determine the version from the URL in order to save on duplication. If the tarball has a funny name though, you may have to assign the version number:
 
-<pre>
+<pre><code>
 class Foobar
   version "0.7"
 end
-</pre>
+</code></pre>
 
 h3. Binaries fail when trying to do dynamic library loading at runtime
 
@@ -569,11 +583,11 @@ h3. Bad Makefiles
 
 Not all projects have makefiles that will run in parallel so try to deparallelize:
 
-<pre>brew edit foo</pre>
+<pre><code>brew edit foo</code></pre>
 
-Add all this to the formula (so there will already be a class line, don't add another or change that, and there's already an install function, don't add another one, add the lines in the install function below to the top of the problem formula's install function).
+Add all this to the formula (so there will already be a class line, don’t add another or change that, and there’s already an install function, don't add another one, add the lines in the install function below to the top of the problem formula’s install function).
 
-<pre>
+<pre><code>
 class Foo < Formula
   skip_clean :all
   def install
@@ -583,11 +597,11 @@ class Foo < Formula
     system "make install"
   end
 end
-</pre>
+</code></pre>
 
 If that fixes it, please open an "issue":http://github.com/mxcl/homebrew/issues so that we can fix it for everyone.
 
-h3. Still won't work?
+h3. Still won’t work?
 
 Check out what macports and fink do:
 
