@@ -13,4 +13,4 @@ Rather than merging in brews for either of these cases at this time, we're listi
       `brew install https://raw.github.com/Homebrew/homebrew-dupes/master/gcc.rb`
 * [[MSP430 development|http://github.com/mxcl/homebrew/issues/issue/2336]]
 * [[OS161 development|https://github.com/maxpow4h/homebrew-os161]] Your university probably uses a different version, replacing the URLs with your university's URLs will probably work.
-* [[ARM-none-EABI|https://github.com/paxswill/homebrew-paxswill]] This uses [[jsnyder|https://github.com/jsnyder]]'s [[arm-eabi-toolchain|https://github.com/jsnyder/arm-eabi-toolchain]] for the heavy lifting.
+* [[ARM-EABI|https://github.com/paxswill/homebrew-paxswill]] This uses [[jsnyder|https://github.com/jsnyder]]'s [[arm-eabi-toolchain|https://github.com/jsnyder/arm-eabi-toolchain]] for the heavy lifting.
