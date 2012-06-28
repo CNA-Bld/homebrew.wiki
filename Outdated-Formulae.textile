@@ -384,13 +384,13 @@ When a formula on this list has been updated, its name should be marked by strik
 | -quex- | http://downloads.sourceforge.net/project/quex/DOWNLOAD/quex-0.62.6.tar.gz |
 | quilt | http://download.savannah.gnu.org/releases/quilt/quilt-0.60.tar.gz |
 | quvi | http://sourceforge.net/projects/quvi/files/0.4/quvi-0.4.2.tar.bz2 |
-| rakudo | https://github.com/downloads/rakudo/rakudo/rakudo-2012.05.tar.gz |
-| ranger | http://nongnu.org/ranger/ranger-1.5.4.tar.gz |
-| readpst | Remove because it duplicates libpst.rb |
-| recutils | http://ftp.gnu.org/gnu/recutils/recutils-1.5.tar.gz |
-| redsocks | https://github.com/darkk/redsocks/tarball/release-0.4 |
-| regina-rexx | http://downloads.sourceforge.net/project/regina-rexx/regina-rexx/3.6/Regina-REXX-3.6.tar.gz |
-| renameutils | http://download.savannah.gnu.org/releases/renameutils/renameutils-0.12.0.tar.gz |
+| -rakudo- | https://github.com/downloads/rakudo/rakudo/rakudo-2012.05.tar.gz |
+| -ranger- | http://nongnu.org/ranger/ranger-1.5.4.tar.gz |
+| -readpst- | Remove because it duplicates libpst.rb |
+| -recutils- | http://ftp.gnu.org/gnu/recutils/recutils-1.5.tar.gz |
+| -redsocks- | https://github.com/darkk/redsocks/tarball/release-0.4 |
+| -regina-rexx- | http://downloads.sourceforge.net/project/regina-rexx/regina-rexx/3.6/Regina-REXX-3.6.tar.gz |
+| -renameutils- | http://download.savannah.gnu.org/releases/renameutils/renameutils-0.12.0.tar.gz |
 | -repo- | http://git-repo.googlecode.com/files/repo-1.16 |
 | rfcmarkup | http://tools.ietf.org/tools/rfcmarkup/rfcmarkup-1.101.tgz |
 | riemann | http://aphyr.com/riemann/riemann-0.1.1.tar.bz2 |
