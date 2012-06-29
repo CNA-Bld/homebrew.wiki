@@ -54,7 +54,7 @@ When a formula on this list has been updated, its name should be marked by strik
 | -clutter- | |
 | cminpack | |
 | -colorcode- | (move only, is a MasterMind game) |
-| colormake | |
+| -colormake- | |
 | colortail | |
 | -colpack- | |
 | concurrencykit | |
