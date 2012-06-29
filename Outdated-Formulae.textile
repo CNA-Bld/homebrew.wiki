@@ -393,7 +393,7 @@ When a formula on this list has been updated, its name should be marked by strik
 | -renameutils- | http://download.savannah.gnu.org/releases/renameutils/renameutils-0.12.0.tar.gz |
 | -repo- | http://git-repo.googlecode.com/files/repo-1.16 |
 | rfcmarkup | http://tools.ietf.org/tools/rfcmarkup/rfcmarkup-1.101.tgz |
-| riemann | http://aphyr.com/riemann/riemann-0.1.1.tar.bz2 |
+| -riemann- | http://aphyr.com/riemann/riemann-0.1.1.tar.bz2 |
 | ripmime | http://www.pldaniels.com/ripmime/ripmime-1.4.0.10.tar.gz |
 | rrdtool | http://oss.oetiker.ch/rrdtool/pub/rrdtool-1.4.7.tar.gz |
 | rsyslog | http://www.rsyslog.com/files/download/rsyslog/rsyslog-6.2.1.tar.gz |
