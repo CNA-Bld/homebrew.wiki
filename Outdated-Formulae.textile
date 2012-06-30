@@ -102,8 +102,8 @@ When a formula on this list has been updated, its name should be marked by strik
 | feh | http://feh.finalrewind.org/feh-2.5.tar.bz2 |
 | finch | http://sourceforge.net/projects/pidgin/files/Pidgin/2.10.4/pidgin-2.10.4.tar.bz2 (why not called pidgin?) |
 | findbugs | http://downloads.sourceforge.net/project/findbugs/findbugs/2.0.1/findbugs-2.0.1-rc2.tar.gz |
-| fio | http://brick.kernel.dk/snaps/fio-2.0.7.tar.bz2 |
-| fits | http://fits.googlecode.com/files/fits-0.6.1.zip |
+| -fio- | http://brick.kernel.dk/snaps/fio-2.0.7.tar.bz2 |
+| -fits- | http://fits.googlecode.com/files/fits-0.6.1.zip |
 | fiwalk | has been integrated into sleuthkit @ https://github.com/kfairbanks/sleuthkit |
 | fleet | https://github.com/mmcgrana/fleetdb/tarball/0.3.1 |
 | flume | moved to https://cwiki.apache.org/FLUME/ get v1.1.0 |
@@ -148,7 +148,7 @@ When a formula on this list has been updated, its name should be marked by strik
 | gqlplus | http://downloads.sourceforge.net/project/gqlplus/gqlplus/1.15/gqlplus-1.15.tar.gz |
 | -graphicsmagick- | http://downloads.sourceforge.net/project/graphicsmagick/graphicsmagick/1.3.15/GraphicsMagick-1.3.15.tar.xz |
 | groovyserv | http://github.com/downloads/kobo/groovyserv/groovyserv-0.10-src.zip |
-| gsoap | http://downloads.sourceforge.net/project/gsoap2/gSOAP/gsoap_2.8.8.zip |
+| -gsoap- | http://downloads.sourceforge.net/project/gsoap2/gSOAP/gsoap_2.8.8.zip |
 | gsutil | v3.9 http://commondatastorage.googleapis.com/pub/gsutil.tar.gz |
 | gtest | http://googletest.googlecode.com/files/gtest-1.6.0.zip |
 | -guile- | is ok as is. |
