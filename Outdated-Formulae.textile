@@ -34,6 +34,7 @@ When a formula on this list has been updated, its name should be marked by strik
 | bindfs | |
 | blast | |
 | bmon | (2005 tgz on kernel.org, but 2011 git only repo) |
+| boost | http://sourceforge.net/projects/boost/files/boost/1.50.0/boost_1_50_0.tar.bz2 |
 | -boost-build- | Is ok.  No change needed. |
 | bowtie | |
 | browser | |
