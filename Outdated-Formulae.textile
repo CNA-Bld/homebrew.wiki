@@ -440,7 +440,7 @@ When a formula on this list has been updated, its name should be marked by strik
 | -snobol4- | ftp://ftp.ultimate.com/snobol/snobol4-1.4.1.tar.gz |
 | socat | http://www.dest-unreach.org/socat/download/socat-1.7.2.1.tar.gz |
 | sound-touch | http://www.surina.net/soundtouch/soundtouch-1.6.0.tar.gz |
-| source-highlight | http://ftp.gnu.org/gnu/src-highlite/source-highlight-3.1.6.tar.gz |
+| -source-highlight- | http://ftp.gnu.org/gnu/src-highlite/source-highlight-3.1.6.tar.gz |
 | spin | http://spinroot.com/spin/Src/spin621.tar.gz |
 | sqsh | http://downloads.sourceforge.net/sourceforge/sqsh/sqsh-2.1.8/sqsh-2.1.8.tar.gz |
 | squashfs | http://sourceforge.net/projects/squashfs/files/squashfs/squashfs4.2/squashfs4.2.tar.gz |
