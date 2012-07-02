@@ -20,11 +20,11 @@ When a formula on this list has been updated, its name should be marked by strik
 | -arabica- | |
 | -arm- | |
 | -arping- | |
-| ascii | |
-| atf | |
+| -ascii- | |
+| -atf- | |
 | autogen | |
 | -avanor- | (move not upgrade, is a game) |
-| aws-elasticache | |
+| -aws-elasticache- | |
 | bbcp | |
 | bcpp | |
 | bibtool | |
@@ -81,8 +81,8 @@ When a formula on this list has been updated, its name should be marked by strik
 | -dwarf- | http://code.autistici.org/trac/dwarf/browser/tags/dwarf-0.3.0 |
 | -dxflib- | has been found by Adamv. |
 | -e2fsprogs- | http://prdownloads.sourceforge.net/e2fsprogs/e2fsprogs-1.42.3.tar.gz |
-| ec2-ami-tools | http://s3.amazonaws.com/ec2-downloads/ec2-ami-tools-1.4.0.7.zip |
-| ec2-api-tools | http://ec2-downloads.s3.amazonaws.com/ec2-api-tools-1.5.3.1.zip |
+| -ec2-ami-tools- | http://s3.amazonaws.com/ec2-downloads/ec2-ami-tools-1.4.0.7.zip |
+| -ec2-api-tools- | http://ec2-downloads.s3.amazonaws.com/ec2-api-tools-1.5.3.1.zip |
 | echoprint-codegen | https://github.com/echonest/echoprint-codegen/tarball/v4.12 |
 | ecl | http://sourceforge.net/projects/ecls/files/ecls/12.2/ecl-12.2.1.tgz/download |
 | ecm | http://www.neillcorlett.com/downloads/cmdpack-1.03-src.tar.gz |
@@ -416,11 +416,11 @@ When a formula on this list has been updated, its name should be marked by strik
 | scrub | http://diskscrub.googlecode.com/files/scrub-2.5.1.tar.gz |
 | sdcc | http://downloads.sourceforge.net/project/sdcc/sdcc/3.1.0/sdcc-src-3.1.0.tar.bz2 |
 | sdf | http://www.meta-environment.org/releases/sdf-bundle-2.6.2-precollected.tar.gz |
-| sdl_gfx | http://www.ferzkopp.net/Software/SDL_gfx-2.0/SDL_gfx-2.0.23.tar.gz |
-| sdl_image | http://www.libsdl.org/projects/SDL_image/release/SDL_image-1.2.12.tar.gz |
-| sdl_mixer | http://www.libsdl.org/projects/SDL_mixer/release/SDL_mixer-1.2.12.tar.gz |
-| sdl_net | http://www.libsdl.org/projects/SDL_net/release/SDL_net-1.2.8.tar.gz |
-| sdl_ttf | http://www.libsdl.org/projects/SDL_ttf/release/SDL_ttf-2.0.11.tar.gz |
+| -sdl_gfx- | http://www.ferzkopp.net/Software/SDL_gfx-2.0/SDL_gfx-2.0.23.tar.gz |
+| -sdl_image- | http://www.libsdl.org/projects/SDL_image/release/SDL_image-1.2.12.tar.gz |
+| -sdl_mixer- | http://www.libsdl.org/projects/SDL_mixer/release/SDL_mixer-1.2.12.tar.gz |
+| -sdl_net- | http://www.libsdl.org/projects/SDL_net/release/SDL_net-1.2.8.tar.gz |
+| -sdl_ttf- | http://www.libsdl.org/projects/SDL_ttf/release/SDL_ttf-2.0.11.tar.gz |
 | sedna | http://www.modis.ispras.ru/FTPContent/sedna/current/sedna-3.5.161-src-darwin.tar.gz |
 | selenium-server | http://selenium.googlecode.com/files/selenium-server-standalone-2.22.0.jar |
 | ser2net | http://downloads.sourceforge.net/project/ser2net/ser2net/ser2net-2.8-rc2.tar.gz |
