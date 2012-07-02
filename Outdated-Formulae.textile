@@ -451,7 +451,7 @@ When a formula on this list has been updated, its name should be marked by strik
 | -stgit- | http://download.gna.org/stgit/stgit-0.16.tar.gz |
 | stklos | http://www.stklos.net/download/stklos-1.10.tar.gz |
 | stormfs | https://github.com/downloads/benlemasurier/stormfs/stormfs-0.02.tar.gz |
-| stow | http://ftp.gnu.org/gnu/stow/stow-2.2.0.tar.bz2 |
+| -stow- | http://ftp.gnu.org/gnu/stow/stow-2.2.0.tar.bz2 |
 | suite-sparse | http://www.cise.ufl.edu/research/sparse/SuiteSparse/SuiteSparse-4.0.0.tar.gz |
 | sundials | https://computation.llnl.gov/casc/sundials/download/code/sundials-2.5.0.tar.gz |
 | -swig- | http://downloads.sourceforge.net/project/swig/swig/swig-2.0.7/swig-2.0.7.tar.gz |
@@ -459,7 +459,7 @@ When a formula on this list has been updated, its name should be marked by strik
 | synfig | http://downloads.sourceforge.net/project/synfig/synfig/0.63.05/synfig-0.63.05.tar.gz |
 | synfigstudio | http://downloads.sourceforge.net/project/synfig/synfigstudio/0.63.05/synfigstudio-0.63.05.tar.gz |
 | syslog-ng | http://www.balabit.com/downloads/files?path=/syslog-ng/sources/3.3.5/source/syslog-ng_3.3.5.tar.gz |
-| taglib | http://developer.kde.org/~wheeler/files/src/taglib-1.7.2.tar.gz |
+| -taglib- | http://developer.kde.org/~wheeler/files/src/taglib-1.7.2.tar.gz |
 | tcpflow | https://github.com/downloads/simsong/tcpflow/tcpflow-1.2.7.tar.gz |
 | tcptrack | is dead - no response from server |
 | teapot | http://www.syntax-k.de/projekte/teapot/teapot-2.3.0.tar.gz |
