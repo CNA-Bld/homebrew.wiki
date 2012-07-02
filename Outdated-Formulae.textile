@@ -465,7 +465,7 @@ When a formula on this list has been updated, its name should be marked by strik
 | teapot | http://www.syntax-k.de/projekte/teapot/teapot-2.3.0.tar.gz |
 | -the_silver_searcher- | https://github.com/downloads/ggreer/the_silver_searcher/the_silver_searcher-0.7.2.tar.gz |
 | thrulay | homepage no response, use http://sourceforge.net/projects/thrulay/ |
-| tiger-vnc | http://downloads.sourceforge.net/project/tigervnc/tigervnc/1.2.0/tigervnc-1.2.0.tar.gz |
+| -tiger-vnc- | http://downloads.sourceforge.net/project/tigervnc/tigervnc/1.2.0/tigervnc-1.2.0.tar.gz |
 | tmap | https://github.com/iontorrent/TMAP/tarball/tmap.2.3.2 |
 | tnef | http://downloads.sourceforge.net/project/tnef/tnef/tnef-1.4.9.tar.gz |
 | tofrodos | http://tofrodos.sourceforge.net/download/tofrodos-1.7.9.tar.gz |
