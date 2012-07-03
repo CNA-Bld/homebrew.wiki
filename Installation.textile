@@ -8,18 +8,19 @@ The script installs Homebrew to @/usr/local@ so that [[you don’t need sudo|FAQ
 
 h2. Requirements
 
-* An Intel CPU [2]
+* An Intel CPU [1]
 * OS X 10.5 or higher
-* "Command Line Tools for Xcode":https://developer.apple.com/downloads or "Xcode":http://itunes.apple.com/us/app/xcode/id448457090 [3]  *with X11* [4]
-* "Java Developer Update":https://connect.apple.com [5]
+* "Command Line Tools for Xcode":https://developer.apple.com/downloads or "Xcode":http://itunes.apple.com/us/app/xcode/id448457090 [2]
+* Apple's X11 or XQuartz [3]
+* "Java Developer Update":https://connect.apple.com [4]
 
-fn2. Not all brews have CPU or OS requirements, but you can assume you will have trouble if you don't conform. Also, you can find PowerPC and Tiger branches from other users in the fork tree. See [[Interesting Branches]].
+fn1. Not all brews have CPU or OS requirements, but you can assume you will have trouble if you don't conform. Also, you can find PowerPC and Tiger branches from other users in the fork tree. See [[Interesting Branches]].
 
-fn3. XCode 4.3: Command Lines Tools is now an optional install. You'll need to enable under Preferences > Downloads.
+fn2. Most formula require a compiler. But not all of them. The command line tools are just as good as Xcode for Homebrew and take up far less disk-space, so get those unless you already have Xcode installed. Yes, you do need an Apple ID to download the packages, sorry about that. If you install Xcode from the App Store, the Command Lines Tools are now an optional installation. You'll need to enable them under Preferences > Downloads.
 
-fn4. Most formula require a compiler. But not all of them. The command line tools are just as good as Xcode for Homebrew and take up far less disk-space, so get those unless you already have Xcode installed. Yes, you do need an Apple ID to download the packages, sorry about that.
+fn3. Some formulae require X11 libraries. Homebrew supports both Apple's X11 distribution and the more up-to-date XQuartz package.
 
-fn5. Homebrew itself does not depend on Java. However software that tries to build Java bindings (Subversion, Berkeley-DB, Cmake, etc.) require Apple's "Java Developer Update". The latest versions are "Update 10" for 10.5 and "Update 5" for 10.6.
+fn4. Homebrew itself does not depend on Java. However software that tries to build Java bindings (Subversion, Berkeley-DB, Cmake, etc.) require Apple's "Java Developer Update". The latest versions are "Update 10" for 10.5 and "Update 5" for 10.6.
 
 h2. Alternate Installs
 
