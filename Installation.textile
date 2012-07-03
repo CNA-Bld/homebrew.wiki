@@ -14,9 +14,9 @@ h2. Requirements
 * Apple's X11 or XQuartz [3]
 * "Java Developer Update":https://connect.apple.com [4]
 
-fn1. Not all brews have CPU or OS requirements, but you can assume you will have trouble if you don't conform. Also, you can find PowerPC and Tiger branches from other users in the fork tree. See [[Interesting Branches]].
+fn1. Not all formulae have CPU or OS requirements, but you can assume you will have trouble if you don't conform. Also, you can find PowerPC and Tiger branches from other users in the fork network. See [[Interesting Branches]].
 
-fn2. Most formula require a compiler. But not all of them. The command line tools are just as good as Xcode for Homebrew and take up far less disk-space, so get those unless you already have Xcode installed. Yes, you do need an Apple ID to download the packages, sorry about that. If you install Xcode from the App Store, the Command Lines Tools are now an optional installation. You'll need to enable them under Preferences > Downloads.
+fn2. Most formulae require a compiler. But not all of them. The command line tools are just as good as Xcode for Homebrew and take up far less disk-space, so get those unless you already have Xcode installed. Yes, you do need an Apple ID to download the packages, sorry about that. If you install Xcode from the App Store, the Command Lines Tools are now an optional installation. You'll need to enable them under Preferences > Downloads.
 
 fn3. Some formulae require X11 libraries. Homebrew supports both Apple's X11 distribution and the more up-to-date XQuartz package.
 
@@ -26,14 +26,14 @@ h2. Alternate Installs
 
 h3. Untar anywhere
 
-Just extract [4] (or @git clone@) Homebrew wherever you want. Just avoid:
+Just extract [5] (or @git clone@) Homebrew wherever you want. Just avoid:
 
 * Directories with spaces in them because build scripts are dumb and can't handle spaces.
 * @/sw@ and @/opt/local@ because build scripts get confused when Homebrew is there instead of Fink or MacPorts, respectively.
 
 However do yourself a favor and install to @/usr/local@. One of the reasons Homebrew just works relative to the competition is *because* we recommend installing to @/usr/local@. __Pick another prefix at your peril!__
 
-fn4. Here's a one-liner:
+fn5. Here's a one-liner:
 
 @mkdir homebrew && curl -L https://github.com/mxcl/homebrew/tarball/master | tar xz --strip 1 -C homebrew@
 
