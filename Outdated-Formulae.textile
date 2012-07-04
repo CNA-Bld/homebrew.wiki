@@ -221,7 +221,7 @@ When a formula on this list has been updated, its name should be marked by strik
 | libgee | http://ftp.gnome.org/pub/GNOME/sources/libgee/0.6/libgee-0.6.4.tar.xz |
 | -libgeotiff- | ftp://ftp.remotesensing.org/pub/geotiff/libgeotiff/libgeotiff-1.4.0.tar.gz |
 | -libgphoto- | http://downloads.sourceforge.net/project/gphoto/libgphoto/2.4.14/libgphoto2-2.4.14.tar.bz2 |
-| libgsf | http://ftp.gnome.org/pub/GNOME/sources/libgsf/1.14/libgsf-1.14.23.tar.xz |
+| -libgsf- | http://ftp.gnome.org/pub/GNOME/sources/libgsf/1.14/libgsf-1.14.23.tar.xz |
 | libgtextutils | http://hannonlab.cshl.edu/fastx_toolkit/libgtextutils-0.6.1.tar.bz2 |
 | libical | http://downloads.sourceforge.net/project/freeassociation/libical/libical-0.48/libical-0.48.tar.gz |
 | -libidn- | http://ftp.gnu.org/gnu/libidn/libidn-1.25.tar.gz |
@@ -355,7 +355,7 @@ When a formula on this list has been updated, its name should be marked by strik
 | plowshare | http://plowshare.googlecode.com/files/plowshare-snapshot-git20120520.tar.gz |
 | plt-racket | https://github.com/plt/racket/tarball/v5.2.1 |
 | plustache | https://github.com/mrtazz/plustache/tarball/v0.2.1 |
-| pngcrush | http://downloads.sourceforge.net/project/pmt/pngcrush/1.7.28/pngcrush-1.7.28.tar.bz2 |
+| -pngcrush- | http://downloads.sourceforge.net/project/pmt/pngcrush/1.7.28/pngcrush-1.7.28.tar.bz2 |
 | pngrewrite | http://entropymine.com/jason/pngrewrite/pngrewrite-1.4.0.zip |
 | -poco- | http://downloads.sourceforge.net/project/poco/sources/poco-1.4.3/poco-1.4.3p1-all.tar.bz2 |
 | polyml | http://downloads.sourceforge.net/project/polyml/polyml/5.4.1/polyml.5.4.1.tar.gz |
