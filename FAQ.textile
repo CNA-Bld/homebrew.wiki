@@ -14,9 +14,9 @@ Or upgrade a specific formula with:
 
 h2. How do I uninstall Homebrew?
 
-Homebrew doesn't write files outside its prefix. So generally you can just `rm -rf` the folder you installed it in.
+If you installed to @/usr/local@ then you can use the script in "this gist":https://gist.github.com/1173223 to uninstall -- it will only remove Homebrew and the stuff Homebrew installed leaving anything else in @/usr/local@ alone.
 
-If you installed to @/usr/local@ then you may prefer the script in "this gist":https://gist.github.com/1173223 because it will only remove Homebrew and the stuff Homebrew installed leaving anything else in @/usr/local@ alone.
+Homebrew doesn't write files outside its prefix. As long as you haven't mixed put anything else in the Homebrew directory, you can generally just @rm -rf@ the folder you installed it in.
 
 h2. Where does stuff get downloaded?
 
