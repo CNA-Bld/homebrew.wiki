@@ -1,4 +1,8 @@
-The following branches and forks are of note.
+## Interesting Taps
+* gnuradio: [[https://github.com/titanous/homebrew-gnuradio]]
+  * _This is a collection of Homebrew recipes that makes it easier get GNU Radio and friends running on OS X._
+
+## Interesting Branches
 
 * Homebrew-alt: [[https://github.com/adamv/homebrew-alt]]
   * Repository for formulae that are not accepted into core. Does not contain the Homebrew code itself, just formulae.
