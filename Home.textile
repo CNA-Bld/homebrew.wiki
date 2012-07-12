@@ -13,7 +13,7 @@ h2. Important Considerations
 
 h2. Reporting Bugs
 
-Your issue may be known or have a common solution. [[Please check here before filing a report|Reporting Bugs]]. Otherwise, please report bugs to our "tracker":https://github.com/mxcl/homebrew/issues. Filing amazingly useful bug reports is a skill we should all have, so why not read Alan McRae’s: "“How To File A Bug Report”":http://allanmcrae.com/2011/05/how-to-file-a-bug-report/.
+Your issue may be known or have a common solution. [[Please check here before filing a report|Bug Fixing Checklist]]. Otherwise, please report bugs to our "tracker":https://github.com/mxcl/homebrew/issues. Filing amazingly useful bug reports is a skill we should all have, so why not read Alan McRae’s: "“How To File A Bug Report”":http://allanmcrae.com/2011/05/how-to-file-a-bug-report/.
 
 h2. Contributing/Revising Formula
 
