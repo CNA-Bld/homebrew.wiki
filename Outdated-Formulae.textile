@@ -41,7 +41,7 @@ When a formula on this list has been updated, its name should be marked by strik
 | -bsdconv- | |
 | -bulk_extractor- | (only fix homepage) |
 | bwa | |
-|cabocha | |
+| cabocha | |
 | camlp5 | |
 | cdo | |
 | center-im | (cim4 is obsolete and abandoned. cim5 is coming slowly.) |
@@ -62,7 +62,7 @@ When a formula on this list has been updated, its name should be marked by strik
 | cppcheck | |
 | cpputest | |
 | cracklib | |
-| cfr++ | |
+| -crf++- | |
 | css-crush | |
 | csv-fix | |
 | csvprintf | |
@@ -101,7 +101,7 @@ When a formula on this list has been updated, its name should be marked by strik
 | fastri | maybe dead. see also https://github.com/dakrone/fastri |
 | fastx_toolkit | http://hannonlab.cshl.edu/fastx_toolkit/fastx_toolkit-0.0.13.2.tar.bz2 |
 | feh | http://feh.finalrewind.org/feh-2.5.tar.bz2 |
-| finch | http://sourceforge.net/projects/pidgin/files/Pidgin/2.10.4/pidgin-2.10.4.tar.bz2 (why not called pidgin?) |
+| -finch- | http://sourceforge.net/projects/pidgin/files/Pidgin/2.10.4/pidgin-2.10.4.tar.bz2 (why not called pidgin?) |
 | findbugs | http://downloads.sourceforge.net/project/findbugs/findbugs/2.0.1/findbugs-2.0.1-rc2.tar.gz |
 | -fio- | http://brick.kernel.dk/snaps/fio-2.0.7.tar.bz2 |
 | -fits- | http://fits.googlecode.com/files/fits-0.6.1.zip |
@@ -186,7 +186,7 @@ When a formula on this list has been updated, its name should be marked by strik
 | -jags- | http://sourceforge.net/projects/mcmc-jags/files/JAGS/3.x/Source/JAGS-3.2.0.tar.gz |
 | -jansson- | http://www.digip.org/jansson/releases/jansson-2.3.1.tar.bz2 |
 | -jemalloc- | http://www.canonware.com/download/jemalloc/jemalloc-3.0.0.tar.bz2 |
-| jenkins | http://mirrors.jenkins-ci.org/war/1.465/jenkins.war |
+| -jenkins- | http://mirrors.jenkins-ci.org/war/1.465/jenkins.war |
 | jsdoc-toolkit | http://jsdoc-toolkit.googlecode.com/files/jsdoc_toolkit-2.4.0.zip |
 | json_spirit | http://www.codeproject.com/KB/recipes/JSON_Spirit/json_spirit_v4_05.zip |
 | -kelbt- | http://www.complang.org/kelbt/kelbt-0.15.tar.gz |
@@ -239,12 +239,12 @@ When a formula on this list has been updated, its name should be marked by strik
 | libpurple | http://downloads.sourceforge.net/project/pidgin/Pidgin/2.10.4/pidgin-2.10.4.tar.bz2 |
 | libqglviewer | http://www.libqglviewer.com/src/libQGLViewer-2.3.17.tar.gz |
 | -libquicktime- | http://downloads.sourceforge.net/project/libquicktime/libquicktime/1.2.4/libquicktime-1.2.4.tar.gz |
-| librets | http://www.crt.realtors.org/projects/rets/librets/files/librets-1.5.3.tar.gz |
+| -librets- | http://www.crt.realtors.org/projects/rets/librets/files/librets-1.5.3.tar.gz |
 | librsvg | move homepage http://live.gnome.org/LibRsvg and http://ftp.acc.umu.se/pub/GNOME/sources/librsvg/2.36/librsvg-2.36.1.tar.xz |
 | libshout | http://downloads.xiph.org/releases/libshout/libshout-2.3.0.tar.gz |
 | -libspotify- | https://developer.spotify.com/download/libspotify/libspotify-12.1.45-Darwin-universal.zip |
 | libtermkey | http://www.leonerd.org.uk/code/libtermkey/libtermkey-0.15b.tar.gz |
-| libtorrent | http://libtorrent.rakshasa.no/downloads/libtorrent-0.13.2.tar.gz |
+| -libtorrent- | http://libtorrent.rakshasa.no/downloads/libtorrent-0.13.2.tar.gz |
 | libtorrent-rasterbar | http://libtorrent.googlecode.com/files/libtorrent-rasterbar-0.16.0.tar.gz |
 | libupnp | http://downloads.sourceforge.net/project/pupnp/pupnp/libUPnP%201.6.17/libupnp-1.6.17.tar.bz2 |
 | -libusb- | http://downloads.sourceforge.net/project/libusb/libusb-1.0/libusb-1.0.9/libusb-1.0.9.tar.bz2 |
@@ -258,7 +258,7 @@ When a formula on this list has been updated, its name should be marked by strik
 | -libxml2- | ftp://xmlsoft.org/libxml2/libxml2-2.8.0.tar.gz |
 | libzzip | http://downloads.sourceforge.net/project/zziplib/zziplib13/0.13.62/zziplib-0.13.62.tar.bz2 |
 | linkgrammar | http://www.abisource.com/downloads/link-grammar/4.7.6/link-grammar-4.7.6.tar.gz |
-| links | http://links.twibright.com/download/links-2.6.tar.bz2 |
+| -links- | http://links.twibright.com/download/links-2.6.tar.bz2 |
 | liquidbase | https://github.com/downloads/liquibase/liquibase/liquibase-2.0.5-bin.tar.gz |
 | litmus | http://www.webdav.org/neon/litmus/litmus-0.13.tar.gz |
 | llvm | cf. https://github.com/mxcl/homebrew/issues/12441 |
@@ -277,7 +277,7 @@ When a formula on this list has been updated, its name should be marked by strik
 | mafft | http://mafft.cbrc.jp/alignment/software/mafft-6.903-with-extensions-src.tgz |
 | magit | https://github.com/downloads/magit/magit/magit-1.1.1.tar.gz |
 | makeicns | https://bitbucket.org/mkae/makeicns/get/1.4.10.tar.bz2 |
-| mapserver | http://download.osgeo.org/mapserver/mapserver-6.0.3.tar.gz |
+| -mapserver- | http://download.osgeo.org/mapserver/mapserver-6.0.3.tar.gz |
 | mariadb | http://ftp.osuosl.org/pub/mariadb/mariadb-5.5.23/kvm-tarbake-jaunty-x86/mariadb-5.5.23.tar.gz |
 | mathgl | http://downloads.sourceforge.net/mathgl/mathgl-2.0.2.tar.gz |
 | mathomatic | http://mathomatic.org/mathomatic-15.8.5.tar.bz2 |
@@ -310,9 +310,9 @@ When a formula on this list has been updated, its name should be marked by strik
 | muparser | http://sourceforge.net/projects/muparser/files/muparser/Version%202.2.2/muparser_v2_2_2.zip |
 | mysql-proxy | https://launchpad.net/mysql-proxy/0.8/0.8.2/+download/mysql-proxy-0.8.2.tar.gz |
 | ncmpc | http://downloads.sourceforge.net/musicpd/ncmpc-0.20.tar.bz2 |
-| ncmpcpp | http://unkart.ovh.org/ncmpcpp/ncmpcpp-0.5.10.tar.bz2 |
+| -ncmpcpp- | http://unkart.ovh.org/ncmpcpp/ncmpcpp-0.5.10.tar.bz2 |
 | neko | http://nekovm.org/_media/neko-1.8.2.tar.gz |
-| neo4j | https://github.com/neo4j/community/tarball/1.7.1 |
+| -neo4j- | https://github.com/neo4j/community/tarball/1.7.1 |
 | net-nuclear | is a 404 game, dead, replaced by Total Fucking Psychopath at same homepage |
 | netpbm | suggest stable, not this newer super-stable: http://sourceforge.net/projects/netpbm/files/super_stable/10.35.84/netpbm-10.35.84.tgz |
 | netsed | update md5. uses unversioned taball that has a newer hash. |
@@ -336,7 +336,7 @@ When a formula on this list has been updated, its name should be marked by strik
 | ortp | http://download-mirror.savannah.gnu.org/releases/linphone/ortp/sources/ortp-0.20.0.tar.gz |
 | owfs | http://downloads.sourceforge.net/project/owfs/owfs/2.8p15/owfs-2.8p15.tar.gz |
 | p0f | http://lcamtuf.coredump.cx/p0f3/releases/p0f-3.05b.tgz |
-| p11-kit | http://p11-glue.freedesktop.org/releases/p11-kit-0.12.tar.gz |
+| -p11-kit- | http://p11-glue.freedesktop.org/releases/p11-kit-0.12.tar.gz |
 | parmetis | http://glaros.dtc.umn.edu/gkhome/fetch/sw/parmetis/parmetis-4.0.2.tar.gz |
 | parrot | ftp://ftp.parrot.org/pub/parrot/releases/supported/4.3.0/parrot-4.3.0.tar.bz2 |
 | patchutils | http://cyberelk.net/tim/data/patchutils/stable/patchutils-0.3.2.tar.bz2 |
@@ -372,7 +372,7 @@ When a formula on this list has been updated, its name should be marked by strik
 | pv | Newer versions reported to have difficulty building https://github.com/mxcl/homebrew/pull/12808 |
 | pygobject | either keep 2.28.4 or use http://ftp.gnome.org/pub/GNOME/sources/pygobject/2.90/pygobject-2.90.4.tar.xz |
 | pypy | https://bitbucket.org/pypy/pypy/get/release-1.8.tar.bz2 |
-| pyside | http://www.pyside.org/files/pyside-qt4.8+1.1.1.tar.bz2 |
+| -pyside- | http://www.pyside.org/files/pyside-qt4.8+1.1.1.tar.bz2 |
 | -qca- | http://delta.affinix.com/download/qca/2.0/qca-2.0.3.tar.bz2 |
 | qcachegrind | why isn't this kcachegrind? |
 | -qdbm- | new home @ http://fallabs.com/qdbm & http://fallabs.com/qdbm/qdbm-1.8.78.tar.gz |
@@ -396,10 +396,10 @@ When a formula on this list has been updated, its name should be marked by strik
 | rfcmarkup | http://tools.ietf.org/tools/rfcmarkup/rfcmarkup-1.101.tgz |
 | -riemann- | http://aphyr.com/riemann/riemann-0.1.1.tar.bz2 |
 | ripmime | http://www.pldaniels.com/ripmime/ripmime-1.4.0.10.tar.gz |
-| rrdtool | http://oss.oetiker.ch/rrdtool/pub/rrdtool-1.4.7.tar.gz |
+| -rrdtool- | http://oss.oetiker.ch/rrdtool/pub/rrdtool-1.4.7.tar.gz |
 | rsyslog | http://www.rsyslog.com/files/download/rsyslog/rsyslog-6.2.1.tar.gz |
 | rt-audio | Home is daed, http://sourceforge.net/projects/rtaudio/ works, is SVN only 4.0.10 |
-| rtorrent | http://libtorrent.rakshasa.no/downloads/rtorrent-0.9.2.tar.gz |
+| -rtorrent- | http://libtorrent.rakshasa.no/downloads/rtorrent-0.9.2.tar.gz |
 | ruby-enterprise | http://rubyenterpriseedition.googlecode.com/files/ruby-enterprise-1.8.7-2012.02.tar.gz |
 | ruby-odbc | http://www.ch-werner.de/rubyodbc/ruby-odbc-0.99994.tar.gz |
 | rush | ftp://download.gnu.org.ua/pub/release/rush/rush-1.7.tar.bz2 |
@@ -439,7 +439,7 @@ When a formula on this list has been updated, its name should be marked by strik
 | -snappy- | http://snappy.googlecode.com/files/snappy-1.0.5.tar.gz |
 | -snobol4- | ftp://ftp.ultimate.com/snobol/snobol4-1.4.1.tar.gz |
 | socat | http://www.dest-unreach.org/socat/download/socat-1.7.2.1.tar.gz |
-| sound-touch | http://www.surina.net/soundtouch/soundtouch-1.6.0.tar.gz |
+| -sound-touch- | http://www.surina.net/soundtouch/soundtouch-1.6.0.tar.gz |
 | -source-highlight- | http://ftp.gnu.org/gnu/src-highlite/source-highlight-3.1.6.tar.gz |
 | spin | http://spinroot.com/spin/Src/spin621.tar.gz |
 | sqsh | http://downloads.sourceforge.net/sourceforge/sqsh/sqsh-2.1.8/sqsh-2.1.8.tar.gz |
@@ -447,7 +447,7 @@ When a formula on this list has been updated, its name should be marked by strik
 | srecord | http://srecord.sourceforge.net/srecord-1.60.tar.gz |
 | ssdeep | http://downloads.sourceforge.net/project/ssdeep/ssdeep-2.8/ssdeep-2.8.tar.gz |
 | -ssh-copy-id- | why isn't this called openssh? |
-| stanford-parser | is v2.0.2 http://nlp.stanford.edu/software/stanford-parser-2012-05-22.tgz |
+| -stanford-parser- | is v2.0.2 http://nlp.stanford.edu/software/stanford-parser-2012-05-22.tgz |
 | -stgit- | http://download.gna.org/stgit/stgit-0.16.tar.gz |
 | stklos | http://www.stklos.net/download/stklos-1.10.tar.gz |
 | stormfs | https://github.com/downloads/benlemasurier/stormfs/stormfs-0.02.tar.gz |
@@ -471,7 +471,7 @@ When a formula on this list has been updated, its name should be marked by strik
 | tofrodos | http://tofrodos.sourceforge.net/download/tofrodos-1.7.9.tar.gz |
 | toilet | http://caca.zoy.org/raw-attachment/wiki/toilet/toilet-0.3.tar.gz |
 | tophat | http://tophat.cbcb.umd.edu/downloads/tophat-2.0.3.tar.gz |
-| transmission | http://download.transmissionbt.com/files/transmission-2.52.tar.bz2 |
+| -transmission- | http://download.transmissionbt.com/files/transmission-2.52.tar.bz2 |
 | treeline | http://downloads.sourceforge.net/project/treeline/1.4.1/treeline-1.4.1.tar.gz |
 | tth | same url, new version 4.03, md5 51ce66dadc451e6c868496ef6071c42f |
 | uim | http://uim.googlecode.com/files/uim-1.8.1.tar.bz2 |
@@ -483,7 +483,7 @@ When a formula on this list has been updated, its name should be marked by strik
 | uptimed | http://podgorny.cz/uptimed/releases/uptimed-0.3.17.tar.bz2 |
 | uriparser | http://downloads.sourceforge.net/project/uriparser/Sources/0.7.7/uriparser-0.7.7.tar.gz |
 | urweb | http://impredicative.com/ur/urweb-20120519.tgz |
-| uwsgi | http://projects.unbit.it/downloads/uwsgi-1.2.3.tar.gz |
+| -uwsgi- | http://projects.unbit.it/downloads/uwsgi-1.2.3.tar.gz |
 | -vala- | vala-0.17.x is unstable.  Skip the odd numbered versions. |
 | velvet | http://www.ebi.ac.uk/~zerbino/velvet/velvet_1.2.06.tgz |
 | vips | http://www.vips.ecs.soton.ac.uk/supported/current/vips-7.28.5.tar.gz |
