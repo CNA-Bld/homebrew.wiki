@@ -2,8 +2,6 @@
 * gnuradio: [[https://github.com/titanous/homebrew-gnuradio]]
   * _This is a collection of Homebrew recipes that makes it easier get GNU Radio and friends running on OS X._
 
-## Interesting Branches
-
 * Homebrew-alt: [[https://github.com/adamv/homebrew-alt]]
   * Repository for formulae that are not accepted into core. Does not contain the Homebrew code itself, just formulae.
   * Contains the "duplicates" and "versions" repos that used to be forks of Homebrew itself.
@@ -15,6 +13,7 @@
 * Homebrew-avr: [[https://github.com/larsimmisch/homebrew-avr]]
   * Repository for formulae related to the GNU AVR toolchain (avr-gcc etc. for Arduino hackers).
 
+## Interesting Branches
 * sceaga/tiger: [[https://github.com/sceaga/homebrew/commits/tiger]]
    * Provides some support for OS X 10.4
 
