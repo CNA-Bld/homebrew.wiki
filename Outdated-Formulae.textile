@@ -207,9 +207,9 @@ When a formula on this list has been updated, its name should be marked by strik
 | -libcmph- | http://downloads.sourceforge.net/project/cmph/cmph/cmph-1.1/cmph-1.1.tar.gz |
 | -libconfig- | http://www.hyperrealm.com/libconfig/libconfig-1.4.8.tar.gz |
 | -libcroco- | http://ftp.acc.umu.se/pub/gnome/sources/libcroco/0.6/libcroco-0.6.5.tar.xz (Homepage is dead) |
-| libcsv | http://downloads.sourceforge.net/project/libcsv/libcsv/libcsv-3.0.2/libcsv-3.0.2.tar.gz |
-| libdbusmenu-qt | https://launchpad.net/libdbusmenu-qt/trunk/0.9.2/+download/libdbusmenu-qt-0.9.2.tar.bz2 (Homepage move: https://launchpad.net/libdbusmenu-qt) |
-| libdc1394 | http://downloads.sourceforge.net/project/libdc1394/libdc1394-2/2.2.0/libdc1394-2.2.0.tar.gz |
+| -libcsv- | http://downloads.sourceforge.net/project/libcsv/libcsv/libcsv-3.0.2/libcsv-3.0.2.tar.gz |
+| -libdbusmenu-qt- | https://launchpad.net/libdbusmenu-qt/trunk/0.9.2/+download/libdbusmenu-qt-0.9.2.tar.bz2 (Homepage move: https://launchpad.net/libdbusmenu-qt) |
+| -libdc1394- | http://downloads.sourceforge.net/project/libdc1394/libdc1394-2/2.2.0/libdc1394-2.2.0.tar.gz |
 | -libdlna- | http://libdlna.geexbox.org/releases/libdlna-0.2.4.tar.bz2 |
 | libdmtx | http://downloads.sourceforge.net/project/libdmtx/libdmtx/0.7.4/libdmtx-0.7.4.tar.bz2 |
 | libdrizzle | dead. Merged into drizzle. |
