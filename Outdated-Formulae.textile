@@ -203,10 +203,10 @@ When a formula on this list has been updated, its name should be marked by strik
 | le | http://ftp.yar.ru/pub/source/le/le-1.14.7.tar.bz2 |
 | ledit | http://pauillac.inria.fr/~ddr/ledit/distrib/src/ledit-2.03.tgz |
 | lft | http://pwhois.org/dl/index.who?file=lft-3.33.tar.gz |
-| libcdio | http://ftpmirror.gnu.org/libcdio/libcdio-0.83.tar.gz |
+| -libcdio- | http://ftpmirror.gnu.org/libcdio/libcdio-0.83.tar.gz |
 | -libcmph- | http://downloads.sourceforge.net/project/cmph/cmph/cmph-1.1/cmph-1.1.tar.gz |
-| libconfig | http://www.hyperrealm.com/libconfig/libconfig-1.4.8.tar.gz |
-| libcroco | http://ftp.acc.umu.se/pub/gnome/sources/libcroco/0.6/libcroco-0.6.5.tar.xz (Homepage is dead) |
+| -libconfig- | http://www.hyperrealm.com/libconfig/libconfig-1.4.8.tar.gz |
+| -libcroco- | http://ftp.acc.umu.se/pub/gnome/sources/libcroco/0.6/libcroco-0.6.5.tar.xz (Homepage is dead) |
 | libcsv | http://downloads.sourceforge.net/project/libcsv/libcsv/libcsv-3.0.2/libcsv-3.0.2.tar.gz |
 | libdbusmenu-qt | https://launchpad.net/libdbusmenu-qt/trunk/0.9.2/+download/libdbusmenu-qt-0.9.2.tar.bz2 (Homepage move: https://launchpad.net/libdbusmenu-qt) |
 | libdc1394 | http://downloads.sourceforge.net/project/libdc1394/libdc1394-2/2.2.0/libdc1394-2.2.0.tar.gz |
