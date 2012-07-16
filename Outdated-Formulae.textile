@@ -132,7 +132,7 @@ When a formula on this list has been updated, its name should be marked by strik
 | gmap-gsnap | http://research-pub.gene.com/gmap/src/gmap-gsnap-2012-05-23.tar.gz |
 | gmime | http://ftp.acc.umu.se/pub/GNOME/sources/gmime/2.6/gmime-2.6.9.tar.xz |
 | gmock | http://googlemock.googlecode.com/files/gmock-1.6.0.zip |
-| gnome-common | http://ftp.acc.umu.se/pub/gnome/sources/gnome-common/3.4/gnome-common-3.4.0.1.tar.xz possibly. Don't know dep or api caveats here. |
+| -gnome-common- | http://ftp.acc.umu.se/pub/gnome/sources/gnome-common/3.4/gnome-common-3.4.0.1.tar.xz possibly. Don't know dep or api caveats here. |
 | -gnome-doc-utils- | http://ftp.acc.umu.se/pub/gnome/sources/gnome-doc-utils/0.20/gnome-doc-utils-0.20.10.tar.xz |
 | gnu-smalltalk | ftp://ftp.gnu.org/gnu/smalltalk/smalltalk-3.2.4.tar.xz |
 | -gnu-typist- | http://ftp.gnu.org/gnu/gtypist/gtypist-2.9.1.tar.xz |
