@@ -156,3 +156,9 @@ You can use @brew tap@ to access these formulae:
 brew tap homebrew/games
 brew install ...
 ```
+
+Note that brew search still finds formula in taps.
+
+H2. Homebrew is a poor name, it is generic, why was it chosen?
+
+mxcl was too concerned with the beer theme and didn't consider that the project may actually prove popular. By the time he realized it was too late.
