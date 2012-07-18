@@ -22,7 +22,7 @@ Use @man brew@ to view the manpage.
 | @brew info@ | Print summary of installed packages |
 | @brew info <formula>@ | Print info for @formula@ (regardless of whether @formula@ is installed) |
 | @brew info --github <formula>@ | Open Github’s history page for @formula@ in your browser |
-| @brew install <formula>@ | Install @formula@ |
+| @brew install <formula>@ | Install @formula@ (you can use @--use-llvm@, @--use-clang@ or @--use-gcc@ |
 | @brew install --HEAD <formula>@ | Install the @HEAD@ version of @formula@ (if its formula defines @HEAD@) |
 | @brew link <formula>@ | Symlink all installed files for @formula@ into the Homebrew prefix[3] |
 | @brew list [<formula>]@ | List all installed files for @formula@ (or all installed formulae with no arguments) |
