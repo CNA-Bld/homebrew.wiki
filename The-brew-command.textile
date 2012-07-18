@@ -1,4 +1,4 @@
-Use @man brew@ to view the manpage.
+Use @man brew@ to view the man page, which contains more comprehensive documentation.
 
 |_{width:40%}. Command |_. Description |
 | @brew --cache@ | Print path to Homebrew’s download cache (usually @/Library/Caches/Homebrew@)  |
