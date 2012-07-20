@@ -1,4 +1,4 @@
-Some formula should not go in mxcl/master. But there are alternative forks for alternative formula. See [[Interesting Branches]].
+Some formula should not go in mxcl/master. But there are alternative forks for alternative formula. See [[Interesting Taps & Branches]].
 
 h2. We really don't like dupes
 
