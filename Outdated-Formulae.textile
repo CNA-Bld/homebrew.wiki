@@ -460,7 +460,7 @@ When a formula on this list has been updated, its name should be marked by strik
 | synfigstudio | http://downloads.sourceforge.net/project/synfig/synfigstudio/0.63.05/synfigstudio-0.63.05.tar.gz |
 | syslog-ng | http://www.balabit.com/downloads/files?path=/syslog-ng/sources/3.3.5/source/syslog-ng_3.3.5.tar.gz |
 | -taglib- | http://developer.kde.org/~wheeler/files/src/taglib-1.7.2.tar.gz |
-| tcpflow | https://github.com/downloads/simsong/tcpflow/tcpflow-1.2.7.tar.gz |
+| -tcpflow- | https://github.com/downloads/simsong/tcpflow/tcpflow-1.2.7.tar.gz |
 | tcptrack | is dead - no response from server |
 | teapot | http://www.syntax-k.de/projekte/teapot/teapot-2.3.0.tar.gz |
 | -the_silver_searcher- | https://github.com/downloads/ggreer/the_silver_searcher/the_silver_searcher-0.7.2.tar.gz |
