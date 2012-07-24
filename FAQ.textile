@@ -28,8 +28,6 @@ h2. My GUI .apps don't find /usr/local/bin utilities!
 
 GUI apps on OS X don't have @/usr/local/bin@ in their @PATH@ by default. You fix this by following these instructions: [[http://developer.apple.com/library/mac/#qa/qa1067/_index.html]].
 
-*Note* that you should put @/usr/local/bin@ *after* @/usr/bin@ because some programs will expect to get the system version of eg. @ruby@, and break if they get the newer Homebrew version.
-
 h2. How do I contribute to Homebrew?
 
 See the [[Formula Cookbook]].
