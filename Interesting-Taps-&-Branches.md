@@ -1,6 +1,26 @@
+## Main Taps
+
+* homebrew/dupes: [[https://github.com/Homebrew/homebrew-dupes]]
+  * Need GCC? 
+* homebrew/versions: [[https://github.com/Homebrew/homebrew-versions]]
+  * Need eg. older or newer versions of Python?
+* homebrew/games: [[https://github.com/Homebrew/homebrew-games]]
+* homebrew/science: [[https://github.com/Homebrew/homebrew-science]]
+* homebrew/boneyard: [[https://github.com/Homebrew/homebrew-boneyard]] 
+  * Formula are not deleted, they are moved here.
+* josegonzalez/php: [[https://github.com/josegonzalez/homebrew-php]]
+  * Repository for php-related formulae. Does not contain the Homebrew code itself, just formulae.
+  * This should be preferred when writing php extension, tool, and app formulae.
+
+`brew search` searches dupes, versions, games, science and php as well as the formula in mxcl/master. So don't worry about missing stuff. We will add other taps to the search as they become well maintained and popular.
+
+If you make a new tap, add it below or here if your tap is important and well maintained.
+
+You can be added as a collaborator to Homebrew organization taps and aid the project! If you are interested write to our list: homebrew@librelist.com. We want your help!
+
 ## Interesting Taps
 * Homebrew-alt: [[https://github.com/adamv/homebrew-alt]]
-  * Repository for formulae that are not accepted into core. Does not contain the Homebrew code itself, just formulae.
+  * Repository for formulae that are not accepted into core. Does not contain the Homebrew code itself, just formulae. This is a deprecated tap.
   * Contains the "duplicates" and "versions" repos that used to be forks of Homebrew itself.
 
 * Homebrew-avr: [[https://github.com/larsimmisch/homebrew-avr]]
@@ -8,10 +28,6 @@
 
 * Homebrew-gnuradio: [[https://github.com/titanous/homebrew-gnuradio]]
   * _This is a collection of Homebrew recipes that makes it easier get GNU Radio and friends running on OS X._
-
-* Homebrew-php: [[https://github.com/josegonzalez/homebrew-php]]
-  * Repository for php-related formulae. Does not contain the Homebrew code itself, just formulae.
-  * This should be preferred when writing php extension, tool, and app formulae.
 
 ## Interesting Branches
 * sceaga/tiger: [[https://github.com/sceaga/homebrew/commits/tiger]]
