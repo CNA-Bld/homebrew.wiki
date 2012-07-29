@@ -19,7 +19,7 @@ h2. Contributing/Revising Formula
 
 Contributing to Homebrew is easy and encouraged!
 
-Please note, we now have *taps* for certain categories of formula, ensure you submit to the [[right place| Interesting Taps & Branches]]! Especially note that formula for things that already come with OS X have their own tap!
+Please note, we now have *taps* for certain categories of formula, ensure you submit to the [[right place| Interesting Taps & Branches]]! Especially note that formula for things that already come with OS X have their "own tap!":http://github.com/Homebrew/homebrew-dupes
 
 # fork Homebrew
 # @brew create http://example.com/foo-0.1.tar.gz@
