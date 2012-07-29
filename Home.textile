@@ -4,12 +4,12 @@ The [[installation instructions|Installation]] will get you started.
 
 After that, learn more with @brew help@, @man brew@ or the [[FAQ]].
 
-Note that version is not 1.0 yet. We may break some stuff and some things may be less than perfect. However generally it works great, we're just setting your expectations a bit lower so you don't troll us. Thanks.
+Note that Homebrew is not 1.0 yet. We may break some stuff and some things may be less than perfect. However generally it works great, we're just setting your expectations a bit lower so you don't troll us. Thanks.
 
 h2. Important Considerations
 
 * Homebrew doesn't install gems, eggs, etc.  If you want them, read: [[Gems, Eggs and Perl Modules]]
-* Homebrew doesn’t install most “dupes” (programs of which some version already ships with OS X), though we do package them separately in "Homebrew/homebrew-dupes":https://github.com/Homebrew/homebrew-dupes. These can be easily browsed and installed through the @brew tap@ tool, which lets you tap into external repositories.
+* Homebrew doesn’t install most “dupes” (programs of which some version already ships with OS X), though we do package them separately in "homebrew/dupes":https://github.com/Homebrew/homebrew-dupes. These can be easily browsed and installed through the @brew tap@ tool, which lets you tap into [[external repositories|Interesting Taps & Branches].
 
 h2. Reporting Bugs
 
@@ -17,7 +17,9 @@ Your issue may be known or have a common solution. [[Please check here before fi
 
 h2. Contributing/Revising Formula
 
-Contributing to Homebrew is easy and encouraged! 
+Contributing to Homebrew is easy and encouraged!
+
+Please note, we now have *taps* for certain categories of formula, ensure you submit to the [[right place| Interesting Taps & Branches]]!
 
 # fork Homebrew
 # @brew create http://example.com/foo-0.1.tar.gz@
