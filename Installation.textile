@@ -14,7 +14,7 @@ h2. Requirements
 * Apple's X11 or XQuartz [3]
 * "Java Developer Update":https://connect.apple.com [4]
 
-fn1. Not all formulae have CPU or OS requirements, but you can assume you will have trouble if you don't conform. Also, you can find PowerPC and Tiger branches from other users in the fork network. See [[Interesting Branches]].
+fn1. Not all formulae have CPU or OS requirements, but you can assume you will have trouble if you don't conform. Also, you can find PowerPC and Tiger branches from other users in the fork network. See [[Interesting Taps & Branches]].
 
 fn2. Most formulae require a compiler. But not all of them. The command line tools are just as good as Xcode for Homebrew and take up far less disk-space, so get those unless you already have Xcode installed. Yes, you do need an Apple ID to download the packages, sorry about that. If you install Xcode from the App Store, the Command Lines Tools are now an optional installation. You'll need to enable them under Preferences > Downloads.
 
