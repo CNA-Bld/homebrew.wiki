@@ -19,15 +19,19 @@ If you make a new tap, add it below or here if your tap is important and well ma
 You can be added as a collaborator to Homebrew organization taps and aid the project! If you are interested write to our list: homebrew@librelist.com. We want your help!
 
 ## Interesting Taps
-* Homebrew-alt: [[https://github.com/adamv/homebrew-alt]]
-  * Repository for formulae that are not accepted into core. Does not contain the Homebrew code itself, just formulae. This is a deprecated tap.
+* adamv/alt: [[https://github.com/adamv/homebrew-alt]]
+  * Repository for formulae that are not accepted into core. Does not contain the Homebrew code itself, just formulae.
+  * This is a deprecated tap.
   * Contains the "duplicates" and "versions" repos that used to be forks of Homebrew itself.
 
-* Homebrew-avr: [[https://github.com/larsimmisch/homebrew-avr]]
+* larsimmisch/avr: [[https://github.com/larsimmisch/homebrew-avr]]
   * Repository for formulae related to the GNU AVR toolchain (avr-gcc etc. for Arduino hackers).
 
-* Homebrew-gnuradio: [[https://github.com/titanous/homebrew-gnuradio]]
+* titanous/gnuradio: [[https://github.com/titanous/homebrew-gnuradio]]
   * _This is a collection of Homebrew recipes that makes it easier get GNU Radio and friends running on OS X._
+
+* besport/ocaml: [[https://github.com/besport/homebrew-ocaml]]
+  * A tap for Ocaml libraries, though with caveats, it requires you install its customized ocaml formula. Perhaps a template for more work.
 
 ## Interesting Branches
 * sceaga/tiger: [[https://github.com/sceaga/homebrew/commits/tiger]]
