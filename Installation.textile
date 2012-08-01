@@ -1,8 +1,8 @@
 Paste this at a shell prompt:
 
-@/usr/bin/ruby -e "$(/usr/bin/curl -fsSL https://raw.github.com/mxcl/homebrew/master/Library/Contributions/install_homebrew.rb)"@
+@/usr/bin/ruby -e "$(/usr/bin/curl -fsSL https://raw.github.com/mxcl/homebrew/go/install)"@
 
-"Read the script first if you like":https://github.com/mxcl/homebrew/blob/master/Library/Contributions/install_homebrew.rb.
+"Read the script first if you like":https://github.com/mxcl/homebrew/blob/go/install.
 
 The script installs Homebrew to @/usr/local@ so that [[you don’t need sudo|FAQ#wiki-sudo]] when you @brew install@. It is a careful script, it can be run even if you have stuff installed to @/usr/local@ already. It tells you exactly what it will do before it does it too. And you have to confirm everything it will do before it starts.
 
