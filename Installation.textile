@@ -1,6 +1,6 @@
 Paste this at a shell prompt:
 
-@/usr/bin/ruby -e "$(/usr/bin/curl -fsSL https://raw.github.com/mxcl/homebrew/go)"@
+@ruby <(curl -fsS https://raw.github.com/mxcl/homebrew/go)@
 
 "Read the script first if you like":https://github.com/mxcl/homebrew/blob/go/install.
 
