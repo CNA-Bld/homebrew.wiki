@@ -41,7 +41,7 @@ When a formula on this list has been updated, its name should be marked by strik
 | -bsdconv- | |
 | -bulk_extractor- | (only fix homepage) |
 | bwa | |
-| cabocha | |
+| -cabocha- | |
 | camlp5 | |
 | cdo | |
 | center-im | (cim4 is obsolete and abandoned. cim5 is coming slowly.) |
@@ -120,7 +120,7 @@ When a formula on this list has been updated, its name should be marked by strik
 | gant | http://dist.codehaus.org/gant/distributions/gant-1.9.7-_groovy-1.8.4.tgz |
 | gbdfed | http://sofia.nmsu.edu/~mleisher/Software/gbdfed/gbdfed-1.6.tar.bz2 |
 | gconf | ftp://ftp.gnome.org/pub/GNOME/sources/GConf/3.2/GConf-3.2.5.tar.xz |
-| getmail | http://pyropus.ca/software/getmail/old-versions/getmail-4.27.0.tar.gz |
+| -getmail- | http://pyropus.ca/software/getmail/old-versions/getmail-4.27.0.tar.gz |
 | gifsicle | http://www.lcdf.org/gifsicle/gifsicle-1.67.tar.gz |
 | git-diffall | https://github.com/thenigan/git-diffall/tarball/v1.2.0 (may not be needed if included into git) |
 | git-now | https://github.com/iwata/git-now/tarball/v0.1.1.0 |
@@ -128,7 +128,7 @@ When a formula on this list has been updated, its name should be marked by strik
 | -giter8- | https://github.com/n8han/giter8/tarball/0.4.5 |
 | gitslave | http://downloads.sourceforge.net/project/gitslave/gitslave-2.0.2.tar.gz |
 | glm | http://sourceforge.net/projects/ogl-math/files/glm-0.9.3.3/glm-0.9.3.3.zip/download Github repo still on 0.9.3.2 |
-| global | http://tamacom.com/global/global-6.2.2.tar.gz |
+| -global- | http://tamacom.com/global/global-6.2.2.tar.gz |
 | gmap-gsnap | http://research-pub.gene.com/gmap/src/gmap-gsnap-2012-05-23.tar.gz |
 | gmime | http://ftp.acc.umu.se/pub/GNOME/sources/gmime/2.6/gmime-2.6.9.tar.xz |
 | gmock | http://googlemock.googlecode.com/files/gmock-1.6.0.zip |
@@ -148,7 +148,7 @@ When a formula on this list has been updated, its name should be marked by strik
 | gputils | http://downloads.sourceforge.net/project/gputils/gputils/0.14.1/gputils-0.14.1.tar.gz |
 | gqlplus | http://downloads.sourceforge.net/project/gqlplus/gqlplus/1.15/gqlplus-1.15.tar.gz |
 | -graphicsmagick- | http://downloads.sourceforge.net/project/graphicsmagick/graphicsmagick/1.3.15/GraphicsMagick-1.3.15.tar.xz |
-| groovyserv | http://github.com/downloads/kobo/groovyserv/groovyserv-0.10-src.zip |
+| -groovyserv- | http://github.com/downloads/kobo/groovyserv/groovyserv-0.10-src.zip |
 | -gsoap- | http://downloads.sourceforge.net/project/gsoap2/gSOAP/gsoap_2.8.8.zip |
 | gsutil | v3.9 http://commondatastorage.googleapis.com/pub/gsutil.tar.gz |
 | gtest | http://googletest.googlecode.com/files/gtest-1.6.0.zip |
@@ -158,7 +158,7 @@ When a formula on this list has been updated, its name should be marked by strik
 | haproxy | http://haproxy.1wt.eu/download/1.4/src/haproxy-1.4.21.tar.gz |
 | hg-flow | https://bitbucket.org/yinwm/hgflow/get/0.4.tar.gz |
 | -hiredis- | https://github.com/antirez/hiredis/tarball/v0.10.1 |
-| hive | http://www.motorlogy.com/apache/hive/hive-0.9.0/hive-0.9.0.tar.gz |
+| -hive- | http://www.motorlogy.com/apache/hive/hive-0.9.0/hive-0.9.0.tar.gz |
 | -hornetq- | http://downloads.jboss.org/hornetq/hornetq-2.2.14.Final.tar.gz |
 | -ht- | http://sourceforge.net/projects/hte/files/ht-source/ht-2.0.20.tar.bz2 |
 | html-xml-utils | http://www.w3.org/Tools/HTML-XML-utils/html-xml-utils-6.1.tar.gz |
@@ -169,7 +169,7 @@ When a formula on this list has been updated, its name should be marked by strik
 | hydra | http://www.thc.org/releases/hydra-7.3.tar.gz |
 | icalbuddy | http://hasseg.org/icalBuddy/1.8.2/icalBuddy-v1.8.2.zip |
 | ice | http://www.zeroc.com/download/Ice/3.4/Ice-3.4.2.tar.gz |
-| icu4c | http://download.icu-project.org/files/icu4c/49.1.1/icu4c-49_1_1-src.tgz (test for api breakage, 6 APR 2012) |
+| -icu4c- | http://download.icu-project.org/files/icu4c/49.1.1/icu4c-49_1_1-src.tgz (test for api breakage, 6 APR 2012) |
 | idnits | http://tools.ietf.org/tools/idnits/idnits-2.12.13.tgz |
 | -idutils- | http://ftp.gnu.org/gnu/idutils/idutils-4.6.tar.xz |
 | -ii- | http://dl.suckless.org/tools/ii-1.6.tar.gz |
@@ -234,7 +234,7 @@ When a formula on this list has been updated, its name should be marked by strik
 | libmusicbrainz | https://github.com/downloads/metabrainz/libmusicbrainz/libmusicbrainz-5.0.1.tar.gz |
 | -libmxml- | http://ftp.easysw.com/pub/mxml/2.7/mxml-2.7.tar.gz |
 | libnfc | http://libnfc.googlecode.com/files/libnfc-1.6.0-rc1.tar.gz |
-| libosip | http://ftp.gnu.org/gnu/osip/libosip2-3.6.0.tar.gz |
+| -libosip- | http://ftp.gnu.org/gnu/osip/libosip2-3.6.0.tar.gz |
 | libpst | http://www.five-ten-sg.com/libpst/packages/libpst-0.6.54.tar.gz |
 | libpurple | http://downloads.sourceforge.net/project/pidgin/Pidgin/2.10.4/pidgin-2.10.4.tar.bz2 |
 | libqglviewer | http://www.libqglviewer.com/src/libQGLViewer-2.3.17.tar.gz |
@@ -252,7 +252,7 @@ When a formula on this list has been updated, its name should be marked by strik
 | libutf | use the versioned url http://swtch.com/plan9port/unix/libutf-20110530.tgz (same md5) |
 | -libvorbis- | http://downloads.xiph.org/releases/vorbis/libvorbis-1.3.3.tar.xz |
 | libwbxml | http://sourceforge.net/projects/libwbxml/files/libwbxml/0.11.1/libwbxml-0.11.1.tar.bz2 |
-| libwpd | http://downloads.sourceforge.net/libwpd/libwpd-0.9.4.tar.bz2 |
+| -libwpd- | http://downloads.sourceforge.net/libwpd/libwpd-0.9.4.tar.bz2 |
 | libwps | http://sourceforge.net/projects/libwps/files/libwps/libwps-0.2.6/libwps-0.2.6.tar.bz2 |
 | libxml++ | http://ftp.gnome.org/pub/GNOME/sources/libxml++/2.35/libxml++-2.35.2.tar.xz |
 | -libxml2- | ftp://xmlsoft.org/libxml2/libxml2-2.8.0.tar.gz |
@@ -278,11 +278,11 @@ When a formula on this list has been updated, its name should be marked by strik
 | magit | https://github.com/downloads/magit/magit/magit-1.1.1.tar.gz |
 | makeicns | https://bitbucket.org/mkae/makeicns/get/1.4.10.tar.bz2 |
 | -mapserver- | http://download.osgeo.org/mapserver/mapserver-6.0.3.tar.gz |
-| mariadb | http://ftp.osuosl.org/pub/mariadb/mariadb-5.5.23/kvm-tarbake-jaunty-x86/mariadb-5.5.23.tar.gz |
+| -mariadb- | http://ftp.osuosl.org/pub/mariadb/mariadb-5.5.23/kvm-tarbake-jaunty-x86/mariadb-5.5.23.tar.gz |
 | mathgl | http://downloads.sourceforge.net/mathgl/mathgl-2.0.2.tar.gz |
 | mathomatic | http://mathomatic.org/mathomatic-15.8.5.tar.bz2 |
 | maxima | http://sourceforge.net/projects/maxima/files/Maxima-source/5.27.0-source/maxima-5.27.0.tar.gz |
-| mcl | http://micans.org/mcl/src/mcl-12-135.tar.gz |
+| -mcl- | http://micans.org/mcl/src/mcl-12-135.tar.gz |
 | mdf2iso | remove is deprecated in favor of iat, see the mdf2iso homepage |
 | mdxplayer | https://github.com/BouKiCHi/mdxplayer/tarball/aa55d9d3128f06aac4a15d5cefc083bd7b66d814 v20120115 |
 | -meld- | http://ftp.gnome.org/pub/GNOME/sources/meld/1.6/meld-1.6.0.tar.xz |
@@ -321,38 +321,38 @@ When a formula on this list has been updated, its name should be marked by strik
 | nspr | https://ftp.mozilla.org/pub/mozilla.org/nspr/releases/v4.9/src/nspr-4.9.tar.gz |
 | nss | http://ftp.mozilla.org/pub/mozilla.org/security/nss/releases/NSS_3_13_4_RTM/src/nss-3.13.4.tar.gz |
 | omake | http://omake.metaprl.org/downloads/omake-0.9.8.6-0.rc1.tar.gz |
-| oath-toolkit | http://download.savannah.gnu.org/releases/oath-toolkit/oath-toolkit-1.12.2.tar.gz |
+| -oath-toolkit- | http://download.savannah.gnu.org/releases/oath-toolkit/oath-toolkit-1.12.2.tar.gz |
 | -offline-imap- | https://github.com/downloads/spaetz/offlineimap/offlineimap-v6.5.4.tar.gz |
-| oggz | http://downloads.xiph.org/releases/liboggz/liboggz-1.1.1.tar.gz (should be called liboggz, but w/e) |
+| -oggz- | http://downloads.xiph.org/releases/liboggz/liboggz-1.1.1.tar.gz |
 | -omega- | is a game |
 | oorexc | http://sourceforge.net/projects/oorexx/files/oorexx/4.1.0/ooRexx-4.1.0-source.tar.gz/download |
 | open-babel | http://sourceforge.net/projects/openbabel/files/openbabel/2.3.1/openbabel-2.3.1.tar.gz |
-| open-mesh | http://www.openmesh.org/fileadmin/openmesh-files/2.1.1/OpenMesh-2.1.1.tar.bz2 |
-| open-vcdiff | http://open-vcdiff.googlecode.com/files/open-vcdiff-0.8.3.tar.gz |
-| openconnect | ftp://ftp.infradead.org/pub/openconnect/openconnect-3.20.tar.gz |
+| -open-mesh- | http://www.openmesh.org/fileadmin/openmesh-files/2.1.1/OpenMesh-2.1.1.tar.bz2 |
+| -open-vcdiff- | http://open-vcdiff.googlecode.com/files/open-vcdiff-0.8.3.tar.gz |
+| -openconnect- | ftp://ftp.infradead.org/pub/openconnect/openconnect-3.20.tar.gz |
 | -opencore-amr- | http://downloads.sourceforge.net/opencore-amr/opencore-amr-0.1.3.tar.gz |
-| openfst | dead |
+| -openfst- | openfst-1.3.2 |
 | opensaml | homepage moved, is available via svn only from http://svn.shibboleth.net/view/cpp-opensaml/tags/ |
-| ortp | http://download-mirror.savannah.gnu.org/releases/linphone/ortp/sources/ortp-0.20.0.tar.gz |
+| -ortp- | http://download-mirror.savannah.gnu.org/releases/linphone/ortp/sources/ortp-0.20.0.tar.gz |
 | owfs | http://downloads.sourceforge.net/project/owfs/owfs/2.8p15/owfs-2.8p15.tar.gz |
 | p0f | http://lcamtuf.coredump.cx/p0f3/releases/p0f-3.05b.tgz |
 | -p11-kit- | http://p11-glue.freedesktop.org/releases/p11-kit-0.12.tar.gz |
 | parmetis | http://glaros.dtc.umn.edu/gkhome/fetch/sw/parmetis/parmetis-4.0.2.tar.gz |
 | parrot | ftp://ftp.parrot.org/pub/parrot/releases/supported/4.3.0/parrot-4.3.0.tar.bz2 |
-| patchutils | http://cyberelk.net/tim/data/patchutils/stable/patchutils-0.3.2.tar.bz2 |
-| pax-construct | http://repo1.maven.org/maven2/org/ops4j/pax/construct/scripts/1.5/scripts-1.5.zip |
+| -patchutils- | http://cyberelk.net/tim/data/patchutils/stable/patchutils-0.3.2.tar.bz2 |
+| -pax-construct- | http://repo1.maven.org/maven2/org/ops4j/pax/construct/scripts/1.5/scripts-1.5.zip |
 | pbc-sig | http://crypto.stanford.edu/pbc/sig/files/pbc_sig-0.0.8.tar.gz |
 | pdal | https://github.com/PDAL/PDAL/tarball/0.8.8 |
 | pdnsd | http://members.home.nl/p.a.rombouts/pdnsd/releases/pdnsd-1.2.9a-par.tar.gz |
-| pdsh | http://downloads.sourceforge.net/project/pdsh/pdsh/pdsh-2.26/pdsh-2.26.tar.bz2 |
-| pgpool | moved homepage to http://www.pgpool.net/ http://www.pgpool.net/download.php?f=pgpool-II-3.0.7.tar.gz |
+| -pdsh- | http://downloads.sourceforge.net/project/pdsh/pdsh/pdsh-2.26/pdsh-2.26.tar.bz2 |
+| -pgpool- | moved homepage to http://www.pgpool.net/ http://www.pgpool.net/download.php?f=pgpool-II-3.0.7.tar.gz |
 | pgtap | http://pgfoundry.org/frs/download.php/3183/pgtap-0.90.0.tar.bz2 |
 | phyml | http://phyml.googlecode.com/files/phyml-20120412.tar.gz |
 | picocom | http://picocom.googlecode.com/files/picocom-1.7.tar.gz |
 | -pig- | http://mirror.olnevhost.net/pub/apache/pig/pig-0.10.0/pig-0.10.0.tar.gz |
 | pincaster | http://download.pureftpd.org/pincaster/releases/pincaster-0.6.tar.bz2 |
 | -pixman- | http://cairographics.org/releases/pixman-0.26.0.tar.gz |
-| plowshare | http://plowshare.googlecode.com/files/plowshare-snapshot-git20120520.tar.gz |
+| -plowshare- | http://plowshare.googlecode.com/files/plowshare-snapshot-git20120520.tar.gz |
 | plt-racket | https://github.com/plt/racket/tarball/v5.2.1 |
 | plustache | https://github.com/mrtazz/plustache/tarball/v0.2.1 |
 | -pngcrush- | http://downloads.sourceforge.net/project/pmt/pngcrush/1.7.28/pngcrush-1.7.28.tar.bz2 |
@@ -360,14 +360,14 @@ When a formula on this list has been updated, its name should be marked by strik
 | -poco- | http://downloads.sourceforge.net/project/poco/sources/poco-1.4.3/poco-1.4.3p1-all.tar.bz2 |
 | polyml | http://downloads.sourceforge.net/project/polyml/polyml/5.4.1/polyml.5.4.1.tar.gz |
 | portmidi | http://downloads.sourceforge.net/project/portmedia/portmidi/217/portmidi-src-217.zip |
-| ppl | http://bugseng.com/products/ppl/download/ftp/releases/0.12.1/ppl-0.12.1.tar.bz2 |
-| primer3 | http://downloads.sourceforge.net/project/primer3/primer3/2.3.3/primer3-2.3.3.tar.gz |
+| -ppl- | http://bugseng.com/products/ppl/download/ftp/releases/0.12.1/ppl-0.12.1.tar.bz2 |
+| -primer3- | http://downloads.sourceforge.net/project/primer3/primer3/2.3.3/primer3-2.3.3.tar.gz |
 | -primesieve- | http://primesieve.googlecode.com/files/primesieve-3.6-src.zip |
-| prodigal | http://prodigal.googlecode.com/files/prodigal.v2_60.tar.gz |
+| -prodigal- | http://prodigal.googlecode.com/files/prodigal.v2_60.tar.gz |
 | proguard | http://downloads.sourceforge.net/project/proguard/proguard/4.8/proguard4.8.tar.gz |
-| pstoedit | http://downloads.sourceforge.net/project/pstoedit/pstoedit/3.60/pstoedit-3.60.tar.gz |
-| ptunnel | http://www.cs.uit.no/~daniels/PingTunnel/PingTunnel-0.72.tar.gz |
-| pure | http://pure-lang.googlecode.com/files/pure-0.54.tar.gz |
+| -pstoedit- | http://downloads.sourceforge.net/project/pstoedit/pstoedit/3.60/pstoedit-3.60.tar.gz |
+| -ptunnel- | http://www.cs.uit.no/~daniels/PingTunnel/PingTunnel-0.72.tar.gz |
+| -pure- | http://pure-lang.googlecode.com/files/pure-0.54.tar.gz |
 | -putty- | http://the.earth.li/~sgtatham/putty/0.62/putty-0.62.tar.gz |
 | pv | Newer versions reported to have difficulty building https://github.com/mxcl/homebrew/pull/12808 |
 | pygobject | either keep 2.28.4 or use http://ftp.gnome.org/pub/GNOME/sources/pygobject/2.90/pygobject-2.90.4.tar.xz |
@@ -383,7 +383,7 @@ When a formula on this list has been updated, its name should be marked by strik
 | -quantlib- | http://sourceforge.net/projects/quantlib/files/QuantLib/1.2/QuantLib-1.2.tar.gz |
 | -quassel- | http://www.quassel-irc.org/pub/quassel-0.8.0.tar.bz2 |
 | -quex- | http://downloads.sourceforge.net/project/quex/DOWNLOAD/quex-0.62.6.tar.gz |
-| quilt | http://download.savannah.gnu.org/releases/quilt/quilt-0.60.tar.gz |
+| -quilt- | http://download.savannah.gnu.org/releases/quilt/quilt-0.60.tar.gz |
 | quvi | http://sourceforge.net/projects/quvi/files/0.4/quvi-0.4.2.tar.bz2 |
 | -rakudo- | https://github.com/downloads/rakudo/rakudo/rakudo-2012.05.tar.gz |
 | -ranger- | http://nongnu.org/ranger/ranger-1.5.4.tar.gz |
@@ -401,8 +401,8 @@ When a formula on this list has been updated, its name should be marked by strik
 | rt-audio | Home is daed, http://sourceforge.net/projects/rtaudio/ works, is SVN only 4.0.10 |
 | -rtorrent- | http://libtorrent.rakshasa.no/downloads/rtorrent-0.9.2.tar.gz |
 | ruby-enterprise | http://rubyenterpriseedition.googlecode.com/files/ruby-enterprise-1.8.7-2012.02.tar.gz |
-| ruby-odbc | http://www.ch-werner.de/rubyodbc/ruby-odbc-0.99994.tar.gz |
-| rush | ftp://download.gnu.org.ua/pub/release/rush/rush-1.7.tar.bz2 |
+| -ruby-odbc- | http://www.ch-werner.de/rubyodbc/ruby-odbc-0.99994.tar.gz |
+| -rush- | ftp://download.gnu.org.ua/pub/release/rush/rush-1.7.tar.bz2 |
 | s3backer | http://s3backer.googlecode.com/files/s3backer-1.3.3.tar.gz |
 | s3sync | development moved to https://github.com/ms4720/s3sync, no tags, maybe https://github.com/ms4720/s3sync/tarball/3ca8e752e3 |
 | sam2p | http://sam2p.googlecode.com/files/sam2p-0.49.1.tar.gz |
@@ -422,11 +422,11 @@ When a formula on this list has been updated, its name should be marked by strik
 | -sdl_net- | http://www.libsdl.org/projects/SDL_net/release/SDL_net-1.2.8.tar.gz |
 | -sdl_ttf- | http://www.libsdl.org/projects/SDL_ttf/release/SDL_ttf-2.0.11.tar.gz |
 | sedna | http://www.modis.ispras.ru/FTPContent/sedna/current/sedna-3.5.161-src-darwin.tar.gz |
-| selenium-server | http://selenium.googlecode.com/files/selenium-server-standalone-2.22.0.jar |
+| -selenium-server- | http://selenium.googlecode.com/files/selenium-server-standalone-2.22.0.jar |
 | ser2net | http://downloads.sourceforge.net/project/ser2net/ser2net/ser2net-2.8-rc2.tar.gz |
 | shapelib | http://download.osgeo.org/shapelib/shapelib-1.3.0.tar.gz |
-| shaper-probe | http://www.cc.gatech.edu/~partha/diffprobe/shaperprobe.tgz (v2012.01) |
-| shared-mime-info | http://freedesktop.org/~hadess/shared-mime-info-1.0.tar.xz |
+| -shaper-probe- | http://www.cc.gatech.edu/~partha/diffprobe/shaperprobe.tgz (v2012.01) |
+| -shared-mime-info- | http://freedesktop.org/~hadess/shared-mime-info-1.0.tar.xz |
 | shocco | 2011.12.10 or 20111210 or a5bddd08ec https://github.com/rtomayko/shocco/tarball/a5bddd08ec |
 | shocco | subformula: http://pypi.python.org/packages/source/P/Pygments/Pygments-1.5.tar.gz |
 | -sickbeard- | https://github.com/midgetspy/Sick-Beard/tarball/build-495 |
@@ -444,16 +444,16 @@ When a formula on this list has been updated, its name should be marked by strik
 | spin | http://spinroot.com/spin/Src/spin621.tar.gz |
 | sqsh | http://downloads.sourceforge.net/sourceforge/sqsh/sqsh-2.1.8/sqsh-2.1.8.tar.gz |
 | squashfs | http://sourceforge.net/projects/squashfs/files/squashfs/squashfs4.2/squashfs4.2.tar.gz |
-| srecord | http://srecord.sourceforge.net/srecord-1.60.tar.gz |
-| ssdeep | http://downloads.sourceforge.net/project/ssdeep/ssdeep-2.8/ssdeep-2.8.tar.gz |
+| -srecord- | http://srecord.sourceforge.net/srecord-1.60.tar.gz |
+| -ssdeep- | http://downloads.sourceforge.net/project/ssdeep/ssdeep-2.8/ssdeep-2.8.tar.gz |
 | -ssh-copy-id- | why isn't this called openssh? |
 | -stanford-parser- | is v2.0.2 http://nlp.stanford.edu/software/stanford-parser-2012-05-22.tgz |
 | -stgit- | http://download.gna.org/stgit/stgit-0.16.tar.gz |
-| stklos | http://www.stklos.net/download/stklos-1.10.tar.gz |
+| -stklos- | http://www.stklos.net/download/stklos-1.10.tar.gz |
 | stormfs | https://github.com/downloads/benlemasurier/stormfs/stormfs-0.02.tar.gz |
 | -stow- | http://ftp.gnu.org/gnu/stow/stow-2.2.0.tar.bz2 |
 | suite-sparse | http://www.cise.ufl.edu/research/sparse/SuiteSparse/SuiteSparse-4.0.0.tar.gz |
-| sundials | https://computation.llnl.gov/casc/sundials/download/code/sundials-2.5.0.tar.gz |
+| -sundials- | https://computation.llnl.gov/casc/sundials/download/code/sundials-2.5.0.tar.gz |
 | -swig- | http://downloads.sourceforge.net/project/swig/swig/swig-2.0.7/swig-2.0.7.tar.gz |
 | symphony | http://www.coin-or.org/download/source/SYMPHONY/SYMPHONY-5.4.4.tgz |
 | synfig | http://downloads.sourceforge.net/project/synfig/synfig/0.63.05/synfig-0.63.05.tar.gz |
@@ -468,12 +468,12 @@ When a formula on this list has been updated, its name should be marked by strik
 | -tiger-vnc- | http://downloads.sourceforge.net/project/tigervnc/tigervnc/1.2.0/tigervnc-1.2.0.tar.gz |
 | tmap | https://github.com/iontorrent/TMAP/tarball/tmap.2.3.2 |
 | tnef | http://downloads.sourceforge.net/project/tnef/tnef/tnef-1.4.9.tar.gz |
-| tofrodos | http://tofrodos.sourceforge.net/download/tofrodos-1.7.9.tar.gz |
-| toilet | http://caca.zoy.org/raw-attachment/wiki/toilet/toilet-0.3.tar.gz |
+| -tofrodos- | http://tofrodos.sourceforge.net/download/tofrodos-1.7.9.tar.gz |
+| -toilet- | http://caca.zoy.org/raw-attachment/wiki/toilet/toilet-0.3.tar.gz |
 | tophat | http://tophat.cbcb.umd.edu/downloads/tophat-2.0.3.tar.gz |
 | -transmission- | http://download.transmissionbt.com/files/transmission-2.52.tar.bz2 |
-| treeline | http://downloads.sourceforge.net/project/treeline/1.4.1/treeline-1.4.1.tar.gz |
-| tth | same url, new version 4.03, md5 51ce66dadc451e6c868496ef6071c42f |
+| -treeline- | http://downloads.sourceforge.net/project/treeline/1.4.1/treeline-1.4.1.tar.gz |
+| -tth- | same url, new version 4.03, md5 51ce66dadc451e6c868496ef6071c42f |
 | uim | http://uim.googlecode.com/files/uim-1.8.1.tar.bz2 |
 | unafold | links are dead, use http://mfold.rna.albany.edu/ and http://mfold.rna.albany.edu/cgi-bin/UNAFold-download.cgi?unafold-3.8.tar.bz2 |
 | -unbound- | http://www.unbound.net/downloads/unbound-1.4.17.tar.gz |
@@ -485,17 +485,17 @@ When a formula on this list has been updated, its name should be marked by strik
 | urweb | http://impredicative.com/ur/urweb-20120519.tgz |
 | -uwsgi- | http://projects.unbit.it/downloads/uwsgi-1.2.3.tar.gz |
 | -vala- | vala-0.17.x is unstable.  Skip the odd numbered versions. |
-| velvet | http://www.ebi.ac.uk/~zerbino/velvet/velvet_1.2.06.tgz |
+| -velvet- | http://www.ebi.ac.uk/~zerbino/velvet/velvet_1.2.06.tgz |
 | vips | http://www.vips.ecs.soton.ac.uk/supported/current/vips-7.28.5.tar.gz |
-| vrpn | ftp://ftp.cs.unc.edu/pub/packages/GRIP/vrpn/vrpn_07_30.zip |
+| -vrpn- | ftp://ftp.cs.unc.edu/pub/packages/GRIP/vrpn/vrpn_07_30.zip |
 | vsftpd | https://security.appspot.com/downloads/vsftpd-3.0.0.tar.gz |
 | vte | http://ftp.gnome.org/pub/gnome/sources/vte/0.30/vte-0.30.1.tar.bz2 |
 | -vtk- | http://www.vtk.org/files/release/5.10/vtk-5.10.0.tar.gz |
 | -wp-cli- | may only work as HEAD, investigating. |
-| writerperfect | http://downloads.sourceforge.net/libwpd/writerperfect-0.8.1.tar.bz2 |
-| xml-coreutils | http://www.lbreyer.com/gpl/xml-coreutils-0.8.1.tar.gz |
-| xmlrpc-c | http://downloads.sourceforge.net/sourceforge/xmlrpc-c/xmlrpc-c-1.16.41.tgz |
-| xplanet | http://sourceforge.net/projects/xplanet/files/xplanet/1.3.0/xplanet-1.3.0.tar.gz |
+| -writerperfect- | http://downloads.sourceforge.net/libwpd/writerperfect-0.8.1.tar.bz2 |
+| -xml-coreutils- | http://www.lbreyer.com/gpl/xml-coreutils-0.8.1.tar.gz |
+| -xmlrpc-c- | http://downloads.sourceforge.net/sourceforge/xmlrpc-c/xmlrpc-c-1.16.41.tgz |
+| -xplanet- | http://sourceforge.net/projects/xplanet/files/xplanet/1.3.0/xplanet-1.3.0.tar.gz |
 | xqilla | http://downloads.sourceforge.net/project/xqilla/xqilla/2.3.0/XQilla-2.3.0.tar.gz |
 | xrootd | http://xrootd.slac.stanford.edu/download/v3.2.1/xrootd-3.2.1.tar.gz |
 | xspin | mothballed. With spin-6.2.1, use ispin-1.0.7: http://spinroot.com/spin/Src/ispin.tcl |
