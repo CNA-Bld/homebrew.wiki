@@ -1,4 +1,4 @@
-Paste this at a shell prompt:
+Run this at a shell prompt:
 
 @ruby <(curl -fsS https://raw.github.com/mxcl/homebrew/go)@
 
