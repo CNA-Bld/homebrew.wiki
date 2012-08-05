@@ -84,25 +84,25 @@ When a formula on this list has been updated, its name should be marked by strik
 | -ec2-ami-tools- | http://s3.amazonaws.com/ec2-downloads/ec2-ami-tools-1.4.0.7.zip |
 | -ec2-api-tools- | http://ec2-downloads.s3.amazonaws.com/ec2-api-tools-1.5.3.1.zip |
 | echoprint-codegen | https://github.com/echonest/echoprint-codegen/tarball/v4.12 |
-| ecl | http://sourceforge.net/projects/ecls/files/ecls/12.2/ecl-12.2.1.tgz/download |
+| -ecl- | http://sourceforge.net/projects/ecls/files/ecls/12.2/ecl-12.2.1.tgz/download |
 | ecm | http://www.neillcorlett.com/downloads/cmdpack-1.03-src.tar.gz |
-| eet | http://download.enlightenment.org/releases/eet-1.6.0.tar.gz |
-| eina | http://download.enlightenment.org/releases/eina-1.2.0.tar.gz |
-| embryo | http://download.enlightenment.org/releases/embryo-1.2.0.tar.gz |
-| eprover | http://www4.in.tum.de/~schulz/WORK/E_DOWNLOAD/V_1.5/E.tgz |
+| -eet- | http://download.enlightenment.org/releases/eet-1.6.0.tar.gz |
+| -eina- | http://download.enlightenment.org/releases/eina-1.2.0.tar.gz |
+| -embryo- | http://download.enlightenment.org/releases/embryo-1.2.0.tar.gz |
+| -eprover- | http://www4.in.tum.de/~schulz/WORK/E_DOWNLOAD/V_1.5/E.tgz |
 | esniper | http://downloads.sourceforge.net/project/esniper/esniper/2.27.0/esniper-2-27-0.tgz |
 | etl | http://downloads.sourceforge.net/project/synfig/ETL/0.04.15/ETL-0.04.15.tar.gz |
-| exif | http://downloads.sourceforge.net/project/libexif/exif/0.6.20/exif-0.6.20.tar.bz2 |
-| exiv2 | http://www.exiv2.org/exiv2-0.23.tar.gz |
+| -exif- | http://downloads.sourceforge.net/project/libexif/exif/0.6.20/exif-0.6.20.tar.bz2 |
+| -exiv2- | http://www.exiv2.org/exiv2-0.23.tar.gz |
 | expat | http://downloads.sourceforge.net/project/expat/expat/2.1.0/expat-2.1.0.tar.gz |
-| eye-d3 | http://eyed3.nicfit.net/releases/eyeD3-0.6.18.tar.gz |
+| -eye-d3- | http://eyed3.nicfit.net/releases/eyeD3-0.6.18.tar.gz |
 | ezpublish | https://github.com/downloads/ezsystems/ezpublish/ezpublish_community_project-2012.4-with_ezc.tar.bz2 |
 | fast-statistical-alignment | http://downloads.sourceforge.net/project/fsa/fsa-1.15.7.tar.gz |
 | fastri | maybe dead. see also https://github.com/dakrone/fastri |
 | fastx_toolkit | http://hannonlab.cshl.edu/fastx_toolkit/fastx_toolkit-0.0.13.2.tar.bz2 |
-| feh | http://feh.finalrewind.org/feh-2.5.tar.bz2 |
+| -feh- | http://feh.finalrewind.org/feh-2.5.tar.bz2 |
 | -finch- | http://sourceforge.net/projects/pidgin/files/Pidgin/2.10.4/pidgin-2.10.4.tar.bz2 (why not called pidgin?) |
-| findbugs | http://downloads.sourceforge.net/project/findbugs/findbugs/2.0.1/findbugs-2.0.1-rc2.tar.gz |
+| -findbugs- | http://downloads.sourceforge.net/project/findbugs/findbugs/2.0.1/findbugs-2.0.1-rc2.tar.gz |
 | -fio- | http://brick.kernel.dk/snaps/fio-2.0.7.tar.bz2 |
 | -fits- | http://fits.googlecode.com/files/fits-0.6.1.zip |
 | -fiwalk- | https://github.com/downloads/kfairbanks/sleuthkit/fiwalk-0.6.16.tar.gz (to be integrated into sleuthkit; unclear timeline) |
@@ -112,7 +112,7 @@ When a formula on this list has been updated, its name should be marked by strik
 | fontconfig | http://www.freedesktop.org/software/fontconfig/release/fontconfig-2.9.0.tar.gz |
 | fox | ftp://ftp.fox-toolkit.org/pub/fox-1.6.45.tar.gz |
 | freeimage | http://downloads.sourceforge.net/project/freeimage/Source%20Distribution/3.15.3/FreeImage3153.zip |
-| ftimes | http://downloads.sourceforge.net/project/ftimes/ftimes/3.9.0/ftimes-3.9.0.tgz |
+| -ftimes- | http://downloads.sourceforge.net/project/ftimes/ftimes/3.9.0/ftimes-3.9.0.tgz |
 | fuego | http://downloads.sourceforge.net/project/fuego/fuego/1.1/fuego-1.1.tar.gz |
 | gabedit | http://sourceforge.net/projects/gabedit/files/GabeditDevloppment/Gabedit242/GabeditSrc242.tar.gz/download |
 | -gambit-scheme- | http://www.iro.umontreal.ca/~gambit/download/gambit/v4.6/source/gambc-v4_6_6.tgz |
