@@ -25,6 +25,7 @@ Before contributing, make sure your package isn’t:
 
 * already waiting to be merged  (check the "issue tracker":http://github.com/mxcl/homebrew/issues)
 * already isn’t in Homebrew (check <code>brew search foo</code>)
+* isn't in another "Homebrew tap":https://github.com/Homebrew.
 
 Make sure you search thoroughly (all aliases!) We don’t want you to waste your time.
 
@@ -166,11 +167,15 @@ Some software installs to man instead of @share/man@, so check the output and ad
 
 h3. A Quick Word on Naming
 
+THE NAME IS VERY IMPORTANT!
+
 Name the formula like the project markets the product. So it’s @pkg-config@, not @pkgconfig@; @sdl_mixer@, not @sdl-mixer@ or @sdlmixer@. 
 
 The only exception is stuff like “Apache Ant”. Apache sticks “Apache” in front of everything, but we use the formula name @ant@. We only include the prefix in cases like *GNUplot* (because it’s part of the name) and *GNU Go* (because everyone calls it “GNU go”—nobody just calls it “Go”). The word “Go” is too common and there are too many implementations of it.
 
-If you’re not sure about the name check the homepage, and check the WikiPedia page. 
+If you’re not sure about the name check the homepage, and check the Wikipedia page.
+
+"ALSO CHECK WHAT DEBIAN CALLS IT!":http://www.debian.org/distrib/packages
 
 If you’re *still* not sure, just commit. I’ll apply some arbitrary rule and make a decision ;)
 
