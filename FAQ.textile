@@ -160,3 +160,7 @@ Note that brew search still finds formula in taps.
 h2. Homebrew is a poor name, it is generic, why was it chosen?
 
 mxcl was too concerned with the beer theme and didn't consider that the project may actually prove popular. By the time he realized it was too late.
+
+h2. What does _keg-only_ mean?
+
+It means the formula is installed only into the Cellar, it is not linked into @/usr/local@. This means most tools will not find it. We don't do this for stupid reasons. You can link the formula in still if you need to with @brew link@.
