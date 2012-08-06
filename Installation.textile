@@ -8,7 +8,7 @@ h2. Requirements
 
 * An Intel CPU [1]
 * OS X 10.5 or higher
-* "Command Line Tools for Xcode":https://developer.apple.com/downloads or "Xcode":http://itunes.apple.com/us/app/xcode/id448457090 [2]
+* "Command Line Tools for Xcode":https://developer.apple.com/downloads or "Xcode":http://itunes.apple.com/us/app/xcode/id497799835 [2]
 * Apple's X11 or XQuartz [3]
 * "Java Developer Update":https://connect.apple.com [4]
 
