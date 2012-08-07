@@ -1,4 +1,4 @@
-## Quickly remove something from PATH
+## Quickly remove something from /usr/local
 
 ```bash
 brew unlink foo
@@ -83,3 +83,13 @@ $ http_proxy=http://<user>:<password>@<proxyhost>:<proxyport>  brew install foo
 ```bash
 $ http_proxy=http://<proxyhost>:<proxyport>  sudo -E brew install foo
 ```
+
+
+### Installing gems without the Xcode-CLT
+
+```bash
+$ source <(brew --env)
+$ gem install ronn
+```
+
+This imports the brew environment into your existing shell, gem will pick up the environment variables and be able to build. As a bonus brew's automatically determined optimization flags are set.
