@@ -8,6 +8,6 @@ If you have changes in files in your local formulas which have been modified in 
 
 In the normal sequence of contributing, described on [Formula Cookbook](https://github.com/mxcl/homebrew/wiki/Formula-Cookbook), one makes a change in a file, tests it, and commits the change to the local repository, still on the master branch. When it is ready, one then forks mxcl's repository, and pushes the changes to the master branch in the fork with a command like `git push git@github.com:myname/homebrew.git`. This is pushing the master branch to the forked repository, which is a separate remote repository from mxcl's. The pull request which is issued refers to this single commit in the forked repository, but is based on the master branch of mxcl's repository.
 
-What if one has performed additional work in the repository however? Perhaps creating other branches and commits. How does one isolate a single commit and base it on the master branch of mxcl's repository so that it will work easily in a pull request?
+What if one has performed additional work in the repository however? Perhaps creating other branches and commits? How does one isolate a single commit and base it on the master branch of mxcl's repository so that it will work easily in a pull request?
 
 (I need to head to bed, but will try and finish this tomorrow -- unless someone else beat me to it).
