@@ -10,7 +10,7 @@ h2. 1) Check for Common Issues
 h3. Things the Brewdoctor tells you to do that you really must do
 
 * __Completely remove Macports and Fink.__ Yes for serious. Build scripts may do funky things if these exist in parallel with Homebrew. You can just rename their root folders. That's enough.
-* __Update your Xcode and Command Line Tools for Xcode! Check Xcode is up-to-date in the App Store. Check the CLT package is up-to-date either via Xcode, Preferences or at "Apple Connect":http://connect.apple.com.
+* __Update your Xcode and Command Line Tools for Xcode!__ Check Xcode is up-to-date in the App Store. Check the CLT package is up-to-date either via Xcode, Preferences or at "Apple Connect":http://connect.apple.com.
 * If brew doctor warns about unbrewed dylibs then for serious, these cause build trouble. Yes we know it's hard to know what to do with this warning, but it's hard to advise!
 
 h2. 2) Ticket the Bug
