@@ -20,6 +20,6 @@ h2. 2) Ticket the Bug
 # If the install fails during configure, "Gist":https://gist.github.com your configure log. This command copies it to clipboard: <code>cat ~/Library/Logs/Homebrew/config.log | pbcopy</code>
 # "File an issue":https://github.com/mxcl/homebrew/issues with a link to the "gists.":https://gist.github.com Be sure to post the @http:@ link (copy from the browser bar :P), not the @git:@ link.
 
-h3. Please, please do not just paste the install log into a new issue!
+h3. Don't try to be clever
 
-Really long posts make it difficult to navigate the thread. Additionally, since GitHub issue posts are parsed as Markdown, chances are the log will be rendered incorrectly anyway. If you want to post snippets of logs please surround the pasted output with three backticks on either side so it is formated as a code block.
+You think, I know! I'll just paste the install error into the ticket. Almost everyone who does this truncates the Homebrew diagnostics information at the end or some other key information. By all means if you really know what you are doing, then clip the log to what is important, but most people do this wrong and we have to ask for `brew --config` or the full install log.
