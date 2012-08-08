@@ -5,6 +5,7 @@ h2. 1) Check for Common Issues
 * <code>brew doctor</code> — the doctor will try to diagnose common issues.
 * If you're installing something Java orientated, maybe you need the "Java Developer Update":https://connect.apple.com?
 * If things fail with permissions errors you should check the permissions in /usr/local. If you are unsure what to do you can: @sudo chown -R `whoami` /usr/local /usr/local/.git@. But really you should know what you are doing.
+* Check Xcode and/or the Command Line Tools for Xcode are the latest versions.
 * Read the [[Common Issues]]
 
 h3. Things the Brewdoctor tells you to do that you really must do
