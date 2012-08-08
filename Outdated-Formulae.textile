@@ -43,29 +43,29 @@ When a formula on this list has been updated, its name should be marked by strik
 | bwa | |
 | -cabocha- | |
 | camlp5 | |
-| cdo | |
+| -cdo- | |
 | center-im | (cim4 is obsolete and abandoned. cim5 is coming slowly.) |
 | -cgal- | |
 | -cheops- | (move only, is a chess game) |
-| classads | |
+| -classads- | |
 | cliweather | (possibly dead, alt app is https://github.com/AaronFoltz/cliweather) |
-| cloog | |
+| -cloog- | |
 | clucene | (switch from 2008 stable to 2011 unstable, or just upgrade to 0.9.21b) |
-| clustal-w | |
+| -clustal-w- | |
 | -clutter- | |
-| cminpack | |
+| -cminpack- | |
 | -colorcode- | (move only, is a MasterMind game) |
 | -colormake- | |
-| colortail | |
+| -colortail- | |
 | -colpack- | |
 | concurrencykit | |
-| cppcheck | |
+| -cppcheck- | |
 | cpputest | |
 | cracklib | |
 | -crf++- | |
-| css-crush | |
+| -css-crush- | |
 | csv-fix | |
-| csvprintf | |
+| -csvprintf- | |
 | cufflinks | |
 | cups-pdf | (we are 2.6.1, they say the current is 3.0beta1 ugh) |
 | -daemonize- | |
@@ -259,7 +259,7 @@ When a formula on this list has been updated, its name should be marked by strik
 | libzzip | http://downloads.sourceforge.net/project/zziplib/zziplib13/0.13.62/zziplib-0.13.62.tar.bz2 |
 | linkgrammar | http://www.abisource.com/downloads/link-grammar/4.7.6/link-grammar-4.7.6.tar.gz |
 | -links- | http://links.twibright.com/download/links-2.6.tar.bz2 |
-| liquidbase | https://github.com/downloads/liquibase/liquibase/liquibase-2.0.5-bin.tar.gz |
+| -liquidbase- | https://github.com/downloads/liquibase/liquibase/liquibase-2.0.5-bin.tar.gz |
 | litmus | http://www.webdav.org/neon/litmus/litmus-0.13.tar.gz |
 | llvm | cf. https://github.com/mxcl/homebrew/issues/12441 |
 | lmutil | http://www.globes.com/products/utilities/v11.10.1/lmutil_universal_mac10.tar.gz |
