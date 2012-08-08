@@ -1,7 +1,7 @@
 Please report the bug, but please do the following first:
 
 h2. 1) Check for Common Issues
-* <code>brew update</code>
+* <code>brew update</code> — then try again.
 * <code>brew doctor</code> — the doctor will try to diagnose common issues.
 * If you're installing something Java orientated, maybe you need the "Java Developer Update":https://connect.apple.com?
 * If things fail with permissions errors you should check the permissions in /usr/local. If you are unsure what to do you can: @sudo chown -R `whoami` /usr/local /usr/local/.git@. But really you should know what you are doing.
