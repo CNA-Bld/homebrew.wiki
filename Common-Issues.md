@@ -11,7 +11,7 @@ git reset --hard FETCH_HEAD
 ```
 If `brew doctor` still complains about uncommitted modifications, also run this command:
 ```bash
-cd $(brew --repository)
+cd $(brew --repository)/Library
 git clean -f
 ```
 
