@@ -22,4 +22,4 @@ h2. 2) Ticket the Bug
 
 h3. Don't try to be clever
 
-You think, I know! I'll just paste the install error into the ticket. Almost everyone who does this truncates the Homebrew diagnostics information at the end or some other key information. By all means if you really know what you are doing, then clip the log to what is important, but most people do this wrong and we have to ask for `brew --config` or the full install log.
+You think, I know! I'll just paste the install error into the ticket. Almost everyone who does this truncates the Homebrew diagnostics information at the end or some other key information. By all means if you really know what you are doing, then clip the log to what is important, but most people do this wrong and we have to ask for `brew --config` or the full install-log. And we shouldn't have to ask because the above steps already told you to submit those. :P
