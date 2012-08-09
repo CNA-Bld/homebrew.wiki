@@ -1,4 +1,4 @@
-Homebrew gets you the stuff you need that Apple didn’t.
+Homebrew installs the stuff you need that Apple didn’t.
 
 * [[Install Homebrew|Installation]]
 * [[FAQ]]
