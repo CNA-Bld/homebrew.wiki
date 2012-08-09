@@ -1,5 +1,4 @@
-<big><big>
-PLEASE,
+<big><big>PLEASE,
 PLEASE,
 PLEASE RUN @BREW DOCTOR@ *BEFORE* CREATING A TICKET!</big></big>
 
