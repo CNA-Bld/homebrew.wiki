@@ -1,17 +1,13 @@
-Homebrew is the easiest and most flexible way to install the UNIX tools Apple didn't include with OS X. 
+* [[Installing Homebrew|Installation]]
+* [[FAQ]]
+* [[Tips n' Tricks]]
+* [[Gems, Eggs and Perl Modules]].
 
-The [[installation instructions|Installation]] will get you started.
-
-After that, learn more with @brew help@, @man brew@ or the [[FAQ]].
-
-Note that Homebrew is not 1.0 yet. We may break some stuff and some things may be less than perfect. However generally it works great, we're just setting your expectations a bit lower so you don't troll us. Thanks.
-
-h2. Important Considerations
-
-* Homebrew doesn't package things that can be install with gem, pip, etc. This article has more details: [[Gems, Eggs and Perl Modules]].
-* Homebrew hopes you will help fix bugs! Homebrew is totally, amazingly easy to edit, just `brew edit foo` where foo is the formula you want to fix.
+Please note: Homebrew is not 1.0 yet. Generally it works well, but when it doesn't we'd hope you report the bug. If it's still broken at 1.0 you have our permission to throw a strop and make a big fuss.
 
 h2. Reporting Bugs
+
+Before you report your build-error, did you know Homebrew is totally, amazingly easy to hack on. Just `brew edit foo` where foo is the formula you want to fix. It's not rocket-science, take a look!
 
 FOR THE LOVE OF ALL THINGS GOOD AND DECENT RUN @BREW DOCTOR@ BEFORE SUBMITTING A BUG!
 
@@ -29,10 +25,13 @@ Contributing to Homebrew is easy and encouraged!
 
 Please note, we now have *taps* for certain categories of formula, ensure you submit to the [[right place| Interesting Taps & Branches]]! Especially note that formula for things that already come with OS X have their "own tap!":http://github.com/Homebrew/homebrew-dupes
 
+If you are looking for work, we have a list of [[outdated formulae]].
+
 h3. Brewing Documentation
 
 * [[Formula Cookbook]]
-* [[brew-git-101]]
+* [[Acceptable Formula]]
+* [[git-brew-101]]
 
 h2. Arenas for Discussion
 
