@@ -15,22 +15,20 @@ However! Fixing build issues is easier than you think: try @brew edit formula-na
 
 h2. Contributing
 
-Contributing to Homebrew is easy and encouraged!
+In short:
 
 # "Fork Homebrew":https://github.com/mxcl/homebrew/fork_select.
 # @brew create http://example.com/foo-0.1.tar.gz@
 # @git commit Library/Formula/foo.rb && git push@
 # "Pull Request":https://github.com/mxcl/homebrew/pulls.
 
-Please note, we now have *taps* for some categories of formula, ensure you fork the [[right repository| Interesting Taps & Branches]]! If unsure, submit to mxcl/homebrew/master.
-
-If you are champing at the bit to help out [[these formula|outdated formulae]] are outdated.
-
-h3. If you’d like to contribute, this stuff should help:
+In long:
 
 * [[Formula Cookbook]]
 * [[Acceptable Formula]]
 * [[git-brew-101]]
+
+If you are champing at the bit to help out [[these formula|outdated formulae]] are outdated.
 
 h2. Community Forums
 
