@@ -21,19 +21,18 @@ h2. Contributing/Revising Formula
 
 Contributing to Homebrew is easy and encouraged!
 
-Please note, we now have *taps* for certain categories of formula, ensure you submit to the [[right place| Interesting Taps & Branches]]! Especially note that formula for things that already come with OS X have their "own tap!":http://github.com/Homebrew/homebrew-dupes
-
 # fork Homebrew
 # @brew create http://example.com/foo-0.1.tar.gz@
 # @git commit Library/Formula/foo.rb@
 # @git push@
 # and then "open a pull request":https://github.com/mxcl/homebrew/pulls.
 
-Having said this, please read the [[Formula Cookbook]] before you send the pull request…or kittens may die[1].
+Please note, we now have *taps* for certain categories of formula, ensure you submit to the [[right place| Interesting Taps & Branches]]! Especially note that formula for things that already come with OS X have their "own tap!":http://github.com/Homebrew/homebrew-dupes
 
-If Homebrew doesn’t have the version of the tool you need, @brew edit foo@ and fix it yourself!
+h3. Brewing Documentation
 
-fn1. This statement is an empty threat. Homebrew neither engages in nor condones the killing of kittens.
+* [[Formula Cookbook]]
+* [[brew-git-101]]
 
 h2. Arenas for Discussion
 
