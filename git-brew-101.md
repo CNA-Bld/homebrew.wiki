@@ -1,6 +1,6 @@
 This page provides a basic explanation of how brew is working with git and the relationship between the repository and forks. It is intended to help understand how to create branches which can readily be used in pull requests. 
 
-When brew update is run the first time, it converts the local location for brew (normally /usr/local - can be checked with `brew --prefix`) to a git repository. This repository has as its origin mxcl's repository. This can be checked with `git remote -v`.
+When brew update is run the first time, it converts the local location for brew (normally /usr/local - can be checked with `brew --repository`) to a git repository. This repository has as its origin mxcl's repository. This can be checked with `git remote -v`.
 
 When brew update is run again, it issues a series of git commands (can be checked with `brew update -v`), including `git pull origin refs/heads/master:refs/remotes/origin/master`. This will first fetch all the commits from the remote origin, then merge the master branch into the current HEAD.
 
