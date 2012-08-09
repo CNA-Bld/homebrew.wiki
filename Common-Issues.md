@@ -1,5 +1,14 @@
 This is a list of commonly encountered problems, known issues, and their solutions.
 
+
+## `bad interpreter: /usr/bin/ruby^M: no such file or directory`
+
+You cloned with git, and your git configuration is set to use Windows line endings. Don't do that.
+
+## `bad interpreter: /usr/bin/ruby`
+
+You don't have a `/usr/bin/ruby` or it is not executable. It's not recommended to let this persist, you'd be surprised how many .apps, tools and scripts expect your OS X provided files and directories to be *unmodified* since OS X was installed.
+
 ## `brew update` complains about untracked working tree files
 After running `brew update`, you receive a git error warning about untracked files or local changes that would be overwritten by a checkout or merge, followed by a list of files inside your Homebrew installation.
 
