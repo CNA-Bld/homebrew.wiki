@@ -27,7 +27,7 @@ Please note, we now have *taps* for certain categories of formula, ensure you su
 
 If you are champing at the bit we have a list of [[outdated formulae]].
 
-h3. How to Brew
+h3. If you plan to contribute formula, read this stuff:
 
 * [[Formula Cookbook]]
 * [[Acceptable Formula]]
