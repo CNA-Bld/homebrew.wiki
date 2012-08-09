@@ -4,13 +4,13 @@ PLEASE @brew doctor@ *BEFORE CREATING A TICKET*! Thank you!</big></big>
 
 h2. 1) Check for Common Issues
 * <code>brew update</code> — then try again.
-* <code>brew doctor</code> — the doctor will try to diagnose common issues.
+* <code>brew doctor</code> — the doctor diagnoses common issues.
 * If you're installing something Java orientated, maybe you need the "Java Developer Update":https://connect.apple.com?
 * If things fail with permissions errors you should check the permissions in /usr/local. If you are unsure what to do you can: @sudo chown -R `whoami` /usr/local /usr/local/.git@. But really you should know what you are doing.
 * Check Xcode and/or the Command Line Tools for Xcode are the latest versions.
 * Read the [[Common Issues]]
 
-h3. Things the Brewdoctor tells you to do that you really must do
+h3. Listen to Dr. Brew
 
 * __Completely remove Macports and Fink.__ Yes for serious. Build scripts may do funky things if these exist in parallel with Homebrew. You can just rename their root folders. That's enough.
 * __Update your Xcode and Command Line Tools for Xcode!__ Check Xcode is up-to-date in the App Store. Check the CLT package is up-to-date either via Xcode, Preferences or at "Apple Connect":http://connect.apple.com.
