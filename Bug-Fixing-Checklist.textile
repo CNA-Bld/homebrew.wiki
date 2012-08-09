@@ -1,4 +1,4 @@
-Please report the bug, but please do the following first:
+FOR THE LOVE OF ALL THINGS GOOD AND DECENT RUN @BREW DOCTOR@ BEFORE SUBMITTING A BUG!
 
 h2. 1) Check for Common Issues
 * <code>brew update</code> — then try again.
