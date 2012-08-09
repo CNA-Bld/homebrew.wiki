@@ -12,7 +12,7 @@ What if one has performed additional work in the repository however? Perhaps cre
 
 There are two important points to remember in this context. Firstly, all git repositories are peers, it is only convention which makes mxcl's master the upstream version for other changes. So commits from another repository, such as a forked repository, can be pulled back into mxcl's repository. The second point is every commit except the initial one in a repository has one or more parents. 
 
-The parents of a commit can be changed by performing a rebase command.
+The parents of a commit can be changed by performing a rebase command. If the commits to be included are on a branch which is currently checked out, the following two commands will attempt to rebase them onto mxcl's master branch, which can be referenced as origin/master: `git fetch origin; git rebase origin/master`. Once this is done, the `git push git@github.com:myname/homebrew.git` can be used to push this branch to the remote forked repository, and that branch can be used in a pull request. 
 
-(still under construction -- the exact commands necessary to rebase onto the origin master are needed here)
+If there are several commits on the branch, the brew maintainers prefer that they be 'squashed' into a single commit. This can be accomplished with the `git rebase -i` command. This will bring up an editor of the commits which are to be rebased. Each line indicates a commit, and importantly how it is to be rebased. The first column indicated whether the commit is to be picked, that is, replayed individually, or can be 'squash', indicating it should be combined with the commit preceding it in the list. 
 
