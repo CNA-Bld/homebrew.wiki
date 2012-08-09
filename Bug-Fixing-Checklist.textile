@@ -6,6 +6,7 @@ h2. 1) Check for Common Issues
 * <code>brew update</code> — then try again.
 * <code>brew doctor</code> — the doctor diagnoses common issues.
 * If you're installing something Java orientated, maybe you need the "Java Developer Update":https://connect.apple.com?
+* If homebrew complains about an old XCode, update it (Developer version required). You can check the path to xcodebuild with <code>xcode-select -print-path</code>. Make sure it exists.
 * If things fail with permissions errors you should check the permissions in /usr/local. If you are unsure what to do you can: @sudo chown -R `whoami` /usr/local /usr/local/.git@. But really you should know what you are doing.
 * Check Xcode and/or the Command Line Tools for Xcode are the latest versions.
 * Read the [[Common Issues]]
