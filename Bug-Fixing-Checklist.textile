@@ -1,6 +1,6 @@
 <big><big>PLEASE,
 PLEASE,
-PLEASE RUN @BREW DOCTOR@ *BEFORE* CREATING A TICKET!</big></big>
+PLEASE @brew doctor@ *BEFORE* CREATING A TICKET!</big></big>
 
 h2. 1) Check for Common Issues
 * <code>brew update</code> — then try again.
