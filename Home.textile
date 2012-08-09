@@ -1,6 +1,6 @@
-h2. Getting Started
+Homebrew gets you the stuff you need that Apple didn’t.
 
-* [[Installing Homebrew|Installation]]
+* [[Install Homebrew|Installation]]
 * [[FAQ]]
 * [[Tips n' Tricks]]
 * [[Gems, Eggs and Perl Modules]].
@@ -11,7 +11,7 @@ h2. Reporting Bugs
 
 Before you report your build-error, did you know Homebrew is totally, amazingly easy to hack? Just @brew edit foo@ where foo is the formula you want to fix. It's not rocket-science: try it out!
 
-Run @brew doctor@ first, it helps diagnose known issues. If that doesn't help then [[reporting the bug|Bug Fixing Checklist]] will help us to get the issue fixed.
+Run @brew doctor@ first, it helps diagnose known issues. If that doesn't help then we'll fix it if you [[report the bug|Bug Fixing Checklist]].
 
 h2. Brewing
 
