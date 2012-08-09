@@ -10,4 +10,9 @@ In the normal sequence of contributing, described on [Formula Cookbook](https://
 
 What if one has performed additional work in the repository however? Perhaps creating other branches and commits? How does one isolate a single commit and base it on the master branch of mxcl's repository so that it will work easily in a pull request?
 
-(I need to head to bed, but will try and finish this tomorrow -- unless someone else beat me to it).
+There are two important points to remember in this context. Firstly, all git repositories are peers, it is only convention which makes mxcl's master the upstream version for other changes. So commits from another repository, such as a forked repository, can be pulled back into mxcl's repository. The second point is every commit except the initial one in a repository has one or more parents. 
+
+The parents of a commit can be changed by performing a rebase command.
+
+(still under construction -- the exact commands necessary to rebase onto the origin master are needed here)
+
