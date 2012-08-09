@@ -12,63 +12,65 @@ Upgrade everything with:
 Or upgrade a specific formula with:
 <pre>brew upgrade foo</pre>
 
+
 h2. How do I uninstall Homebrew?
 
 If you installed to @/usr/local@ then you can use the script in "this gist":https://gist.github.com/1173223 to uninstall -- it will only remove Homebrew and the stuff Homebrew installed leaving anything else in @/usr/local@ alone.
 
-Homebrew doesn't write files outside its prefix. As long as you haven't mixed put anything else in the Homebrew directory, you can generally just @rm -rf@ the folder you installed it in.
+Provided you haven't put anything else in Homebrew’s prefix (@brew --prefix@), you can generally just @rm -rf@ that directory. This is because Homebrew won’t touch files outside its prefix.
+
 
 h2. Where does stuff get downloaded?
 
 <pre>`brew --cache`</pre>
 
-Which is usually: @~/Library/Caches/Homebrew@
+Which is usually: @/Library/Caches/Homebrew@
 
-h2. My GUI .apps don't find /usr/local/bin utilities!
+
+h2. My Mac @.app@s don't find @/usr/local/bin@ utilities!
 
 GUI apps on OS X don't have @/usr/local/bin@ in their @PATH@ by default. You fix this by following these instructions: [[http://developer.apple.com/library/mac/#qa/qa1067/_index.html]].
+
 
 h2. How do I contribute to Homebrew?
 
 See the [[Formula Cookbook]].
 
-h2. bad interpreter: /usr/bin/ruby^M: no such file or directory
 
-You cloned with git, and your git configuration is set to use Windows line endings. Don't do that.
-
-h2. bad interpreter: /usr/bin/ruby
-
-You don't have a @/usr/bin/ruby@ or it is not executable. It's not recommended to let this persist, you'd be surprised how many .apps, tools and scripts expect your OS X provided files and directories to be *unmodified* since OS X was installed.
-
-h2. Why are you compiling everything?
+h2. Why do you compile everything?
 
 Projects distribute source tarballs, generally, but if they provide a good binary, we’ll use it. Though we don’t always, because Homebrew is about *homebrewing*, it’s half the point that you can just @brew edit foo@ and change how the formula is compiled to your own specification.
 
-Homebrew does provide pre-compiled versions for some formula that take a long time to compile (such as Qt which can take many hours to build). These pre-compiled versions are referred to as *bottles* and are available at:
-
-<pre><code>https://sourceforge.net/projects/machomebrew/files</code></pre>
+Homebrew does provide pre-compiled versions for some formula that take a long time to compile (such as Qt which can take many hours to build). These pre-compiled versions are referred to as *bottles* and are available at: "http://sf.net/projects/machomebrew/files":http://sf.net/projects/machomebrew/files.
 
 If available, bottled binaries will be used by default except under the following conditions:
 
   * Options were passed to the the install command. I.E. <code>brew install foo</code> will use a bottled version of foo, but <code>brew install foo --enable-bar</code> will trigger a source build.
 
   * The <code>--build-from-source</code> option is invoked.
-
   * The environment variable <code>HOMEBREW_BUILD_FROM_SOURCE</code> is set.
-
   * The machine is not running OS X 10.7.x as all bottled builds are generated on Lion.
 
 In order to completely disable bottled builds, simply add a value for the environment variable <code>HOMEBREW_BUILD_FROM_SOURCE</code> to your profile.
 
+We aim to bottle everything, maybe.
+
 
 h2. How do I get a formula from someone else's branch?
 
-<pre>sudo gem install github
+<pre>brew install hub
 brew update
 cd $(brew --repository)
-github pull someone_else</pre>
+hub pull someone_else</pre>
 
-@someone_else@ is the github username. It assumes a branch named master, if you want a different branch then do @github pull someone_else/branch_name@.
+Or:
+
+@brew install http://raw.github.com/user/repo/branch/formula.rb@
+
+Or:
+
+@brew pull http://github.com/mxcl/master/pulls/1234@
+
 
 h2(#usrlocal). Why does Homebrew insist I install to @/usr/local@ with such vehemence?
 
@@ -135,9 +137,6 @@ $ brew link foo
 Linking /usr/local/Cellar/foo/0.1... 17 symlinks created
 ```
 
-h2. Why does the @versions@ command just tell me "fatal: Not a git repository (or any of the parent directories): .git"?
-
-If you are relatively new to brew and have not yet had an occasion to do this, run @brew update@. The @versions@ command needs @/usr/local/.git@ in order to run, and it doesn't get initialized until you do your first @update@. If that doesn't fix it, you may have larger permission- or git-centric problems.
 
 h2. Where did the __ formula go?
 
@@ -157,9 +156,11 @@ brew install ...
 
 Note that brew search still finds formula in taps.
 
+
 h2. Homebrew is a poor name, it is generic, why was it chosen?
 
 mxcl was too concerned with the beer theme and didn't consider that the project may actually prove popular. By the time he realized it was too late.
+
 
 h2. What does _keg-only_ mean?
 
