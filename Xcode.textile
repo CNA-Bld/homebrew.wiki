@@ -2,15 +2,13 @@ h2. Supported Xcode Versions
 
 Homebrew supports and recommends the latest Xcode available for your platform:
 
-| *OS X Version* | *XCode Versions* |
-| 10.5 | 3.1.4 |
-| 10.6 | 3.2.6, 4.x |
-| 10.7 | 4.3[1], CLT[2] |
+| *MacOS Version* | *Supported Xcode Versions* | *Supported CLT[1] Versions* |
+| 10.5 | 3.1.4 | N/A |
+| 10.6 | 3.2.6, 4.2 | N/A |
+| 10.7 | 4.4 | August-2012 |
+| 10.8 | 4.4 | August-2012 |
 
-
-fn1. As of Xcode 4.3, installing the Command Line Tools package from within Xcode is also required.
-
-fn2. We also support the standalone Command Line Tools for Xcode on 10.7+.
+fn1. You don't need Xcode anymore. We support the Command Line Tools for Xcode package provided by Apple.
 
 h2. Compiler Version Database
 
