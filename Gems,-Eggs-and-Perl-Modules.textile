@@ -10,7 +10,7 @@ When you @gem install@, @easy_install@ or @cpan -i@ stuff gets installed to thes
 
 These directories start empty — **you are meant to fill them with your stuff and not worry about it**.
 
-On fresh OS X installing to these three directories *doesn't* require sudo. __Please note that since Lion these directories are no longer staff-group writable. As yet we are not sure what to suggest as an alternative. One option is a @chgrp -R@, but do so with caution.__
+On fresh OS X installing to these three directories *doesn't* require sudo. __Please note that since Lion these directories are no longer staff-group writable. As yet we are not sure what to suggest as an alternative. One option is a @chgrp -R@, but do so with caution. Another option is to use an access control list: @chmod +a 'user:YOUR_NAME_HERE allow add_subdirectory,add_file,delete_child,directory_inherit' /Library/Python/2.7/site-packages@, for example, will let you add packages to Python 2.7 as yourself. That is probably safer than changing the group ownership of the directory.__
 
 h3. So why was I using sudo?
 
