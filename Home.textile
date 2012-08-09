@@ -7,7 +7,7 @@ Please note: Homebrew is not 1.0 yet. Generally it works well, but when it doesn
 
 h2. Reporting Bugs
 
-Before you report your build-error, did you know Homebrew is totally, amazingly easy to hack on. Just `brew edit foo` where foo is the formula you want to fix. It's not rocket-science, take a look!
+Before you report your build-error, did you know Homebrew is totally, amazingly easy to hack? Just `brew edit foo` where foo is the formula you want to fix. It's not rocket-science: try it out!
 
 FOR THE LOVE OF ALL THINGS GOOD AND DECENT RUN @BREW DOCTOR@ BEFORE SUBMITTING A BUG!
 
