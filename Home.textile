@@ -11,7 +11,7 @@ Before you report your build-error, did you know Homebrew is totally, amazingly 
 
 FOR THE LOVE OF ALL THINGS GOOD AND DECENT RUN @BREW DOCTOR@ BEFORE SUBMITTING A BUG!
 
-Your issue may be known or have a common solution. [[Please check here before filing a report|Bug Fixing Checklist]]. Otherwise, please report bugs to our "tracker":https://github.com/mxcl/homebrew/issues. Filing amazingly useful bug reports is a skill we should all have, so why not read Alan McRae’s: "“How To File A Bug Report”":http://allanmcrae.com/2011/05/how-to-file-a-bug-report/.
+If `brew doctor` doesn't help, we thank you in advance for [[reporting the bug|Bug Fixing Checklist]].
 
 h2. Contributing/Revising Formula
 
