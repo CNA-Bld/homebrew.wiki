@@ -9,7 +9,7 @@ Please note: Homebrew is not 1.0 yet. Generally it works well, but when it doesn
 
 h2. Reporting Bugs
 
-Before you report a bug, run @brew doctor@ to *diagnose known issues*. If the doctor can’t help then [[report the bug|Bug Fixing Checklist]] and we’ll get it fixed.
+Before you report a bug, run @brew doctor@ to *diagnose known issues*. If the doctor can’t help then follow the [[Bug Fixing Checklist]] to file a bug and we’ll get it fixed.
 
 However! Fixing build issues is easier than you think: try @brew edit formula-name@ and see how you fare.
 
