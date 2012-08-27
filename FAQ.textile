@@ -138,9 +138,9 @@ Linking /usr/local/Cellar/foo/0.1... 17 symlinks created
 ```
 
 
-h2. Where was formula `foo` deleted?
+h2. Where was formula @foo@ deleted?
 
-Use `brew log foo` to find out!
+Use @brew log foo@ to find out!
 
 Sometimes formula are moved to specialized repositories. These are the likely candidates:
 
