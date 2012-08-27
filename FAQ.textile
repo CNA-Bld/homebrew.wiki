@@ -138,7 +138,9 @@ Linking /usr/local/Cellar/foo/0.1... 17 symlinks created
 ```
 
 
-h2. Where did the __ formula go?
+h2. Where was formula `foo` deleted?
+
+Use `brew log foo` to find out!
 
 Sometimes formula are moved to specialized repositories. These are the likely candidates:
 
