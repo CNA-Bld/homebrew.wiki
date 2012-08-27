@@ -33,6 +33,9 @@ You can be added as a collaborator to Homebrew organization taps and aid the pro
 * besport/ocaml: [[https://github.com/besport/homebrew-ocaml]]
   * A tap for Ocaml libraries, though with caveats, it requires you install its customized ocaml formula. Perhaps a template for more work.
 
+* alanthing/homebrew-apachemod: [[https://github.com/alanthing/apachemod]]
+  * A tap for Apache modules, extending OS X's built-in Apache. These brews may require unconventional additional setup, as explained in their caveats.
+
 ## Interesting Branches
 * sceaga/tiger: [[https://github.com/sceaga/homebrew/commits/tiger]]
    * Provides some support for OS X 10.4
