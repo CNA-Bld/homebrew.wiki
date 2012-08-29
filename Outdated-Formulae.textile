@@ -30,7 +30,7 @@ When a formula on this list has been updated, its name should be marked by strik
 | bibtool | |
 | bibtex2html | |
 | bigloo | |
-| bind | |
+| -bind- | According to `brew info bind` the version in use matches the latest available version at http://www.isc.org/software/bind/ |
 | bindfs | |
 | blast | |
 | bmon | (2005 tgz on kernel.org, but 2011 git only repo) |
