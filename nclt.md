@@ -1,7 +1,7 @@
 Using the tools without the CLT
 ===============================
 
-AKA Xcode-wo/CLT, noclt.
+AKA Xcode-wo/CLT, noclt, xwoclt.
 
 brew can be used with just Xcode and without the CLT provided it is installed to /usr/local. This is experimental but it works pretty good.
 
