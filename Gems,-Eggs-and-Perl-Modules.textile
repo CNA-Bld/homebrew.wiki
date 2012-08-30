@@ -20,7 +20,7 @@ One reason is executables go in @/usr/local/bin@. Usually this isn't a writable 
 
 h2. Rubygems without sudo
 
-*If you use RVM or rbenv then you should ignore this stuff*.
+*If you use RVM then you should ignore this stuff*.
 
 Ruby installs executables to @~/.gem/bin@ without sudo. This is non-ideal, so this section is about making it install to @/usr/local@ instead.
 
