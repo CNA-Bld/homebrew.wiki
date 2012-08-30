@@ -5,6 +5,7 @@ PLEASE `brew doctor` *BEFORE CREATING A TICKET*! Thank you!</big></big>
 ## 1) Check for Common Issues
 * `brew update` — then try again.
 * `brew doctor` — the doctor diagnoses common issues.
+* Try using the old environment, e.g. `brew install --env=std graphviz`.
 * If you're installing something Java orientated, maybe you need the [Java Developer Update][Apple Connect]?
 * Check *Xcode* and/or the “Command Line Tools for Xcode” (CLT) are the latest versions [^1]
 * If things fail with permissions errors you should check the permissions in /usr/local. If you are unsure what to do you can:
