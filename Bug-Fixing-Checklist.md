@@ -41,6 +41,14 @@ An easy way to copy the output from commands is to clear your terminal (⌘K) an
 
 It can be helpful if you try to post the error message (as well as the link to your gist) in the ticket. **Please** don't post more than a few lines of output in the ticket! If unsure just post your gist link.
 
+If you post output in the ticket itself, put it in a three-backtick-block like so:
+
+```
+```sh
+Build output goes here!
+ ```
+```
+
 We all suck at writing bug reports, [let’s get better together](http://allanmcrae.com/2011/05/how-to-file-a-bug-report/).
 
 [Apple Connect]:http://connect.apple.com
