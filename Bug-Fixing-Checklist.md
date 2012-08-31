@@ -37,7 +37,7 @@ brew doctor
 * If the build failed during configure, paste the log: `cat ~/Library/Logs/Homebrew/config.log | pbcopy`
 * [File an issue](https://github.com/mxcl/homebrew/issues) with a link to your gist. Be sure to post the `http:` link (copy from the browser bar :P), not the `git:` link.
 
-An easy way to copy the output from commands is to clear your terminal (⌘K) and then run the command. Then select-all (⌘A) and copy (#C).
+An easy way to copy the output from commands is to clear your terminal (⌘K) and then run the command. Then select-all (⌘A) and copy (⌘C).
 
 It can be helpful if you try to post the error message (as well as the link to your gist) in the ticket. Please post it between \` (backticks) so that GitHub renders it in monospace. **Please** don't post more than a few lines of output in the ticket! If unsure just post your gist link.
 
