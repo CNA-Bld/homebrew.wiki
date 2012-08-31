@@ -25,7 +25,7 @@ But really you should know what you are doing.
 
 ## 2) Ticket the Bug
 
-* Create a new [gist](https://gist.github.com).
+* Create a new [gist](https://gist.github.com) (storage for a larger set of test) to contain the following items. 
 * Add the output from:
 ```sh
 HOMEBREW_MAKE_JOBS=1 VERBOSE=1 brew install foo
