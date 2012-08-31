@@ -35,11 +35,11 @@ HOMEBREW_MAKE_JOBS=1 VERBOSE=1 brew install foo
 brew doctor
 ```
 * If the build failed during configure, paste the log: `cat ~/Library/Logs/Homebrew/config.log | pbcopy`
-* [File an issue](https://github.com/mxcl/homebrew/issues) with a link to your gist. Be sure to post the `http:` link (copy from the browser bar :P), not the `git:` link.
+* [File an issue](https://github.com/mxcl/homebrew/issues) with a link to your gist. Be sure to post the `http:` link (copy from the browser bar :P), not the `git:` link. Please post the output between \` (back tick) markers so that it is not parsed for markdown markup.
 
 An easy way to copy the output from commands is to clear your terminal (⌘K) and then run the command. Then select-all (⌘A) and copy (⌘C).
 
-It can be helpful if you try to post the error message (as well as the link to your gist) in the ticket. Please post it between \` (backticks) so that GitHub renders it in monospace. **Please** don't post more than a few lines of output in the ticket! If unsure just post your gist link.
+It can be helpful if you try to post the error message (as well as the link to your gist) in the ticket. Here also please post between \` (backtick) markers. **Please** don't post more than a few lines of output in the ticket! If unsure just post your gist link.
 
 We all suck at writing bug reports, [let’s get better together](http://allanmcrae.com/2011/05/how-to-file-a-bug-report/).
 
