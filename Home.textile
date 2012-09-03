@@ -33,7 +33,7 @@ If you are champing at the bit to help out [[these formula|outdated formulae]] a
 h2. Community Forums
 
 * "@machomebrew":http://twitter.com/machomebrew
-* "homebrew@librelist.com":mailto:homebrew@librelist.com
+* "homebrew@librelist.com":mailto:homebrew@librelist.com ("archive":http://librelist.com/browser/homebrew)
 * "freenode.net#machomebrew":irc://irc.freenode.net/#machomebrew
 
 h1. News
