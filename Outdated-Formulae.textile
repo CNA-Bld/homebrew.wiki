@@ -226,7 +226,7 @@ When a formula on this list has been updated, its name should be marked by strik
 | -libical- | http://downloads.sourceforge.net/project/freeassociation/libical/libical-0.48/libical-0.48.tar.gz |
 | -libidn- | http://ftp.gnu.org/gnu/libidn/libidn-1.25.tar.gz |
 | -libinfinity- | fails_with :clang 318, non-void function should return a value |
-| liblockfile | http://mirrors.kernel.org/debian/pool/main/libl/liblockfile/liblockfile_1.09.orig.tar.gz |
+| -liblockfile- | http://mirrors.kernel.org/debian/pool/main/libl/liblockfile/liblockfile_1.09.orig.tar.gz |
 | liblunar | http://liblunar.googlecode.com/files/liblunar-2.2.5.tar.gz |
 | -libmemcached- | https://launchpad.net/libmemcached/1.0/1.0.8/+download/libmemcached-1.0.8.tar.gz |
 | libming | https://sourceforge.net/projects/ming/files/Releases/ming-0.4.4.tar.bz2 |
