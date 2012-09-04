@@ -222,10 +222,10 @@ When a formula on this list has been updated, its name should be marked by strik
 | -libgeotiff- | ftp://ftp.remotesensing.org/pub/geotiff/libgeotiff/libgeotiff-1.4.0.tar.gz |
 | -libgphoto- | http://downloads.sourceforge.net/project/gphoto/libgphoto/2.4.14/libgphoto2-2.4.14.tar.bz2 |
 | -libgsf- | http://ftp.gnome.org/pub/GNOME/sources/libgsf/1.14/libgsf-1.14.23.tar.xz |
-| libgtextutils | http://hannonlab.cshl.edu/fastx_toolkit/libgtextutils-0.6.1.tar.bz2 |
-| libical | http://downloads.sourceforge.net/project/freeassociation/libical/libical-0.48/libical-0.48.tar.gz |
+| -libgtextutils- | http://hannonlab.cshl.edu/fastx_toolkit/libgtextutils-0.6.1.tar.bz2 |
+| -libical- | http://downloads.sourceforge.net/project/freeassociation/libical/libical-0.48/libical-0.48.tar.gz |
 | -libidn- | http://ftp.gnu.org/gnu/libidn/libidn-1.25.tar.gz |
-| libinfinity | fails_with :clang 318, non-void function should return a value |
+| -libinfinity- | fails_with :clang 318, non-void function should return a value |
 | liblockfile | http://mirrors.kernel.org/debian/pool/main/libl/liblockfile/liblockfile_1.09.orig.tar.gz |
 | liblunar | http://liblunar.googlecode.com/files/liblunar-2.2.5.tar.gz |
 | -libmemcached- | https://launchpad.net/libmemcached/1.0/1.0.8/+download/libmemcached-1.0.8.tar.gz |
