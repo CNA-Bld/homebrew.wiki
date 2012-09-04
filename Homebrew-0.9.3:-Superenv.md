@@ -1,7 +1,4 @@
-## Superenv
-
-
-### What is Superenv?
+## What is Superenv?
 
 **Superenv** is an attempt to improve build-reliability and end-build-quality. It is:
 
@@ -13,7 +10,7 @@
 * `superbin` scripts are smart. They forcibly insert all include-paths and library-paths that Homebrew formulae need to compile, as well as remove flags that break builds.
 
 
-### Rationale & Benefits
+## Rationale & Benefits
 
 Because we are working with a practically virgin environment, we are essentially giving build-systems the kind of environments that the developers are used to building with. This makes them more reliable. By stepping  into the toolchain between the build-system and the compiler, we have complete control over the toolchain. We can prevent a good deal of breakage, and ensure that Homebrew uses the same executables that the compiler sees (and not those bundled with the system). 
 
@@ -30,7 +27,7 @@ So:
 <div style="color: #555; font-size: 85%">
   <ul>
     <li><a id="_†"><sup>†</sup></a>: Nearly as much, anyway.</li>
-    <li><a id="_1"><sup>1</sup></a>: Formula can opt-into re-adding the user’s `PATH` again. Some formulae need this.</li>
+    <li><a id="_1"><sup>1</sup></a>: Formula can opt-into re-adding the user’s <code>PATH</code> again. Some formulae need this.</li>
     <li><a id="_2"><sup>2</sup></a>: Indeed; this is selected based on Xcode version.</li>
   </ul>
 </div>
