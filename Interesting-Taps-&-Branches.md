@@ -11,6 +11,8 @@
 * josegonzalez/php: [[https://github.com/josegonzalez/homebrew-php]]
   * Repository for php-related formulae. Does not contain the Homebrew code itself, just formulae.
   * This should be preferred when writing php extension, tool, and app formulae.
+* homebrew/apache: [[https://github.com/Homebrew/homebrew-apache]]
+  * A tap for Apache modules, extending OS X's built-in Apache. These brews may require unconventional additional setup, as explained in their caveats.
 
 `brew search` searches dupes, versions, games, science and php as well as the formula in mxcl/master. So don't worry about missing stuff. We will add other taps to the search as they become well maintained and popular.
 
@@ -32,9 +34,6 @@ You can be added as a collaborator to Homebrew organization taps and aid the pro
 
 * besport/ocaml: [[https://github.com/besport/homebrew-ocaml]]
   * A tap for Ocaml libraries, though with caveats, it requires you install its customized ocaml formula. Perhaps a template for more work.
-
-* homebrew/apache: [[https://github.com/Homebrew/homebrew-apache]]
-  * A tap for Apache modules, extending OS X's built-in Apache. These brews may require unconventional additional setup, as explained in their caveats.
 
 ## Interesting Branches
 * sceaga/tiger: [[https://github.com/sceaga/homebrew/commits/tiger]]
