@@ -241,11 +241,11 @@ When a formula on this list has been updated, its name should be marked by strik
 | -libquicktime- | http://downloads.sourceforge.net/project/libquicktime/libquicktime/1.2.4/libquicktime-1.2.4.tar.gz |
 | -librets- | http://www.crt.realtors.org/projects/rets/librets/files/librets-1.5.3.tar.gz |
 | -librsvg- | move homepage http://live.gnome.org/LibRsvg and http://ftp.acc.umu.se/pub/GNOME/sources/librsvg/2.36/librsvg-2.36.1.tar.xz |
-| libshout | http://downloads.xiph.org/releases/libshout/libshout-2.3.0.tar.gz |
+| -libshout- | http://downloads.xiph.org/releases/libshout/libshout-2.3.0.tar.gz |
 | -libspotify- | https://developer.spotify.com/download/libspotify/libspotify-12.1.45-Darwin-universal.zip |
-| libtermkey | http://www.leonerd.org.uk/code/libtermkey/libtermkey-0.15b.tar.gz |
+| -libtermkey- | http://www.leonerd.org.uk/code/libtermkey/libtermkey-0.15b.tar.gz |
 | -libtorrent- | http://libtorrent.rakshasa.no/downloads/libtorrent-0.13.2.tar.gz |
-| libtorrent-rasterbar | http://libtorrent.googlecode.com/files/libtorrent-rasterbar-0.16.0.tar.gz |
+| -libtorrent-rasterbar- | http://libtorrent.googlecode.com/files/libtorrent-rasterbar-0.16.0.tar.gz |
 | libupnp | http://downloads.sourceforge.net/project/pupnp/pupnp/libUPnP%201.6.17/libupnp-1.6.17.tar.bz2 |
 | -libusb- | http://downloads.sourceforge.net/project/libusb/libusb-1.0/libusb-1.0.9/libusb-1.0.9.tar.bz2 |
 | -libusb-compat- | http://downloads.sourceforge.net/project/libusb/libusb-compat-0.1/libusb-compat-0.1.4/libusb-compat-0.1.4.tar.bz2 |
