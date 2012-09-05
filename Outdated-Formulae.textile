@@ -231,12 +231,12 @@ When a formula on this list has been updated, its name should be marked by strik
 | -libmemcached- | https://launchpad.net/libmemcached/1.0/1.0.8/+download/libmemcached-1.0.8.tar.gz |
 | -libming- | https://sourceforge.net/projects/ming/files/Releases/ming-0.4.4.tar.bz2 |
 | -libmtp- | http://downloads.sourceforge.net/project/libmtp/libmtp/1.1.3/libmtp-1.1.3.tar.gz |
-| libmusicbrainz | https://github.com/downloads/metabrainz/libmusicbrainz/libmusicbrainz-5.0.1.tar.gz |
+| -libmusicbrainz- | https://github.com/downloads/metabrainz/libmusicbrainz/libmusicbrainz-5.0.1.tar.gz |
 | -libmxml- | http://ftp.easysw.com/pub/mxml/2.7/mxml-2.7.tar.gz |
-| libnfc | http://libnfc.googlecode.com/files/libnfc-1.6.0-rc1.tar.gz |
+| -libnfc- | http://libnfc.googlecode.com/files/libnfc-1.6.0-rc1.tar.gz |
 | -libosip- | http://ftp.gnu.org/gnu/osip/libosip2-3.6.0.tar.gz |
-| libpst | http://www.five-ten-sg.com/libpst/packages/libpst-0.6.54.tar.gz |
-| libpurple | http://downloads.sourceforge.net/project/pidgin/Pidgin/2.10.4/pidgin-2.10.4.tar.bz2 |
+| -libpst- | http://www.five-ten-sg.com/libpst/packages/libpst-0.6.54.tar.gz |
+| -libpurple- | http://downloads.sourceforge.net/project/pidgin/Pidgin/2.10.4/pidgin-2.10.4.tar.bz2 |
 | libqglviewer | http://www.libqglviewer.com/src/libQGLViewer-2.3.17.tar.gz |
 | -libquicktime- | http://downloads.sourceforge.net/project/libquicktime/libquicktime/1.2.4/libquicktime-1.2.4.tar.gz |
 | -librets- | http://www.crt.realtors.org/projects/rets/librets/files/librets-1.5.3.tar.gz |
