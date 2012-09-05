@@ -52,10 +52,9 @@ It can be helpful if you try to post the error message (and the link to your gis
 If you post output in the ticket itself, put it in a triple-backtick-block, like so:
 
 ```
-```sh
 Build output goes here!
  ```
-```
+
 
 We all suck at writing bug reports. [Let’s get better together](http://allanmcrae.com/2011/05/how-to-file-a-bug-report/).
 
