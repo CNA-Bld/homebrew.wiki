@@ -38,6 +38,6 @@ h2. Community Forums
 
 h1. News
 
-* [[Homebrew-0.9.3]] Superenv is here to save the day.
+* [[Homebrew 0.9.3]] Superenv is here to save the day.
 * [[Homebrew 0.9]] @brew-tap@ lands.
 * [[Homebrew 0.8]] has been released, including the "refactor" branch and some improved support for Fortran-based software.
