@@ -240,7 +240,7 @@ When a formula on this list has been updated, its name should be marked by strik
 | libqglviewer | http://www.libqglviewer.com/src/libQGLViewer-2.3.17.tar.gz |
 | -libquicktime- | http://downloads.sourceforge.net/project/libquicktime/libquicktime/1.2.4/libquicktime-1.2.4.tar.gz |
 | -librets- | http://www.crt.realtors.org/projects/rets/librets/files/librets-1.5.3.tar.gz |
-| librsvg | move homepage http://live.gnome.org/LibRsvg and http://ftp.acc.umu.se/pub/GNOME/sources/librsvg/2.36/librsvg-2.36.1.tar.xz |
+| -librsvg- | move homepage http://live.gnome.org/LibRsvg and http://ftp.acc.umu.se/pub/GNOME/sources/librsvg/2.36/librsvg-2.36.1.tar.xz |
 | libshout | http://downloads.xiph.org/releases/libshout/libshout-2.3.0.tar.gz |
 | -libspotify- | https://developer.spotify.com/download/libspotify/libspotify-12.1.45-Darwin-universal.zip |
 | libtermkey | http://www.leonerd.org.uk/code/libtermkey/libtermkey-0.15b.tar.gz |
