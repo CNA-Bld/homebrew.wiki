@@ -249,7 +249,7 @@ When a formula on this list has been updated, its name should be marked by strik
 | -libupnp- | http://downloads.sourceforge.net/project/pupnp/pupnp/libUPnP%201.6.17/libupnp-1.6.17.tar.bz2 |
 | -libusb- | http://downloads.sourceforge.net/project/libusb/libusb-1.0/libusb-1.0.9/libusb-1.0.9.tar.bz2 |
 | -libusb-compat- | http://downloads.sourceforge.net/project/libusb/libusb-compat-0.1/libusb-compat-0.1.4/libusb-compat-0.1.4.tar.bz2 |
-| libutf | use the versioned url http://swtch.com/plan9port/unix/libutf-20110530.tgz (same md5) |
+| -libutf- | use the versioned url http://swtch.com/plan9port/unix/libutf-20110530.tgz (same md5) |
 | -libvorbis- | http://downloads.xiph.org/releases/vorbis/libvorbis-1.3.3.tar.xz |
 | -libwbxml- | http://sourceforge.net/projects/libwbxml/files/libwbxml/0.11.1/libwbxml-0.11.1.tar.bz2 |
 | -libwpd- | http://downloads.sourceforge.net/libwpd/libwpd-0.9.4.tar.bz2 |
