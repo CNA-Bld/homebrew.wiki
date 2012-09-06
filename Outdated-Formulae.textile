@@ -274,9 +274,9 @@ When a formula on this list has been updated, its name should be marked by strik
 | lua | http://www.lua.org/ftp/lua-5.2.0.tar.gz |
 | -luajit- | http://luajit.org/download/LuaJIT-2.0.0-beta10.tar.gz |
 | lysp | http://www.piumarta.com/software/lysp/lysp-1.1.tar.gz |
-| mafft | http://mafft.cbrc.jp/alignment/software/mafft-6.903-with-extensions-src.tgz |
-| magit | https://github.com/downloads/magit/magit/magit-1.1.1.tar.gz |
-| makeicns | https://bitbucket.org/mkae/makeicns/get/1.4.10.tar.bz2 |
+| -mafft- | mafft-6.903 doesn't compile on ML |
+| -magit- | magit-1.1.1 doesn't compile on ML |
+| -makeicns- | https://bitbucket.org/mkae/makeicns/get/1.4.10.tar.bz2 |
 | -mapserver- | http://download.osgeo.org/mapserver/mapserver-6.0.3.tar.gz |
 | -mariadb- | http://ftp.osuosl.org/pub/mariadb/mariadb-5.5.23/kvm-tarbake-jaunty-x86/mariadb-5.5.23.tar.gz |
 | mathgl | http://downloads.sourceforge.net/mathgl/mathgl-2.0.2.tar.gz |
