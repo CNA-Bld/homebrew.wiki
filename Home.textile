@@ -26,7 +26,6 @@ In long:
 
 * [[Formula Cookbook]]
 * [[Acceptable Formula]]
-* [[Homebrew and Git 101]]
 
 If you are chomping at the bit to help out [[these formula|outdated formulae]] are outdated.
 
