@@ -279,8 +279,8 @@ When a formula on this list has been updated, its name should be marked by strik
 | -makeicns- | https://bitbucket.org/mkae/makeicns/get/1.4.10.tar.bz2 |
 | -mapserver- | http://download.osgeo.org/mapserver/mapserver-6.0.3.tar.gz |
 | -mariadb- | http://ftp.osuosl.org/pub/mariadb/mariadb-5.5.23/kvm-tarbake-jaunty-x86/mariadb-5.5.23.tar.gz |
-| mathgl | http://downloads.sourceforge.net/mathgl/mathgl-2.0.2.tar.gz |
-| mathomatic | http://mathomatic.org/mathomatic-15.8.5.tar.bz2 |
+| -mathgl- | http://downloads.sourceforge.net/mathgl/mathgl-2.0.2.tar.gz |
+| -mathomatic- | http://mathomatic.org/mathomatic-15.8.5.tar.bz2 |
 | maxima | http://sourceforge.net/projects/maxima/files/Maxima-source/5.27.0-source/maxima-5.27.0.tar.gz |
 | -mcl- | http://micans.org/mcl/src/mcl-12-135.tar.gz |
 | mdf2iso | remove is deprecated in favor of iat, see the mdf2iso homepage |
