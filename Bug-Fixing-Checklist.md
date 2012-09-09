@@ -10,16 +10,17 @@ Thank you!
 * `brew update` — then try again.
 * `brew doctor` — the doctor diagnoses common issues.
 * Try using the old environment, e.g. `brew install --env=std graphviz`.
-* If you’re installing something Java orientated, maybe you need the [Java Developer Update][Apple Connect]?
-* Check *Xcode* and/or the “Command Line Tools for Xcode” (CLT) are the latest versions [^1]
+* If you’re installing something Java-related, maybe you need the [Java Developer Update][Apple Connect]?
+* Check that *Xcode* and/or the “Command Line Tools for Xcode” (CLT) are up to date*
 * If things fail with permissions errors you should check the permissions in `/usr/local`. If you’re unsure what to do, you can:
 ```sh
 sudo chown -R $(whoami) /usr/local /usr/local/.git
 ```
 But really you should know what you’re doing.
-* Read the [[Common Issues]]
+* Read through the [[Common Issues]] page
 
-[^1]: `brew --config` will list these versions. If you have Xcode installed, check the App Store for upgrades and in Preferences for CLT upgrades. If you only have the CLT installed, then check [Apple Connect][].
+
+ \* <sub> `brew --config` will list these versions. If you have Xcode installed, check the App Store for upgrades and in Preferences for CLT upgrades. If you only have the CLT installed, then check [Apple Connect][].</sub>
 
 ### Listen to Dr. Brew
 
@@ -29,20 +30,22 @@ But really you should know what you’re doing.
 
 ## 2) Ticket the Bug
 
-* Create a new [gist](https://gist.github.com) (storage for a larger set of text) to contain the following items. 
-* Add the output from:
-
+* Create a new [gist](https://gist.github.com), and add the following items:
+  * The output from
 ```sh
 HOMEBREW_MAKE_JOBS=1 VERBOSE=1 brew install foo
 ```
 
-* Add the output from:
-
+  * The output from
 ```sh
 brew doctor
 ```
 
-* If the build failed during configure, paste the log: `cat ~/Library/Logs/Homebrew/config.log | pbcopy`
+  * If the build failed during configure, add config.log to the gist:
+```
+cat ~/Library/Logs/Homebrew/config.log | pbcopy
+```
+
 * [File an issue](https://github.com/mxcl/homebrew/issues) with a link to your gist. Be sure to post the `http:` link (copy from the browser bar :P), not the `git:` link.
 
 An easy way to copy the output from commands is to clear your terminal (⌘K) and then run the command. Then select-all (⌘A) and copy (⌘C).
@@ -53,7 +56,7 @@ If you post output in the ticket itself, put it in a triple-backtick-block, like
 
 ```
 Build output goes here!
- ```
+```
 
 
 We all suck at writing bug reports. [Let’s get better together](http://allanmcrae.com/2011/05/how-to-file-a-bug-report/).
