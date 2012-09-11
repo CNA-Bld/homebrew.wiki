@@ -85,11 +85,11 @@ $ http_proxy=http://<proxyhost>:<proxyport>  sudo -E brew install foo
 ```
 
 
-### Installing gems without the Xcode-CLT
+### Installing stuff without the Xcode-CLT
 
 ```bash
-$ eval $(brew --env)
-$ gem install ronn
+$ brew sh          # or: eval $(brew --env)
+$ gem install ronn # or c-programs
 ```
 
 This imports the brew environment into your existing shell, gem will pick up the environment variables and be able to build. As a bonus brew's automatically determined optimization flags are set.
