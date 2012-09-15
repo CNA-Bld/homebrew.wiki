@@ -87,9 +87,9 @@ Some commands in the example commands directory are documented in the `brew`(1) 
 > Cycle through mirror lists for each formula, attempt a download and validate MD5 sums.
 
 ### `missing [<formulae>]`
-> Check the given <formulae> for missing dependencies.
+> Check the given `<formulae>` for missing dependencies.
 >
-> If no <formulae> are given, check all installed brews.
+> If no `<formulae>` are given, check all installed brews.
 
 ### `pull <URLish> [--install]`
 >Get a patch from a GitHub commit or pull request and apply it to Homebrew. `<URLish>` may be the URL of a GitHub commit or pull request, or the issue number of a pull request.
