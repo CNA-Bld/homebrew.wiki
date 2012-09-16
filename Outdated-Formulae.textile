@@ -358,7 +358,7 @@ When a formula on this list has been updated, its name should be marked by strik
 | -pngcrush- | http://downloads.sourceforge.net/project/pmt/pngcrush/1.7.28/pngcrush-1.7.28.tar.bz2 |
 | pngrewrite | http://entropymine.com/jason/pngrewrite/pngrewrite-1.4.0.zip |
 | -poco- | http://downloads.sourceforge.net/project/poco/sources/poco-1.4.3/poco-1.4.3p1-all.tar.bz2 |
-| polyml | http://downloads.sourceforge.net/project/polyml/polyml/5.4.1/polyml.5.4.1.tar.gz |
+| polyml | currently v5.3. v5.5 has build issue related to libffi? http://downloads.sourceforge.net/project/polyml/polyml/5.5/polyml.5.5.tar.gz |
 | portmidi | http://downloads.sourceforge.net/project/portmedia/portmidi/217/portmidi-src-217.zip |
 | -ppl- | http://bugseng.com/products/ppl/download/ftp/releases/0.12.1/ppl-0.12.1.tar.bz2 |
 | -primer3- | http://downloads.sourceforge.net/project/primer3/primer3/2.3.3/primer3-2.3.3.tar.gz |
