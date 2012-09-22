@@ -16,7 +16,7 @@ fn1. Not all formulae have CPU or OS requirements, but you can assume you will h
 
 fn2. 10.6 or higher is recommended. 10.5 is supported on a best-effort basis.
 
-fn3. Most formulae require a compiler. But not all of them. The command line tools are just as good as Xcode for Homebrew and take up far less disk-space, so get those unless you already have Xcode installed. Yes, you do need an Apple ID to download the packages, sorry about that. If you install Xcode from the App Store, the Command Lines Tools are now an optional installation. You'll need to enable them under Preferences > Downloads.
+fn3. Most formulae require a compiler. But not all of them. The command line tools are just as good as Xcode for Homebrew and take up far less disk-space, so get those unless you already have Xcode installed. Yes, you do need an Apple ID to download the packages, sorry about that. If you install Xcode from the App Store, the Command Line Tools are now an optional installation. You'll need to enable them under Preferences > Downloads.
 
 fn4. This is not a hard requirement, but a few formulae require X11 libraries. Homebrew supports both Apple's X11 distribution and the more up-to-date XQuartz package.
 
