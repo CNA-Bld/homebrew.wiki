@@ -55,7 +55,7 @@ It can be helpful if you try to post the error message (and the link to your gis
 If you post output in the ticket itself, put it in a triple-backtick-block, like so:
 
 ```
-```sh
+```
 Build output goes here!
 ````
 ```
