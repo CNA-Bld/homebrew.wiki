@@ -16,9 +16,9 @@ fn2. 10.6 or higher is recommended. 10.5 is supported on a best-effort basis.
 
 fn3. Most formulae require a compiler. But not all of them. The command line tools are just as good as Xcode for Homebrew and take up far less disk-space, so get those unless you already have Xcode installed. Yes, you do need an Apple ID to download the packages, sorry about that. If you install Xcode from the App Store, the Command Line Tools are now an optional installation. You'll need to enable them under Preferences > Downloads.
 
-A few formulae require X11 libraries. Homebrew supports both Apple's X11 distribution and the more up-to-date XQuartz package.
+If you want to build applications using X11 you must have either Apple's X11.app or the more up-to-date XQuartz package installed.
 
-Software that tries to build Java bindings (Subversion, Berkeley-DB, Cmake, etc.) require Apple's "Java Developer Update". The latest versions are "Update 10" for 10.5 and "Update 9" for 10.6.
+If you want to build Java bindings (in software such as Subversion, Berkeley-DB, CMake, etc.) Apple's "Java Developer Update" is required. The latest versions are "Update 10" for 10.5 and "Update 9" for 10.6.
 
 h2. Alternate Installs
 
