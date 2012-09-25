@@ -27,7 +27,9 @@ But really you should know what you’re doing.
 * __Update your Xcode and Command Line Tools for Xcode!__ Make sure that Xcode is up-to-date in the App Store. Check the CLT package is up-to-date (either via Xcode, Preferences or at [Apple Connect][]).
 * If `brew doctor` warns about unbrewed dylibs, **these seriously cause build trouble**. Yes, we know it’s hard to know what to do with this warning. But it’s hard to advise!
 
-## 2) Ticket the Bug
+## 2) File a Ticket for the Bug
+
+We’ll fix the bug: if you ticket it.
 
 * Create a new [gist](https://gist.github.com), and add (in the same gist!) the following:
   * The largest numbered log in `~/Library/Logs/Homebrew/foo` where foo is the name of the formula that failed to build.
