@@ -29,20 +29,21 @@ But really you should know what you’re doing.
 
 ## 2) File a Ticket for the Bug
 
-We’ll fix the bug: if you ticket it.
+We’ll fix the bug; if you ticket it. In the following instructions replace *foo* with the name of the formula that failed to build.
 
-* Create a new [gist](https://gist.github.com), and add (in the same gist!) the following:
-  * The largest numbered log in `~/Library/Logs/Homebrew/foo` where foo is the name of the formula that failed to build.
-  * The output from `brew doctor`.
-
-* [File an issue](https://github.com/mxcl/homebrew/issues/new) with a link to your gist. Be sure to post the `http:` link from the browser bar and not the `git:` link.
-
-Post the output from brew in the ticket itself. *PLEASE* put the output in a triple-backtick-block, like so:
-
+* [Create a new ticket](https://github.com/mxcl/homebrew/issues/new);
+* Title it “Foo failed to build on 10.x”, where 10.x is your version of MacOS;
+* Paste the output from brew. *PLEASE* put the output in a triple-backtick-block, like so:
 ```
 ```sh
 Build output goes here!
 ````
 ```
+* Create a new [gist](https://gist.github.com), and add (in the same gist!) the following:
+  * The largest numbered log in `~/Library/Logs/Homebrew/foo`, for example: `03.make`;
+  * The output from `brew doctor`;
+* Link to the gist under the output from brew. Be sure to post the `http:` link from the browser bar and not the `git:` link.
+
+Thank you!
 
 [Apple Connect]:http://connect.apple.com
