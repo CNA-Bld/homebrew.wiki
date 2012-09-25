@@ -9,8 +9,6 @@ h2. Requirements
 * An Intel CPU [1]
 * OS X 10.5 or higher [2]
 * "Command Line Tools for Xcode":https://developer.apple.com/downloads or "Xcode":http://itunes.apple.com/us/app/xcode/id497799835 [3]
-* Apple's X11 or XQuartz [4]
-* "Java Developer Update":https://connect.apple.com [5]
 
 fn1. Not all formulae have CPU or OS requirements, but you can assume you will have trouble if you don't conform. Also, you can find PowerPC and Tiger branches from other users in the fork network. See [[Interesting Taps & Branches]].
 
@@ -18,22 +16,22 @@ fn2. 10.6 or higher is recommended. 10.5 is supported on a best-effort basis.
 
 fn3. Most formulae require a compiler. But not all of them. The command line tools are just as good as Xcode for Homebrew and take up far less disk-space, so get those unless you already have Xcode installed. Yes, you do need an Apple ID to download the packages, sorry about that. If you install Xcode from the App Store, the Command Line Tools are now an optional installation. You'll need to enable them under Preferences > Downloads.
 
-fn4. This is not a hard requirement, but a few formulae require X11 libraries. Homebrew supports both Apple's X11 distribution and the more up-to-date XQuartz package.
+A few formulae require X11 libraries. Homebrew supports both Apple's X11 distribution and the more up-to-date XQuartz package.
 
-fn5. Homebrew itself does not depend on Java. However software that tries to build Java bindings (Subversion, Berkeley-DB, Cmake, etc.) require Apple's "Java Developer Update". The latest versions are "Update 10" for 10.5 and "Update 9" for 10.6.
+Software that tries to build Java bindings (Subversion, Berkeley-DB, Cmake, etc.) require Apple's "Java Developer Update". The latest versions are "Update 10" for 10.5 and "Update 9" for 10.6.
 
 h2. Alternate Installs
 
 h3. Untar anywhere
 
-Just extract [6] (or @git clone@) Homebrew wherever you want. Just avoid:
+Just extract [4] (or @git clone@) Homebrew wherever you want. Just avoid:
 
 * Directories with spaces in them because build scripts are dumb and can't handle spaces.
 * @/sw@ and @/opt/local@ because build scripts get confused when Homebrew is there instead of Fink or MacPorts, respectively.
 
 However do yourself a favor and install to @/usr/local@. Some things may not build when installed elsewhere. One of the reasons Homebrew just works relative to the competition is *because* we recommend installing to @/usr/local@. __Pick another prefix at your peril!__
 
-fn6. Here's a one-liner:
+fn4. Here's a one-liner:
 
 @mkdir homebrew && curl -L https://github.com/mxcl/homebrew/tarball/master | tar xz --strip 1 -C homebrew@
 
