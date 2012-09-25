@@ -1,0 +1,1 @@
+This page is currently a stub for this page: [[https://github.com/mxcl/homebrew/wiki/Bug-Fixing-Checklist]]
