@@ -615,3 +615,13 @@ Check out what macports and fink do:
 <code>brew -S --macports foo</code>
 
 <code>brew -S --fink foo</code>
+
+h1. Superenv Notes
+
+superenv is a "super" environment that tries to improve reliability for the general case. But it does make making formula harder.
+
+To not use superenv install with `--env=std`.
+
+Superenv removes /usr/local/bin from the PATH as well as all user-PATHs that are not determined to be essential to the build. It does this because other PATHs are full of stuff that breaks builds. We have 15,000 tickets to that testament.
+
+Superenv tries to remove bad-flags from the commands passed to clang/gcc. But this may break your build as this stuff is not that well-tested yet. If it does, please report it.
