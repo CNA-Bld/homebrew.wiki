@@ -42,7 +42,7 @@ Build output goes here!
 * Create a new [gist](https://gist.github.com), and add (in the same gist!) the following:
   * The largest numbered log in `~/Library/Logs/Homebrew/foo`, for example: `03.make`;
   * The output from `brew doctor`;
-* Link to the gist under the output from the failed `brew install foo`. Be sure to post the `http:` link from the browser bar and not the `git:` link.
+* Link to the gist in your ticket. Be sure to post the `http:` link from the browser bar and not the `git:` link.
 
 Thank you!
 
