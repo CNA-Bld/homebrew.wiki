@@ -1,3 +1,22 @@
+## Package versions
+
+show and switch
+```zsh
+brew versions python3
+3.2.3    git checkout 83b3771 /usr/local/Library/Formula/python3.rb
+3.2.2    git checkout f3408c9 /usr/local/Library/Formula/python3.rb
+3.2.1    git checkout 949d521 /usr/local/Library/Formula/python3.rb
+3.2      git checkout 83ed494 /usr/local/Library/Formula/python3.rb
+...
+brew switch python3 3.2.2
+```
+You can browse pull requests https://github.com/mxcl/homebrew/pulls
+and install through the direct link. For example Python 3.3.0 pull request https://github.com/mxcl/homebrew/pull/15199
+
+```zsh
+brew install https://raw.github.com/dsr/homebrew/9b22d42f50fcbc5e52c764448b3ac002bc153bd7/Library/Formula/python3.rb
+```
+
 ## Quickly remove something from /usr/local
 
 ```bash
