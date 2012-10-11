@@ -286,25 +286,25 @@ When a formula on this list has been updated, its name should be marked by strik
 | mdf2iso | remove is deprecated in favor of iat, see the mdf2iso homepage |
 | mdxplayer | https://github.com/BouKiCHi/mdxplayer/tarball/aa55d9d3128f06aac4a15d5cefc083bd7b66d814 v20120115 |
 | -meld- | http://ftp.gnome.org/pub/GNOME/sources/meld/1.6/meld-1.6.0.tar.xz |
-| mesalib | ftp://ftp.freedesktop.org/pub/mesa/8.0.3/MesaLib-8.0.3.tar.bz2 |
-| metaproxy | http://ftp.indexdata.dk/pub/metaproxy/metaproxy-1.3.36.tar.gz |
-| mftrace | http://lilypond.org/download/sources/mftrace/mftrace-1.2.18.tar.gz |
-| midgard2 | https://github.com/midgardproject/midgard-core/tarball/10.05.6 |
+| -mesalib- | ftp://ftp.freedesktop.org/pub/mesa/8.0.3/MesaLib-8.0.3.tar.bz2 |
+| -metaproxy- | http://ftp.indexdata.dk/pub/metaproxy/metaproxy-1.3.36.tar.gz |
+| -mftrace- | http://lilypond.org/download/sources/mftrace/mftrace-1.2.18.tar.gz |
+| -midgard2- | https://github.com/midgardproject/midgard-core/tarball/10.05.6 |
 | minbif | https://symlink.me/attachments/download/148/minbif-1.0.5.tar.gz |
-| miniupnpc | http://miniupnp.free.fr/files/download.php?file=miniupnpc-1.7.tar.gz |
+| -miniupnpc- | http://miniupnp.free.fr/files/download.php?file=miniupnpc-1.7.tar.gz |
 | mksh | https://www.mirbsd.org/MirOS/dist/mir/mksh/mksh-R40f.cpio.gz |
 | -mkvalidator- | http://downloads.sourceforge.net/project/matroska/mkvalidator/mkvalidator-0.4.0.tar.bz2 |
 | -mldonkey- | http://downloads.sourceforge.net/project/mldonkey/mldonkey/3.1.2/mldonkey-3.1.2.tar.bz2 |
-| monetdb | http://dev.monetdb.org/downloads/sources/Latest/MonetDB-11.9.5.tar.bz2 |
-| monit | http://mmonit.com/monit/dist/monit-5.4.tar.gz |
-| mp3gain | http://downloads.sourceforge.net/project/mp3gain/mp3gain/1.5.2/mp3gain-1_5_2_r2-src.zip |
-| mp4v2 | http://mp4v2.googlecode.com/files/mp4v2-2.0.0.tar.bz2 cf. https://github.com/mxcl/homebrew/pull/11275 |
-| mpc | http://downloads.sourceforge.net/project/musicpd/mpc/0.22/mpc-0.22.tar.bz2 |
-| mpdas | http://www.50hz.ws/mpdas/mpdas-0.3.0.tar.bz2 |
+| -monetdb- | http://dev.monetdb.org/downloads/sources/Latest/MonetDB-11.9.5.tar.bz2 |
+| -monit- | http://mmonit.com/monit/dist/monit-5.4.tar.gz |
+| -mp3gain- | http://downloads.sourceforge.net/project/mp3gain/mp3gain/1.5.2/mp3gain-1_5_2_r2-src.zip |
+| -mp4v2- | http://mp4v2.googlecode.com/files/mp4v2-2.0.0.tar.bz2 cf. https://github.com/mxcl/homebrew/pull/11275 |
+| -mpc- | http://downloads.sourceforge.net/project/musicpd/mpc/0.22/mpc-0.22.tar.bz2 |
+| -mpdas- | http://www.50hz.ws/mpdas/mpdas-0.3.0.tar.bz2 |
 | mpg321 | http://downloads.sourceforge.net/project/mpg321/mpg321/0.3.2/mpg321_0.3.2.orig.tar.gz |
-| mr | http://ftp.de.debian.org/debian/pool/main/m/mr/mr_1.12.tar.gz |
-| mrfast | http://sourceforge.net/projects/mrfast/files/mrfast/mrfast-2.1.0.6.tar.gz |
-| mrtg | http://oss.oetiker.ch/mrtg/pub/mrtg-2.17.4.tar.gz |
+| -mr- | http://ftp.de.debian.org/debian/pool/main/m/mr/mr_1.12.tar.gz |
+| -mrfast- | http://sourceforge.net/projects/mrfast/files/mrfast/mrfast-2.1.0.6.tar.gz |
+| -mrtg- | http://oss.oetiker.ch/mrtg/pub/mrtg-2.17.4.tar.gz |
 | -multimarkdown- | https://github.com/fletcher/peg-multimarkdown/tarball/3.5.1 |
 | multitail | http://www.vanheusden.com/multitail/multitail-5.2.9.tgz |
 | muparser | http://sourceforge.net/projects/muparser/files/muparser/Version%202.2.2/muparser_v2_2_2.zip |
