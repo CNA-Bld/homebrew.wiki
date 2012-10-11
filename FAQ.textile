@@ -167,3 +167,8 @@ mxcl was too concerned with the beer theme and didn't consider that the project 
 h2. What does _keg-only_ mean?
 
 It means the formula is installed only into the Cellar, it is not linked into @/usr/local@. This means most tools will not find it. We don't do this for stupid reasons. You can link the formula in still if you need to with @brew link@.
+
+
+h2. How can I specify different configure arguments for a formula?
+
+`brew edit foo` and edit the formula. Currently there is no other way to do this, but we'll design something like that into brew2.
