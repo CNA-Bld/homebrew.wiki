@@ -384,7 +384,7 @@ When a formula on this list has been updated, its name should be marked by strik
 | -quassel- | http://www.quassel-irc.org/pub/quassel-0.8.0.tar.bz2 |
 | -quex- | http://downloads.sourceforge.net/project/quex/DOWNLOAD/quex-0.62.6.tar.gz |
 | -quilt- | http://download.savannah.gnu.org/releases/quilt/quilt-0.60.tar.gz |
-| quvi | http://sourceforge.net/projects/quvi/files/0.4/quvi-0.4.2.tar.bz2 |
+| -quvi- | http://sourceforge.net/projects/quvi/files/0.4/quvi-0.4.2.tar.bz2 |
 | -rakudo- | https://github.com/downloads/rakudo/rakudo/rakudo-2012.05.tar.gz |
 | -ranger- | http://nongnu.org/ranger/ranger-1.5.4.tar.gz |
 | -readpst- | Remove because it duplicates libpst.rb |
@@ -403,13 +403,13 @@ When a formula on this list has been updated, its name should be marked by strik
 | ruby-enterprise | http://rubyenterpriseedition.googlecode.com/files/ruby-enterprise-1.8.7-2012.02.tar.gz |
 | -ruby-odbc- | http://www.ch-werner.de/rubyodbc/ruby-odbc-0.99994.tar.gz |
 | -rush- | ftp://download.gnu.org.ua/pub/release/rush/rush-1.7.tar.bz2 |
-| s3backer | http://s3backer.googlecode.com/files/s3backer-1.3.3.tar.gz |
+| s3-backer | http://s3backer.googlecode.com/files/s3backer-1.3.3.tar.gz |
 | s3sync | development moved to https://github.com/ms4720/s3sync, no tags, maybe https://github.com/ms4720/s3sync/tarball/3ca8e752e3 |
-| sam2p | http://sam2p.googlecode.com/files/sam2p-0.49.1.tar.gz |
+| -sam2p- | http://sam2p.googlecode.com/files/sam2p-0.49.1.tar.gz |
 | saxon | http://downloads.sourceforge.net/project/saxon/Saxon-HE/9.4/SaxonHE9-4-0-3J.zip |
-| sbcl | is now at v1.0.57, has bottle I guess… |
+| -sbcl- | is now at v1.0.57, has bottle I guess… |
 | scantailor | stable: http://downloads.sourceforge.net/project/scantailor/scantailor/0.9.11.1/scantailor-0.9.11.1.tar.gz |
-| scantailor | devel: ttp://downloads.sourceforge.net/project/scantailor/scantailor-devel/enhanced/scantailor-enhanced-20120503.tar.gz |
+| -scantailor- | devel: ttp://downloads.sourceforge.net/project/scantailor/scantailor-devel/enhanced/scantailor-enhanced-20120503.tar.gz |
 | -scm-manager- | http://maven.scm-manager.org/nexus/content/repositories/releases/sonia/scm/clients/scm-cli-client/1.15/scm-cli-client-1.15-jar-with-dependencies.jar |
 | -scm-manager- | http://maven.scm-manager.org/nexus/content/repositories/releases/sonia/scm/scm-server/1.15/scm-server-1.15-app.tar.gz |
 | scrotwm | https://opensource.conformal.com/snapshots/scrotwm/scrotwm-0.11.0.tgz |
