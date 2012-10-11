@@ -306,26 +306,26 @@ When a formula on this list has been updated, its name should be marked by strik
 | -mrfast- | http://sourceforge.net/projects/mrfast/files/mrfast/mrfast-2.1.0.6.tar.gz |
 | -mrtg- | http://oss.oetiker.ch/mrtg/pub/mrtg-2.17.4.tar.gz |
 | -multimarkdown- | https://github.com/fletcher/peg-multimarkdown/tarball/3.5.1 |
-| multitail | http://www.vanheusden.com/multitail/multitail-5.2.9.tgz |
+| -multitail- | http://www.vanheusden.com/multitail/multitail-5.2.9.tgz |
 | muparser | http://sourceforge.net/projects/muparser/files/muparser/Version%202.2.2/muparser_v2_2_2.zip |
-| mysql-proxy | https://launchpad.net/mysql-proxy/0.8/0.8.2/+download/mysql-proxy-0.8.2.tar.gz |
-| ncmpc | http://downloads.sourceforge.net/musicpd/ncmpc-0.20.tar.bz2 |
+| -mysql-proxy- | https://launchpad.net/mysql-proxy/0.8/0.8.2/+download/mysql-proxy-0.8.2.tar.gz |
+| -ncmpc- | http://downloads.sourceforge.net/musicpd/ncmpc-0.20.tar.bz2 |
 | -ncmpcpp- | http://unkart.ovh.org/ncmpcpp/ncmpcpp-0.5.10.tar.bz2 |
 | neko | http://nekovm.org/_media/neko-1.8.2.tar.gz |
 | -neo4j- | https://github.com/neo4j/community/tarball/1.7.1 |
 | net-nuclear | is a 404 game, dead, replaced by Total Fucking Psychopath at same homepage |
 | netpbm | suggest stable, not this newer super-stable: http://sourceforge.net/projects/netpbm/files/super_stable/10.35.84/netpbm-10.35.84.tgz |
-| netsed | update md5. uses unversioned taball that has a newer hash. |
+| -netsed- | update md5. uses unversioned taball that has a newer hash. |
 | nickle | http://www.nickle.org/release/nickle-2.75.tar.gz |
-| notmuch | http://notmuchmail.org/releases/notmuch-0.13.tar.gz |
+| -notmuch- | http://notmuchmail.org/releases/notmuch-0.13.tar.gz |
 | nspr | https://ftp.mozilla.org/pub/mozilla.org/nspr/releases/v4.9/src/nspr-4.9.tar.gz |
 | nss | http://ftp.mozilla.org/pub/mozilla.org/security/nss/releases/NSS_3_13_4_RTM/src/nss-3.13.4.tar.gz |
-| omake | http://omake.metaprl.org/downloads/omake-0.9.8.6-0.rc1.tar.gz |
+| -omake- | http://omake.metaprl.org/downloads/omake-0.9.8.6-0.rc1.tar.gz |
 | -oath-toolkit- | http://download.savannah.gnu.org/releases/oath-toolkit/oath-toolkit-1.12.2.tar.gz |
 | -offline-imap- | https://github.com/downloads/spaetz/offlineimap/offlineimap-v6.5.4.tar.gz |
 | -oggz- | http://downloads.xiph.org/releases/liboggz/liboggz-1.1.1.tar.gz |
 | -omega- | is a game |
-| oorexc | http://sourceforge.net/projects/oorexx/files/oorexx/4.1.0/ooRexx-4.1.0-source.tar.gz/download |
+| oorexx | http://sourceforge.net/projects/oorexx/files/oorexx/4.1.0/ooRexx-4.1.0-source.tar.gz/download |
 | open-babel | http://sourceforge.net/projects/openbabel/files/openbabel/2.3.1/openbabel-2.3.1.tar.gz |
 | -open-mesh- | http://www.openmesh.org/fileadmin/openmesh-files/2.1.1/OpenMesh-2.1.1.tar.bz2 |
 | -open-vcdiff- | http://open-vcdiff.googlecode.com/files/open-vcdiff-0.8.3.tar.gz |
@@ -335,10 +335,10 @@ When a formula on this list has been updated, its name should be marked by strik
 | opensaml | homepage moved, is available via svn only from http://svn.shibboleth.net/view/cpp-opensaml/tags/ |
 | -ortp- | http://download-mirror.savannah.gnu.org/releases/linphone/ortp/sources/ortp-0.20.0.tar.gz |
 | owfs | http://downloads.sourceforge.net/project/owfs/owfs/2.8p15/owfs-2.8p15.tar.gz |
-| p0f | http://lcamtuf.coredump.cx/p0f3/releases/p0f-3.05b.tgz |
+| -p0f- | http://lcamtuf.coredump.cx/p0f3/releases/p0f-3.05b.tgz |
 | -p11-kit- | http://p11-glue.freedesktop.org/releases/p11-kit-0.12.tar.gz |
-| parmetis | http://glaros.dtc.umn.edu/gkhome/fetch/sw/parmetis/parmetis-4.0.2.tar.gz |
-| parrot | ftp://ftp.parrot.org/pub/parrot/releases/supported/4.3.0/parrot-4.3.0.tar.bz2 |
+| -parmetis- | http://glaros.dtc.umn.edu/gkhome/fetch/sw/parmetis/parmetis-4.0.2.tar.gz |
+| -parrot- | ftp://ftp.parrot.org/pub/parrot/releases/supported/4.3.0/parrot-4.3.0.tar.bz2 |
 | -patchutils- | http://cyberelk.net/tim/data/patchutils/stable/patchutils-0.3.2.tar.bz2 |
 | -pax-construct- | http://repo1.maven.org/maven2/org/ops4j/pax/construct/scripts/1.5/scripts-1.5.zip |
 | pbc-sig | http://crypto.stanford.edu/pbc/sig/files/pbc_sig-0.0.8.tar.gz |
@@ -364,14 +364,14 @@ When a formula on this list has been updated, its name should be marked by strik
 | -primer3- | http://downloads.sourceforge.net/project/primer3/primer3/2.3.3/primer3-2.3.3.tar.gz |
 | -primesieve- | http://primesieve.googlecode.com/files/primesieve-3.6-src.zip |
 | -prodigal- | http://prodigal.googlecode.com/files/prodigal.v2_60.tar.gz |
-| proguard | http://downloads.sourceforge.net/project/proguard/proguard/4.8/proguard4.8.tar.gz |
+| -proguard- | http://downloads.sourceforge.net/project/proguard/proguard/4.8/proguard4.8.tar.gz |
 | -pstoedit- | http://downloads.sourceforge.net/project/pstoedit/pstoedit/3.60/pstoedit-3.60.tar.gz |
 | -ptunnel- | http://www.cs.uit.no/~daniels/PingTunnel/PingTunnel-0.72.tar.gz |
 | -pure- | http://pure-lang.googlecode.com/files/pure-0.54.tar.gz |
 | -putty- | http://the.earth.li/~sgtatham/putty/0.62/putty-0.62.tar.gz |
 | pv | Newer versions reported to have difficulty building https://github.com/mxcl/homebrew/pull/12808 |
-| pygobject | either keep 2.28.4 or use http://ftp.gnome.org/pub/GNOME/sources/pygobject/2.90/pygobject-2.90.4.tar.xz |
-| pypy | https://bitbucket.org/pypy/pypy/get/release-1.8.tar.bz2 |
+| -pygobject- | either keep 2.28.4 or use http://ftp.gnome.org/pub/GNOME/sources/pygobject/2.90/pygobject-2.90.4.tar.xz |
+| -pypy- | https://bitbucket.org/pypy/pypy/get/release-1.8.tar.bz2 |
 | -pyside- | http://www.pyside.org/files/pyside-qt4.8+1.1.1.tar.bz2 |
 | -qca- | http://delta.affinix.com/download/qca/2.0/qca-2.0.3.tar.bz2 |
 | qcachegrind | why isn't this kcachegrind? |
