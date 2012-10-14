@@ -41,7 +41,7 @@ And of course, you can simply `brew link foo` again afterwards!
 
 
 ### Bash
-Add to your `~/.bashrc`:
+Add to your `~/.bashrc` or `~/.bash_profile` (whichever you have configured to run on shell startup):
 
 ```bash
 source `brew --prefix`/Library/Contributions/brew_bash_completion.sh
