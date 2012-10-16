@@ -2,9 +2,11 @@ I don't know what a Wiki is.  I don't know what a Git is.  Homebrew did a bad ba
 
 I have a Mac.  I have (or had) Xcode installed.  I want to install some software.  I heard about homebrew, and I installed it.  I followed the instructions.  The installation worked.  The brew doctor found an issue.  I have pasted the sordid details below in this "new page", in the hope that someone will see it.  Short story is, the action that the doctor recommended appears to have partially removed Xcode.  
 
+I'm sorry that I can't figure out how to format the Terminal output.  Thought <> (code) would work.  No.
+
 Not off to a good start.
 
-/Users/chap$ brew doctor
+`/Users/chap$ brew doctor
 Warning: You have leftover files from an older version of Xcode.
 You should delete them using:
   /Developer/Library/uninstall-developer-folder
@@ -75,3 +77,4 @@ xcrun: error: couldn't stat Xcode's Info.plist (errno=No such file or directory)
 2012-10-15 19:54:55.275 xcodebuild[81957:303] [MT] DVTDeveloperPaths: WARNING: No version.plist file found next to presumed developer directory '/Developer/Applications/Xcode.app/Contents/Developer'; developer tools may need to be reinstalled.
 xcrun: warning: couldn't stat Xcode's Info.plist (No such file or directory); can't cache license acceptance result
 2012-10-15 19:54:55.321 xcodebuild[81956:1207] [MT] DVTDeveloperPaths: WARNING: No version.plist file found next to presumed developer directory '/Developer/Applications/Xcode.app/Contents/Developer'; developer tools may need to be reinstalled.
+`
