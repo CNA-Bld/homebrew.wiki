@@ -407,7 +407,7 @@ devel do
 end
 </code></pre>
 
-You can test if the 'devel' spec is un use with <code>build.devel?</code>.
+You can test if the 'devel' spec is in use with <code>build.devel?</code>.
 
 h3. Compiler selection
 
