@@ -106,7 +106,7 @@ We try to never duplicate libraries and complicated tools. We dupe some common t
 
 We encourage you to maintain your own fork with dupes as you require them.
 
-NOTE that since `superenv` hit, dependencies must be specified or the build-system will not find them and you'll error out. You can test around this with `--env=std`.
+*Important:* Since the introduction of _superenv_, `brew --prefix`/bin is NOT on the $PATH during formula installation. If you have dependencies at build time, you must specify them and brew will add them to the $PATH. You can test around this with `--env=std`.
 
 h3. Specifying other formulae as dependencies
 
