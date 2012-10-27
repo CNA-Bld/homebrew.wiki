@@ -31,12 +31,14 @@ Standard python installers can be run as `python setup.py install` and the prope
 
 ## Distribute, Pip, etc.
 
-The Python formula installs [Distribute 0.6.26](http://pypi.python.org/pypi/distribute), which provides `easy_install`. `pip` can then be installed with:
+The Python formula installs [Pip](http://http://www.pip-installer.org/) and [Distribute](http://pypi.python.org/pypi/distribute), the latter of which provides `easy_install`.
 
-  `easy_install pip`
-
-Distribute can be updated without re-brewing Python using pip:
+Distribute can be updated via Pip, without having to re-brew Python:
 
   `pip install --upgrade distribute`
+
+Similarly, Pip can be used to upgrade itself via:
+
+  `pip install --upgrade pip`
 
 The separate `distribute` and `pip` formulae have been removed.
