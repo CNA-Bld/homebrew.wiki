@@ -397,7 +397,7 @@ When a formula on this list has been updated, its name should be marked by strik
 | -riemann- | http://aphyr.com/riemann/riemann-0.1.1.tar.bz2 |
 | ripmime | http://www.pldaniels.com/ripmime/ripmime-1.4.0.10.tar.gz |
 | -rrdtool- | http://oss.oetiker.ch/rrdtool/pub/rrdtool-1.4.7.tar.gz |
-| rsyslog | http://www.rsyslog.com/files/download/rsyslog/rsyslog-6.2.1.tar.gz |
+| -rsyslog- | http://www.rsyslog.com/files/download/rsyslog/rsyslog-6.2.1.tar.gz |
 | rt-audio | Home is daed, http://sourceforge.net/projects/rtaudio/ works, is SVN only 4.0.10 |
 | -rtorrent- | http://libtorrent.rakshasa.no/downloads/rtorrent-0.9.2.tar.gz |
 | ruby-enterprise | http://rubyenterpriseedition.googlecode.com/files/ruby-enterprise-1.8.7-2012.02.tar.gz |
@@ -412,8 +412,8 @@ When a formula on this list has been updated, its name should be marked by strik
 | -scantailor- | devel: ttp://downloads.sourceforge.net/project/scantailor/scantailor-devel/enhanced/scantailor-enhanced-20120503.tar.gz |
 | -scm-manager- | http://maven.scm-manager.org/nexus/content/repositories/releases/sonia/scm/clients/scm-cli-client/1.15/scm-cli-client-1.15-jar-with-dependencies.jar |
 | -scm-manager- | http://maven.scm-manager.org/nexus/content/repositories/releases/sonia/scm/scm-server/1.15/scm-server-1.15-app.tar.gz |
-| scrotwm | https://opensource.conformal.com/snapshots/scrotwm/scrotwm-0.11.0.tgz |
-| scrub | http://diskscrub.googlecode.com/files/scrub-2.5.1.tar.gz |
+| -scrotwm- | https://opensource.conformal.com/snapshots/scrotwm/scrotwm-0.11.0.tgz |
+| -scrub- | http://diskscrub.googlecode.com/files/scrub-2.5.1.tar.gz |
 | sdcc | http://downloads.sourceforge.net/project/sdcc/sdcc/3.1.0/sdcc-src-3.1.0.tar.bz2 |
 | sdf | http://www.meta-environment.org/releases/sdf-bundle-2.6.2-precollected.tar.gz |
 | -sdl_gfx- | http://www.ferzkopp.net/Software/SDL_gfx-2.0/SDL_gfx-2.0.23.tar.gz |
@@ -450,7 +450,7 @@ When a formula on this list has been updated, its name should be marked by strik
 | -stanford-parser- | is v2.0.2 http://nlp.stanford.edu/software/stanford-parser-2012-05-22.tgz |
 | -stgit- | http://download.gna.org/stgit/stgit-0.16.tar.gz |
 | -stklos- | http://www.stklos.net/download/stklos-1.10.tar.gz |
-| stormfs | https://github.com/downloads/benlemasurier/stormfs/stormfs-0.02.tar.gz |
+| -stormfs- | https://github.com/downloads/benlemasurier/stormfs/stormfs-0.02.tar.gz |
 | -stow- | http://ftp.gnu.org/gnu/stow/stow-2.2.0.tar.bz2 |
 | -suite-sparse- | http://www.cise.ufl.edu/research/sparse/SuiteSparse/SuiteSparse-4.0.0.tar.gz |
 | -sundials- | https://computation.llnl.gov/casc/sundials/download/code/sundials-2.5.0.tar.gz |
@@ -462,15 +462,15 @@ When a formula on this list has been updated, its name should be marked by strik
 | -taglib- | http://developer.kde.org/~wheeler/files/src/taglib-1.7.2.tar.gz |
 | -tcpflow- | https://github.com/downloads/simsong/tcpflow/tcpflow-1.2.7.tar.gz |
 | tcptrack | is dead - no response from server |
-| teapot | http://www.syntax-k.de/projekte/teapot/teapot-2.3.0.tar.gz |
+| -teapot- | http://www.syntax-k.de/projekte/teapot/teapot-2.3.0.tar.gz |
 | -the_silver_searcher- | https://github.com/downloads/ggreer/the_silver_searcher/the_silver_searcher-0.7.2.tar.gz |
 | thrulay | homepage no response, use http://sourceforge.net/projects/thrulay/ |
 | -tiger-vnc- | http://downloads.sourceforge.net/project/tigervnc/tigervnc/1.2.0/tigervnc-1.2.0.tar.gz |
-| tmap | https://github.com/iontorrent/TMAP/tarball/tmap.2.3.2 |
+| -tmap- | https://github.com/iontorrent/TMAP/tarball/tmap.2.3.2 |
 | tnef | http://downloads.sourceforge.net/project/tnef/tnef/tnef-1.4.9.tar.gz |
 | -tofrodos- | http://tofrodos.sourceforge.net/download/tofrodos-1.7.9.tar.gz |
 | -toilet- | http://caca.zoy.org/raw-attachment/wiki/toilet/toilet-0.3.tar.gz |
-| tophat | http://tophat.cbcb.umd.edu/downloads/tophat-2.0.3.tar.gz |
+| -tophat- | http://tophat.cbcb.umd.edu/downloads/tophat-2.0.3.tar.gz |
 | -transmission- | http://download.transmissionbt.com/files/transmission-2.52.tar.bz2 |
 | -treeline- | http://downloads.sourceforge.net/project/treeline/1.4.1/treeline-1.4.1.tar.gz |
 | -tth- | same url, new version 4.03, md5 51ce66dadc451e6c868496ef6071c42f |
