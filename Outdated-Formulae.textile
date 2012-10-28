@@ -290,7 +290,7 @@ When a formula on this list has been updated, its name should be marked by strik
 | -metaproxy- | http://ftp.indexdata.dk/pub/metaproxy/metaproxy-1.3.36.tar.gz |
 | -mftrace- | http://lilypond.org/download/sources/mftrace/mftrace-1.2.18.tar.gz |
 | -midgard2- | https://github.com/midgardproject/midgard-core/tarball/10.05.6 |
-| minbif | https://symlink.me/attachments/download/148/minbif-1.0.5.tar.gz |
+| -minbif- | https://symlink.me/attachments/download/148/minbif-1.0.5.tar.gz |
 | -miniupnpc- | http://miniupnp.free.fr/files/download.php?file=miniupnpc-1.7.tar.gz |
 | mksh | https://www.mirbsd.org/MirOS/dist/mir/mksh/mksh-R40f.cpio.gz |
 | -mkvalidator- | http://downloads.sourceforge.net/project/matroska/mkvalidator/mkvalidator-0.4.0.tar.bz2 |
@@ -342,21 +342,21 @@ When a formula on this list has been updated, its name should be marked by strik
 | -patchutils- | http://cyberelk.net/tim/data/patchutils/stable/patchutils-0.3.2.tar.bz2 |
 | -pax-construct- | http://repo1.maven.org/maven2/org/ops4j/pax/construct/scripts/1.5/scripts-1.5.zip |
 | pbc-sig | http://crypto.stanford.edu/pbc/sig/files/pbc_sig-0.0.8.tar.gz |
-| pdal | https://github.com/PDAL/PDAL/tarball/0.8.8 |
+| -pdal- | https://github.com/PDAL/PDAL/tarball/0.8.8 |
 | pdnsd | http://members.home.nl/p.a.rombouts/pdnsd/releases/pdnsd-1.2.9a-par.tar.gz |
 | -pdsh- | http://downloads.sourceforge.net/project/pdsh/pdsh/pdsh-2.26/pdsh-2.26.tar.bz2 |
 | -pgpool- | moved homepage to http://www.pgpool.net/ http://www.pgpool.net/download.php?f=pgpool-II-3.0.7.tar.gz |
-| pgtap | http://pgfoundry.org/frs/download.php/3183/pgtap-0.90.0.tar.bz2 |
-| phyml | http://phyml.googlecode.com/files/phyml-20120412.tar.gz |
-| picocom | http://picocom.googlecode.com/files/picocom-1.7.tar.gz |
+| -pgtap- | http://pgfoundry.org/frs/download.php/3183/pgtap-0.90.0.tar.bz2 |
+| -phyml- | http://phyml.googlecode.com/files/phyml-20120412.tar.gz |
+| -picocom- | http://picocom.googlecode.com/files/picocom-1.7.tar.gz |
 | -pig- | http://mirror.olnevhost.net/pub/apache/pig/pig-0.10.0/pig-0.10.0.tar.gz |
-| pincaster | http://download.pureftpd.org/pincaster/releases/pincaster-0.6.tar.bz2 |
+| -pincaster- | http://download.pureftpd.org/pincaster/releases/pincaster-0.6.tar.bz2 |
 | -pixman- | http://cairographics.org/releases/pixman-0.26.0.tar.gz |
 | -plowshare- | http://plowshare.googlecode.com/files/plowshare-snapshot-git20120520.tar.gz |
 | plt-racket | https://github.com/plt/racket/tarball/v5.2.1 |
 | plustache | https://github.com/mrtazz/plustache/tarball/v0.2.1 |
 | -pngcrush- | http://downloads.sourceforge.net/project/pmt/pngcrush/1.7.28/pngcrush-1.7.28.tar.bz2 |
-| pngrewrite | http://entropymine.com/jason/pngrewrite/pngrewrite-1.4.0.zip |
+| -pngrewrite- | http://entropymine.com/jason/pngrewrite/pngrewrite-1.4.0.zip |
 | -poco- | http://downloads.sourceforge.net/project/poco/sources/poco-1.4.3/poco-1.4.3p1-all.tar.bz2 |
 | polyml | currently v5.3. v5.5 has build issue related to libffi? http://downloads.sourceforge.net/project/polyml/polyml/5.5/polyml.5.5.tar.gz |
 | portmidi | http://downloads.sourceforge.net/project/portmedia/portmidi/217/portmidi-src-217.zip |
@@ -374,7 +374,7 @@ When a formula on this list has been updated, its name should be marked by strik
 | -pypy- | https://bitbucket.org/pypy/pypy/get/release-1.8.tar.bz2 |
 | -pyside- | http://www.pyside.org/files/pyside-qt4.8+1.1.1.tar.bz2 |
 | -qca- | http://delta.affinix.com/download/qca/2.0/qca-2.0.3.tar.bz2 |
-| qcachegrind | why isn't this kcachegrind? |
+| -qcachegrind- | why isn't this kcachegrind? |
 | -qdbm- | new home @ http://fallabs.com/qdbm & http://fallabs.com/qdbm/qdbm-1.8.78.tar.gz |
 | -qemu- | maybe http://wiki.qemu.org/download/qemu-1.1.0-rc3.tar.bz2 but it changes every 2weeks approx |
 | -qhull- | http://www.qhull.org/download/qhull-2012.1-src.tgz |
@@ -393,7 +393,7 @@ When a formula on this list has been updated, its name should be marked by strik
 | -regina-rexx- | http://downloads.sourceforge.net/project/regina-rexx/regina-rexx/3.6/Regina-REXX-3.6.tar.gz |
 | -renameutils- | http://download.savannah.gnu.org/releases/renameutils/renameutils-0.12.0.tar.gz |
 | -repo- | http://git-repo.googlecode.com/files/repo-1.16 |
-| rfcmarkup | http://tools.ietf.org/tools/rfcmarkup/rfcmarkup-1.101.tgz |
+| -rfcmarkup- | http://tools.ietf.org/tools/rfcmarkup/rfcmarkup-1.101.tgz |
 | -riemann- | http://aphyr.com/riemann/riemann-0.1.1.tar.bz2 |
 | ripmime | http://www.pldaniels.com/ripmime/ripmime-1.4.0.10.tar.gz |
 | -rrdtool- | http://oss.oetiker.ch/rrdtool/pub/rrdtool-1.4.7.tar.gz |
@@ -421,7 +421,7 @@ When a formula on this list has been updated, its name should be marked by strik
 | -sdl_mixer- | http://www.libsdl.org/projects/SDL_mixer/release/SDL_mixer-1.2.12.tar.gz |
 | -sdl_net- | http://www.libsdl.org/projects/SDL_net/release/SDL_net-1.2.8.tar.gz |
 | -sdl_ttf- | http://www.libsdl.org/projects/SDL_ttf/release/SDL_ttf-2.0.11.tar.gz |
-| sedna | http://www.modis.ispras.ru/FTPContent/sedna/current/sedna-3.5.161-src-darwin.tar.gz |
+| -sedna- | http://www.modis.ispras.ru/FTPContent/sedna/current/sedna-3.5.161-src-darwin.tar.gz |
 | -selenium-server- | http://selenium.googlecode.com/files/selenium-server-standalone-2.22.0.jar |
 | ser2net | http://downloads.sourceforge.net/project/ser2net/ser2net/ser2net-2.8-rc2.tar.gz |
 | shapelib | http://download.osgeo.org/shapelib/shapelib-1.3.0.tar.gz |
@@ -438,7 +438,7 @@ When a formula on this list has been updated, its name should be marked by strik
 | -skytools- | http://pgfoundry.org/frs/download.php/3294/skytools-3.0.3.tar.gz |
 | -snappy- | http://snappy.googlecode.com/files/snappy-1.0.5.tar.gz |
 | -snobol4- | ftp://ftp.ultimate.com/snobol/snobol4-1.4.1.tar.gz |
-| socat | http://www.dest-unreach.org/socat/download/socat-1.7.2.1.tar.gz |
+| -socat- | http://www.dest-unreach.org/socat/download/socat-1.7.2.1.tar.gz |
 | -sound-touch- | http://www.surina.net/soundtouch/soundtouch-1.6.0.tar.gz |
 | -source-highlight- | http://ftp.gnu.org/gnu/src-highlite/source-highlight-3.1.6.tar.gz |
 | spin | http://spinroot.com/spin/Src/spin621.tar.gz |
