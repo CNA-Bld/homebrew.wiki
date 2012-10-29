@@ -12,6 +12,7 @@ This is all that really matters:
 * Add aliases
 * Ensure it is not a dupe of anything that comes with OS X
 * Ensure it is not a dupe of anything that can be installed with "gem":http://en.wikipedia.org/wiki/RubyGems, "cpan":http://en.wikipedia.org/wiki/Cpan or "pip":http://wiki.github.com/mxcl/homebrew/cpan-ruby-gems-and-python-disttools.
+* Ensure the name is not in Ruby's stdlib (Try @Formula.factory('readline')@ in the @brew irb@ shell)
 * Ensure that any dependencies are accurate
 
 You should test the build process.  But you're really pressed for time, just get it in there and let someone else test the build.
@@ -30,7 +31,7 @@ Choose a name that's the colloquial (most common) name for the project. For exam
 
 Add other names as aliases with the @aka@ class function. Ensure the name referenced on the homepage is one of these, as it may be different and have underscores and hyphens and so on.
 
-We don't allow versions in formula names (e.g. @python3.rb@). This is sometimes frustrating, but we're trying to solve this properly. 
+We don't allow versions in formula names (e.g. @bash4.rb@). This is sometimes frustrating, but we're trying to solve this properly. (@python3.rb@ is the only exception, because it's basically a "new" language and installs no conflicting executables.)
 
 For now, if someone submits a formula like this, we'll leave them in their own tree.
 
