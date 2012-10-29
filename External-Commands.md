@@ -147,23 +147,6 @@ These commands have been contributed by Homebrew users but are not included in t
 ### brew-services
 >Simple support to start formulas using launchctl, has out of the box support for any formula which defines `startup_plist` (e.g. mysql, postgres, redis u.v.m.): [https://gist.github.com/766293](https://gist.github.com/766293)
 
-### brew tap
-
-> Homebrew not enough? Want to add own formulae from your github repository? brew tap brings multi-repository support. Aims to make it easy to access and install formulae that are not in the master repository without having to switch branches.
-
-Use `brew-tap` to access your repository of customized formulae by doing the following:
-
-  1. List available taps with `brew ls-taps`
-  1. Add external repositories via `brew tap <owner>/<repo>`, e.g. `brew tap homebrew/dupes`.
-  2. Install stuff from external repositories via `brew install <formula> [options]` or, for cases where Homebrew already has a formula, `brew install <owner>/<repo>/<formula> [options]`.
-
-Add your own `brew tap` repository:
-
-  1. Fork [Homebrew-alt](https://github.com/adamv/homebrew-alt), as `brew tap` uses the fork network of that repository to seed the list of available external repositories.
-  2. If you want to start from scratch, clean out the master branch of your Homebrew-alt fork by `git reset --hard aa06758` followed by a `git push -f origin master`.
-  3. Commit your customized formulae to the Homebrew-alt fork---organize however you want. Currently, the only rules are that formula files must end in `.rb` and that any file ending in `.rb` must be a valid formula (no odd ruby scripts floating around).
-
-
 ### brew-whatchanged
 >Show a summary of changes since the last time you `brew update`d: [https://gist.github.com/1242881](https://gist.github.com/1242881)
 
