@@ -1,9 +1,9 @@
 Using Homebrew without the CLT
 ===============================
 
-AKA Xcode-wo/CLT, noclt, xwoclt.
+also known as: Xcode-only, no-CLT or NCLT.
 
-Homebrew can be used with just Xcode—and without the CLT—provided it is installed to `/usr/local`. This is experimental, but it works pretty good.
+Homebrew can be used with just Xcode only. Without the CLT ("Command Line Tools for Xcode). This is experimental, but it works pretty good.
 
 Follows are tips for making life easier:
 
