@@ -31,6 +31,8 @@ You can be added as a collaborator to Homebrew organization taps and aid the pro
   * _This is a collection of Homebrew recipes that makes it easier get GNU Radio and friends running on OS X._
 * besport/ocaml: [[https://github.com/besport/homebrew-ocaml]]
   * A tap for Ocaml libraries, though with caveats, it requires you install its customized ocaml formula. Perhaps a template for more work.
+* samueljohn/python [[https://github.com/samueljohn/homebrew-python]]
+  * A few Python formulae that do not build well with `pip` alone. Currently only python 2.x.
 
 ## Interesting Branches
 * sceaga/tiger: [[https://github.com/sceaga/homebrew/commits/tiger]]
