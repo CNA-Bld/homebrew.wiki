@@ -1,4 +1,4 @@
-On a fresh OS X installation there are three empty directories:
+On a fresh OS X installation there are three empty directories for add-ons available to all users:
 
 <pre>
 /Library/Ruby
@@ -6,17 +6,44 @@ On a fresh OS X installation there are three empty directories:
 /Library/Perl
 </pre>
 
-When you @gem install@, @easy_install@ or @cpan -i@ stuff gets installed to these directories in a nicely segregated fashion similar to Homebrew.
+Since OS X Lion, you need @sudo@ to install to these like so: @sudo gem install@, @sudo easy_install@ or @sudo cpan -i@.
 
-These directories start empty — **you are meant to fill them with your stuff and not worry about it**.
-
-On fresh OS X installing to these three directories *doesn't* require sudo. __Please note that since Lion these directories are no longer staff-group writable. As yet we are not sure what to suggest as an alternative. One option is a @chgrp -R@, but do so with caution. Another option is to use an access control list: @chmod +a 'user:YOUR_NAME_HERE allow add_subdirectory,add_file,delete_child,directory_inherit' /Library/Python/2.7/site-packages@, for example, will let you add packages to Python 2.7 as yourself. That is probably safer than changing the group ownership of the directory.__
+An option to avoid @sudo@ is to use an access control list: @chmod +a 'user:YOUR_NAME_HERE allow add_subdirectory,add_file,delete_child,directory_inherit' /Library/Python/2.7/site-packages@, for example, will let you add packages to Python 2.7 as yourself. That is probably safer than changing the group ownership of the directory.
 
 h3. So why was I using sudo?
 
 Habit maybe?
 
 One reason is executables go in @/usr/local/bin@. Usually this isn't a writable location. But if you installed Homebrew as we recommend, @/usr/local@ will be writable without sudo. So now you are good to install the development tools you need without risking a sudo.
+
+
+h2. Python packages (eggs) without sudo
+
+Rather than changing the rights on /Library/Python, we recommend the following options:
+
+h3. With a brewed Python - you don't need sudo
+
+Note, @easy_install@ is deprecated. We install @pip@ (or @pip3@ for python3) along with python/3.
+
+We set up distutils such that @pip install@ will always put modules in @$(brew --prefix)/lib/pythonX.Y/site-packages@ and scripts in @$(brew --prefix)/share/python@. Therefore, you won't need @sudo@. 
+
+Do @brew info python@ or @brew info python3@ for precise information about the paths. Note, a brewed Python still searches for modules in @/Library/Python/X.Y/site-packages@ and also in @~/Library/Python/X.Y/lib/python/site-packages@. 
+
+h3. With system's Python
+
+__This is only recommended if you **don't** use a brewed Python.__
+
+On OS X, any "Python version X.Y also searches in":http://docs.python.org/2/install/index.html#inst-alt-install-user @~/Library/Python/X.Y/lib/python/site-packages@ for modules. That dir might not yet exist, but you can create it: @mkdir -p ~/Library/Python/2.7/site-packages@
+
+To teach easy_install to install there, "create a @~/.pydistutils.cfg@ file with the following content":http://peak.telecommunity.com/DevCenter/EasyInstall#mac-os-x-user-installation
+
+<pre><code>[install]
+install_lib = ~/Library/Python/$py_version_short/site-packages</code></pre>
+
+h3. Using virtualenv - works with brewed and system's Python
+
+"Virtualenv":http://www.virtualenv.org/en/latest/ ships @pip@ and creates isolated Python environments with separate site-packages, therefore you won't need @sudo@.
+
 
 h2. Rubygems without sudo
 
@@ -38,7 +65,7 @@ Just install everything into the Homebrew prefix like this:
 
 @echo "export GEM_HOME='$(brew --prefix)'" >> ~/.bashrc@
 
-h2. It doesn't work! I get some "permissions" error when I try to install stuff!
+h3. It doesn't work! I get some "permissions" error when I try to install stuff!
 
 __Note, maybe you shouldn't do this on Lion, since Apple have decided it is not a good default.__
 
