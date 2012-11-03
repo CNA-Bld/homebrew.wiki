@@ -33,6 +33,8 @@ You can be added as a collaborator to Homebrew organization taps and aid the pro
   * A tap for Ocaml libraries, though with caveats, it requires you install its customized ocaml formula. Perhaps a template for more work.
 * samueljohn/python [[https://github.com/samueljohn/homebrew-python]]
   * A few Python formulae that do not build well with `pip` alone. Currently only python 2.x.
+* nolith/embedded [[https://github.com/nolith/homebrew-embedded]]
+  * Flashing tools for embedded devices and olsrd for mesh network routing.
 
 ## Interesting Branches
 * sceaga/tiger: [[https://github.com/sceaga/homebrew/commits/tiger]]
