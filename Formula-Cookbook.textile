@@ -150,7 +150,7 @@ class Foo < Formula
 end
 </code></pre>
 
-Sometimes Python package names "don't match the way that the dependency should be checked":https://github.com/mxcl/homebrew/issues/11078. For instance, `PyYAML` installs the package but it should be checked with `python -c " import yaml"`:
+Sometimes Python or Ruby package names "don't match the way that the dependency should be checked":https://github.com/mxcl/homebrew/issues/11078. For instance, Python's `PyYAML` installs the package but its existence is checked with @python -c " import yaml"@:
 
 <pre><code>
 class Foo < Formula
