@@ -187,12 +187,12 @@ When a formula on this list has been updated, its name should be marked by strik
 | -jansson- | http://www.digip.org/jansson/releases/jansson-2.3.1.tar.bz2 |
 | -jemalloc- | http://www.canonware.com/download/jemalloc/jemalloc-3.0.0.tar.bz2 |
 | -jenkins- | http://mirrors.jenkins-ci.org/war/1.465/jenkins.war |
-| jsdoc-toolkit | http://jsdoc-toolkit.googlecode.com/files/jsdoc_toolkit-2.4.0.zip |
+| -jsdoc-toolkit- | http://jsdoc-toolkit.googlecode.com/files/jsdoc_toolkit-2.4.0.zip |
 | json_spirit | http://www.codeproject.com/KB/recipes/JSON_Spirit/json_spirit_v4_05.zip |
 | -kelbt- | http://www.complang.org/kelbt/kelbt-0.15.tar.gz |
 | -kiwi- | remove, dead |
 | -konoha- | http://code.google.com/p/konoha/downloads/detail?name=konoha-1.0.0-952.tar.gz |
-| ktoblzcheck | http://downloads.sourceforge.net/project/ktoblzcheck/ktoblzcheck-1.39.tar.gz |
+| -ktoblzcheck- | http://downloads.sourceforge.net/project/ktoblzcheck/ktoblzcheck-1.39.tar.gz |
 | kumofs | https://github.com/downloads/etolabo/kumofs/kumofs-0.4.13.tar.gz |
 | lablgtk | New home http://lablgtk.forge.ocamlcore.org/ |
 | -lame- | formula says --enable-nasm, but no `depends_on 'nasm'` |
@@ -265,12 +265,12 @@ When a formula on this list has been updated, its name should be marked by strik
 | lmutil | http://www.globes.com/products/utilities/v11.10.1/lmutil_universal_mac10.tar.gz |
 | log4cplus | http://sourceforge.net/projects/log4cplus/files/log4cplus-stable/1.0.4/log4cplus-1.0.4.1-rc2.tar.bz2 |
 | log4cpp | http://downloads.sourceforge.net/project/log4cpp/log4cpp-1.1.x%20%28new%29/log4cpp-1.1/log4cpp-1.1rc1.tar.gz |
-| log4shib | move url to http://shibboleth.net/downloads/log4shib/1.0.4/log4shib-1.0.4.tar.gz |
+| -log4shib- | move url to http://shibboleth.net/downloads/log4shib/1.0.4/log4shib-1.0.4.tar.gz |
 | logtalk | http://logtalk.org/files/lgt2440.tar.bz2 |
 | loudmouth | 404. Probably move homepage to mcabber's site. DL still works. |
 | lout | move to http://savannah.nongnu.org/projects/lout & up to http://download.savannah.gnu.org/releases/lout/lout-3.39.tar.gz |
 | lpc21isp | http://sourceforge.net/projects/lpc21isp/files/lpc21isp/1.83/lpc21isp_183.tar.gz |
-| lrzip | http://ck.kolivas.org/apps/lrzip/lrzip-0.612.tar.bz2 |
+| -lrzip- | http://ck.kolivas.org/apps/lrzip/lrzip-0.612.tar.bz2 |
 | lua | http://www.lua.org/ftp/lua-5.2.0.tar.gz |
 | -luajit- | http://luajit.org/download/LuaJIT-2.0.0-beta10.tar.gz |
 | lysp | http://www.piumarta.com/software/lysp/lysp-1.1.tar.gz |
@@ -284,7 +284,7 @@ When a formula on this list has been updated, its name should be marked by strik
 | -maxima- | http://sourceforge.net/projects/maxima/files/Maxima-source/5.27.0-source/maxima-5.27.0.tar.gz |
 | -mcl- | http://micans.org/mcl/src/mcl-12-135.tar.gz |
 | mdf2iso | remove is deprecated in favor of iat, see the mdf2iso homepage |
-| mdxplayer | https://github.com/BouKiCHi/mdxplayer/tarball/aa55d9d3128f06aac4a15d5cefc083bd7b66d814 v20120115 |
+| -mdxplayer- | https://github.com/BouKiCHi/mdxplayer/tarball/aa55d9d3128f06aac4a15d5cefc083bd7b66d814 v20120115 |
 | -meld- | http://ftp.gnome.org/pub/GNOME/sources/meld/1.6/meld-1.6.0.tar.xz |
 | -mesalib- | ftp://ftp.freedesktop.org/pub/mesa/8.0.3/MesaLib-8.0.3.tar.bz2 |
 | -metaproxy- | http://ftp.indexdata.dk/pub/metaproxy/metaproxy-1.3.36.tar.gz |
@@ -314,7 +314,7 @@ When a formula on this list has been updated, its name should be marked by strik
 | neko | http://nekovm.org/_media/neko-1.8.2.tar.gz |
 | -neo4j- | https://github.com/neo4j/community/tarball/1.7.1 |
 | net-nuclear | is a 404 game, dead, replaced by Total Fucking Psychopath at same homepage |
-| netpbm | suggest stable, not this newer super-stable: http://sourceforge.net/projects/netpbm/files/super_stable/10.35.84/netpbm-10.35.84.tgz |
+| -netpbm- | suggest stable, not this newer super-stable: http://sourceforge.net/projects/netpbm/files/super_stable/10.35.84/netpbm-10.35.84.tgz |
 | -netsed- | update md5. uses unversioned taball that has a newer hash. |
 | nickle | http://www.nickle.org/release/nickle-2.75.tar.gz |
 | -notmuch- | http://notmuchmail.org/releases/notmuch-0.13.tar.gz |
@@ -325,7 +325,7 @@ When a formula on this list has been updated, its name should be marked by strik
 | -offline-imap- | https://github.com/downloads/spaetz/offlineimap/offlineimap-v6.5.4.tar.gz |
 | -oggz- | http://downloads.xiph.org/releases/liboggz/liboggz-1.1.1.tar.gz |
 | -omega- | is a game |
-| oorexx | http://sourceforge.net/projects/oorexx/files/oorexx/4.1.0/ooRexx-4.1.0-source.tar.gz/download |
+| oorexx | http://sourceforge.net/projects/oorexx/files/oorexx/4.1.0/ooRexx-4.1.0-source.tar.gz |
 | open-babel | http://sourceforge.net/projects/openbabel/files/openbabel/2.3.1/openbabel-2.3.1.tar.gz |
 | -open-mesh- | http://www.openmesh.org/fileadmin/openmesh-files/2.1.1/OpenMesh-2.1.1.tar.bz2 |
 | -open-vcdiff- | http://open-vcdiff.googlecode.com/files/open-vcdiff-0.8.3.tar.gz |
@@ -343,7 +343,7 @@ When a formula on this list has been updated, its name should be marked by strik
 | -pax-construct- | http://repo1.maven.org/maven2/org/ops4j/pax/construct/scripts/1.5/scripts-1.5.zip |
 | pbc-sig | http://crypto.stanford.edu/pbc/sig/files/pbc_sig-0.0.8.tar.gz |
 | -pdal- | https://github.com/PDAL/PDAL/tarball/0.8.8 |
-| pdnsd | http://members.home.nl/p.a.rombouts/pdnsd/releases/pdnsd-1.2.9a-par.tar.gz |
+| -pdnsd- | http://members.home.nl/p.a.rombouts/pdnsd/releases/pdnsd-1.2.9a-par.tar.gz |
 | -pdsh- | http://downloads.sourceforge.net/project/pdsh/pdsh/pdsh-2.26/pdsh-2.26.tar.bz2 |
 | -pgpool- | moved homepage to http://www.pgpool.net/ http://www.pgpool.net/download.php?f=pgpool-II-3.0.7.tar.gz |
 | -pgtap- | http://pgfoundry.org/frs/download.php/3183/pgtap-0.90.0.tar.bz2 |
@@ -475,18 +475,18 @@ When a formula on this list has been updated, its name should be marked by strik
 | -treeline- | http://downloads.sourceforge.net/project/treeline/1.4.1/treeline-1.4.1.tar.gz |
 | -tth- | same url, new version 4.03, md5 51ce66dadc451e6c868496ef6071c42f |
 | uim | http://uim.googlecode.com/files/uim-1.8.1.tar.bz2 |
-| unafold | links are dead, use http://mfold.rna.albany.edu/ and http://mfold.rna.albany.edu/cgi-bin/UNAFold-download.cgi?unafold-3.8.tar.bz2 |
+| -unafold- | links are dead, use http://mfold.rna.albany.edu/ and http://mfold.rna.albany.edu/cgi-bin/UNAFold-download.cgi?unafold-3.8.tar.bz2 |
 | -unbound- | http://www.unbound.net/downloads/unbound-1.4.17.tar.gz |
 | -ungif- | 4.2.0 is an upgrade but it breaks 2:3 formula that use it. |
 | unison | http://www.seas.upenn.edu/~bcpierce/unison/download/releases/unison-2.40.65/unison-2.40.65.tar.gz |
 | -unrar- | www.rarlab.com/rar/unrarsrc-4.2.3.tar.gz |
 | uptimed | http://podgorny.cz/uptimed/releases/uptimed-0.3.17.tar.bz2 |
-| uriparser | http://downloads.sourceforge.net/project/uriparser/Sources/0.7.7/uriparser-0.7.7.tar.gz |
-| urweb | http://impredicative.com/ur/urweb-20120519.tgz |
+| -uriparser- | http://downloads.sourceforge.net/project/uriparser/Sources/0.7.7/uriparser-0.7.7.tar.gz |
+| -urweb- | http://impredicative.com/ur/urweb-20120519.tgz |
 | -uwsgi- | http://projects.unbit.it/downloads/uwsgi-1.2.3.tar.gz |
 | -vala- | vala-0.17.x is unstable.  Skip the odd numbered versions. |
 | -velvet- | http://www.ebi.ac.uk/~zerbino/velvet/velvet_1.2.06.tgz |
-| vips | http://www.vips.ecs.soton.ac.uk/supported/current/vips-7.28.5.tar.gz |
+| -vips- | http://www.vips.ecs.soton.ac.uk/supported/current/vips-7.28.5.tar.gz |
 | -vrpn- | ftp://ftp.cs.unc.edu/pub/packages/GRIP/vrpn/vrpn_07_30.zip |
 | vsftpd | https://security.appspot.com/downloads/vsftpd-3.0.0.tar.gz |
 | vte | http://ftp.gnome.org/pub/gnome/sources/vte/0.30/vte-0.30.1.tar.bz2 |
@@ -496,14 +496,14 @@ When a formula on this list has been updated, its name should be marked by strik
 | -xml-coreutils- | http://www.lbreyer.com/gpl/xml-coreutils-0.8.1.tar.gz |
 | -xmlrpc-c- | http://downloads.sourceforge.net/sourceforge/xmlrpc-c/xmlrpc-c-1.16.41.tgz |
 | -xplanet- | http://sourceforge.net/projects/xplanet/files/xplanet/1.3.0/xplanet-1.3.0.tar.gz |
-| xqilla | http://downloads.sourceforge.net/project/xqilla/xqilla/2.3.0/XQilla-2.3.0.tar.gz |
-| xrootd | http://xrootd.slac.stanford.edu/download/v3.2.1/xrootd-3.2.1.tar.gz |
+| -xqilla- | http://downloads.sourceforge.net/project/xqilla/xqilla/2.3.0/XQilla-2.3.0.tar.gz |
+| -xrootd- | http://xrootd.slac.stanford.edu/download/v3.2.1/xrootd-3.2.1.tar.gz |
 | xspin | mothballed. With spin-6.2.1, use ispin-1.0.7: http://spinroot.com/spin/Src/ispin.tcl |
 | -yaf- | http://tools.netsa.cert.org/releases/yaf-2.2.2.tar.gz |
 | -yaz- | http://ftp.indexdata.dk/pub/yaz/yaz-4.2.33.tar.gz |
 | -yazpp- | http://ftp.indexdata.dk/pub/yazpp/yazpp-1.3.0.tar.gz |
 | -yeti- | https://github.com/mth/yeti/tarball/v0.9.5 |
 | -ykpers- | http://yubikey-personalization.googlecode.com/files/ykpers-1.6.4.tar.gz |
-| zebra | http://ftp.indexdata.dk/pub/zebra/idzebra-2.0.52.tar.gz |
+| -zebra- | http://ftp.indexdata.dk/pub/zebra/idzebra-2.0.52.tar.gz |
 | -zint- | homepage migrate to http://zint.github.com/ |
 | -znc- | http://znc.in/releases/znc-0.206.tar.gz |  |
