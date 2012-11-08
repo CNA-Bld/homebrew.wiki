@@ -88,3 +88,5 @@ Now (after you restart your shell) @cpan@ or @perl -MCPAN -eshell@ etc. will ins
 h3. Avoiding sudo alltogether for Perl
 
 If you don't even want (or can't) use sudo for bootstrapping @local::lib@ just manually install @local::lib@ in ~/perl5 (or wherever you want) and add the relevant path to @PERL5LIB@ before the .bashrc eval incantation.
+
+Another alternative is to use @perlbrew@ to install a separate copy of Perl in your home directory, or wherever you like.
