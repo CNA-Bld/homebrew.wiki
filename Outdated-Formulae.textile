@@ -166,7 +166,7 @@ When a formula on this list has been updated, its name should be marked by strik
 | htmlcxx | http://downloads.sourceforge.net/project/htmlcxx/htmlcxx/0.85/htmlcxx-0.85.tar.gz |
 | htpdate | http://www.clevervest.com/htp/archive/c/htpdate-1.0.4.tar.bz2 |
 | httpry | http://dumpsterventures.com/jason/httpry/httpry-0.1.7.tar.gz |
-| hydra | http://www.thc.org/releases/hydra-7.3.tar.gz |
+| -hydra- | -http://www.thc.org/releases/hydra-7.3.tar.gz- |
 | icalbuddy | http://hasseg.org/icalBuddy/1.8.2/icalBuddy-v1.8.2.zip |
 | ice | http://www.zeroc.com/download/Ice/3.4/Ice-3.4.2.tar.gz |
 | -icu4c- | http://download.icu-project.org/files/icu4c/49.1.1/icu4c-49_1_1-src.tgz (test for api breakage, 6 APR 2012) |
