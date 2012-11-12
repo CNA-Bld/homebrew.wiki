@@ -22,7 +22,7 @@ Provided you haven't put anything else in Homebrew’s prefix (@brew --prefix@),
 
 h2. Where does stuff get downloaded?
 
-<pre>`brew --cache`</pre>
+<pre>brew --cache</pre>
 
 Which is usually: @/Library/Caches/Homebrew@
 
