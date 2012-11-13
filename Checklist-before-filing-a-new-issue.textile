@@ -1,3 +1,0 @@
-This page [[has been moved|Bug Fixing Checklist]].
-
-If you were referred here after a failed installation, you need to @brew update@.
