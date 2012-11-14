@@ -236,7 +236,7 @@ If you haven’t forked Homebrew yet, [[go to the repo and hit the fork button|h
 If you have already forked Homebrew on Github, then you can manually push (just make sure you have been pulling from the mxcl/homebrew master):
 
 <pre><code>
-git push git@github.com:myname/homebrew.git
+git push git@github.com:myname/homebrew.git <what-you-called-your-branch>
 </code></pre>
 
 Now, simply tell a Homebrew collaborator about your formula so it can be merged!
