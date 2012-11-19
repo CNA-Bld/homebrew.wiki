@@ -10,6 +10,9 @@ brew versions python3
 ...
 brew switch python3 3.2.2
 ```
+
+### Installing directly from pull-requests
+
 You can browse pull requests https://github.com/mxcl/homebrew/pulls
 and install through the direct link. For example Python 3.3.0 pull request https://github.com/mxcl/homebrew/pull/15199
 
