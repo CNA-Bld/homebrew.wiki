@@ -8,7 +8,7 @@ to get it not to have a 404 when I ran
 
 Then it failed. Here's the log output:
 
-`==> Downloading http://downloads.mysql.com/archives/mysql-5.5/mysql-5.5.27.tar.g
+==> Downloading http://downloads.mysql.com/archives/mysql-5.5/mysql-5.5.27.tar.g
 File already downloaded and cached to /Users/macbookpro/Library/Caches/Homebrew
 ==> Downloading patches
 ==> Patching
@@ -60,4 +60,4 @@ Please report this bug: https://github.com/mxcl/homebrew/wiki/new-issue
 
 Also try:
   `brew doctor` to check your setup for common problems.
-  `brew missing` to check installed packages for missing deps.`
+  `brew missing` to check installed packages for missing deps.
