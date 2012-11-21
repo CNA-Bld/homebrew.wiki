@@ -36,8 +36,8 @@ We’ll fix the bug; if you ticket it. In the following instructions replace *fo
 3. Create a new [gist](https://gist.github.com), and add (in the same gist!) the following:
   * The output from
 ```sh
-HOMEBREW_MAKE_JOBS=1 VERBOSE=1 brew install foo
-```
+HOMEBREW_MAKE_JOBS=1 brew install foo
+````
   * The largest numbered log in `~/Library/Logs/Homebrew/foo`, for example: `03.make`;
   * The output from `brew doctor`;
 4. Link to the gist in your ticket. Be sure to post the `http:` link from the browser bar and not the `git:` link.
