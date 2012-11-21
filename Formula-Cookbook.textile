@@ -400,7 +400,15 @@ To use a specific commit from a git repository, specify head with the <code>:tag
 
 <pre><code>
 class Foo < Formula
-  head 'https://github.com/some/package.git.', :tag => '090930930295adslfknsdfsdaffnasd13'
+  head 'https://github.com/some/package.git', :tag => '090930930295adslfknsdfsdaffnasd13'
+end
+</code></pre>
+
+To use a specific branch from a git repository, specify head with the <code>:branch</code> option, like so:
+
+<pre><code>
+class Foo < Formula
+  head 'https://github.com/some/package.git', :branch => 'develop'
 end
 </code></pre>
 
