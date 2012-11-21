@@ -331,6 +331,17 @@ def patches
 end
 </code></pre>
 
+<pre><code>
+def patches
+  # fixes multiple problems
+  [
+    "http://gist.github.com/623/my-1.patch/raw/",
+    "http://gist.github.com/623/my-2.patch/raw/",
+    "http://gist.github.com/623/my-3.patch/raw/"
+  ]
+end
+</code></pre>
+
 Patches can be @gzipped@...or not. If the patches are not p1, return a Hash:
 
 <pre><code>
