@@ -35,7 +35,7 @@ We’ll fix the bug; if you ticket it. In the following instructions replace *fo
 2. Title it “Foo failed to build on 10.x”, where 10.x is your version of MacOS;
 3. Paste the output from brew. *PLEASE* put the output in a triple-backtick-block, like so:
 ```
-```sh
+```
 Build output goes here!
 ````
 ```
