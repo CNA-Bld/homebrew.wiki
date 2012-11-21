@@ -322,7 +322,7 @@ Patches to make the software’s build system respect Homebrew’s installation 
 
 *Always, always, always justify a patch with a comment!* Otherwise, nobody will know when it is safe to remove the patch, or safe to leave it in when updating the formula. The comment should include a link to the relevant upstream issue(s).
 
-Return an array or string from your re-implemented patches function:
+Return a string or array from your re-implemented patches function:
 
 <pre><code>
 def patches
