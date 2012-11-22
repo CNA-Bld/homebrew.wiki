@@ -167,11 +167,8 @@ mxcl was too concerned with the beer theme and didn't consider that the project 
 
 h2. What does _keg-only_ mean?
 
-It means the formula is installed only into the Cellar, it is not linked into @/usr/local@ like a normal package. This means most tools will not find it. We don't do this for stupid reasons; these are packages that can harm your existing system.
+It means the formula is installed only into the Cellar, it is not linked into @/usr/local@. This means most tools will not find it. We don't do this for stupid reasons. You can link the formula in still if you need to with @brew link@.
 
-If you need to access the files in a keg-only formula you can access the contents via either the @/usr/local/opt/formula-name@ symlink or you can use the @brew --prefix formula-name@ command.
-
-If you think you really need to link a keg-only formula, you can use @brew link@.  But be warned, bad things may happen.
 
 h2. How can I specify different configure arguments for a formula?
 
