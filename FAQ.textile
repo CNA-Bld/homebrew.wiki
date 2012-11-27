@@ -175,12 +175,3 @@ It means the formula is installed only into the Cellar, it is not linked into @/
 h2. How can I specify different configure arguments for a formula?
 
 `brew edit foo` and edit the formula. Currently there is no other way to do this, but we'll design something like that into brew2.
-
-h2. Issues with Mountain Lion linking and paths?
-
-To fix linking issue open all permissions on the /usr/local folder. U can do this with
-  open /usr
-  Command+I and change the permission and click to apply to all enclosing folders
-To fix the paths
-  sudo vim /ect/paths and put /usr/local/bin first
- 
