@@ -407,19 +407,13 @@ end
 
 Homebrew understands <code>git</code>, <code>svn</code>, and <code>hg</code> URLs, and has a way to specify <code>cvs</code> repositories as a URL as well. You can test whether the @HEAD@ is being built with <code>build.head?</code>.
 
-To use a specific commit from a git repository, specify head with the <code>:tag</code> option, like so:
+To use a specific commit, tag, or branch from a repository, specify head with the @:revision@, @:tag@, or @:branch@ option, like so:
 
 <pre><code>
 class Foo < Formula
-  head 'https://github.com/some/package.git', :tag => '090930930295adslfknsdfsdaffnasd13'
-end
-</code></pre>
-
-To use a specific branch from a git repository, specify head with the <code>:branch</code> option, like so:
-
-<pre><code>
-class Foo < Formula
-  head 'https://github.com/some/package.git', :branch => 'develop'
+  head 'https://github.com/some/package.git', :revision => '090930930295adslfknsdfsdaffnasd13'
+                                         # or :branch => 'develop'
+                                         # or :tag => '1_0_release'
 end
 </code></pre>
 
