@@ -1,10 +1,11 @@
 <big><big>
 PLEASE,<br>
 PLEASE,<br>
-PLEASE `brew doctor` *BEFORE CREATING A TICKET*! 
+PLEASE `brew doctor` *BEFORE CREATING A TICKET*!</big></big>
 
-Thank you!
-</big></big>
+<big><big>If you create a ticket please paste your `brew doctor` and `brew --config` output into a [Gist](https://gist.github.com) with your ticket.</big></big>
+
+<big><big>Thank you!</big></big>
 
 ## 1) Check for Common Issues
 * `brew update` — then try again.
