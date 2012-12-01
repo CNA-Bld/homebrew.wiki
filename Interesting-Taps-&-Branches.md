@@ -37,10 +37,6 @@ You can be added as a collaborator to Homebrew organization taps and aid the pro
   * Flashing tools for embedded devices and olsrd for mesh network routing.
 
 ## Interesting Branches
-* sceaga/tiger: [[https://github.com/sceaga/homebrew/commits/tiger]]
-   * Provides some support for OS X 10.4
-* sceaga/powerpc: [[https://github.com/sceaga/homebrew/commits/powerpc]]
-   * Provides some support for PPC
 * codebutler: [[https://github.com/codebutler/homebrew/commits/master]]
    * Preliminary support for GTK+ using the Quartz (native OS X) back-end
 * rgabo: [[https://github.com/rgabo/homebrew/commits/master]]
