@@ -95,12 +95,15 @@ We want to achieve that the Python bindings are installed into the Cellar for th
     ENV['PYTHONPATH'] = temp_site_packages
     
     args = [
+      "--no-user-cfg",
+      "--verbose",
       "install",
       "--force",
-      "--verbose",
       "--single-version-externally-managed",
       "--install-scripts=#{prefix}/share/python",
       "--install-lib=#{temp_site_packages}",
+      "--install-data=#{share}",
+      "--install-headers=#{include}",
       "--record=installed-files.txt"
     ]
 
@@ -115,10 +118,11 @@ We want to achieve that the Python bindings are installed into the Cellar for th
 ```
 
 Explanation:
+  - `--no-user-cfg` ignore `~/.pydistutils.cfg` that can set another prefix etc.
+  - `--verbose` get better debug info's if `brew install -v` is called.
   - `--single-version-externally-managed` avoids the hard-coded egg-paths which allows us to move the module around.
   - `--record` is needed if we also provide the above option.
-  - `--force` don't stop even if that module is already somewhere in the `PYTHONPATH`.
-  - `--verbose` get better debug info's if `brew install -v` is called.
+  - `--force` overwrite existing files.
   - `--install-scripts` for scripts.
   - `--install-lib=#{temp_site_packages}` for pure python modules and compiled shared libs.
   - `-s` to disable the user site-packages that may possibly conflict with our module.
