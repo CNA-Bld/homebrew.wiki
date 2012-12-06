@@ -6,7 +6,7 @@ On a fresh OS X installation there are three empty directories for add-ons avail
 /Library/Perl
 </pre>
 
-Since OS X Lion, you need @sudo@ to install to these like so: @sudo gem install@, @sudo easy_install@ or @sudo cpan -i@.
+Starting with OS X Lion (10.7), you need @sudo@ to install to these like so: @sudo gem install@, @sudo easy_install@ or @sudo cpan -i@.
 
 An option to avoid @sudo@ is to use an access control list: @chmod +a 'user:YOUR_NAME_HERE allow add_subdirectory,add_file,delete_child,directory_inherit' /Library/Python/2.7/site-packages@, for example, will let you add packages to Python 2.7 as yourself. That is probably safer than changing the group ownership of the directory.
 
@@ -19,13 +19,15 @@ One reason is executables go in @/usr/local/bin@. Usually this isn't a writable 
 
 h2. Python packages (eggs) without sudo
 
+__For general information, read [[Homebrew and Python]].__
+
 Rather than changing the rights on /Library/Python, we recommend the following options:
 
 h3. With a brewed Python - you don't need sudo
 
-Note, @easy_install@ is deprecated. We install @pip@ (or @pip3@ for python3) along with python/3.
+Note, @easy_install@ is deprecated. We install @pip@ (or @pip3@ for python3) along with python/python3.
 
-We set up distutils such that @pip install@ will always put modules in @$(brew --prefix)/lib/pythonX.Y/site-packages@ and scripts in @$(brew --prefix)/share/python@. Therefore, you won't need @sudo@. 
+We set up distutils such that @pip install@ will always put modules in @$(brew --prefix)/lib/pythonX.Y/site-packages@ and scripts in @$(brew --prefix)/share/python@. Therefore, you won't need @sudo@! 
 
 Do @brew info python@ or @brew info python3@ for precise information about the paths. Note, a brewed Python still searches for modules in @/Library/Python/X.Y/site-packages@ and also in @~/Library/Python/X.Y/lib/python/site-packages@. 
 
@@ -35,7 +37,7 @@ __This is only recommended if you **don't** use a brewed Python.__
 
 On OS X, any "Python version X.Y also searches in @~/Library/Python/X.Y/lib/python/site-packages@ for modules":http://docs.python.org/2/install/index.html#inst-alt-install-user. That dir might not yet exist, but you can create it: @mkdir -p ~/Library/Python/2.7/lib/python/site-packages@
 
-To teach easy_install to install there, "create a @~/.pydistutils.cfg@ file with the following content:
+To teach @easy_install@ to install there, "create a @~/.pydistutils.cfg@ file with the following content:
 
 <pre><code>[install]
 install_lib = ~/Library/Python/$py_version_short/lib/python/site-packages</code></pre>
