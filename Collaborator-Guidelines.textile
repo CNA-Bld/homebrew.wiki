@@ -11,7 +11,7 @@ This is all that really matters:
 * Ensure the name is correct. This cannot be changed later, so it must be right the first time!
 * Add aliases
 * Ensure it is not a dupe of anything that comes with OS X
-* Ensure it is not a dupe of anything that can be installed with "gem":http://en.wikipedia.org/wiki/RubyGems, "cpan":http://en.wikipedia.org/wiki/Cpan or "pip":http://wiki.github.com/mxcl/homebrew/cpan-ruby-gems-and-python-disttools.
+* Ensure it is not a dupe of anything that can be installed with "gem":http://en.wikipedia.org/wiki/RubyGems, "cpan":http://en.wikipedia.org/wiki/Cpan or "pip":https://crate.io.
 * Ensure the name is not in Ruby's stdlib (Try @Formula.factory('readline')@ in the @brew irb@ shell)
 * Ensure that any dependencies are accurate
 
