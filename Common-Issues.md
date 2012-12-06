@@ -87,3 +87,4 @@ Homebrew formulae use whatever `python` is in your `PATH`.
 ## Python: `Fatal Python error: PyThreadState_Get: no current thread`
 
 This happens for `pygtk` and/or `pygobject` and related modules, for the same reason as described above.
+To solve this, follow the steps above.
