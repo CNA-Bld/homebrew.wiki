@@ -261,7 +261,7 @@ When a formula on this list has been updated, its name should be marked by strik
 | -links- | http://links.twibright.com/download/links-2.6.tar.bz2 |
 | -liquidbase- | https://github.com/downloads/liquibase/liquibase/liquibase-2.0.5-bin.tar.gz |
 | litmus | http://www.webdav.org/neon/litmus/litmus-0.13.tar.gz |
-| llvm | cf. https://github.com/mxcl/homebrew/issues/12441 |
+| -llvm- | cf. https://github.com/mxcl/homebrew/issues/12441 |
 | lmutil | http://www.globes.com/products/utilities/v11.10.1/lmutil_universal_mac10.tar.gz |
 | log4cplus | http://sourceforge.net/projects/log4cplus/files/log4cplus-stable/1.0.4/log4cplus-1.0.4.1-rc2.tar.bz2 |
 | log4cpp | http://downloads.sourceforge.net/project/log4cpp/log4cpp-1.1.x%20%28new%29/log4cpp-1.1/log4cpp-1.1rc1.tar.gz |
