@@ -1,8 +1,23 @@
 ## Overview
 
-Homebrew provides a formula for Python 2.7.x. This is somewhat counter to the "no system duplicates" policy, but Leopard comes with 2.5.x, Snow Leopard comes with 2.6.x, and it is useful to be able to get the latest Python 2 in an easy way.
+[Python](http://python.org) is a powerful interpreted language.
+
+Homebrew is designed to work - or should work - with any [CPython](http://stackoverflow.com/questions/2324208/is-there-any-difference-between-cpython-and-python), in particular with OS X system's python, but also provides formulae to brew a more up-to-date Python 2.7.x. However, if you choose to use another Python than these two alternatives (system vs. brewed python), the Homebrew team cannot support you with issues.
+
+
+## Python 2.x or Python 3.x
+
+Homebrew provides a formula for Python 2.7.x and one for Python 3.x. They don't conflict, so you can install them both. The executable `python` will always point to the 2.x and `python3` to the 3.x version.
+[But which version should I use?](http://wiki.python.org/moin/Python2orPython3)
+
+## Homebrew provided Python bindings
+
+Some formulae provide python bindings. Sometimes a `--with-python` (or similar) option has to be set. Check with `brew options <formula>`.
+As the time of writing (Dec. 2012), almost all bindings are installed for Python 2.x only. There is an [issue](https://github.com/mxcl/homebrew/issues/16439) to discuss this topic.
 
 ## Issues
+
+* [[Common Issues]]
 
 Assuming a standard Homebrew install, the Prefix will be `/usr/local` and the Cellar will be `/usr/local/Cellar`.
 
