@@ -37,7 +37,7 @@ __This is only recommended if you **don't** use a brewed Python.__
 
 On OS X, any "Python version X.Y also searches in @~/Library/Python/X.Y/lib/python/site-packages@ for modules":http://docs.python.org/2/install/index.html#inst-alt-install-user. That dir might not yet exist, but you can create it: @mkdir -p ~/Library/Python/2.7/lib/python/site-packages@
 
-To teach @easy_install@ to install there, "create a @~/.pydistutils.cfg@ file with the following content:
+To teach @easy_install@ and @pip@ to install there, either use the `--user` switch or create a @~/.pydistutils.cfg@ file with the following content:
 
 <pre><code>[install]
 install_lib = ~/Library/Python/$py_version_short/lib/python/site-packages</code></pre>
