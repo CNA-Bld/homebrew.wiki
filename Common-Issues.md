@@ -1,11 +1,11 @@
 This is a list of commonly encountered problems, known issues, and their solutions.
 
 
-## `bad interpreter: /usr/bin/ruby^M: no such file or directory`
+## Ruby `bad interpreter: /usr/bin/ruby^M: no such file or directory`
 
 You cloned with git, and your git configuration is set to use Windows line endings. Don't do that.
 
-## `bad interpreter: /usr/bin/ruby`
+## Ruby `bad interpreter: /usr/bin/ruby`
 
 You don't have a `/usr/bin/ruby` or it is not executable. It's not recommended to let this persist, you'd be surprised how many .apps, tools and scripts expect your OS X provided files and directories to be *unmodified* since OS X was installed.
 
@@ -84,3 +84,6 @@ To solve this, you should remove the problematic formulae with those python bind
 You can basically use any Python (2.x) for the bindings homebrew provides, but you can't mix.
 Homebrew formulae use whatever `python` is in your `PATH`.
 
+## Python: `Fatal Python error: PyThreadState_Get: no current thread`
+
+This happens for `pygtk` and/or `pygobject` and related modules, for the same reason as described above.
