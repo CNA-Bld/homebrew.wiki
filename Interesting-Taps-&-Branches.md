@@ -17,7 +17,7 @@ A Tap is homebrew-speak for a git repository containing formulae. Homebrew has t
 * homebrew/apache: [[https://github.com/Homebrew/homebrew-apache]]
   * A tap for Apache modules, extending OS X's built-in Apache. These brews may require unconventional additional setup, as explained in their caveats.
 
-`brew search` looks in dupes, versions, games, science and php as well as the formula in [mxcl/master](https://github.com/mxcl/homebrew). So don't worry about missing stuff. We will add other taps to the search as they become well maintained and popular.
+`brew search` looks in dupes, versions, games, science, php and as well in [mxcl/master](https://github.com/mxcl/homebrew). So don't worry about missing stuff. We will add other taps to the search as they become well maintained and popular.
 
 If you make a new tap, add it below or here if your tap is important and well maintained.
 
