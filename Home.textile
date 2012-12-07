@@ -3,7 +3,7 @@ Homebrew installs the stuff you need that Apple didn’t.
 * [[Install Homebrew|Installation]]
 * [[FAQ]]
 * [[Tips n' Tricks]]
-* [[Gems, Eggs and Perl Modules]].
+* [[Gems, Eggs and Perl Modules]] and [[Homebrew and Python]]
 
 Please note: Homebrew is not 1.0 yet. Generally it works well, but when it doesn't we'd hope you report the bug. If it's still broken at 1.0 you have our permission to throw a strop and make a big fuss.
 
