@@ -41,7 +41,7 @@ Build output goes here!
 ````
 ```
 4. Create a new [gist](https://gist.github.com), and add (in the same gist!) the following:
-  * The largest numbered log in `~/Library/Logs/Homebrew/foo`, for example: `03.make`;
+  * The contents of the largest numbered log in `~/Library/Logs/Homebrew/foo`, for example: `03.make`;
   * The output from `brew doctor`;
 5. Link to the gist in your ticket. Be sure to post the `http:` link from the browser bar and not the `git:` link.
 
