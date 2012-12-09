@@ -48,3 +48,6 @@ You can be added as a collaborator to Homebrew organization taps and aid the pro
    * Experimental Linux version
 * rmyers/homebrew: [[https://github.com/rmyers/homebrew]]
    * Experimental Solaris version
+* mistydemeo/tigerbrew: [[https://github.com/mistydemeo/tigerbrew]]
+   * Experimental Tiger PowerPC version
+
