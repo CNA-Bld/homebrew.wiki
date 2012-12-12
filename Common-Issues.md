@@ -75,10 +75,10 @@ A `Segmentation fault: 11` is in 95% due to a different Python executable used f
 To solve this, you should remove the problematic formulae with those python bindings and all of it's dependencies.
 
   - `brew rm $(brew deps <problematic_formula>)`
-  - `brew rm <problematic_formula>
+  - `brew rm <problematic_formula>`
   - Also check the `$(brew --prefix)/lib/python2.7/site-packages` directory and delete all remains of the corresponding python modules if they were not cleanly removed by the previous steps.
   - Check that `which python` points to the python you want. Perhaps now is the time to `brew install python`.
-  - Then reinstall `brew install <problematic_formula>
+  - Then reinstall `brew install <problematic_formula>`
   - Now start `python` and try to `import` the module installed by the <problematic_formula>
 
 You can basically use any Python (2.x) for the bindings homebrew provides, but you can't mix.
