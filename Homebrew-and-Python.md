@@ -65,9 +65,11 @@ If you have a brewed python, then the bindings are installed for that one. But b
 Our policy is that these should be installed via `pip install <x>`. To discover, you can use `pip search`, the new http://crate.io or http://pypi.python.org/pypi.
 Note, system Python does not provide `pip` but you can `easy_install pip` to fix that.
 
-Only for brewed Python, modules installed by `pip` or with `python setup.py`, will be put into the before-mentioned `$(brew --prefix)/lib/pythonX.Y/site-packages` directory, too. 
+For a brewed Python, modules installed by `pip` or with `python setup.py`, will be put into the before-mentioned `$(brew --prefix)/lib/pythonX.Y/site-packages` directory, too. 
 
-Further, pip (or more precisely distutils) knows which compiler flags to set in order to build bindings for software installed in Homebrew (Find the includes, the libs, the compiler and so forth).
+Further, pip (or more precisely distutils) knows which compiler flags to set in order to build bindings for software installed in Homebrew (Find the includes, the libs, the compiler and so forth). In contrast to that, system's Python does not know about the the correct flags, so you may need to
+
+`CFLAGS=-I$(brew --prefix)/include LDFLAGS=-L$(brew --prefix)/lib pip install <package>`.
 
 ## Virtualenv
 
