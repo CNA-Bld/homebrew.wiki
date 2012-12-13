@@ -101,7 +101,7 @@ We want to achieve that the Python bindings are installed into the Cellar for th
       "--verbose",
       "install",
       "--force",
-      "--single-version-externally-managed",
+      "--single-version-externally-managed",  # if setup.py complains about this arg, remove it
       "--install-scripts=#{bin}",
       "--install-lib=#{temp_site_packages}",
       "--install-data=#{share}",
