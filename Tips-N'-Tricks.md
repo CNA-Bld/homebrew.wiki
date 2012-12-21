@@ -116,6 +116,11 @@ $ gem install ronn # or c-programs
 
 This imports the brew environment into your existing shell, gem will pick up the environment variables and be able to build. As a bonus brew's automatically determined optimization flags are set.
 
+### Install a formula's dependencies without installing the formula itself
+
+```
+brew install `brew deps foo`
+```
 
 ### brew irb
 
