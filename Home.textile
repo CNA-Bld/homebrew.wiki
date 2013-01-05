@@ -27,8 +27,6 @@ In long:
 * [[Formula Cookbook]]
 * [[Acceptable Formula]]
 
-If you are chomping at the bit to help out [[these formula|outdated formulae]] are outdated.
-
 h2. Community Forums
 
 * "@machomebrew":http://twitter.com/machomebrew
