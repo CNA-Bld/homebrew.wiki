@@ -409,6 +409,7 @@ When a formula on this list has been updated, its name should be marked by strik
 | -sam2p- | http://sam2p.googlecode.com/files/sam2p-0.49.1.tar.gz |
 | saxon | http://downloads.sourceforge.net/project/saxon/Saxon-HE/9.4/SaxonHE9-4-0-3J.zip |
 | -sbcl- | is now at v1.0.57, has bottle I guess… |
+| scala | is now at version 2.10.0
 | scantailor | stable: http://downloads.sourceforge.net/project/scantailor/scantailor/0.9.11.1/scantailor-0.9.11.1.tar.gz |
 | -scantailor- | devel: ttp://downloads.sourceforge.net/project/scantailor/scantailor-devel/enhanced/scantailor-enhanced-20120503.tar.gz |
 | -scm-manager- | http://maven.scm-manager.org/nexus/content/repositories/releases/sonia/scm/clients/scm-cli-client/1.15/scm-cli-client-1.15-jar-with-dependencies.jar |
