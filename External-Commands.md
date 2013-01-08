@@ -121,6 +121,18 @@ These commands have been contributed by Homebrew users but are not included in t
 
 >*NOTE:* They are largely untested, and as always, be careful about running untested code on your machine.
 
+### brew-cask
+
+>Install .app and other "Drag to install" packages from Homebrew.
+>
+> https://github.com/phinze/homebrew-cask
+>
+> Install using:
+> ```shell
+> $ brew tap phinze/homebrew-cask
+> $ brew install brew-cask
+> ```
+
 ### brew-desc
 >Get short descriptions for Homebrew formulas or search formulas by description: [https://github.com/telemachus/brew-desc](https://github.com/telemachus/brew-desc)
 
