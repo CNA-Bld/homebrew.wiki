@@ -147,7 +147,6 @@ Use @brew log foo@ to find out!
 
 Sometimes formula are moved to specialized repositories. These are the likely candidates:
 
-https://github.com/adamv/homebrew-alt
 https://github.com/Homebrew/homebrew-dupes
 https://github.com/Homebrew/homebrew-versions
 https://github.com/Homebrew/homebrew-games
