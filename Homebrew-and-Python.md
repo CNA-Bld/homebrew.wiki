@@ -101,12 +101,10 @@ We want to achieve that the Python bindings are installed into the Cellar for th
       "--verbose",
       "install",
       "--force",
-      "--single-version-externally-managed",  # if setup.py complains about this arg, remove it
       "--install-scripts=#{bin}",
       "--install-lib=#{temp_site_packages}",
       "--install-data=#{share}",
       "--install-headers=#{include}",
-      "--record=installed-files.txt"
     ]
 
     system "python", "-s", "setup.py", *args
@@ -119,14 +117,16 @@ We want to achieve that the Python bindings are installed into the Cellar for th
  
 ```
 
+**NOTE: just setting the `--prefix` and/or `--root` does not work because of a bug in distutils when we also define a distutils.cfg which already specifies the more precise `--install-lib` and `--install-scripts`.**
+
 Explanation:
   - `--no-user-cfg` ignore `~/.pydistutils.cfg` that can set another prefix etc.
   - `--verbose` get better debug info's if `brew install -v` is called.
-  - `--single-version-externally-managed` avoids the hard-coded egg-paths which allows us to move the module around.
-  - `--record` is needed if we also provide the above option.
   - `--force` overwrite existing files.
   - `--install-scripts` for scripts.
   - `--install-lib=#{temp_site_packages}` for pure python modules and compiled shared libs.
+  - `--install-data` for things that should end up in HOMEBREW_PREFIX/share
+  - `--install-headers` for C header files (if any.)
   - `-s` to disable the user site-packages that may possibly conflict with our module.
 
 ### If the formula used cmake
