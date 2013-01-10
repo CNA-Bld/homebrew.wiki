@@ -159,9 +159,6 @@ These commands have been contributed by Homebrew users but are not included in t
 ### brew-services
 >Simple support to start formulas using launchctl, has out of the box support for any formula which defines `startup_plist` (e.g. mysql, postgres, redis u.v.m.): [https://gist.github.com/766293](https://gist.github.com/766293)
 
-### brew-whatchanged
->Show a summary of changes since the last time you `brew update`d: [https://gist.github.com/1242881](https://gist.github.com/1242881)
-
 ## SEE ALSO
 Homebrew Wiki: <http://wiki.github.com/mxcl/homebrew/>
 
