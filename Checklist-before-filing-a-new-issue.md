@@ -1,3 +1,4 @@
+```
 mkdir /usr/local/Cellar/glib/2.30.2/share/glib-2.0/gettext/po
 Making install in docs
 Making install in reference
@@ -164,3 +165,4 @@ PKG_CONFIG_PATH: /usr/local/Cellar/libffi/3.0.10/lib/pkgconfig
 
 Error: Failed executing: make install 
 If `brew doctor' does not help diagnose the issue, please report the bug:
+```
