@@ -58,7 +58,7 @@ echo $PYTHONPATH
 Some formulae provide python bindings. Sometimes a `--with-python` (or similar) option has to be passed to `brew install` in order to build the python bindings. Check with `brew options <formula>`.  
 If you have a brewed python, then the bindings are installed for that one. But basically homebrew just uses the first `python` (and `python-config`) in your `PATH`. Check that by `which python`.
 
-**Warning**, Python may crash (see [[Common Issues]]) if you `import <module>` in a different python interpreter than the executable that was used during the `brew install <formula_with_python_bindings>`. Therefore, if you decide to switch between a brewed and system python, then (re-)install all formulae that provide python bindings (such as `pyside`, `wxwidgets`, `pygtk`, `pygobject`, `opencv`, `vtk` to name just a few). 
+**Warning**, Python may crash (see [[Common Issues]]) if you `import <module>` in a different python interpreter than the executable that was used during the `brew install <formula_with_python_bindings>`. Therefore, if you decide to switch between a brewed and system python, then (re-)install all formulae that provide python bindings (such as `pyside`, `wxwidgets`, `pygtk`, `pygobject`, `opencv`, `vtk`, `boost` to name just a few). 
 
 ## Other - non-homebrew - Python bindings
 
