@@ -106,8 +106,7 @@ $ http_proxy=http://<user>:<password>@<proxyhost>:<proxyport>  brew install foo
 $ http_proxy=http://<proxyhost>:<proxyport>  sudo -E brew install foo
 ```
 
-
-### Installing stuff without the Xcode-CLT
+## Installing stuff without the Xcode-CLT
 
 ```bash
 $ brew sh          # or: eval $(brew --env)
@@ -116,13 +115,13 @@ $ gem install ronn # or c-programs
 
 This imports the brew environment into your existing shell, gem will pick up the environment variables and be able to build. As a bonus brew's automatically determined optimization flags are set.
 
-### Install a formula's dependencies without installing the formula itself
+## Install a formula's dependencies without installing the formula itself
 
 ```
 brew install `brew deps foo`
 ```
 
-### brew irb
+## brew irb
 
 ```bash
 $ brew irb
@@ -130,3 +129,11 @@ $ brew irb
  => [:install, :path, :homepage, :downloader, :stable, :bottle, :devel, :head, :active_spec, :buildpath, :ensure_specs_set, :url, :version, :specs, :mirrors, :installed?, :explicitly_requested?, :linked_keg, :installed_prefix, :prefix, :rack, :bin, :doc, :include, :info, :lib, :libexec, :man, :man1, :man2, :man3, :man4, :man5, :man6, :man7, :man8, :sbin, :share, :etc, :var, :plist_name, :plist_path, :download_strategy, :cached_download, :caveats, :options, :patches, :keg_only?, :fails_with?, :skip_clean?, :brew, :std_cmake_args, :deps, :external_deps, :recursive_deps, :system, :fetch, :verify_download_integrity, :fails_with_llvm, :fails_with_llvm?, :std_cmake_parameters, :mkdir, :mktemp] 
 1.8.7 :002 >
 ```
+
+## Hiding the beer can emoji when finishing a build
+
+```bash
+export HOMEBREW_NO_EMOJI=1
+```
+
+This sets the HOMEBREW_NO_EMOJI environment variable, causing homebrew to hide all emoji.
