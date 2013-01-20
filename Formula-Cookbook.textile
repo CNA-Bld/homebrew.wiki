@@ -513,22 +513,30 @@ prefix.install Dir['*']
 
 h3. Variables for directory locations
 
-| Name | Default | E.g. |
-| name | [formula name] | foo |
+| Variable | Default Value | E.g. |
+| #{name} | [formula name] | foo |
+| #{version} | [formula version] | 0.1 |
 | HOMEBREW_PREFIX | /usr/local ||
-| prefix | #{HOMEBREW_PREFIX}/Cellar/#{name}/#{version} | /usr/local/Cellar/foo/0.1 |
-| bin | #{prefix}/bin | /usr/local/Cellar/foo/0.1/bin |
-| doc | #{prefix}/share/doc/foo | /usr/local/Cellar/foo/0.1/share/doc/foo |
-| include | #{prefix}/include | /usr/local/Cellar/foo/0.1/include |
-| info | #{prefix}/share/info | /usr/local/Cellar/foo/0.1/share/info |
-| lib | #{prefix}/lib | /usr/local/Cellar/foo/0.1/lib |
-| libexec | #{prefix}/libexec | /usr/local/Cellar/foo/0.1/libexec |
-| man | #{prefix}/share/man | /usr/local/Cellar/foo/0.1/share/man |
-| man[1-8] | #{prefix}/share/man/man[1-8] | /usr/local/Cellar/foo/0.1/share/man/man[1-8] |
-| sbin | #{prefix}/sbin | /usr/localCellar/foo/0.1/sbin |
-| share | #{prefix}/share |/usr/local/Cellar/foo/0.1/share |
-| etc | #{HOMEBREW_PREFIX}/etc | /usr/local/etc |
-| var | #{HOMEBREW_PREFIX}/var | /usr/local/var |
+| #{prefix} | #{HOMEBREW_PREFIX}/Cellar/#{name}/#{version} | /usr/local/Cellar/foo/0.1 |
+| #{bin} | #{prefix}/bin | /usr/local/Cellar/foo/0.1/bin |
+| #{doc} | #{prefix}/share/doc/foo | /usr/local/Cellar/foo/0.1/share/doc/foo |
+| #{include} | #{prefix}/include | /usr/local/Cellar/foo/0.1/include |
+| #{info} | #{prefix}/share/info | /usr/local/Cellar/foo/0.1/share/info |
+| #{lib} | #{prefix}/lib | /usr/local/Cellar/foo/0.1/lib |
+| #{libexec} | #{prefix}/libexec | /usr/local/Cellar/foo/0.1/libexec |
+| #{man} | #{prefix}/share/man | /usr/local/Cellar/foo/0.1/share/man |
+| #{man1} | #{prefix}/share/man/man1 | /usr/local/Cellar/foo/0.1/share/man/man1 |
+| #{man2} | #{prefix}/share/man/man2 | /usr/local/Cellar/foo/0.1/share/man/man2 |
+| #{man3} | #{prefix}/share/man/man3 | /usr/local/Cellar/foo/0.1/share/man/man3 |
+| #{man4} | #{prefix}/share/man/man4 | /usr/local/Cellar/foo/0.1/share/man/man4 |
+| #{man5} | #{prefix}/share/man/man5 | /usr/local/Cellar/foo/0.1/share/man/man5 |
+| #{man6} | #{prefix}/share/man/man6 | /usr/local/Cellar/foo/0.1/share/man/man6 |
+| #{man7} | #{prefix}/share/man/man7 | /usr/local/Cellar/foo/0.1/share/man/man7 |
+| #{man8} | #{prefix}/share/man/man8 | /usr/local/Cellar/foo/0.1/share/man/man8 |
+| #{sbin} | #{prefix}/sbin | /usr/localCellar/foo/0.1/sbin |
+| #{share} | #{prefix}/share |/usr/local/Cellar/foo/0.1/share |
+| #{etc} | #{HOMEBREW_PREFIX}/etc | /usr/local/etc |
+| #{var} | #{HOMEBREW_PREFIX}/var | /usr/local/var |
 
 These can be used, for instance, in code such as
 
