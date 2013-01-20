@@ -38,6 +38,8 @@ You can be added as a collaborator to Homebrew organization taps and aid the pro
   * A few Python formulae that do not build well with `pip` alone. Currently only python 2.x.
 * nolith/embedded [[https://github.com/nolith/homebrew-embedded]]
   * Flashing tools for embedded devices and olsrd for mesh network routing.
+* anarchivist/forensics [[https://github.com/anarchivist/homebrew-forensics]]
+  * Digital forensics-related formulae; mostly head-only, binary-only, or unstable.
 
 ## Interesting Branches
 * codebutler: [[https://github.com/codebutler/homebrew/commits/master]]
