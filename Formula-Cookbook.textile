@@ -31,7 +31,7 @@ Make sure you search thoroughly (all aliases!) We don’t want you to waste your
 
 h3. Will we merge your formula?
 
-Probably.  But we have rules to keep the quality and goals of Homebrew intact: Please read [[Acceptable Formulas]].
+Probably.  But we have rules to keep the quality and goals of Homebrew intact: Please read [[Acceptable Formulae]].
 
 h3. Some Quick Examples Before You Get Started
 
