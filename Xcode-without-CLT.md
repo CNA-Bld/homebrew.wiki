@@ -3,7 +3,7 @@ Using Homebrew without the CLT
 
 also known as: Xcode-only, no-CLT or NCLT.
 
-Homebrew can be used with just Xcode only. Without the CLT ("Command Line Tools for Xcode). This is experimental, but it works pretty good.
+Homebrew can be used with just Xcode only. Without the CLT ("Command Line Tools for Xcode). This is experimental, but it works pretty well.
 
 You can open a sub-shell with the environment set up, such that `cc`, `make`, `otool` etc. are available with `brew sh`.
 
