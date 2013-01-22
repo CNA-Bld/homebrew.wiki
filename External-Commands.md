@@ -134,7 +134,7 @@ These commands have been contributed by Homebrew users but are not included in t
 > ```
 
 ### brew-desc
->Get short descriptions for Homebrew formulas or search formulas by description: [https://github.com/telemachus/brew-desc](https://github.com/telemachus/brew-desc)
+>Get short descriptions for Homebrew formulae or search formulae by description: [https://github.com/telemachus/brew-desc](https://github.com/telemachus/brew-desc)
 
 ### brew-gem and brew-pip
 >Install any gem pip package into a self-contained Homebrew cellar location
@@ -157,7 +157,7 @@ These commands have been contributed by Homebrew users but are not included in t
 >Does a rebase on "brew update" instead of a merge: [https://gist.github.com/493669](https://gist.github.com/493669)
 
 ### brew-services
->Simple support to start formulas using launchctl, has out of the box support for any formula which defines `startup_plist` (e.g. mysql, postgres, redis u.v.m.): [https://gist.github.com/766293](https://gist.github.com/766293)
+>Simple support to start formulae using launchctl, has out of the box support for any formula which defines `startup_plist` (e.g. mysql, postgres, redis u.v.m.): [https://gist.github.com/766293](https://gist.github.com/766293)
 
 ## SEE ALSO
 Homebrew Wiki: <http://wiki.github.com/mxcl/homebrew/>
