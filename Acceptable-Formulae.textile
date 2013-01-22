@@ -1,4 +1,4 @@
-Some formulas should not go in "mxcl/master":https://github.com/mxcl/homebrew. But there are additional [[Interesting Taps & Branches]] and anyone can start his/her own!
+Some formulae should not go in "mxcl/master":https://github.com/mxcl/homebrew. But there are additional [[Interesting Taps & Branches]] and anyone can start his/her own!
 
 
 h2. We really don't like dupes in mxcl/master
