@@ -25,7 +25,7 @@ In short:
 In long:
 
 * [[Formula Cookbook]]
-* [[Acceptable Formula]]
+* [[Acceptable Formulae]]
 
 h2. Community Forums
 
