@@ -1,0 +1,1 @@
+Moved to [[Acceptable Formulae]].
