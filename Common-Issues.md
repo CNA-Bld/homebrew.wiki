@@ -70,7 +70,8 @@ $ git clean -f # this will remove untracked files
 
 ## Python: `Segmentation fault: 11` on `import <some_python_module>
 
-A `Segmentation fault: 11` is in 95% due to a different Python executable used for building the software vs. the python you use to import the module. This can even happen when both python executables are the same version (e.g. 2.7.2). The explanation is that Python packages with C-extensions (those that have `.so` files) are compiled against a certain python binary/library that may have been built with a different arch (e.g. Apple's python is still not a pure 64bit). Other things can go wrong, too. Welcome to the dirty underworld of C.
+A `Segmentation fault: 11` is in 95% due to a different Python executable used for building the software vs. the python you use to import the module. Note that e.g. the `boost` bottle is built against system python and should be brewed from source to make it work with a brewed Python.
+This can even happen when both python executables are the same version (e.g. 2.7.2). The explanation is that Python packages with C-extensions (those that have `.so` files) are compiled against a certain python binary/library that may have been built with a different arch (e.g. Apple's python is still not a pure 64bit). Other things can go wrong, too. Welcome to the dirty underworld of C.
 
 To solve this, you should remove the problematic formulae with those python bindings and all of it's dependencies.
 
@@ -86,5 +87,12 @@ Homebrew formulae use whatever `python` is in your `PATH`.
 
 ## Python: `Fatal Python error: PyThreadState_Get: no current thread`
 
-This happens for `pygtk` and/or `pygobject` and related modules, for the same reason as described above.
+```
+Fatal Python error: PyThreadState_Get: no current thread
+Abort trap: 6
+```
+
+This happens for `boost`, `pygtk` and/or `pygobject` and related modules, for the same reason as described above.
+If the `boost` is your problem, please `brew rm boost`, `brew install boost --build-from-source`. This is needed because the boost bottle is built against system python.
+
 To solve this, follow the steps above.
