@@ -113,10 +113,35 @@ h3. Specifying other formulae as dependencies
 <pre>
 class Foo < Formula
   depends_on 'jpeg'
+  depends_on 'gtk+' => :optional
+  depends_on 'readline' => :recommended
+  depends_on 'boost' => 'with-icu'
+  depends_on :x11
 end
 </pre>
 
-Note that you cannot (yet) depend on *specific* versions of a formula, or building with certain options. There is the concept of an optional dependency, but it’s not implemented yet (even though some formulae already sport them).
+A String specifies a formula dependency.
+
+A Symbol specifies a special conditional dependency, such as X11.
+
+A Hash specifies a formula dependency with some additional information. Given a single string key, the value can take several forms:
+* a Symbol (currently one of @:build@, @:optional@, @:recommended@).
+@:build@ tags that dependency as a build-time only dependency, meaning it can be safely ignored when installing from a bottle and when listing missing dependencies using @brew missing@.
+@:optional@ generates an implicit @with-foo@ option for the formula. This means that, given @depends_on 'foo' => :optional@, the user must pass @--with-foo@ in order to enable the dependency. @:recommended@ generates an implicit @without-foo@ option, meaning that the dependency is enabled by default and the user must pass @--without-foo@ to disable this dependency. The default description can be overridden using the normal option syntax:
+
+<pre>
+depends_on 'foo' => :optional # Generated description is "Build with foo support"
+option 'with-foo', 'Compile with foo bindings' # This overrides the generated description
+</pre>
+
+* a String or an Array
+String values are interpreted as options to be passed to the dependency. You can also pass an array of strings, or an array of symbols and strings, in which case the symbols are interpreted as described above, and the strings are passed to the dependency as options.
+
+<pre>
+depends_on 'foo' => 'with-bar'
+depends_on 'foo' => %w{with-bar with-baz}
+depends_on 'foo' => [:optional, 'with-bar']
+</pre>
 
 h3. Double-check for dependencies
 
