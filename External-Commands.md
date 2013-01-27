@@ -134,7 +134,7 @@ These commands have been contributed by Homebrew users but are not included in t
 > ```
 
 ### brew-desc
->Get short descriptions for Homebrew formulae or search formulae by description: [https://github.com/telemachus/brew-desc](https://github.com/telemachus/brew-desc)
+>Get short descriptions for Homebrew formulae or search formulae by description: [https://github.com/telemachus/brew-desc](https://github.com/telemachus/homebrew-desc)
 
 >You can install manually or using `brew tap`:
 > ```shell
