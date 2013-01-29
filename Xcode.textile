@@ -5,8 +5,8 @@ Homebrew supports and recommends the latest Xcode available for your platform:
 | *MacOS Version* | *Supported Xcode Versions* | *Supported CLT[1] Versions* |
 | 10.5 | 3.1.4 | N/A |
 | 10.6.7 | 3.2.6, 4.2 | N/A |
-| 10.7 | 4.5.2 | November-2012 |
-| 10.8 | 4.5.2 | November-2012 |
+| 10.7 | 4.6 | January 2013 |
+| 10.8 | 4.6 | January 2013 |
 
 fn1. You don't need Xcode anymore. We support the Command Line Tools for Xcode package provided by Apple.
 
