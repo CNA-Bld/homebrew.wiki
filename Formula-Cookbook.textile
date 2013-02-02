@@ -11,7 +11,7 @@ h2. Terminology
 | *Cellar*  | All kegs are installed in here       | @/usr/local/Cellar@                 |
 | *Tap*     | An optional collection of Formulae   | @/usr/local/Library/Taps@           |
 
-h2. Homebrew: An Introduction
+h2. An Introduction
 
 Did you see @/usr/local/.git@? Homebrew is built on Git (as long as you did @brew update@ at least once). This means you can just do your work in @/usr/local@ and @merge@ in upstream updates as you go.
 
