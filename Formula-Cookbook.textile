@@ -1,6 +1,8 @@
 h1. Formula Cookbook
 
-Making a formula is easy. Just @brew create URL@ and then @brew install FOO@. If you want mxcl/master to merge your new formula then you should read the rest of this document because we want your formula to be awesome, and the cookbook will tell you how.
+Making a formula is easy. Just @brew create URL@ and then @brew install FOO@. If you want @mxcl/master@ to merge your new formula, read the rest of this document. 
+
+We want your formula to be awesome, and the cookbook will tell you how.
 
 h2. Terminology
 
@@ -11,7 +13,7 @@ h2. Terminology
 
 h2. Homebrew: An Introduction
 
-Did you see @/usr/local/.git@? Homebrew is built on Git (as long as you did @brew update@ at least once). This means you can just do your work in /usr/local and @merge@ in upstream updates as you go.
+Did you see @/usr/local/.git@? Homebrew is built on Git (as long as you did @brew update@ at least once). This means you can just do your work in @/usr/local@ and @merge@ in upstream updates as you go.
 
 Homebrew installs to the @Cellar@, it then symlinks some of the installation into @/usr/local@ so that other programs can see what's going on. We suggest you @ls@ a few of the kegs in your Cellar to see how it is all arranged.
 
@@ -106,7 +108,7 @@ We try to never duplicate libraries and complicated tools. We dupe some common t
 
 We encourage you to maintain your own fork with dupes as you require them.
 
-*Important:* Since the introduction of _superenv_, `brew <notextile>--</notextile>prefix`/bin is NOT on the $PATH during formula installation. If you have dependencies at build time, you must specify them and brew will add them to the $PATH. You can test around this with `<notextile>--</notextile>env=std`.
+*Important:* Since the introduction of _superenv_, `brew <notextile>--</notextile>prefix`/bin is NOT on the @$PATH@ during formula installation. If you have dependencies at build time, you must specify them and brew will add them to the @$PATH@. You can test around this with `<notextile>--</notextile>env=std`.
 
 h3. Specifying other formulae as dependencies
 
@@ -148,6 +150,7 @@ h3. Double-check for dependencies
 When you already have a lot of brews installed, its easy to miss a common dependency like @glib@ or @gettext@.
 
 You can double-check which libraries a binary links to with the <code>otool</code> command:
+
 <pre><code>$ otool -L /usr/local/bin/ldapvi
 /usr/local/bin/ldapvi:
 	/usr/lib/libssl.0.9.8.dylib (compatibility version 0.9.8, current version 0.9.8)
@@ -175,7 +178,7 @@ class Foo < Formula
 end
 </code></pre>
 
-Sometimes Python or Ruby package names "don't match the way that the dependency should be checked":https://github.com/mxcl/homebrew/issues/11078. For instance, Python's `PyYAML` installs the package but its existence is checked with @python -c " import yaml"@:
+Sometimes Python or Ruby package names "don't match the way that the dependency should be checked":https://github.com/mxcl/homebrew/issues/11078. For instance, Python's `PyYAML` installs the package, but its existence is checked with @python -c " import yaml"@:
 
 <pre><code>
 class Foo < Formula
@@ -202,7 +205,7 @@ Some software installs to man instead of @share/man@, so check the output and ad
 
 h3. A Quick Word on Naming
 
-THE NAME IS VERY IMPORTANT!
+*THE NAME IS VERY IMPORTANT!*
 
 Name the formula like the project markets the product. So it’s @pkg-config@, not @pkgconfig@; @sdl_mixer@, not @sdl-mixer@ or @sdlmixer@. 
 
@@ -245,7 +248,7 @@ git commit
 The established standard for Git commit messages is:
 
 * the first line is a commit summary of *50 characters or less*, then
-* two newlines, then
+* two (2) newlines, then
 * explain the commit throughly
 
 This may seem crazy short, but you’ll find that forcing yourself to summarise the commit encourages you to be atomic and concise. If you can’t summarise it in 50-80 characters, you’re probably trying to commit two commits as one. For a more thorough explanation, please read Tim Pope’s excellent blog post, "A Note About Git Commit Messages":http://tbaggery.com/2008/04/19/a-note-about-git-commit-messages.html.
@@ -310,7 +313,7 @@ end
 
 h3. bin.install('foo')
 
-You’ll see stuff like that in other formulae. This installs the file foo into the Formula’s @bin@ directory (`/usr/local/Cellar/pkg/0.1/bin`).
+You’ll see stuff like that in other formulae. This installs the file foo into the Formula’s @bin@ directory (@/usr/local/Cellar/pkg/0.1/bin@).
 
 h3. inreplace
 
@@ -457,7 +460,7 @@ You can test if the 'devel' spec is in use with <code>build.devel?</code>.
 
 h3. Compiler selection
 
-Sometimes a package fails to build when using a certain compiler. Since recent Xcode no longer includes a vanilla GCC compiler, we cannot simply force the use of GCC. Instead, the correct way to declare this is the @fails_with@ DSL method. A properly constructed @fails_with@ block documents the latest compiler build version known to cause compilation to fail, and the cause of the failure. For example:
+Sometimes a package fails to build when using a certain compiler. Since recent XCode no longer includes a vanilla GCC compiler, we cannot simply force the use of GCC. Instead, the correct way to declare this is the @fails_with@ DSL method. A properly constructed @fails_with@ block documents the latest compiler build version known to cause compilation to fail, and the cause of the failure. For example:
 
 <pre><code>
 fails_with :llvm do
@@ -571,11 +574,11 @@ Note that in the context of Homebrew, <code>libexec</code> is reserved for priva
 
 h3. Installation without linking into @/usr/local@ (keg-only)
 
-If you only need a program for a dependency and it does not need to be linked for public use in /usr/local, specify
+If you only need a program for a dependency and it does not need to be linked for public use in @/usr/local@, specify
 
 <code>keg_only "This is my rationale."</code>
 
-in the formula class.
+in the Formula class.
 
 h3. Adding optional steps
 
@@ -630,7 +633,9 @@ end
 
 h3. Binaries fail when trying to do dynamic library loading at runtime
 
-Homebrew aggressively strips symbols from built binaries. In most cases the only effect of this is smaller resulting binaries, but some times stripping can break executables that use dynamic loading at runtime. In this case, your formula can specify that a given binary should not be stripped; see the Python formula for an example. (When stripped, the python executable fails to load .so based modules.)
+Homebrew aggressively strips symbols from built binaries. In most cases, the only result is smaller binaries. But sometimes, stripping can break executables that use dynamic loading at runtime. 
+
+In this case, your formula can specify that a given binary should not be stripped; see the Python formula for an example. (When stripped, the python executable fails to load @.so@ based modules.)
 
 h3. Bad Makefiles
 
@@ -664,10 +669,10 @@ Check out what macports and fink do:
 
 h1. Superenv Notes
 
-superenv is a "super" environment that tries to improve reliability for the general case. But it does make making formula harder.
+@superenv@ is a "super" environment that tries to improve reliability for the general case. But it does make making formula harder.
 
-To not use superenv install with `--env=std`.
+To not use @superenv@, install with @--env=std@.
 
-Superenv removes /usr/local/bin from the PATH as well as all user-PATHs that are not determined to be essential to the build. It does this because other PATHs are full of stuff that breaks builds. We have 15,000 tickets to that testament.
+Superenv removes @/usr/local/bin@ from the @PATH@ (as well as all user-PATHs that are not determined to be essential to the build). It does this because other PATHs are full of stuff that breaks builds. (We have 15,000 tickets as testament!)
 
-Superenv tries to remove bad-flags from the commands passed to clang/gcc. But this may break your build as this stuff is not that well-tested yet. If it does, please report it.
+@superenv@ tries to remove bad-flags from the commands passed to @clang@/@gcc@. But this may break your build as this stuff is not that well-tested yet. If it does, please report it.
