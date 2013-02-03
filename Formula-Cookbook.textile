@@ -631,12 +631,6 @@ class Foobar
 end
 </code></pre>
 
-h3. Binaries fail when trying to do dynamic library loading at runtime
-
-Homebrew aggressively strips symbols from built binaries. In most cases, the only result is smaller binaries. But sometimes, stripping can break executables that use dynamic loading at runtime. 
-
-In this case, your formula can specify that a given binary should not be stripped; see the Python formula for an example. (When stripped, the python executable fails to load @.so@ based modules.)
-
 h3. Bad Makefiles
 
 Not all projects have makefiles that will run in parallel so try to deparallelize:
