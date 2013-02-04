@@ -24,10 +24,6 @@ If you make a new tap, add it below or here if your tap is important and well ma
 You can be added as a collaborator to Homebrew organization taps and aid the project! If you are interested write to our list: homebrew@librelist.com. We want your help!
 
 ## Interesting Taps
-* adamv/alt: [[https://github.com/adamv/homebrew-alt]]
-  * Repository for formulae that are not accepted into core. Does not contain the Homebrew code itself, just formulae.
-  * This is a deprecated tap.
-  * Contains the "duplicates" and "versions" repos that used to be forks of Homebrew itself.
 * larsimmisch/avr: [[https://github.com/larsimmisch/homebrew-avr]]
   * Repository for formulae related to the GNU AVR toolchain (avr-gcc etc. for Arduino hackers).
 * titanous/gnuradio: [[https://github.com/titanous/homebrew-gnuradio]]
