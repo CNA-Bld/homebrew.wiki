@@ -16,6 +16,8 @@ A Tap is homebrew-speak for a git repository containing formulae. Homebrew has t
   * This should be preferred when writing php extension, tool, and app formulae.
 * homebrew/apache: [[https://github.com/Homebrew/homebrew-apache]]
   * A tap for Apache modules, extending OS X's built-in Apache. These brews may require unconventional additional setup, as explained in their caveats.
+* homebrew/headonly: [[https://github.com/Homebrew/homebrew-headonly]]
+  * A tap for brews that don't have stable versions.
 
 `brew search` looks in dupes, versions, games, science, php and as well in [mxcl/master](https://github.com/mxcl/homebrew). So don't worry about missing stuff. We will add other taps to the search as they become well maintained and popular.
 
@@ -48,4 +50,3 @@ You can be added as a collaborator to Homebrew organization taps and aid the pro
    * Experimental Solaris version
 * mistydemeo/tigerbrew: [[https://github.com/mistydemeo/tigerbrew]]
    * Experimental Tiger PowerPC version
-
