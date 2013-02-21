@@ -12,6 +12,7 @@ Upgrade everything with:
 Or upgrade a specific formula with:
 <pre>brew upgrade foo</pre>
 
+<a name="uninstall"></a>
 
 h2. How do I uninstall Homebrew?
 
