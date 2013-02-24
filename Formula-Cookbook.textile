@@ -619,6 +619,13 @@ h3. launchd plist files
 
 Homebrew provides two Formula methods for launchd plist files. @plist_name@ will return @homebrew.mxcl.<formula>@, and @plist_path@ will return, for example, @/usr/local/Cellar/foo/0.1/homebrew.mxcl.foo.plist@.
 
+h2. Style guide
+
+Homebrew tries to maintain a consistent ruby style across all formulae. In case of doubt, please consult existing formulae and do the same.
+
+- The order of methods in a formula should be consistent with other formulae (eg.: @def patches@ goes before @def install@)
+- An empty line is required before the @__END__@ line
+
 h2. Troubleshooting for people writing new formulae
 
 h3. Version detection fails
