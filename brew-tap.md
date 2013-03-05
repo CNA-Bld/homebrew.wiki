@@ -38,10 +38,10 @@ repos and formulas, however, there are a few gotchas to beware of.
 
 + However, when you use `brew tap` on the command line, you can leave out the 'homebrew-' prefix in commands.
 
-  That is, `brew tap username/homebrew-foobar` is functionally equivalent
-  to `brew tap username/foobar` on the command line. The command will automatically
-  add back the 'homebrew-' prefix, so that if you tap `username/foobar`, it will
-  attempt to find `username/homebrew-foobar`.
+  That is, `brew tap username/foobar` is functionally equivalent
+  to `brew tap username/homebrew-foobar` on the command line. The command will automatically
+  add back the 'homebrew-' prefix. You ask to tap `username/foobar`, but `brew`
+  attempts to find `username/homebrew-foobar`.
 
 + The name of the repository (other than the optional 'homebrew-') is
   checked against a regular expression. The details of the regular
