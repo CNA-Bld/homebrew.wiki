@@ -34,13 +34,14 @@ repos and formulas, however, there are a few gotchas to beware of.
 
 `brew tap username/repo` employs some shortcuts and has some limitations.
 
-+ If your repo is named `homebrew-something`, then the `homebrew-` is
-  optionally ignored.
++ On Github, your repository must be named `homebrew-something`. The prefix 'homebrew-' is not optional.
+
++ However, when you use `brew tap` on the command line, you can leave out the 'homebrew-' prefix in commands.
 
   That is, `brew tap username/homebrew-foobar` is functionally equivalent
-  to `brew tap username/foobar`. In the case of a repository with such
-  a name, you can `tap` or `untap` it with or without explicitly adding the
-  `homebrew-` portion of the repository's name.
+  to `brew tap username/foobar` on the command line. The command will automatically
+  add back the 'homebrew-' prefix, so that if you tap `username/foobar`, it will
+  attempt to find `username/homebrew-foobar`.
 
 + The name of the repository (other than the optional 'homebrew-') is
   checked against a regular expression. The details of the regular
@@ -49,7 +50,7 @@ repos and formulas, however, there are a few gotchas to beware of.
 
   In a nutshell, your repository name can only contain letters, numbers and
   the underscore. In particular, you can't use a hypen (again, except for
-  the optional 'homebrew-'). This causes some potentially frustrating `brew
+  the mandatory 'homebrew-'). This causes some potentially frustrating `brew
   tap` errors:
 
         $ brew tap telemachus/foo-bar
