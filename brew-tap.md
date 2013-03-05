@@ -43,7 +43,7 @@ repos and formulas, however, there are a few gotchas to beware of.
   add back the 'homebrew-' prefix. You ask to tap `username/foobar`, but `brew`
   attempts to find `username/homebrew-foobar`.
 
-+ The name of the repository (other than the optional 'homebrew-') is
++ The name of the repository (other than the 'homebrew-' prefix) is
   checked against a regular expression. The details of the regular
   expression don't matter, but what does matter is that it creates some
   limitations on what `brew tap` considers a legal name.
