@@ -1,5 +1,9 @@
 ## Package versions
 
+In order to activate the versions repository, you need to tap it:
+```zsh
+brew tap homebrew/versions
+```
 show and switch
 ```zsh
 brew versions python3
