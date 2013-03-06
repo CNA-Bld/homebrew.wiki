@@ -78,7 +78,7 @@ Virtualenv has a switch to allow "global",i.e. Homebrew's, site-packages to be a
 
 ## How to create a formula with nice Python bindings
 
-Don't use `pip install <x>` in a formula, because it downloads on demand and is basically the same as to grap the archive, unpack and call `python setup.py install`.
+Don't use `pip install <x>` in a formula! If something can be installed with pip, it probably doesn't need to be in Homebrew. (See our [criteria for acceptable formulae](https://github.com/mxcl/homebrew/wiki/Acceptable-Formulae).)
 
 Test the bindings with brewed and with system Python!
 
