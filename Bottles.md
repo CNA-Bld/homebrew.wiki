@@ -1,0 +1,71 @@
+# Bottles
+Bottles are Homebrew's binary packages. They are produced by installing a formula with `brew install --build-bottle foo` and then bottling it with `brew bottle foo`. This outputs the bottle DSL which should be inserted into the formula file.
+
+## Bottle DSL
+Bottles have a DSL which is contained in the `bottle do ... end` block.
+
+A simple (and typical) example:
+```ruby
+bottle do
+  sha1 'd3d13fe6f42416765207503a946db01378131d7b' => :mountain_lion
+  sha1 'cdc48e79de2dee796bb4ba1ad987f6b35ce1c1ee' => :lion
+  sha1 'a19b544c8c645d7daad1d39a070a0eb86dfe9b9c' => :snow_leopard
+end
+```
+
+A full example:
+```ruby
+bottle do
+  root_url 'http://mikemcquaid.com'
+  cellar '/opt/homebrew'
+  revision 4
+  sha1 'd3d13fe6f42416765207503a946db01378131d7b' => :mountain_lion
+  sha1 'cdc48e79de2dee796bb4ba1ad987f6b35ce1c1ee' => :lion
+  sha1 'a19b544c8c645d7daad1d39a070a0eb86dfe9b9c' => :snow_leopard
+  sha1 '583dc9d98604c56983e17d66cfca2076fc56312b' => :snow_leopard_32
+  sha1 '2ef5f57afae319a3e7618d5723059eae568276fa' => :leopard
+end
+```
+
+### `root_url`
+Optionally contains the URL root used to calculate bottle URLs.  
+By default this is omitted and the Homebrew default bottle URL root is used. This may be useful for taps which wish to provide bottles for their formulae or to cater for a non-default `HOMEBREW_CELLAR`.
+
+### `cellar`
+Optionally contains the value of `HOMEBREW_CELLAR` in which the bottles were built.  
+Most compiled software contains references to its compiled location so cannot be simply relocated anywhere on disk. If this value is `:any` this means that the bottle can be safely installed in any Cellar as it did not contain any references to its installation Cellar. This can be omitted if a bottle is compiled (as all default Homebrew ones are) for the default `HOMEBREW_CELLAR` of `/usr/local`
+
+### `revision`
+Optionally contains the revision of the bottle.  
+Sometimes bottles may need be updated without bumping the version of the formula e.g. a new patch was applied. In that case the revision will have a value of 1 or more.
+
+### `sha1`
+Contains the SHA-1 of bottle for a particular version of OS X.
+
+## Formula DSL
+Additionally there is a method available in the formula DSL.
+
+### pour_bottle?
+Optionally returns value evaluated as a boolean to decide whether a bottle should be used for this formula.  
+For example a bottle may break if another formula has been compiled with non-default options so this method could check for that case and return `false`.
+
+## Bottle Usage
+When installing a formula if a bottle is available and usable it will be downloaded and poured automatically. If you wish to disable this you can do it by specifying `--build-from-source` or setting the HOMEBREW_BUILD_FROM_SOURCE environment variable.  
+
+Bottles will not be used if the user requests it (see above), if the formula requests it (with `pour_bottle?`), if any options are specified on installation (bottles are all compiled with default options), if the bottle is not up to date (e.g. lacking a checksum) or the bottle's `cellar` is not `:any` or equal to the current `HOMEBREW_CELLAR`.
+
+### Local Bottle Usage
+Bottles can also be cached locally and installed by path e.g. `brew install /Library/Caches/Homebrew/qt-4.8.4.mountain_lion.bottle.1.tar.gz`.
+
+## Bottle Creation
+Bottles are currently created manually for a few formulae by Homebrew maintainers (mostly @mikemcquaid) using personal or virtual machines. As the result of [our successful Kickstarter](http://www.kickstarter.com/projects/homebrew/brew-test-bot) we will be creating them automatically for all formulae and trying to integrate them more widely into Homebrew.
+
+## Bottle Format
+Bottles are simple gzipped tarballs of compiled binaries. Any metadata is stored in a formula's bottle DSL and in the bottle filename (i.e. MacOS version, revision).
+
+## Planned Improvements
+Most bottle features have been (and planned improvements will be) implemented by @mikemcquaid. Contact him directly with questions or to add to this list.
+
+- Use install_name_tool to try and relocate bottles that don't have their locations hard-coded as strings (e.g. QMake in Qt)
+- Use the hardware from [successful Kickstarter](http://www.kickstarter.com/projects/homebrew/brew-test-bot) to build more bottles
+- Write a basic [Bundler](http://gembundler.com) clone that allows vendoring local bottles
