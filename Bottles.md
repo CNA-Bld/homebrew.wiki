@@ -1,6 +1,20 @@
 # Bottles
 Bottles are Homebrew's binary packages. They are produced by installing a formula with `brew install --build-bottle foo` and then bottling it with `brew bottle foo`. This outputs the bottle DSL which should be inserted into the formula file.
 
+## Bottle Usage
+When installing a formula if a bottle is available and usable it will be downloaded and poured automatically. If you wish to disable this you can do it by specifying `--build-from-source` or setting the HOMEBREW_BUILD_FROM_SOURCE environment variable.  
+
+Bottles will not be used if the user requests it (see above), if the formula requests it (with `pour_bottle?`), if any options are specified on installation (bottles are all compiled with default options), if the bottle is not up to date (e.g. lacking a checksum) or the bottle's `cellar` is not `:any` or equal to the current `HOMEBREW_CELLAR`.
+
+### Local Bottle Usage
+Bottles can also be cached locally and installed by path e.g. `brew install /Library/Caches/Homebrew/qt-4.8.4.mountain_lion.bottle.1.tar.gz`.
+
+## Bottle Creation
+Bottles are currently created manually for a few formulae by Homebrew maintainers (mostly @mikemcquaid) using personal or virtual machines. As the result of [our successful Kickstarter](http://www.kickstarter.com/projects/homebrew/brew-test-bot) we will be creating them automatically for all formulae and trying to integrate them more widely into Homebrew.
+
+## Bottle Format
+Bottles are simple gzipped tarballs of compiled binaries. Any metadata is stored in a formula's bottle DSL and in the bottle filename (i.e. MacOS version, revision).
+
 ## Bottle DSL
 Bottles have a DSL which is contained in the `bottle do ... end` block.
 
@@ -48,20 +62,6 @@ Additionally there is a method available in the formula DSL.
 ### pour_bottle?
 Optionally returns value evaluated as a boolean to decide whether a bottle should be used for this formula.  
 For example a bottle may break if another formula has been compiled with non-default options so this method could check for that case and return `false`.
-
-## Bottle Usage
-When installing a formula if a bottle is available and usable it will be downloaded and poured automatically. If you wish to disable this you can do it by specifying `--build-from-source` or setting the HOMEBREW_BUILD_FROM_SOURCE environment variable.  
-
-Bottles will not be used if the user requests it (see above), if the formula requests it (with `pour_bottle?`), if any options are specified on installation (bottles are all compiled with default options), if the bottle is not up to date (e.g. lacking a checksum) or the bottle's `cellar` is not `:any` or equal to the current `HOMEBREW_CELLAR`.
-
-### Local Bottle Usage
-Bottles can also be cached locally and installed by path e.g. `brew install /Library/Caches/Homebrew/qt-4.8.4.mountain_lion.bottle.1.tar.gz`.
-
-## Bottle Creation
-Bottles are currently created manually for a few formulae by Homebrew maintainers (mostly @mikemcquaid) using personal or virtual machines. As the result of [our successful Kickstarter](http://www.kickstarter.com/projects/homebrew/brew-test-bot) we will be creating them automatically for all formulae and trying to integrate them more widely into Homebrew.
-
-## Bottle Format
-Bottles are simple gzipped tarballs of compiled binaries. Any metadata is stored in a formula's bottle DSL and in the bottle filename (i.e. MacOS version, revision).
 
 ## Planned Improvements
 Most bottle features have been (and planned improvements will be) implemented by @mikemcquaid. Contact him directly with questions or to add to this list.
