@@ -31,7 +31,8 @@ A full example:
 ```ruby
 bottle do
   root_url 'http://mikemcquaid.com'
-  cellar '/opt/homebrew'
+  prefix '/opt/homebrew'
+  cellar '/opt/homebrew/Cellar'
   revision 4
   sha1 'd3d13fe6f42416765207503a946db01378131d7b' => :mountain_lion
   sha1 'cdc48e79de2dee796bb4ba1ad987f6b35ce1c1ee' => :lion
@@ -47,7 +48,11 @@ By default this is omitted and the Homebrew default bottle URL root is used. Thi
 
 ### `cellar`
 Optionally contains the value of `HOMEBREW_CELLAR` in which the bottles were built.  
-Most compiled software contains references to its compiled location so cannot be simply relocated anywhere on disk. If this value is `:any` this means that the bottle can be safely installed in any Cellar as it did not contain any references to its installation Cellar. This can be omitted if a bottle is compiled (as all default Homebrew ones are) for the default `HOMEBREW_CELLAR` of `/usr/local`
+Most compiled software contains references to its compiled location so cannot be simply relocated anywhere on disk. If this value is `:any` this means that the bottle can be safely installed in any Cellar as it did not contain any references to its installation Cellar. This can be omitted if a bottle is compiled (as all default Homebrew ones are) for the default `HOMEBREW_CELLAR` of `/usr/local/Cellar`
+
+### `prefix`
+Optionally contains the value of `HOMEBREW_PREFIX` in which the bottles were built.  
+See description of `cellar`. When `cellar` is `:any` prefix should be omitted.
 
 ### `revision`
 Optionally contains the revision of the bottle.  
@@ -66,6 +71,5 @@ For example a bottle may break if another formula has been compiled with non-def
 ## Planned Improvements
 Most bottle features have been (and planned improvements will be) implemented by @mikemcquaid. Contact him directly with questions or to add to this list.
 
-- Use install_name_tool to try and relocate bottles that don't have their locations hard-coded as strings (e.g. QMake in Qt)
 - Use the hardware from [successful Kickstarter](http://www.kickstarter.com/projects/homebrew/brew-test-bot) to build more bottles
 - Write a basic [Bundler](http://gembundler.com) clone that allows vendoring local bottles
