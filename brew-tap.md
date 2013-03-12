@@ -34,27 +34,32 @@ repos and formulas, however, there are a few gotchas to beware of.
 
 `brew tap username/repo` employs some shortcuts and has some limitations.
 
-+ On Github, your repository must be named `homebrew-something`. The prefix 'homebrew-' is not optional.
++ On Github, your repository can be named `homebrew-something`. The prefix 'homebrew-' is now optional. 
+  (In previous versions of `brew tap`, the name *had to be* 'homebrew-something', but this is changed as
+  of [this commit](https://github.com/mxcl/homebrew/commit/d72901f92b7385d44d8c980976db6a4336572e7e).
+  Update `brew` if your version of `brew tap` still requires the prefix.)
 
-+ However, when you use `brew tap` on the command line, you can leave out the 'homebrew-' prefix in commands.
++ When you use `brew tap` on the command line, you can leave out the 'homebrew-' prefix in commands.
 
   That is, `brew tap username/foobar` is functionally equivalent
   to `brew tap username/homebrew-foobar` on the command line. The command will automatically
   add back the 'homebrew-' prefix. You ask to tap `username/foobar`, but `brew`
   attempts to find `username/homebrew-foobar`.
 
+  In the current version of `brew tap`, the command will *first* check for 'username/repo', and *if*
+  that doesn't work, then 'username/homebrew-repo' will be checked. If neither repo exists, the tap
+  will fail.
+
 + The name of the repository (other than the 'homebrew-' prefix) is
   checked against a regular expression. The details of the regular
   expression don't matter, but what does matter is that it creates some
   limitations on what `brew tap` considers a legal name.
 
-  In a nutshell, your repository name can only contain letters, numbers and
-  the underscore. In particular, you can't use a hypen (again, except for
-  the mandatory 'homebrew-'). This causes some potentially frustrating `brew
-  tap` errors:
-
-        $ brew tap telemachus/foo-bar
-        Error: Invalid usage
+  In a nutshell, your repository name can only contain letters, numbers,
+  underscores and hyphens. (In older versions of `brew tap`, hyphens could
+  not appear in the names of tapped repos. But this limitation has been
+  removed. If an attempt to tap 'username/foo-bar' fails, please update
+  with `brew update` to get the latest version of the `brew tap` command.
 
 ## Formula duplicate names
 
@@ -67,4 +72,3 @@ explicit installation target:
 
     brew install vim                 # installs from mxcl master
     brew install username/repo/vim   # installs from your custom repo
-
