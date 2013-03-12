@@ -45,8 +45,8 @@ repos and formulas, however, there are a few gotchas to beware of.
   `brew tap username/homebrew-foobar`. The command will automatically
   add back the 'homebrew-' prefix if necessary.
 
-  More specifically, `brew tap username/repo` will *first* check for 'username/repo'. If such a repo
-  is found, it will be tapped and the job is done. *If*, however, 'repo' can't be found, then
+  More specifically, `brew tap username/repo` will first check for 'username/repo'. If such a repo
+  is found, it will be tapped and the job is done. However, if 'repo' can't be found, then
   'username/homebrew-repo' will be checked. If neither repo exists, the tap will fail.
 
 + The name of the repository (other than the 'homebrew-' prefix) is
