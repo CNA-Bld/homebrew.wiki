@@ -18,7 +18,7 @@ repos and formulas, however, there are a few gotchas to beware of.
         telemachus/vim
 
 + If you run `brew tap` with a single argument, `brew` will attempt to
-  parse the argument into a valid 'username/repo' combination. If the
+  parse the argument into a valid `username/repo` combination. If the
   argument is a valid name, then `brew tap` will attempt to clone the
   repository and symlink all its formulae. (See below for what it means to
   be a 'valid name'.) After that, `brew` will be able to work on those
@@ -35,29 +35,29 @@ repos and formulas, however, there are a few gotchas to beware of.
 `brew tap username/repo` employs some shortcuts and has some limitations.
 
 + On Github, your repository can be named `homebrew-something`. The prefix 'homebrew-' is now optional. 
-  (In previous versions of `brew tap`, the name *had to be* 'homebrew-something', but this is changed as
+  (In previous versions of `brew tap`, the name **had to be** `homebrew-something`, but this is changed as
   of [this commit](https://github.com/mxcl/homebrew/commit/d72901f92b7385d44d8c980976db6a4336572e7e).
   Update `brew` if your version of `brew tap` still requires the prefix.)
 
-+ When you use `brew tap` on the command line, you can leave out the 'homebrew-' prefix in commands.
++ When you use `brew tap` on the command line, you can leave out the `homebrew-` prefix in commands.
 
   That is, `brew tap username/foobar` can be used as a shortcut for the long version:
   `brew tap username/homebrew-foobar`. The command will automatically
-  add back the 'homebrew-' prefix if necessary.
+  add back the `homebrew-` prefix if necessary.
 
-  More specifically, `brew tap username/repo` will first check for 'username/repo'. If such a repo
-  is found, it will be tapped and the job is done. However, if 'repo' can't be found, then
-  'username/homebrew-repo' will be checked. If neither repo exists, the tap will fail.
+  More specifically, `brew tap username/repo` will first check for `username/repo`. If such a repo
+  is found, it will be tapped and the job is done. However, if `repo` can't be found, then
+  `username/homebrew-repo` will be checked. If neither repo exists, the tap will fail.
 
-+ The name of the repository (other than the 'homebrew-' prefix) is
-  checked against a regular expression. The details of the regular
-  expression don't matter, but what does matter is that it creates some
-  limitations on what `brew tap` considers a legal name.
++ The name of the repository is checked against a regular expression.
+  The details of the regular expression don't matter, but what does 
+  matter is that it creates some limitations on what `brew tap` considers
+  a legal name.
 
   In a nutshell, your repository name can only contain letters, numbers,
   underscores and hyphens. (In older versions of `brew tap`, hyphens could
   not appear in the names of tapped repos. But this limitation has been
-  removed. If an attempt to tap 'username/foo-bar' fails, please update
+  removed. If an attempt to tap `username/foo-bar` fails, please update
   with `brew update` to get the latest version of the `brew tap` command.)
 
 ## Formula duplicate names
