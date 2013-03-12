@@ -41,14 +41,13 @@ repos and formulas, however, there are a few gotchas to beware of.
 
 + When you use `brew tap` on the command line, you can leave out the 'homebrew-' prefix in commands.
 
-  That is, `brew tap username/foobar` is functionally equivalent
-  to `brew tap username/homebrew-foobar` on the command line. The command will automatically
-  add back the 'homebrew-' prefix. You ask to tap `username/foobar`, but `brew`
-  attempts to find `username/homebrew-foobar`.
+  That is, `brew tap username/foobar` can be used as a shortcut for the long version:
+  `brew tap username/homebrew-foobar`. The command will automatically
+  add back the 'homebrew-' prefix if necessary.
 
-  In the current version of `brew tap`, the command will *first* check for 'username/repo', and *if*
-  that doesn't work, then 'username/homebrew-repo' will be checked. If neither repo exists, the tap
-  will fail.
+  More specifically, `brew tap username/repo` will *first* check for 'username/repo'. If such a repo
+  is found, it will be tapped and the job is done. *If*, however, 'repo' can't be found, then
+  'username/homebrew-repo' will be checked. If neither repo exists, the tap will fail.
 
 + The name of the repository (other than the 'homebrew-' prefix) is
   checked against a regular expression. The details of the regular
@@ -59,7 +58,7 @@ repos and formulas, however, there are a few gotchas to beware of.
   underscores and hyphens. (In older versions of `brew tap`, hyphens could
   not appear in the names of tapped repos. But this limitation has been
   removed. If an attempt to tap 'username/foo-bar' fails, please update
-  with `brew update` to get the latest version of the `brew tap` command.
+  with `brew update` to get the latest version of the `brew tap` command.)
 
 ## Formula duplicate names
 
