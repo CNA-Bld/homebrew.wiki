@@ -3,9 +3,9 @@ A Tap is homebrew-speak for a git repository containing formulae. Homebrew has t
 ## Main Taps
 
 * homebrew/dupes: [[https://github.com/Homebrew/homebrew-dupes]]
-  * Need GCC? 
+  * Need GDB? 
 * homebrew/versions: [[https://github.com/Homebrew/homebrew-versions]]
-  * Need eg. older or newer versions of Python?
+  * Need eg. older or newer versions of Python? Newer versions of GCC?
 * homebrew/games: [[https://github.com/Homebrew/homebrew-games]]
 * homebrew/science: [[https://github.com/Homebrew/homebrew-science]]
   * A collection of scientific libraries and tools.
