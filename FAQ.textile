@@ -30,7 +30,7 @@ Which is usually: @/Library/Caches/Homebrew@
 
 h2. My Mac @.app@s don't find @/usr/local/bin@ utilities!
 
-GUI apps on OS X don't have @/usr/local/bin@ in their @PATH@ by default. If you're on Mountain Lion, you can fix this by running `launchctl setenv PATH /usr/local/bin:$PATH`. "More details here":http://stackoverflow.com/questions/135688/setting-environment-variables-in-os-x/5444960#5444960, including how to set this across reboots. If you're pre-Mountain Lion, "here's an official alternative":http://developer.apple.com/library/mac/#qa/qa1067/_index.html.
+GUI apps on OS X don't have @/usr/local/bin@ in their @PATH@ by default. If you're on Mountain Lion, you can fix this by running @launchctl setenv PATH /usr/local/bin:$PATH@. "More details here":http://stackoverflow.com/questions/135688/setting-environment-variables-in-os-x/5444960#5444960, including how to set this across reboots. If you're pre-Mountain Lion, "here's an official alternative":http://developer.apple.com/library/mac/#qa/qa1067/_index.html.
 
 
 h2. How do I contribute to Homebrew?
