@@ -27,6 +27,7 @@ But really you should know what you’re doing.
 
 * __Update your Xcode and Command Line Tools for Xcode!__ Make sure that Xcode is up-to-date in the App Store. Check the CLT package is up-to-date (either via Xcode, Preferences or at [Apple Connect][]).
 * If `brew doctor` warns about unbrewed dylibs, **these seriously cause build trouble**. Yes, we know it’s hard to know what to do with this warning. But it’s hard to advise!
+* If `brew doctor` tells to reinstall Xcode. If you have Xcode 4.3 or later, and `clang --version` returns an outdated version, but `xcrun clang --version` returns a newer. Then you'll need to reinstalling Command Line Tools. Uninstall using **[remove_CLI_tools.sh](http://www.cocoanetics.com/2012/07/you-dont-need-the-xcode-command-line-tools/)** script, reopen Xcode and you should be able to install Commend Line Tools again. Finally, `clang --version` should show the correct version.
 
 ## 2) File a Ticket for the Bug
 
