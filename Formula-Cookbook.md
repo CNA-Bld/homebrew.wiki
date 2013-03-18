@@ -100,8 +100,7 @@ end
 
 **We don’t accept formulae without homepages!**
 
-Homebrew doesn’t have a description field because the homepage is always up to date, and Homebrew is not. That’s way less maintenance for us. To satisfy the description, we’re going to invent a new packaging microformat and persuade everyone to publish it on their homepage.  _(where?)_
-
+Homebrew doesn’t have a description field because the homepage is always up to date, and Homebrew is not. That’s way less maintenance for us. Just `brew home qt`.
 
 ### Check the build system
 
@@ -124,13 +123,12 @@ The `README` probably tells you about dependencies. Homebrew or OS X probably a
 * `libxml2`
 * `Python`
 * `Ruby`
-* `X11`
 
-There are plenty of others. Check `/usr/lib`, `/usr/X11/lib` to see.
+There are plenty of others. Check `/usr/lib` to see.
 
-We try to never duplicate libraries and complicated tools. We dupe some common tools (e.g. `scons`). But generally we avoid dupes because it’s one of Homebrew’s foundations.  (And it causes build and usage problems!)
+We try to never duplicate libraries and complicated tools in core Homebrew. We dupe some common tools though. But generally we avoid dupes because it’s one of Homebrew’s foundations.  (And it causes build and usage problems!)
 
-We encourage you to maintain your own fork with dupes as you require them.
+We have a special [tap that provides dupes](https://github.com/Homebrew/homebrew-dupes). 
 
 *Important:* Since the introduction of `superenv`, `brew --prefix`/bin is NOT on the `$PATH` during formula installation. If you have dependencies at build time, you must specify them and brew will add them to the `$PATH`. You can test around this with `--env=std`.
 
@@ -151,29 +149,36 @@ A String specifies a formula dependency.
 A Symbol specifies a special conditional dependency, such as X11.
 
 A Hash specifies a formula dependency with some additional information. Given a single string key, the value can take several forms:
-* a Symbol (currently one of `:build`, `:optional`, `:recommended`).
-`:build` tags that dependency as a build-time only dependency, meaning it can be safely ignored when installing from a bottle and when listing missing dependencies using `brew missing`.
-`:optional` generates an implicit `with-foo` option for the formula. This means that, given `depends_on 'foo' => :optional`, the user must pass `--with-foo` in order to enable the dependency. `:recommended` generates an implicit `without-foo` option, meaning that the dependency is enabled by default and the user must pass `--without-foo` to disable this dependency. The default description can be overridden using the normal option syntax:
+*   a Symbol (currently one of `:build`, `:optional`, `:recommended`).
+    -   `:build` tags that dependency as a build-time only dependency, meaning it can be safely ignored 
+        when installing from a bottle and when listing missing dependencies using `brew missing`.
+    -   `:optional` generates an implicit `with-foo` option for the formula. This means that, given 
+        `depends_on 'foo' => :optional`, the user must pass `--with-foo` in order to enable the dependency.
+    -   `:recommended` generates an implicit `without-foo` option, meaning that the dependency is enabled
+        by default and the user must pass `--without-foo` to disable this dependency. The default 
+        description can be overridden using the normal option syntax:
 
-```ruby
-depends_on 'foo' => :optional # Generated description is "Build with foo support"
-option 'with-foo', 'Compile with foo bindings' # This overrides the generated description
-```
+    ```ruby
+    depends_on 'foo' => :optional # Generated description is "Build with foo support"
+    option 'with-foo', 'Compile with foo bindings' # This overrides the generated description if you want to
+    ```
 
-* a String or an Array
-String values are interpreted as options to be passed to the dependency. You can also pass an array of strings, or an array of symbols and strings, in which case the symbols are interpreted as described above, and the strings are passed to the dependency as options.
+*   a String or an Array
+    String values are interpreted as options to be passed to the dependency. You can also pass 
+    an array of strings, or an array of symbols and strings, in which case the symbols are 
+    interpreted as described above, and the strings are passed to the dependency as options.
 
-```ruby
-depends_on 'foo' => 'with-bar'
-depends_on 'foo' => %w{with-bar with-baz}
-depends_on 'foo' => [:optional, 'with-bar']
-```
+    ```ruby
+    depends_on 'foo' => 'with-bar'
+    depends_on 'foo' => %w{with-bar with-baz}
+    depends_on 'foo' => [:optional, 'with-bar']
+    ```
 
 ### Double-check for dependencies
 
 When you already have a lot of brews installed, its easy to miss a common dependency like `glib` or `gettext`.
 
-You can double-check which libraries a binary links to with the `otool` command:
+You can double-check which libraries a binary links to with the `otool` command (perhaps you need to use `xcrun otool`):
 
     $ otool -L /usr/local/bin/ldapvi
     /usr/local/bin/ldapvi:
@@ -188,8 +193,6 @@ You can double-check which libraries a binary links to with the `otool` command:
       /System/Library/Frameworks/LDAP.framework/Versions/A/LDAP (compatibility version 1.0.0, current version 2.2.0)
       /usr/lib/libresolv.9.dylib (compatibility version 1.0.0, current version 38.0.0)
       /usr/lib/libSystem.B.dylib (compatibility version 1.0.0, current version 125.0.0)
-
-
 
 ### Specifying gems, etc. as dependencies
 
