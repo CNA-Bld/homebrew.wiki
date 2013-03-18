@@ -1,6 +1,6 @@
 # Formula Cookbook
 
-Making a formula is easy. Just `brew create URL` and then `brew install FOO`. If you want `mxcl/master` to merge your new formula, read the rest of this document.
+Making a formula is easy. Just `brew create URL` and then `brew install FOO` (perhaps with `--debug --verbose` for debugging). You can place a formula anywhere you want (local or remote) and install it by pointing to the file or URL.
 
 We want your formula to be awesome, and the cookbook will tell you how.
 
@@ -25,20 +25,22 @@ We want your formula to be awesome, and the cookbook will tell you how.
     </tr>
     <tr>
       <td><strong>Tap</strong></td>
-      <td>An optional collection of Formulae</td>
+      <td>An optional repository (git) of Formulae</td>
       <td><code>/usr/local/Library/Taps</code></td>
     </tr>
   </tbody>
 </table>
+
+_`/usr/local` is the default but more more general would be the notion of `brew --prefix` and `brew --repository` instead._
 
 
 ## An Introduction
 
 Did you see `/usr/local/.git`? Homebrew is built on Git (as long as you did `brew update` at least once). This means you can just do your work in `/usr/local` and `merge` in upstream updates as you go.
 
-Homebrew installs to the `Cellar`, it then symlinks some of the installation into `/usr/local` so that other programs can see what's going on. We suggest you `ls` a few of the kegs in your Cellar to see how it is all arranged.
+Homebrew installs to the `Cellar`, it then symlinks some of the installation into `/usr/local` so that other programs can see what's going on. We suggest you `brew ls` a few of the kegs in your Cellar to see how it is all arranged.
 
-Packages are installed according to their formulae, which live in `/usr/local/Library/Formula`. Check some out. You can view any formula at anytime with e.g. `brew edit wget`.
+Packages are installed according to their formulae, which live in `/usr/local/Library/Formula`. Check some out. You can view any formula at anytime; e.g. `brew edit wget`.
 
 ## Basic Instructions
 
@@ -54,7 +56,7 @@ Make sure you search thoroughly (all aliases!) We don’t want you to waste your
 
 ### Will we merge your formula?
 
-Probably.  But we have rules to keep the quality and goals of Homebrew intact: Please read [[Acceptable Formulae]].
+Probably. But we have rules to keep the quality and goals of Homebrew intact: Please read [[Acceptable Formulae]].
 
 ### Some Quick Examples Before You Get Started
 
@@ -80,9 +82,9 @@ require 'formula'
 class Foo < Formula
   url 'http://example.com/foo-0.1.tar.gz'
   homepage ''
-  md5 '1234567890ABCDEF1234567890ABCDEF'
+  sha1 '1234567890ABCDEF1234567890ABCDEF'
 
-# depends_on 'cmake'
+  # depends_on 'cmake'
 
   def install
     system "./configure", "--prefix=#{prefix}", "--disable-debug", "--disable-dependency-tracking"
