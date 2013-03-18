@@ -1,10 +1,10 @@
 # Formula Cookbook
 
-Making a formula is easy. Just `brew create URL` and then `brew install FOO` (perhaps with `--debug --verbose` for debugging). You can place a formula anywhere you want (local or remote) and install it by pointing to the file or URL.
+Making a formula is easy. Just `brew create URL` and then `brew install FOO` (perhaps with `--debug --verbose`). Basically, a formula is a Ruby file. You can place it anywhere you want (local or remote) and install it by pointing to the file or URL.
 
 We want your formula to be awesome, and the cookbook will tell you how.
 
-## Terminology
+## Terminology - Homebrew speak
 
 <table>
   <tbody>
@@ -31,7 +31,7 @@ We want your formula to be awesome, and the cookbook will tell you how.
   </tbody>
 </table>
 
-_`/usr/local` is the default but more more general would be the notion of `brew --prefix` and `brew --repository` instead._
+_More general: `brew --prefix` and `brew --repository` instead of `/usr/local` but let's KISS._
 
 
 ## An Introduction
@@ -40,7 +40,9 @@ Did you see `/usr/local/.git`? Homebrew is built on Git (as long as you did `bre
 
 Homebrew installs to the `Cellar`, it then symlinks some of the installation into `/usr/local` so that other programs can see what's going on. We suggest you `brew ls` a few of the kegs in your Cellar to see how it is all arranged.
 
-Packages are installed according to their formulae, which live in `/usr/local/Library/Formula`. Check some out. You can view any formula at anytime; e.g. `brew edit wget`.
+Packages are installed according to their formulae, which live in `$(brew --repository)/Library/Formula`. Check some out. You can view any formula at anytime; e.g. `brew edit wget`.
+
+
 
 ## Basic Instructions
 
@@ -48,21 +50,24 @@ Ensure you’ve run `brew update` at least once ever before you start. This turn
 
 Before contributing, make sure your package isn’t:
 
-* already waiting to be merged  (check the [issue tracker](http://github.com/mxcl/homebrew/issues))
-* already isn’t in Homebrew (check `brew search foo`)
-* isn't in another [Homebrew tap](https://github.com/Homebrew).
+*   already waiting to be merged  (check the [issue tracker](http://github.com/mxcl/homebrew/issues))
+*   already isn’t in Homebrew (check `brew search foo`)
+*   isn't in another [Homebrew tap](https://github.com/Homebrew).
 
 Make sure you search thoroughly (all aliases!) We don’t want you to waste your time.
+
 
 ### Will we merge your formula?
 
 Probably. But we have rules to keep the quality and goals of Homebrew intact: Please read [[Acceptable Formulae]].
+
 
 ### Some Quick Examples Before You Get Started
 
 Formulae aren’t that complicated. [etl](https://github.com/mxcl/homebrew/blob/master/Library/Formula/etl.rb) and [browser](https://github.com/mxcl/homebrew/blob/master/Library/Formula/browser.rb) are as simple as it gets.
 
 And then [Git](http://github.com/mxcl/homebrew/tree/master/Library/Formula/git.rb) and [flac](http://github.com/mxcl/homebrew/tree/master/Library/Formula/flac.rb) show more advanced functionality.
+
 
 ### Grab the URL
 
@@ -84,7 +89,7 @@ class Foo < Formula
   homepage ''
   sha1 '1234567890ABCDEF1234567890ABCDEF'
 
-  # depends_on 'cmake'
+  # depends_on 'cmake' => :build
 
   def install
     system "./configure", "--prefix=#{prefix}", "--disable-debug", "--disable-dependency-tracking"
@@ -96,11 +101,13 @@ end
 
 **Note:**  If `brew` said `Warning: Version cannot be determined from URL` when doing the `create` step, you’ll need to explicitly add the correct version to the formula with `version 'foo'` **and then save the formula**. `brew install` should then proceed without any trouble.
 
+
 ### Fill in the Homepage
 
 **We don’t accept formulae without homepages!**
 
-Homebrew doesn’t have a description field because the homepage is always up to date, and Homebrew is not. That’s way less maintenance for us. Just `brew home qt`.
+Homebrew doesn’t have a description field because the homepage is always up to date, and Homebrew is not. That’s way less maintenance for us. Try `brew home qt`.
+
 
 ### Check the build system
 
@@ -109,6 +116,7 @@ Homebrew doesn’t have a description field because the homepage is always up to
 You’re now at new prompt with the tarball extracted to a temporary sandbox.
 
 Check the package’s `README`. Does the package install with `autotools`, `cmake`, or something else? Delete the commented out cmake lines if the package uses autotools (i.e. if it has a `configure` script).
+
 
 ### Check for dependencies
 
@@ -126,11 +134,12 @@ The `README` probably tells you about dependencies. Homebrew or OS X probably a
 
 There are plenty of others. Check `/usr/lib` to see.
 
-We try to never duplicate libraries and complicated tools in core Homebrew. We dupe some common tools though. But generally we avoid dupes because it’s one of Homebrew’s foundations.  (And it causes build and usage problems!)
+We try to not duplicate libraries and complicated tools in core Homebrew. We dupe some common tools though. But generally, we avoid dupes because it’s one of Homebrew’s foundations. (And it causes build and usage problems!)
 
-We have a special [tap that provides dupes](https://github.com/Homebrew/homebrew-dupes). 
+However, we maintain a special [tap that provides dupes](https://github.com/Homebrew/homebrew-dupes). 
 
 *Important:* Since the introduction of `superenv`, `brew --prefix`/bin is NOT on the `$PATH` during formula installation. If you have dependencies at build time, you must specify them and brew will add them to the `$PATH`. You can test around this with `--env=std`.
+
 
 ### Specifying other formulae as dependencies
 
@@ -174,6 +183,7 @@ A Hash specifies a formula dependency with some additional information. Given a 
     depends_on 'foo' => [:optional, 'with-bar']
     ```
 
+
 ### Double-check for dependencies
 
 When you already have a lot of brews installed, its easy to miss a common dependency like `glib` or `gettext`.
@@ -194,9 +204,10 @@ You can double-check which libraries a binary links to with the `otool` command 
       /usr/lib/libresolv.9.dylib (compatibility version 1.0.0, current version 38.0.0)
       /usr/lib/libSystem.B.dylib (compatibility version 1.0.0, current version 125.0.0)
 
-### Specifying gems, etc. as dependencies
 
-Homebrew doesn’t package the already-packaged. If your formula needs a gem or egg, you’ll need to check for these external dependencies:
+### Specifying gems, Python modules etc. as dependencies
+
+Homebrew doesn’t package the already-packaged. If your formula needs a gem or python module, you’ll need to check for these external dependencies:
 
 ```ruby
 class Foo < Formula
@@ -213,17 +224,19 @@ class Foo < Formula
 end
 ```
 
+
 ### Test the formula
 
 Exit out of the interactive shell.
 
-    brew install -vd foo
+    brew install --verbose --debug foo
 
-The `v` is for verbose, the `d` debug. Debug mode dumps you to an interactive shell if the build fails so you can try to figure out what went wrong.
+Debug will ask you to open an interactive shell when the build fails so you can try to figure out what went wrong.
 
 Check the top of the `./configure` output (if applicable)! Some configure scripts do not recognize `--disable-debug`. If you see a warning about it, remove the option from the formula.
 
-## Manuals
+
+### Manuals
 
 Homebrew expects to find man pages in `[prefix]/share/man/...`, and not in `[prefix]/man/...`.
 
@@ -246,16 +259,18 @@ If you’re *still* not sure, just commit. I’ll apply some arbitrary rule and 
 
 When importing classes, Homebrew will require the formula and then create an instance of the class. It does this by assuming the formula name can be directly converted to the class name using a `regexp`. The rules are simple:
 
-* `foo-bar.rb` => `FooBar`
-* `foobar.rb` => `Foobar`
+*   `foo-bar.rb` => `FooBar`
+*   `foobar.rb` => `Foobar`
 
 Thus, if you change the name of the class, you must also rename the file. Filenames should be all lowercase.
 
 Add aliases by creating symlinks in `Library/Aliases`.
 
+
 ### Audit the formula
 
 You can run `brew audit` to test formulae for adherence to Homebrew house style. This includes warnings for trailing whitespace, preferred URLs for certain source hosts, and a lot of other style issues. Fixing these warnings before committing will make the process a lot smoother for us.
+
 
 ### Commit
 
@@ -263,7 +278,7 @@ Everything is built on Git, so contribution is easy:
 
     brew install git # if you already have git installed, skip this command
     brew update # required in more ways than you think (initializes the brew git repository if you don't already have it)
-    cd `brew --prefix`
+    cd `brew --repository`
     # Create a new git branch for your formula so your pull request is easy to
     # modify if any changes come up during review.
     git checkout -b <some-descriptive-name>
@@ -276,9 +291,11 @@ The established standard for Git commit messages is:
 * two (2) newlines, then
 * explain the commit throughly
 
+At Homebrew, we like to put the name of the formula upfront like so "foobar: 7.3 - tool to do foo".
 This may seem crazy short, but you’ll find that forcing yourself to summarise the commit encourages you to be atomic and concise. If you can’t summarise it in 50-80 characters, you’re probably trying to commit two commits as one. For a more thorough explanation, please read Tim Pope’s excellent blog post, [A Note About Git Commit Messages](http://tbaggery.com/2008/04/19/a-note-about-git-commit-messages.html).
 
-Ensure you reference any relevant GitHub tickets in the commit message. Homebrew’s history is the first thing future contributors will look to when trying to understand the current state of formulae they’re interested in.
+Ensure you reference any relevant GitHub issue `#12345` in the commit message. Homebrew’s history is the first thing future contributors will look to when trying to understand the current state of formulae they’re interested in.
+
 
 ### Push
 
@@ -290,30 +307,28 @@ If you have already forked Homebrew on Github, then you can manually push (just 
 
     git push git@github.com:myname/homebrew.git <what-you-called-your-branch>
 
-Now, simply tell a Homebrew collaborator about your formula so it can be merged!
+Now, please open a Pull Request (on your github repo page) for new and updated brews.
 
-We prefer that you create a Pull Request for new and updated brews.
+*   One formula per commit; one commit per formula
+*   Keep merge commits out of the request
+*   If you have any merge or mixup commits, please [squash](http://www.gitready.com/advanced/2009/02/10/squashing-commits-with-rebase.html) them.
 
-* One formula per commit; one commit per formula
-* Keep merge commits out of the request
-* If you have any merge or mixup commits, please [squash](http://www.gitready.com/advanced/2009/02/10/squashing-commits-with-rebase.html) them.
+If a commit touches multiple files, or isn’t one logical bug fix, or a file is touched in multiple commits, we’ll probably ask you to `rebase` and `squash` your commits. For this reason, you should avoid pushing to your `master` branch. Note, after rebase and/or squash, you'll need to push with `--force` to your remote.
 
-If a commit touches multiple files, or isn’t one logical bug fix, or a file is touched in multiple commits, we’ll probably ask you to `rebase` your commits. For this reason, you should create a new remote branch in your fork for each pull request, rather than using your fork’s master branch. You can delete it after we pull your commit.
-
-(Keep Issues for reporting bugs, problems and suggestions.)
 
 ## Overview of the Formula Install Process
 
-* The result of `Formula.download_strategy` is instantiated.
-* `DownloadStrategy.fetch` is called (downloads tarball, checks out git repository, etc.)
-* A temporary sandbox is created in `/tmp/homebrew`
-* `DownloadStrategy.stage` is called (extracts tarball to above sandbox, exports git repository to sandbox, etc.)
-* Patches are applied
-* Current directory is changed to the stage root (so when you `system make`, it works)
-* `Formula.install` is called
-* Anything installed to the keg is cleaned (see later)
-* The keg is symlinked into Homebrew’s prefix
-* Caveats are displayed
+*   The result of `Formula.download_strategy` is instantiated.
+*   `DownloadStrategy.fetch` is called (downloads tarball, checks out git repository, etc.)
+*   A temporary sandbox is created in `/tmp/homebrew`
+*   `DownloadStrategy.stage` is called (extracts tarball to above sandbox, exports git repository to sandbox, etc.)
+*   Patches are applied
+*   Current directory is changed to the stage root (so when you `system make`, it works)
+*   `Formula.install` is called
+*   Anything installed to the keg is cleaned (see later)
+*   The keg is symlinked into Homebrew’s prefix
+*   Caveats are displayed
+
 
 ## Convenience Tools
 
@@ -321,9 +336,9 @@ If a commit touches multiple files, or isn’t one logical bug fix, or a file is
 
 Three commands are provided for displaying informational messages to the user:
 
-* `ohai` for general info
-* `opoo` for warning messages
-* `onoe` for error messages
+*   `ohai` for general info
+*   `opoo` for warning messages
+*   `onoe` for error messages
 
 In particular, when a test needs to be performed before installation use `onoe` to bail out gracefully. For example:
 
@@ -334,6 +349,7 @@ else
   onoe 'Error! Something is wrong.'
 end
 ```
+
 
 ### bin.install('foo')
 
@@ -365,6 +381,7 @@ end
 ```
 
 *NOTE*: We really prefer that you use patches. Patches fail to apply if the code changes too much, and this is good! `in replace` could theoretically continue to apply *long* after it has subtly broken the code.
+
 
 ### Patches
 
@@ -424,11 +441,12 @@ index 643c60b..543379c 100644
 
 The magic variable `HOMEBREW_PREFIX` is expanded to whatever the Homebrew prefix is before the patch is applied.
 
+
 ### Creating the diff
 
 We use git for everything...Didn’t you know?
 
-    brew install -i --git foo
+    brew install --interactive --git foo
     …
     (make some edits)
     …
@@ -436,6 +454,9 @@ We use git for everything...Didn’t you know?
     brew edit foo
 
 Now just paste into the formula after `__END__`.
+Instead of `git diff | pbcopy`, for some editors `git diff >> path/to/your/formula/foo.rb` might help you that the diff is not touched (eg. white space removal, indentation, etc.)
+
+
 
 ## Advanced Formula Tricks
 
