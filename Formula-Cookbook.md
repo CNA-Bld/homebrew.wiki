@@ -757,11 +757,11 @@ And then to define the effects the options have:
 
 ```ruby
 if build.with? 'ham'
-  # note, the 'with' in the option name 
+  # note, no 'with' in the option name (it is added by the build.with? method)
 end
 
 if build.without? 'ham'
-  # works as you'd expect
+  # works as you'd expect. True if `--without-ham` was given.
 end
 
 if build.include? 'with-ham'
