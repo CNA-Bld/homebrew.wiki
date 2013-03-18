@@ -44,7 +44,7 @@ Packages are installed according to their formulae, which live in `$(brew --repo
 
 
 
-## Basic Instructions
+# Basic Instructions
 
 Ensure you’ve run `brew update` at least once ever before you start. This turns your Homebrew prefix into a Git repository. (Homebrew is built on top of Git. You *did* know that, right?)
 
@@ -57,19 +57,19 @@ Before contributing, make sure your package isn’t:
 Make sure you search thoroughly (all aliases!) We don’t want you to waste your time.
 
 
-### Will we merge your formula?
+## Will we merge your formula?
 
 Probably. But we have rules to keep the quality and goals of Homebrew intact: Please read [[Acceptable Formulae]].
 
 
-### Some Quick Examples Before You Get Started
+## Some Quick Examples Before You Get Started
 
 Formulae aren’t that complicated. [etl](https://github.com/mxcl/homebrew/blob/master/Library/Formula/etl.rb) and [browser](https://github.com/mxcl/homebrew/blob/master/Library/Formula/browser.rb) are as simple as it gets.
 
 And then [Git](http://github.com/mxcl/homebrew/tree/master/Library/Formula/git.rb) and [flac](http://github.com/mxcl/homebrew/tree/master/Library/Formula/flac.rb) show more advanced functionality.
 
 
-### Grab the URL
+## Grab the URL
 
 All you need to make a formula is a URL to the tarball.
 
@@ -102,14 +102,14 @@ end
 **Note:**  If `brew` said `Warning: Version cannot be determined from URL` when doing the `create` step, you’ll need to explicitly add the correct version to the formula with `version 'foo'` **and then save the formula**. `brew install` should then proceed without any trouble.
 
 
-### Fill in the Homepage
+## Fill in the Homepage
 
 **We don’t accept formulae without homepages!**
 
 Homebrew doesn’t have a description field because the homepage is always up to date, and Homebrew is not. That’s way less maintenance for us. Try `brew home qt`.
 
 
-### Check the build system
+## Check the build system
 
     brew install -i foo
 
@@ -118,7 +118,7 @@ You’re now at new prompt with the tarball extracted to a temporary sandbox.
 Check the package’s `README`. Does the package install with `autotools`, `cmake`, or something else? Delete the commented out cmake lines if the package uses autotools (i.e. if it has a `configure` script).
 
 
-### Check for dependencies
+## Check for dependencies
 
 The `README` probably tells you about dependencies. Homebrew or OS X probably already has them. You can check for Homebrew deps with `brew search`. These are the common deps that OS X comes with:
 
@@ -141,7 +141,7 @@ However, we maintain a special [tap that provides dupes](https://github.com/Home
 *Important:* Since the introduction of `superenv`, `brew --prefix`/bin is NOT on the `$PATH` during formula installation. If you have dependencies at build time, you must specify them and brew will add them to the `$PATH`. You can test around this with `--env=std`.
 
 
-### Specifying other formulae as dependencies
+## Specifying other formulae as dependencies
 
 ```ruby
 class Foo < Formula
@@ -184,7 +184,7 @@ A Hash specifies a formula dependency with some additional information. Given a 
     ```
 
 
-### Double-check for dependencies
+## Double-check for dependencies
 
 When you already have a lot of brews installed, its easy to miss a common dependency like `glib` or `gettext`.
 
@@ -205,7 +205,7 @@ You can double-check which libraries a binary links to with the `otool` command 
       /usr/lib/libSystem.B.dylib (compatibility version 1.0.0, current version 125.0.0)
 
 
-### Specifying gems, Python modules etc. as dependencies
+## Specifying gems, Python modules etc. as dependencies
 
 Homebrew doesn’t package the already-packaged. If your formula needs a gem or python module, you’ll need to check for these external dependencies:
 
@@ -225,7 +225,7 @@ end
 ```
 
 
-### Test the formula
+## Test the formula
 
 Exit out of the interactive shell.
 
@@ -236,14 +236,14 @@ Debug will ask you to open an interactive shell when the build fails so you can 
 Check the top of the `./configure` output (if applicable)! Some configure scripts do not recognize `--disable-debug`. If you see a warning about it, remove the option from the formula.
 
 
-### Manuals
+## Manuals
 
 Homebrew expects to find man pages in `[prefix]/share/man/...`, and not in `[prefix]/man/...`.
 
 Some software installs to man instead of `share/man`, so check the output and add a `"--mandir=#{man}"` to the `./configure` line if needed.
 
 
-### A Quick Word on Naming
+## A Quick Word on Naming
 
 **THE NAME IS VERY IMPORTANT!**
 
@@ -267,12 +267,12 @@ Thus, if you change the name of the class, you must also rename the file. Filena
 Add aliases by creating symlinks in `Library/Aliases`.
 
 
-### Audit the formula
+## Audit the formula
 
 You can run `brew audit` to test formulae for adherence to Homebrew house style. This includes warnings for trailing whitespace, preferred URLs for certain source hosts, and a lot of other style issues. Fixing these warnings before committing will make the process a lot smoother for us.
 
 
-### Commit
+## Commit
 
 Everything is built on Git, so contribution is easy:
 
@@ -297,7 +297,7 @@ This may seem crazy short, but you’ll find that forcing yourself to summarise 
 Ensure you reference any relevant GitHub issue `#12345` in the commit message. Homebrew’s history is the first thing future contributors will look to when trying to understand the current state of formulae they’re interested in.
 
 
-### Push
+## Push
 
 Now you just need to push back to GitHub.
 
@@ -316,7 +316,7 @@ Now, please open a Pull Request (on your github repo page) for new and updated b
 If a commit touches multiple files, or isn’t one logical bug fix, or a file is touched in multiple commits, we’ll probably ask you to `rebase` and `squash` your commits. For this reason, you should avoid pushing to your `master` branch. Note, after rebase and/or squash, you'll need to push with `--force` to your remote.
 
 
-## Overview of the Formula Install Process
+# Overview of the Formula Install Process
 
 *   The result of `Formula.download_strategy` is instantiated.
 *   `DownloadStrategy.fetch` is called (downloads tarball, checks out git repository, etc.)
@@ -330,9 +330,9 @@ If a commit touches multiple files, or isn’t one logical bug fix, or a file is
 *   Caveats are displayed
 
 
-## Convenience Tools
+# Convenience Tools
 
-### Messaging
+## Messaging
 
 Three commands are provided for displaying informational messages to the user:
 
@@ -351,11 +351,11 @@ end
 ```
 
 
-### bin.install('foo')
+## bin.install('foo')
 
 You’ll see stuff like that in other formulae. This installs the file foo into the Formula’s `bin` directory (`/usr/local/Cellar/pkg/0.1/bin`).
 
-### inreplace
+## inreplace
 
 A convenience function that can edit files in-place. For example:
 
@@ -383,7 +383,7 @@ end
 *NOTE*: We really prefer that you use patches. Patches fail to apply if the code changes too much, and this is good! `in replace` could theoretically continue to apply *long* after it has subtly broken the code.
 
 
-### Patches
+## Patches
 
 While patches should generally be avoided, sometimes they are necessary.
 
@@ -442,7 +442,7 @@ index 643c60b..543379c 100644
 The magic variable `HOMEBREW_PREFIX` is expanded to whatever the Homebrew prefix is before the patch is applied.
 
 
-### Creating the diff
+## Creating the diff
 
 We use git for everything...Didn’t you know?
 
@@ -458,15 +458,16 @@ Instead of `git diff | pbcopy`, for some editors `git diff >> path/to/your/formu
 
 
 
-## Advanced Formula Tricks
+# Advanced Formula Tricks
 
 If anything isn’t clear, you can usually figure it out with some `grep` and the `Library/Formula` directory. Please amend this wiki page if you think it will help!
 
-### Unstable versions (`HEAD`, `devel`)
+
+## Unstable versions (`HEAD`, `devel`)
 
 Formulae can specify alternate downloads for the upstream project’s `devel` release (unstable but not `trunk`) or `HEAD` (`master/trunk`).
 
-#### HEAD
+### HEAD
 
 HEAD URLs (activated by passing `--HEAD`) build the development cutting edge. Specifying it is easy:
 
@@ -488,7 +489,7 @@ class Foo < Formula
 end
 ```
 
-#### devel
+### devel
 
 The 'devel' spec (activated by passing `--devel`) is used for a project’s unstable releases. It is specified in a block:
 
@@ -501,7 +502,9 @@ end
 
 You can test if the 'devel' spec is in use with `build.devel?`.
 
-### Compiler selection
+
+
+## Compiler selection
 
 Sometimes a package fails to build when using a certain compiler. Since recent XCode no longer includes a vanilla GCC compiler, we cannot simply force the use of GCC. Instead, the correct way to declare this is the `fails_with` DSL method. A properly constructed `fails_with` block documents the latest compiler build version known to cause compilation to fail, and the cause of the failure. For example:
 
@@ -521,7 +524,8 @@ end
 
 `fails_with` declarations can be used with any of `:gcc`, `:llvm`, and `:clang`. Homebrew will use this information to select a working compiler (if one is available).
 
-### Specifying the Download Strategy explicitly
+
+## Specifying the Download Strategy explicitly
 
 To use one of Homebrew’s built-in download strategies, specify the `:using =>` flag on a `url` or `head`.  For example:
 
@@ -599,7 +603,8 @@ class Bar < Formula
 end
 ```
 
-### Just copying some files
+
+## Just copying some files
 
 When your code in the install function is run, the current working directory is set to the extracted tarball.
 
@@ -616,6 +621,8 @@ prefix.install Dir['*']
 ```
 
 ### Variables for directory locations
+
+Again, in your mind, replace `/usr/local` by `brew --prefix`:
 
 <table>
   <thead>
@@ -732,23 +739,33 @@ keg_only "This is my rationale."
 
 in the Formula class.
 
-### Adding optional steps
+
+## Adding optional steps
 
 If you want to add an option:
 
 ```ruby
 class Yourformula < Formula
   ...
-  option 'option-name', "Description of the option"
-  option 'another-option', "Another description"
+  option 'with-ham', "Description of the option"
+  option 'without-spam', "Another description"
+  depends_on 'foo' => :optional  # will automatically add a with-foo option
   ...
 ```
 
 And then to define the effects the options have:
 
 ```ruby
-if build.include? 'option-name'
-  # ...
+if build.with? 'ham'
+  # note, the 'with' in the option name 
+end
+
+if build.without? 'ham'
+  # works as you'd expect
+end
+
+if build.include? 'with-ham'
+  # the old style, mostly useful for options other than `with`/`without` style
 end
 ```
 
@@ -756,14 +773,15 @@ Option names should usually be prefixed with one of the words `with`, `without`,
 
 See the [graphviz](https://github.com/mxcl/homebrew/blob/master/Library/Formula/graphviz.rb) formula for an example.
 
-### File level operations
+
+## File level operations
 
 You can use the file utilities provided by Ruby (`FileUtils`). These are included in the `Formula` class, so you do not need the `FileUtils.` prefix to use them.
 
 They are documented [here](http://www.ruby-doc.org/stdlib/libdoc/fileutils/rdoc/index.html)
 
 
-### Handling files that should persist over formula upgrades
+## Handling files that should persist over formula upgrades
 
 For example, Ruby 1.9’s gems should be installed to `var/lib/ruby/` so that gems don’t need to be reinstalled when upgrading Ruby. You can usually do this with symlink trickery, or *better* a configure option.
 
@@ -771,14 +789,18 @@ For example, Ruby 1.9’s gems should be installed to `var/lib/ruby/` so that ge
 
 Homebrew provides two Formula methods for launchd plist files. `plist_name` will return `homebrew.mxcl.<formula>`, and `plist_path` will return, for example, `/usr/local/Cellar/foo/0.1/homebrew.mxcl.foo.plist`.
 
-## Style guide
+
+
+# Style guide
 
 Homebrew tries to maintain a consistent ruby style across all formulae. In case of doubt, please consult existing formulae and do the same.
 
 * The order of methods in a formula should be consistent with other formulae (eg.: `def patches` goes before `def install`)
 * An empty line is required before the `__END__` line
 
-## Troubleshooting for people writing new formulae
+
+
+# Troubleshooting for people writing new formulae
 
 ### Version detection fails
 
@@ -790,7 +812,7 @@ class Foobar
 end
 ```
 
-### Bad Makefiles
+## Bad Makefiles
 
 Not all projects have makefiles that will run in parallel so try to deparallelize:
 
@@ -812,7 +834,7 @@ end
 
 If that fixes it, please open an [issue](http://github.com/mxcl/homebrew/issues) so that we can fix it for everyone.
 
-### Still won’t work?
+## Still won’t work?
 
 Check out what macports and fink do:
 
@@ -820,12 +842,15 @@ Check out what macports and fink do:
 
 `brew -S --fink foo`
 
+
+
 # Superenv Notes
 
 `superenv` is a "super" environment that tries to improve reliability for the general case. But it does make making formula harder.
 
 To not use `superenv`, install with `--env=std`.
 
-Superenv removes `/usr/local/bin` from the `PATH` (as well as all user-PATHs that are not determined to be essential to the build). It does this because other PATHs are full of stuff that breaks builds. (We have 15,000 tickets as testament!)
+Superenv isolates builds by removing `/usr/local/bin` and all user-PATHs that are not determined to be essential to the build. It does this because other PATHs are full of stuff that breaks builds. (We have 15,000 tickets as testament!)
 
-`superenv` tries to remove bad-flags from the commands passed to `clang`/`gcc`. But this may break your build as this stuff is not that well-tested yet. If it does, please report it.
+`superenv` tries to remove bad-flags from the commands passed to `clang`/`gcc` and injects others (for example all `keg_only` dependencies are added to the `-I` and `-L` flags. If superenv troubles you, try to `brew install --env=std` and report to us if that fixes it.
+
