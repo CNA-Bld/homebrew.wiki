@@ -120,7 +120,7 @@ Check the package’s `README`. Does the package install with `autotools`, `cmak
 
 ## Check for dependencies
 
-The `README` probably tells you about dependencies. Homebrew or OS X probably already has them. You can check for Homebrew deps with `brew search`. These are the common deps that OS X comes with:
+The `README` probably tells you about dependencies. Homebrew or OS X probably already has them. You can check for Homebrew deps with `brew search`. These are the common deps that OS X comes with:
 
 * `Freetype`
 * `libexpat`
@@ -691,7 +691,7 @@ Again, in your mind, replace `/usr/local` by `brew --prefix`:
     <tr>
       <td><code>sbin</code></td>
       <td><code>#{prefix}/sbin</code></td>
-      <td><code>/usr/localCellar/foo/0.1/sbin</code></td>
+      <td><code>/usr/local/Cellar/foo/0.1/sbin</code></td>
     </tr>
     <tr>
       <td><code>share</code></td>
