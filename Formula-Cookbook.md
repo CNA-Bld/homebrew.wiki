@@ -48,10 +48,10 @@ Packages are installed according to their formulae, which live in `$(brew --repo
 
 Ensure you’ve run `brew update` at least once even before you start. This turns your Homebrew prefix into a Git repository. (Homebrew is built on top of Git. You *did* know that, right?)
 
-Before contributing, make sure your package isn’t:
+Before contributing, make sure your package:
 
-*   already waiting to be merged  (check the [issue tracker](http://github.com/mxcl/homebrew/issues))
-*   already isn’t in Homebrew (check `brew search foo`)
+*   isn't already waiting to be merged  (check the [issue tracker](http://github.com/mxcl/homebrew/issues))
+*   isn't already in Homebrew (check `brew search foo`)
 *   isn't in another [Homebrew tap](https://github.com/Homebrew).
 
 Make sure you search thoroughly (all aliases!) We don’t want you to waste your time.
