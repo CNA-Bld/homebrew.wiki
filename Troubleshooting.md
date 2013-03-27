@@ -39,7 +39,7 @@ We’ll fix the bug; if you ticket it. In the following instructions replace *fo
   * The output from `HOMEBREW_MAKE_JOBS=1 VERBOSE=1 brew install foo`
   * The contents of the largest numbered log in `~/Library/Logs/Homebrew/foo`, for example: `03.make`;
   * The output from `brew doctor`;
-4. Link to the gist in your ticket. Be sure to post the `http:` link from the browser bar and not the `git:` link.
+4. Link to the gist in your ticket. Be sure to post the `https:` link from the browser bar and not the `git:` link.
 
 Thank you!
 
