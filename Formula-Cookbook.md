@@ -46,7 +46,7 @@ Packages are installed according to their formulae, which live in `$(brew --repo
 
 # Basic Instructions
 
-Ensure you’ve run `brew update` at least once ever before you start. This turns your Homebrew prefix into a Git repository. (Homebrew is built on top of Git. You *did* know that, right?)
+Ensure you’ve run `brew update` at least once even before you start. This turns your Homebrew prefix into a Git repository. (Homebrew is built on top of Git. You *did* know that, right?)
 
 Before contributing, make sure your package isn’t:
 
