@@ -1,6 +1,6 @@
 h2. How do I update my local packages?
 
-First update the formula and Homebrew itself:
+First update the formulae and Homebrew itself:
 <pre>brew update</pre>
 
 You can now find out what is outdated with:
