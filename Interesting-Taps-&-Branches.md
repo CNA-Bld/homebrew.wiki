@@ -38,6 +38,8 @@ You can be added as a collaborator to Homebrew organization taps and aid the pro
   * Flashing tools for embedded devices and olsrd for mesh network routing.
 * anarchivist/forensics [[https://github.com/anarchivist/homebrew-forensics]]
   * Digital forensics-related formulae; mostly head-only, binary-only, or unstable.
+* petere/postgresql [[https://github.com/petere/homebrew-postgresql]]
+  * Allows installing multiple PostgreSQL versions in parallel.
 
 ## Interesting Branches
 * codebutler: [[https://github.com/codebutler/homebrew/commits/master]]
