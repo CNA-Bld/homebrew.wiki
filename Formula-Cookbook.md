@@ -101,7 +101,7 @@ end
 
 **Note:**  If `brew` said `Warning: Version cannot be determined from URL` when doing the `create` step, you’ll need to explicitly add the correct version to the formula with `version 'foo'` **and then save the formula**. `brew install` should then proceed without any trouble.
 
-**Note:** If `brew` said `No formula found for "php54-timezonedb". Searching open pull requests...` and you are writing an Tap, you should run `brew tap --repair`.
+**Note:** If `brew` said `No formula found for "php54-timezonedb". Searching open pull requests...` and you are writing a Tap, you should run `brew tap --repair`.
 
 ## Fill in the Homepage
 
