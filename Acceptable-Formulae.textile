@@ -36,7 +36,7 @@ Because that circumvents our hash-checks, makes finding/fixing bugs harder, ofte
 
 h2. Bindings
 
-First check that there is not already a binding available via @gem@ or "@pip@":crate.io etc..
+First check that there is not already a binding available via @gem@ or "@pip@":https://crate.io/ etc..
 
 If not, then put bindings in the formula they bind to. This is more useful to people. Just install the stuff! Having to faff around with foo-ruby foo-perl etc. sucks.
 
