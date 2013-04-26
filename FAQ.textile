@@ -50,7 +50,7 @@ If available, bottled binaries will be used by default except under the followin
 
   * The <code>--build-from-source</code> option is invoked.
   * The environment variable <code>HOMEBREW_BUILD_FROM_SOURCE</code> is set.
-  * The machine is not running OS X 10.7.x as all bottled builds are generated on Lion.
+  * The machine is not running OS X 10.7+ as all bottled builds are generated on Lion or later.
   * Homebrew is installed to a prefix other than the standard `/usr/local`
 
 In order to completely disable bottled builds, simply add a value for the environment variable <code>HOMEBREW_BUILD_FROM_SOURCE</code> to your profile.
