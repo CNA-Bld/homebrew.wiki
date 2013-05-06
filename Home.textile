@@ -17,7 +17,7 @@ h2. Contributing
 
 In short:
 
-# "Fork Homebrew":https://github.com/mxcl/homebrew/fork_select.
+# "Fork Homebrew":https://github.com/mxcl/homebrew/fork.
 # @brew create http://example.com/foo-0.1.tar.gz@
 # @git commit Library/Formula/foo.rb && git push@
 # "Pull Request":https://github.com/mxcl/homebrew/pulls.
