@@ -505,6 +505,24 @@ You can test if the 'devel' spec is in use with `build.devel?`.
 
 
 
+## Build toolchain selection
+
+With a simple if/else statement, you can use a preferred toolchain if available, and if not, fall back to a secondary toolchain. For example, the following `install` stanza will check whether Xcode is installed and use `xcodebuild` if it is, falling back to `autoconf` if necessary.
+
+```ruby
+def install
+  if MacOS::Xcode.installed?
+    system "xcodebuild install DSTROOT=#{prefix}"
+  else
+    system "autoconf"
+    system "./configure", "--prefix=#{prefix}"
+    system "make install"
+  end
+end
+```
+
+
+
 ## Compiler selection
 
 Sometimes a package fails to build when using a certain compiler. Since recent XCode no longer includes a vanilla GCC compiler, we cannot simply force the use of GCC. Instead, the correct way to declare this is the `fails_with` DSL method. A properly constructed `fails_with` block documents the latest compiler build version known to cause compilation to fail, and the cause of the failure. For example:
@@ -854,4 +872,3 @@ To not use `superenv`, install with `--env=std`.
 Superenv isolates builds by removing `/usr/local/bin` and all user-PATHs that are not determined to be essential to the build. It does this because other PATHs are full of stuff that breaks builds. (We have 15,000 tickets as testament!)
 
 `superenv` tries to remove bad-flags from the commands passed to `clang`/`gcc` and injects others (for example all `keg_only` dependencies are added to the `-I` and `-L` flags. If superenv troubles you, try to `brew install --env=std` and report to us if that fixes it.
-
