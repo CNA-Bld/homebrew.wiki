@@ -162,9 +162,9 @@ A Hash specifies a formula dependency with some additional information. Given a 
 *   a Symbol (currently one of `:build`, `:optional`, `:recommended`).
     -   `:build` tags that dependency as a build-time only dependency, meaning it can be safely ignored 
         when installing from a bottle and when listing missing dependencies using `brew missing`.
-    -   `:optional` generates an implicit `with-foo` option for the formula. This means that, given 
+    -   `:optional` generates an implicit `without-foo` option for the formula. This means that, given 
         `depends_on 'foo' => :optional`, the user must pass `--with-foo` in order to enable the dependency.
-    -   `:recommended` generates an implicit `without-foo` option, meaning that the dependency is enabled
+    -   `:recommended` generates an implicit `with-foo` option, meaning that the dependency is enabled
         by default and the user must pass `--without-foo` to disable this dependency. The default 
         description can be overridden using the normal option syntax:
 
