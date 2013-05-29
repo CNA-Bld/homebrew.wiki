@@ -21,7 +21,7 @@ As the time of writing (Dec. 2012), almost all bindings are installed for Python
 
 ## Distribute, Pip, etc.
 
-The Python formula installs [Pip](http://http://www.pip-installer.org/) and [Distribute](http://pypi.python.org/pypi/distribute), the latter of which provides `easy_install`.
+The Python formula installs [Pip](http://www.pip-installer.org/) and [Distribute](http://pypi.python.org/pypi/distribute), the latter of which provides `easy_install`.
 Note that modules installed with `easy_install` cannot be uninstalled whereas `pip uninstall` is possible if it was installed with `pip install`.
 
 Distribute can be updated via Pip, without having to re-brew Python:
