@@ -48,6 +48,8 @@ You can be added as a collaborator to Homebrew organization taps and aid the pro
    * Experimental support for download-and-install for non-source software
 * paxan/linux: [[https://github.com/paxan/homebrew/commits/linux]]
    * Experimental Linux version
+* homebrew/linuxbrew: [[https://github.com/Homebrew/linuxbrew]]
+   * Experimental Linux version
 * rmyers/homebrew: [[https://github.com/rmyers/homebrew]]
    * Experimental Solaris version
 * mistydemeo/tigerbrew: [[https://github.com/mistydemeo/tigerbrew]]
