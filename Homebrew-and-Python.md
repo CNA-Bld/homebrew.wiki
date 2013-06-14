@@ -135,7 +135,7 @@ And one of the most important features is the `python`-block which creates the `
 
 If the `setup.py` is older, it may need two additional arguments to avoid writing an `easy-install.pth` file which will conflict with the `easy-install.pth` already installed by pip/distribute. So if you get a `brew link` problem mentioning this file, you'll need to add to setup.py args:
 
-    "--single-version-externally-managed", "--record=installed.txt'"
+    "--single-version-externally-managed", "--record=installed.txt"
 
 
 ### If the formula uses cmake
