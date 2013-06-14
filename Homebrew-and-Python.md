@@ -2,7 +2,7 @@
 
 ## Overview
 
-This page described how Python is handled in Homebrew and how you should write formulae that install Python bindings.
+This page describes how Python is handled in Homebrew and how to write formulae that install Python bindings.
 
 Homebrew should work with any [CPython](http://stackoverflow.com/questions/2324208/is-there-any-difference-between-cpython-and-python), in particular with OS X system's Python. Further, Homebrew provides formulae to brew a more up-to-date Python 2.7.x. (and 3.x). However, if you choose to use another Python than these two alternatives (system Python or brewed Python), the Homebrew team can only provide limited support.
 
@@ -11,7 +11,7 @@ Homebrew should work with any [CPython](http://stackoverflow.com/questions/23242
 
 We recommend to `brew install python` over system's Python because:
 
-  - Its newer
+  - It is newer
   - Comes with `pip` (and distribute)
   - Python (distutils) finds brewed software (includes, libs), knows about the compiler and flags even if the command line tools for Xcode are not installed.
   - No need to set the `PYTHONPATH` for Homebrew bindings.
@@ -111,6 +111,8 @@ Just calling `system python, "setup.py", "--prefix=#{prefix}"` should work.
 
 We want to achieve that the Python bindings are installed into the Cellar for that specific formula (`$(brew --prefix)/Cellar/<formula>/<version>/lib/python2.7/site-packages`) and when `brew link` is run (automatically at the end of `brew install`), the Python modules should be linked into `$(brew --prefix)/lib/pythonX.Y/site-packages` and the scripts should go into `$(brew --prefix)/bin`. Only then can we unlink/link/uninstall cleanly.
 
+And one of the most important features is the `python`-block which creates the `python.site_packages` dir and already sets the `PYTHONPATH` correctly. This block is executes **once for each python requirement**.
+
 ```ruby
   ...
   depends_on :python => :recommended
@@ -142,7 +144,7 @@ If the `setup.py` is older, it may need two additional arguments to avoid writin
       args << "-DPYTHON_INCLUDE_DIR='#{python.incdir}'"
       args << "-DPYTHON_LIBRARY='#{python.libdir}/lib#{python.xy}.dylib'"
       # Set the prefix for the python bindings to the Cellar
-      args << "-DVTK_PYTHON_SETUP_ARGS:STRING='--prefix=#{prefix} --single-version-externally-managed --record=installed.txt'"
+      args << "-DPYTHON_SETUP_ARGS:STRING='--prefix=#{prefix} --single-version-externally-managed --record=installed.txt'"
       args << ".."
       system 'cmake', *args
       system 'make'
@@ -153,17 +155,16 @@ You may want to have a look at the [homebrew/science/vtk.rb](https://github.com/
 
 ### If the formula uses configure/make
 
-Mostly configure is able to find `python` or `python-config` and/or look at the `PYTHON` var (both are set up by Homebrew) and figure out how to properly install the bindings. Sometimes we have to patch a software to use our
-prefix for the python bindings.
+Mostly configure is able to find `python` or `python-config` and/or look at the `PYTHON` var (both are set up by Homebrew) and figure out how to properly install the bindings. Sometimes we have to patch a software to use our prefix for the python bindings. Often a `--with-python` or similar flag can be given to `configure`. Check with `./configure --help`.
 
 
-### The `python` object that will support formula development can do more
+### The `python` object contains support methods
 
 In the Formula class there will be a `python` object available (`python2` and `python3`, too), that supports some convenience methods which do the complicated work of figuring out the information no matter which python version or brewed vs. python from OS X:
 
 ```ruby
-python.site_packages # the site-packages in the Cellar for the current formulae that will later be linked globally
-python.global_site_packages
+python.site_packages # the site-packages in the Cellar
+python.global_site_packages # homebrew's global one
 python.binary # the full path to the python binary. For brewed python: HOMEBREW_PREFIX/opt/python/bin/python2
 python.prefix
 python.version
@@ -172,6 +173,7 @@ python.version.minor
 python.xy # => e.g. "python2.7"
 python.incdir # includes of python
 python.libdir # the python dylib library
+python.framework # The dir that contains the Python.framework
 python.pkg_config_path # used internally by brew
 python.from_osx?
 python.framework?
@@ -186,8 +188,6 @@ Instead of using `python`, there is also `python2` and `python3` to explicitly r
 
 ### Executing code only for 2.x or 3.x
 
-It is also possible to
-
 ```ruby
 if python2
   # do something specific for python 2.x
@@ -201,10 +201,6 @@ unless python
   # do something if there is no python (or python support was disabled --without-python --without-python3)
 end
 ```
-
-### The `python do ... end` block
-
-And one of the most important features is the `python`-block which creates the `python.site_packages` dir and already sets the `PYTHONPATH` correctly. This block is executes **once for each python requirement**.
 
 
 ## Technical details for maintainers
