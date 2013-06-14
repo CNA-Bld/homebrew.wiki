@@ -102,8 +102,8 @@ or opt-in (here for 3.x):
 
     depends_on :python3 => :optional
 
-Options, such as `--with-python3` or `--without-python` are automatically generated. In the formula you can check, as usual via `build.with? 'python'`.
-To depend on a specific version: `depends_on PythonInstalled.new("2.7")`  
+Options, such as `--with-python3` or `--without-python` (in the examples above) are automatically generated. In the formula you can check, as usual, via `build.with? 'python'`.
+To depend on a specific version, instead use `depends_on PythonInstalled.new("2.7")`.
 
 ### If the software provides a `setup.py`
 
@@ -111,11 +111,12 @@ Just calling `system python, "setup.py", "--prefix=#{prefix}"` should work.
 
 We want to achieve that the Python bindings are installed into the Cellar for that specific formula (`$(brew --prefix)/Cellar/<formula>/<version>/lib/python2.7/site-packages`) and when `brew link` is run (automatically at the end of `brew install`), the Python modules should be linked into `$(brew --prefix)/lib/pythonX.Y/site-packages` and the scripts should go into `$(brew --prefix)/bin`. Only then can we unlink/link/uninstall cleanly.
 
-And one of the most important features is the `python`-block which creates the `python.site_packages` dir and already sets the `PYTHONPATH` correctly. This block is executes **once for each python requirement**.
+And one of the most important features is the `python`-block which creates the `python.site_packages` dir and already sets the `PYTHONPATH` correctly. This block is executed **once for each python requirement**. So in the next snippet, first the block will be run for python 2.x and then the block will be run for 3.x:
 
 ```ruby
   ...
   depends_on :python => :recommended
+  depends_on :python3 => :optional
   ...
   def install
     ...
