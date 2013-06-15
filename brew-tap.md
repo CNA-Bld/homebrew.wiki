@@ -30,6 +30,8 @@ repos and formulas, however, there are a few gotchas to beware of.
 + In you run `brew tap --repair`, then `brew` will check for dead symlinks
   and relink all valid formulae across all your taps.
 
++ You can remove a tapped repository using the `brew untap` command.
+
 ## Naming conventions and limitations
 
 `brew tap username/repo` employs some shortcuts and has some limitations.
