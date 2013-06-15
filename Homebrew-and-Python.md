@@ -9,7 +9,7 @@ Homebrew should work with any [CPython](http://stackoverflow.com/questions/23242
 
 ## Brew Python
 
-We recommend to `brew install python` over system's Python because:
+We recommend to `brew install python` because:
 
   - It is newer
   - Comes with `pip` (and distribute)
