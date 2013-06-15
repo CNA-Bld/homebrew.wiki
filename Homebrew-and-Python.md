@@ -13,6 +13,10 @@ We recommend to `brew install python` because:
 
   - It is newer
   - Comes with `pip` (and distribute)
+  - Uses `readline` (better than `libedit`)
+  - Sqlite with loadable extensions
+  - Use newer OpenSSL (optionally)
+  - Use newer Tcl/Tk (optionally)
   - Python (distutils) finds brewed software (includes, libs), knows about the compiler and flags even if the command line tools for Xcode are not installed.
   - No need to set the `PYTHONPATH` for Homebrew bindings.
   - No need to work-around the `sudo`-is-needed-for-easy_install issue, described there --> [[Gems, Eggs and Perl Modules]].
@@ -23,13 +27,14 @@ We recommend to `brew install python` because:
 Homebrew provides a formula for Python 2.7.x and one for Python 3.x. They don't conflict, so they can both be installed. The executable `python` will always point to the 2.x and `python3` to the 3.x version. [But which version should I use?](http://wiki.python.org/moin/Python2orPython3)
 
 Since June 2013, brew supports to build bindings for both major Python versions, 2.x and 3.x, however each formula has to be adapted and tested (some project just don't yet provide 3.x support).
-As of June 2013, we only have Sip, PyQt, Shiboken, PySide and Swig to support (optionally) `--with-python3`. More to come. Note, Python 2.x bindings are installed, too, so you get both.
+As of June 2013, formulae `--with-python3` support are Sip, PyQt, Shiboken, PySide and Swig. More to come. Note, Python 2.x bindings are installed, too, so you get both, unless you say `--without-python`.
+
+Your help on adding 3.x support for formulae is very welcome!
 
 
 ## Distribute, Pip, etc.
 
-The Python formula installs [Pip](http://www.pip-installer.org/) and [Distribute](http://pypi.python.org/pypi/distribute), the former also provides `easy_install`.
-Note that modules installed with `easy_install` cannot be uninstalled whereas `pip uninstall` is possible if it was installed with `pip install`.
+The Python formula installs [Pip](http://www.pip-installer.org/) and [Distribute](http://pypi.python.org/pypi/distribute), the former also provides `easy_install` (not recommended because it doesn't support uninstall).
 
 Distribute can be updated via Pip, without having to re-brew Python:
 
@@ -39,7 +44,7 @@ Similarly, Pip can be used to upgrade itself via:
 
     pip install --upgrade pip
 
-Note, `pip install --user` is disabled for brewed Python. This is a bug in distutils.
+Note, `pip install --user` is disabled for brewed Python. This is a bug in distutils, because Homebrew write a `distutils.cfg` that sets the `prefix` for packages.
 
 
 ## The site-packages and the PYTHONPATH.
