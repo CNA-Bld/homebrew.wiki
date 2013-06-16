@@ -117,7 +117,7 @@ Yes! It's easy! Just @brew edit foo@. You don't have to submit modifications bac
 
 h2. Can I make new formula?
 
-Yes! It's easy! Just @brew create URL@ Homebrew will then open the formula in @$EDITOR@ so you can edit it, but it probably already installs, try it: @brew install foo@.\
+Yes! It's easy! Just @brew create URL@ Homebrew will then open the formula in @$EDITOR@ so you can edit it, but it probably already installs, try it: @brew install foo@. If you come up any issues, run the command with the @-d@ switch like so: @brew install -d foo@ which drops you into a debugging shell.
 
 If you want your new formula to be part of _mxcl/master_ or want to learn more about writing formula then please read the [[Formula Cookbook]].
 
