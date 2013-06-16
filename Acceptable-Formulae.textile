@@ -13,7 +13,7 @@ Stuff that comes with OS X or that is provided by "RubyGems, CPAN or PyPi":http:
 
 There are exceptions. Mainly for stuff that is *very well designed to be installed in parallel to other versions of itself* or for stuff that people *really need*:
 
-| Ruby  | People need version 1.9 |
+| Ruby  | People need version 2.0 |
 | Python | People want version 2.7 and 3.x |
 | Bash | Version 4 is cool |
 | Subversion | For some tasks Homebrew requires a newer version than OS X 10.5 provides |
