@@ -2,7 +2,7 @@
 Bottles are Homebrew's binary packages. They are produced by installing a formula with `brew install --build-bottle foo` and then bottling it with `brew bottle foo`. This outputs the bottle DSL which should be inserted into the formula file.
 
 ## Bottle Usage
-When installing a formula if a bottle is available and usable it will be downloaded and poured automatically. If you wish to disable this you can do it by specifying `--build-from-source` or setting the HOMEBREW_BUILD_FROM_SOURCE environment variable.  
+If a bottle is available and usable it will be downloaded and poured automatically when you `brew install <formula>`. If you wish to disable this you can do it by specifying `--build-from-source` or set `export HOMEBREW_BUILD_FROM_SOURCE=1` environment variable.  
 
 Bottles will not be used if the user requests it (see above), if the formula requests it (with `pour_bottle?`), if any options are specified on installation (bottles are all compiled with default options), if the bottle is not up to date (e.g. lacking a checksum) or the bottle's `cellar` is not `:any` or equal to the current `HOMEBREW_CELLAR`.
 
@@ -15,8 +15,8 @@ Bottles are currently created manually for a few formulae by Homebrew maintainer
 ## Bottle Format
 Bottles are simple gzipped tarballs of compiled binaries. Any metadata is stored in a formula's bottle DSL and in the bottle filename (i.e. MacOS version, revision).
 
-## Bottle DSL
-Bottles have a DSL which is contained in the `bottle do ... end` block.
+## Bottle DSL (Domain Specific Language)
+Bottles have a DSL to be used in formulae which is contained in the `bottle do ... end` block.
 
 A simple (and typical) example:
 ```ruby
@@ -64,8 +64,8 @@ Contains the SHA-1 of bottle for a particular version of OS X.
 ## Formula DSL
 Additionally there is a method available in the formula DSL.
 
-### pour_bottle?
-Optionally returns value evaluated as a boolean to decide whether a bottle should be used for this formula.  
+### `pour_bottle?`
+Optionally returns a boolean to decide whether a bottle should be used for this formula.  
 For example a bottle may break if another formula has been compiled with non-default options so this method could check for that case and return `false`.
 
 ## Planned Improvements
