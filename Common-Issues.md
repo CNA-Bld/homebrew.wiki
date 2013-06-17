@@ -5,9 +5,11 @@ This is a list of commonly encountered problems, known issues, and their solutio
 
 You cloned with git, and your git configuration is set to use Windows line endings. Don't do that.
 
+
 ## Ruby `bad interpreter: /usr/bin/ruby`
 
 You don't have a `/usr/bin/ruby` or it is not executable. It's not recommended to let this persist, you'd be surprised how many .apps, tools and scripts expect your OS X provided files and directories to be *unmodified* since OS X was installed.
+
 
 ## `brew update` complains about untracked working tree files
 After running `brew update`, you receive a git error warning about untracked files or local changes that would be overwritten by a checkout or merge, followed by a list of files inside your Homebrew installation.
@@ -21,7 +23,7 @@ git reset --hard FETCH_HEAD
 If `brew doctor` still complains about uncommitted modifications, also run this command:
 ```bash
 cd $(brew --repository)/Library
-git clean -f
+git clean -fd
 ```
 
 ## `launchctl` refuses to load launchd plist files
@@ -42,6 +44,7 @@ These are likely due to one of two issues:
 
 1. You are using iTerm. The solution is to use Terminal.app when interacting with `launchctl`.
 2. You are attempting to run `launchctl` while logged in remotely.  You should enable screen sharing on the remote machine and issue the command using Terminal.app running on that machine. 
+
 
 ## `brew upgrade` errors out
 When running `brew upgrade`, you see something like this:
@@ -83,7 +86,7 @@ To solve this, you should remove the problematic formulae with those python bind
   - Now start `python` and try to `import` the module installed by the <problematic_formula>
 
 You can basically use any Python (2.x) for the bindings homebrew provides, but you can't mix.
-Homebrew formulae use whatever `python` is in your `PATH`.
+Homebrew formulae use a brewed Python if available or, if not so, they use whatever `python` is in your `PATH`.
 
 ## Python: `Fatal Python error: PyThreadState_Get: no current thread`
 
@@ -96,3 +99,8 @@ This happens for `boost`, `pygtk` and/or `pygobject` and related modules, for th
 If the `boost` is your problem, please `brew rm boost`, `brew install boost --build-from-source`. This is needed because the boost bottle is built against system python.
 
 To solve this, follow the steps above.
+
+
+## Python: `Python.h not found`
+
+The formula needs a `depends_on :python`, probably.
