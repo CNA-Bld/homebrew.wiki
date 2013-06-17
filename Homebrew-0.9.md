@@ -16,12 +16,12 @@ This also means we will have a dedicated dupes tap so that people can stop askin
 
 Formula in mxcl/master cannot be overwritten, so to install a "conflict" you can use an extended syntax, eg:
 
-    brew install adamv/alt/gcc
+    brew install homebrew/dupes/gcc42
 
 To untap, use `brew untap`.
 
 Formula can depend on formula from other taps:
 
-    depends_on "adamv/alt/gcc"
+    depends_on "homebrew/dupes/tcl-tk"
 
 Though this will not install the tap, it will prompt the user to do that first.
