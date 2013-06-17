@@ -2,32 +2,6 @@ A list of things that would be neat to have in Homebrew. Feel free to fork Homeb
 
 This is an **unofficial** list.  Don’t expect work you do to always be pulled in.
 
-## Install hooks
-Sometimes it might be necessary to hook into various parts of the installation process. Various hooks would be good to have to allow as much flexibility as possible.
-
-**Examples:**
-
- * `before_dependency_resolution`
- * `after_dependency_resolution`
- * `before_install`
- * `after_install`
- * `before_symlink`
- * `after_symlink`
- * `before_uninstall`
- * `before_unsymlink`
- * `after_unsymlink`
- * `after_uninstall`
-
-> I pretty much disagree with all of these <br>
-> **--mxcl** 
- 
-> Some hooks like `before_install` would be nice as they would let one do things such as set up the environment, then do debugging and testing with `brew install -i` without worrying about duplicating Homebrew’s environment settings. <br>
-> **--Sharpie** 
-
-> **@mxcl :** Could you elaborate on why you disagree?  (I’m neutral, but I think the details are important in this case.) <br>
-> **--Zearin**
-
-
 ## Multiple OS integration
 * Split out code that's tied to Mac into something like `os/mac.rb`.  (Other things like determining cores, memory, arch types, etc. will be different.)
 * Add support for other OSes (example: `os/ubuntu.rb`)
@@ -61,9 +35,7 @@ Sometimes it might be necessary to hook into various parts of the installation p
 > i'm not an active homebrew contributor, but once people are working on the multiversion stuff, I'd really like to help out with the version constraint solver stuff if other folks deem it worth including. <br>
 > **--Cartazio**
 
-> +1! <br>
-> **--rweng**
-
+> Note, that there is already the tap `homebrew/versions` with certain (older) versions of some formulae. This is not a first-class versions support, but still okay for testing against multiple version **--Sam**
 
 ----
 
@@ -71,7 +43,7 @@ Sometimes it might be necessary to hook into various parts of the installation p
 The following items from this page have been completed:
 
 ### ✔ Install Tests
-**Done:** Formulae may define a `def test` method, which can be run with `brew test foo`. **Note:** This is a post-install test (“sanity check”)—not a pre-install test (“installable check”).
+**Done:** Formulae may define a `test do ... end` block, which can be run with `brew test foo`. **Note:** This is a post-install test (“sanity check”)—not a pre-install test (“installable check”).
 
 ### ✔ Aliases
 **Done:** Aliases have been supported for a while.  They're implemented as relative symlinks from `Library/Alias` to `Library/Formula`.
