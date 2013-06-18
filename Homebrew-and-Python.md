@@ -44,7 +44,7 @@ Similarly, Pip can be used to upgrade itself via:
 
     pip install --upgrade pip
 
-Note, `pip install --user` is disabled for brewed Python. This is a bug in distutils, because Homebrew write a `distutils.cfg` that sets the `prefix` for packages.
+Note, `pip install --user` is disabled for brewed Python. This is a bug in distutils, because Homebrew writes a `distutils.cfg` that sets the `prefix` for packages.
 
 
 ## The site-packages and the PYTHONPATH.
