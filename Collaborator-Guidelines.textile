@@ -111,3 +111,7 @@ gh network fetch
 The github gem helps. I wouldn't fetch the whole network into your actual Homebrew that you use though.
 
 Other useful github gem commands include @fetch@ (makes a branch too) and @fetch_all@ (just allows you to view the remote branches with @gitx/gitk --all@).
+
+h2. Moving formulae from one tap to another
+
+And preserving the history. I made a [gist](https://gist.github.com/samueljohn/5280700) about this, based on Jack's initial version.
