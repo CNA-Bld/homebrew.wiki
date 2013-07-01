@@ -1,0 +1,11 @@
+/usr/local/Library/Homebrew/cmd/doctor.rb:859:in `check_for_outdated_homebrew'
+/usr/local/Library/Homebrew/extend/pathname.rb:321:in `cd'
+/usr/local/Library/Homebrew/extend/pathname.rb:321:in `chdir'
+/usr/local/Library/Homebrew/extend/pathname.rb:321:in `cd'
+/usr/local/Library/Homebrew/cmd/doctor.rb:856:in `check_for_outdated_homebrew'
+/usr/local/Library/Homebrew/cmd/doctor.rb:926:in `send'
+/usr/local/Library/Homebrew/cmd/doctor.rb:926:in `doctor'
+/usr/local/Library/Homebrew/cmd/doctor.rb:925:in `each'
+/usr/local/Library/Homebrew/cmd/doctor.rb:925:in `doctor'
+/usr/local/bin/brew:83:in `send'
+/usr/local/bin/brew:83
