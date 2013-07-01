@@ -1,10 +1,11 @@
 I tried to install gcc4.7 follow command.
 
-brew tap homebrew/versions
-brew install gcc47
+1. brew tap homebrew/versions
+2. brew install gcc47
 
 But, I gave next error.
 
+----------------------------------------
 Error: uninitialized constant Hardware::CPU
 Please report this bug:
     https://github.com/mxcl/homebrew/wiki/bug-fixing-checklist
