@@ -66,7 +66,7 @@ For other Pythons you'll have to add that dir to your [`PYTHONPATH` environment 
 _This is **not** needed if you use a brewed Python!_
 
     touch ~/.bash_profile
-    echo export PYTHONPATH=\\"$(brew --prefix)/lib/python2.7/site-packages:\$PYTHONPATH" >> ~/.bash_profile
+    echo export PYTHONPATH=\"$(brew --prefix)/lib/python2.7/site-packages:\$PYTHONPATH\" >> ~/.bash_profile
     source ~/.bash_profile
     echo $PYTHONPATH
 
