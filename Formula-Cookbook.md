@@ -214,13 +214,18 @@ Homebrew doesn’t package the already-packaged. If your formula needs a gem or 
 class Foo < Formula
   depends_on 'mg' => :ruby
   depends_on 'json' => :python
+  # New style (but only implemented for Python):
+  depends_on :python => 'json'
+  depends_on :python3 => 'json'
 end
 ```
 
-Sometimes Python or Ruby package names [don't match the way that the dependency should be checked](https://github.com/mxcl/homebrew/issues/11078). For instance, Python's `PyYAML` installs the package, but its existence is checked with `python -c " import yaml"`:
+Sometimes Python or Ruby package names [don't match the way that the dependency should be checked](https://github.com/mxcl/homebrew/issues/11078). For instance, Python's `PyYAML` installs the package, but its existence is checked with `python -c "import yaml"`:
 
 ```ruby
 class Foo < Formula
+  depends_on :python => ['yaml' => 'PyYAML']
+  # for other languanges we need to use the old style like so:
   depends_on LanguageModuleDependency.new :python, 'PyYAML', 'yaml'
 end
 ```
