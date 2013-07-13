@@ -112,7 +112,26 @@ The formula needs a `depends_on :python`, probably.
 
 ## Python: easy-install.pth cannot be linked
 
-Use `--record=...` and `--single-version-externally-managed` flags to `setup.py`:
+```
+Warning: Could not link <formulaname>. Unlinking...
+Error: The `brew link` step did not complete successfully
+The formula built, but is not symlinked into /usr/local
+You can try again using `brew link <formulaname>'
+
+Possible conflicting files are:
+/usr/local/lib/python2.7/site-packages/site.py
+/usr/local/lib/python2.7/site-packages/easy-install.pth
+==> Could not symlink file: /homebrew/Cellar/<formulaname>/<version>/lib/python2.7/site-packages/site.py
+Target /usr/local/lib/python2.7/site-packages/site.py already exists. You may need to delete it.
+To force the link and overwrite all other conflicting files, do:
+  brew link --overwrite formula_name
+
+To list all files that would be deleted:
+  brew link --overwrite --dry-run formula_name
+```
+
+Don't follow the advice of setuptools here but fix by adding
+`--record=installed.txt` and `--single-version-externally-managed` flags to `setup.py`:
 
 
 ## Python: site-packages path in the Cellar not in the `PYTHONPATH`
