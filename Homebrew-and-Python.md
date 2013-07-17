@@ -12,7 +12,7 @@ Homebrew should work with any [CPython](http://stackoverflow.com/questions/23242
 We recommend to `brew install python` because:
 
   - It is newer
-  - Comes with `pip` (and distribute)
+  - Comes with `pip` (and setuptools)
   - Uses `readline` (better than `libedit`)
   - Sqlite with loadable extensions
   - Use newer OpenSSL (optionally)
@@ -32,13 +32,13 @@ Since June 2013, brew supports to build bindings for both major Python versions,
 Your help on adding 3.x support for formulae is very welcome!
 
 
-## Distribute, Pip, etc.
+## Setuptools, Pip, etc.
 
-The Python formula installs [`pip`](http://www.pip-installer.org/) and [Distribute](http://pypi.python.org/pypi/distribute), the former also provides `easy_install` (not recommended because it doesn't support uninstall).
+The Python formula installs [`pip`](http://www.pip-installer.org/) and [Setuptools](https://pypi.python.org/pypi/setuptools/0.9.5).
 
-Distribute can be updated via Pip, without having to re-brew Python:
+Setuptools can be updated via Pip, without having to re-brew Python:
 
-    pip install --upgrade distribute
+    pip install --upgrade setuptools
 
 Similarly, Pip can be used to upgrade itself via:
 
@@ -117,7 +117,12 @@ or to opt-in (here for 3.x) via `--with-python3`:
 These options are automatically generated. In the formula you can check, as usual, via `build.with? 'python'` what the user has decided.
 To depend on a specific version, instead use
 
-    depends_on PythonInstalled.new("2.7")
+    depends_on :python => "2.7"
+
+If you need to specify that not only Python itself but also certain modules are needed:
+
+    depends_on :python => ['numpy', 'docutils']
+    depends_on :python => ['enchant' => 'pyenchant']
 
 ### If the software provides a `setup.py`
 
@@ -133,7 +138,7 @@ The `--prefix=#{prefix}` part is to achieve that the Python bindings are install
 
 When `brew link` is run (automatically at the end of `brew install`), the Python modules should be linked into `$(brew --prefix)/lib/pythonX.Y/site-packages` and the scripts should go into `$(brew --prefix)/bin`. This enables brew to unlink/link/uninstall cleanly.
 
-If the `setup.py` is older, it may need two additional arguments to avoid writing an `easy-install.pth` file which will conflict with the `easy-install.pth` already installed by pip/distribute. So if you get a `brew link` problem mentioning this file, you'll need to add to the setup.py args:
+If the `setup.py` is older, it may need two additional arguments to avoid writing an `easy-install.pth` file which will conflict with the `easy-install.pth` already installed by pip/setuptools. So if you get a `brew link` problem mentioning this file, you'll need to add to the setup.py args:
 
     "--single-version-externally-managed", "--record=installed.txt"
 
@@ -230,4 +235,3 @@ Adding `depends_on :python` triggers the following actions:
 -   `PYTHONNOUSERSITE` is defined to avoid mixing user packages with brewed ones.
 -   `CMAKE_INCLUDE_PATH` is set to include the Python's incdir.
 -   `PKG_CONFIG_PATH` is set to include the python.pc file.
-
