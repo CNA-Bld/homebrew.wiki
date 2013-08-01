@@ -16,6 +16,7 @@ There are exceptions. Mainly for stuff that is *very well designed to be install
 | Ruby  | People need version 2.0 |
 | Python | People want version 2.7 and 3.x |
 | Bash | Version 4 is cool |
+| Emacs | "Too popular to move to dupes":https://github.com/mxcl/homebrew/pull/21594#issuecomment-21968819 |
 | Subversion | For some tasks Homebrew requires a newer version than OS X 10.5 provides |
 | Zsh | This was a mistake, but it's a bit late to remove it |
 | libcurl | Some formulae require a newer version than OS X 10.5 provides |
