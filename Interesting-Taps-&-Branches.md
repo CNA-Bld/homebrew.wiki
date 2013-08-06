@@ -1,4 +1,3 @@
-
 A Tap is homebrew-speak for a git repository containing extra formulae.
 Homebrew has the capability to add (and remove) multiple taps to your local installation with the `brew tap` and `brew untap` command. Type `man brew` in your Terminal. The main repository [[https://github.com/mxcl/homebrew]] often called "mxcl/master" is always built-in.
 
@@ -33,6 +32,9 @@ Homebrew has the capability to add (and remove) multiple taps to your local inst
 
 *   [homebrew/boneyard](https://github.com/Homebrew/homebrew-boneyard) 
     - Formula are not deleted, they are moved here.
+
+*   [marcqualie/nginx](https://github.com/marcqualie/homebrew-nginx)
+    - Feature rich Nginx tap for modules
 
 `brew search` looks in these main taps and as well in [mxcl/master](https://github.com/mxcl/homebrew). So don't worry about missing stuff. We will add other taps to the search as they become well maintained and popular.
 
