@@ -179,19 +179,3 @@ Solution: The failing python command has to be put into a `python do ... end` bl
       end
       ...
     end
-
-## Wrong Number of arguments and stacktrace calls which on python_dependency.rb
-
-Symptom:
-
-    ==> Upgrading git
-    Error: wrong number of arguments (2 for 1)
-    Please report this bug:
-        https://github.com/mxcl/homebrew/wiki/troubleshooting
-    /usr/local/Library/Homebrew/requirements/python_dependency.rb:125:in `which'
-    /usr/local/Library/Homebrew/requirements/python_dependency.rb:125:in `binary'
-    /usr/local/Library/Homebrew/requirements/python_dependency.rb:78
-
-Solution:
-
-    brew install python
