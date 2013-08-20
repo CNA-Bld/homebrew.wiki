@@ -130,7 +130,7 @@ $ brew irb
 1.8.7 :002 >
 ```
 
-## Hiding the beer can emoji when finishing a build
+## Hiding the beer mug emoji when finishing a build
 
 ```bash
 export HOMEBREW_NO_EMOJI=1
