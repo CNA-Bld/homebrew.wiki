@@ -137,3 +137,7 @@ export HOMEBREW_NO_EMOJI=1
 ```
 
 This sets the HOMEBREW_NO_EMOJI environment variable, causing homebrew to hide all emoji.
+
+## Sublime text: Syntax for formulae including the diff
+
+In Sublime Text 2/3, you can use Package Control to install [Homebrew-formula-syntax](https://github.com/samueljohn/Homebrew-formula-syntax).
