@@ -28,6 +28,11 @@ We want your formula to be awesome, and the cookbook will tell you how.
       <td>An optional repository (git) of Formulae</td>
       <td><code>/usr/local/Library/Taps</code></td>
     </tr>
+    <tr>
+      <td><strong>Bottle</strong></td>
+      <td>Pre-built (binary) Keg that can be unpacked</td>
+      <td><code>qt-4.8.4.mountain_lion.bottle.1.tar.gz</code></td>
+    </tr>
   </tbody>
 </table>
 
