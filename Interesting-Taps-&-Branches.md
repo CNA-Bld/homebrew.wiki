@@ -82,6 +82,9 @@ You can be added as a collaborator to Homebrew organization taps and aid the pro
 *   [rmyers/homebrew](https://github.com/rmyers/homebrew)
     - Experimental Solaris version
 
+*   [nddrylliog/winbrew](https://github.com/nddrylliog/winbrew)
+    - Experimental Windows version
+
 
 
 ## Technical Details
