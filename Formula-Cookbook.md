@@ -73,6 +73,7 @@ Formulae aren’t that complicated. [etl](https://github.com/mxcl/homebrew/blob/
 
 And then [Git](http://github.com/mxcl/homebrew/tree/master/Library/Formula/git.rb) and [flac](http://github.com/mxcl/homebrew/tree/master/Library/Formula/flac.rb) show more advanced functionality.
 
+A more complete [cheat-sheet](https://github.com/mxcl/homebrew/blob/master/Library/Contributions/example-formula.rb) demos almost all Homebrew features.
 
 ## Grab the URL
 
