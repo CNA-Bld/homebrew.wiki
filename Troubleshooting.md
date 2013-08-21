@@ -3,7 +3,7 @@ PLEASE,<br>
 PLEASE,<br>
 PLEASE `brew doctor` *BEFORE CREATING A TICKET*!</big></big>
 
-<big><big>If you create a ticket please paste your `brew doctor` and `brew --config` output into a [Gist](https://gist.github.com) with your ticket.</big></big>
+<big><big>If you create a ticket please paste your `brew doctor`, `brew --config`, and `brew install foo 2>&1` output into a [Gist](https://gist.github.com) with your ticket.</big></big>
 
 <big><big>Thank you!</big></big>
 
@@ -36,7 +36,7 @@ We’ll fix the bug if you ticket it. In the following instructions replace *foo
 1. [Create a new ticket](https://github.com/mxcl/homebrew/issues/new). If the formula comes from another tap, like [josegonzalez/php](https://github.com/josegonzalez/homebrew-php/) or [homebrew/dupes](https://github.com/Homebrew/homebrew-dupes/), please create a ticket there;
 2. Title it “Foo failed to build on 10.x”, where 10.x is your version of MacOS;
 3. Create a new [gist](https://gist.github.com), and add (in the same gist!) the following:
-  * The output from `HOMEBREW_MAKE_JOBS=1 VERBOSE=1 brew install foo 2>&1`
+  * The output from `HOMEBREW_MAKE_JOBS=1 VERBOSE=1 brew install foo 2>&1` or `brew install -v foo 2>&1`
   * The contents of the largest numbered log in `~/Library/Logs/Homebrew/foo`, for example: `03.make`;
   * The output from `brew doctor`;
 4. Link to the gist in your ticket. Be sure to post the `https:` link from the browser bar and not the `git:` link.
