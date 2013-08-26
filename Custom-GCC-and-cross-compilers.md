@@ -1,4 +1,4 @@
-Homebrew depends on having a an up-to-date version of Xcode, because it comes with specific versions of `autotools`, `clang`, as well as `llvm-gcc` (`gcc` is just a symlink to `llvm-gcc`, which is just a "gcc"-like frontend for llvm.).
+Homebrew depends on having an up-to-date version of Xcode, because it comes with specific versions of `autotools`, `clang`, as well as `llvm-gcc` (`gcc` is just a symlink to `llvm-gcc`, which is just a "gcc"-like frontend for llvm.).
 
 Installing a custom version of GCC or `autotools` into the `$PATH` has the potential to break lots of compiles. So we stick to the Apple-provided compilers.
 
