@@ -1,6 +1,6 @@
 # Formula Cookbook
 
-Making a formula is easy. Just `brew create URL` and then `brew install FOO` (perhaps with `--debug --verbose`). Basically, a formula is a Ruby file. You can place it anywhere you want (local or remote) and install it by pointing to the file or URL.
+Making a formula is easy. Just `brew create URL` and then `brew install $FORMULA` (perhaps with `--debug --verbose`). Basically, a formula is a Ruby file. You can place it anywhere you want (local or remote) and install it by pointing to the file or URL.
 
 We want your formula to be awesome, and the cookbook will tell you how.
 
@@ -56,7 +56,7 @@ Ensure you’ve run `brew update` at least once even before you start. This turn
 Before contributing, make sure your package:
 
 *   isn't already waiting to be merged  (check the [issue tracker](http://github.com/mxcl/homebrew/issues))
-*   isn't already in Homebrew (check `brew search foo`)
+*   isn't already in Homebrew (check `brew search $FORMULA`)
 *   isn't in another [Homebrew tap](https://github.com/Homebrew).
 
 Make sure you search thoroughly (all aliases!) We don’t want you to waste your time.

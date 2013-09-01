@@ -31,13 +31,13 @@ But really you should know what you’re doing.
 
 ## 2) File a Ticket for the Bug
 
-We’ll fix the bug if you ticket it. In the following instructions replace *foo* with the name of the formula that failed to build.
+We’ll fix the bug if you ticket it. In the following instructions replace *$FORMULA* with the name of the formula that failed to build.
 
 1. [Create a new ticket](https://github.com/mxcl/homebrew/issues/new). If the formula comes from another tap, like [josegonzalez/php](https://github.com/josegonzalez/homebrew-php/) or [homebrew/dupes](https://github.com/Homebrew/homebrew-dupes/), please create a ticket there;
-2. Title it “Foo failed to build on 10.x”, where 10.x is your version of MacOS;
+2. Title it “$FORMULA failed to build on 10.x”, where 10.x is your version of MacOS;
 3. Create a new [gist](https://gist.github.com), and add (in the same gist!) the following:
-  * The output from `HOMEBREW_MAKE_JOBS=1 VERBOSE=1 brew install foo 2>&1` or `brew install -v foo 2>&1`
-  * The contents of the largest numbered log in `~/Library/Logs/Homebrew/foo`, for example: `03.make`;
+  * The output from `HOMEBREW_MAKE_JOBS=1 VERBOSE=1 brew install $FORMULA 2>&1` or `brew install -v $FORMULA 2>&1`
+  * The contents of the largest numbered log in `~/Library/Logs/Homebrew/$FORMULA`, for example: `03.make`;
   * The output from `brew doctor`;
 4. Link to the gist in your ticket. Be sure to post the `https:` link from the browser bar and not the `git:` link.
 

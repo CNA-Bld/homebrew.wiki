@@ -12,12 +12,12 @@ In both cases, the command file should be `chmod +x` (executable) and live somew
 Internally, Homebrew finds commands with `which`(1).
 
 ### RUBY COMMANDS
-An external command `foo` implemented as a Ruby command should be named `brew-foo.rb`. The command is executed by doing a `require` on the full pathname. As the command is `require`d, it has full access to the Homebrew "environment", i.e. all global variables and modules that any internal command has access to.
+An external command `extcmd` implemented as a Ruby command should be named `brew-extcmd.rb`. The command is executed by doing a `require` on the full pathname. As the command is `require`d, it has full access to the Homebrew "environment", i.e. all global variables and modules that any internal command has access to.
 
 The command may `Kernel.exit` with a status code if it needs to; if it doesn't explicitly exit then Homebrew will return 0.
 
 ### SHELL SCRIPTS
-A shell script for an command named `foo` should be named `brew-foo`. This file will be run via `exec` with some Homebrew variables set as environmental variables, and passed any additional command-line arguments.
+A shell script for an command named `extcmd` should be named `brew-extcmd`. This file will be run via `exec` with some Homebrew variables set as environmental variables, and passed any additional command-line arguments.
 
 <table>
   <tr>

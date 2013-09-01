@@ -11,7 +11,7 @@ h2. Troubleshooting
 
 Before you report a bug, run @brew doctor@ to *diagnose known issues*. If the doctor can’t help then use *[[this checklist|Troubleshooting]]* to correctly report the bug and we’ll get it fixed.
 
-However! Fixing build issues is easier than you think: try @brew edit formula-name@ and see how you fare.
+However! Fixing build issues is easier than you think: try @brew edit $FORMULA@ and see how you fare.
 
 h2. Contributing
 

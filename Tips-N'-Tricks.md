@@ -23,12 +23,12 @@ brew install https://raw.github.com/dsr/homebrew/9b22d42f50fcbc5e52c764448b3ac00
 ## Quickly remove something from /usr/local
 
 ```bash
-brew unlink foo
+brew unlink $FORMULA
 ```
 
 This can be useful if a package can't build against the version of something you have linked into `/usr/local`.  
 
-And of course, you can simply `brew link foo` again afterwards!
+And of course, you can simply `brew link $FORMULA` again afterwards!
 
 
 
@@ -88,14 +88,14 @@ Behind the scenes, Homebrew uses several commands for downloading files (e.g. cu
 Luckily, for the majority of cases setting `http_proxy` is enough.  You can set this environment variable in several ways (search on the internet for details), but the way I prefer is:
 
 ```bash
-$ http_proxy=http://<proxyhost>:<proxyport>  brew install foo
+$ http_proxy=http://<proxyhost>:<proxyport>  brew install $FORMULA
 ```
 
 
 ### Proxy Authentication
 
 ```bash
-$ http_proxy=http://<user>:<password>@<proxyhost>:<proxyport>  brew install foo
+$ http_proxy=http://<user>:<password>@<proxyhost>:<proxyport>  brew install $FORMULA
 ```
 
 **NB:** this technique will also work if you prefer to use `sudo` with Homebrew.  But as `sudo` clears the environment before executing Homebrew, your proxy settings may get lost.  
@@ -103,7 +103,7 @@ $ http_proxy=http://<user>:<password>@<proxyhost>:<proxyport>  brew install foo
 **Workaround:**
 
 ```bash
-$ http_proxy=http://<proxyhost>:<proxyport>  sudo -E brew install foo
+$ http_proxy=http://<proxyhost>:<proxyport>  sudo -E brew install $FORMULA
 ```
 
 ## Installing stuff without the Xcode-CLT
@@ -118,7 +118,7 @@ This imports the brew environment into your existing shell, gem will pick up the
 ## Install a formula's dependencies without installing the formula itself
 
 ```
-brew install `brew deps foo`
+brew install `brew deps $FORMULA`
 ```
 
 ## brew irb

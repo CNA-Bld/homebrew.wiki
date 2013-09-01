@@ -10,7 +10,7 @@ Upgrade everything with:
 <pre>brew upgrade</pre>
 
 Or upgrade a specific formula with:
-<pre>brew upgrade foo</pre>
+<pre>brew upgrade $FORMULA</pre>
 
 <a name="uninstall"></a>
 
@@ -40,13 +40,13 @@ See the [[Formula Cookbook]].
 
 h2. Why do you compile everything?
 
-Projects distribute source tarballs, generally, but if they provide a good binary, we’ll use it. Though we don’t always, because Homebrew is about *homebrewing*, it’s half the point that you can just @brew edit foo@ and change how the formula is compiled to your own specification.
+Projects distribute source tarballs, generally, but if they provide a good binary, we’ll use it. Though we don’t always, because Homebrew is about *homebrewing*, it’s half the point that you can just @brew edit $FORMULA@ and change how the formula is compiled to your own specification.
 
 Homebrew does provide pre-compiled versions for some formula that take a long time to compile (such as Qt which can take many hours to build). These pre-compiled versions are referred to as *bottles* and are available at: "http://sf.net/projects/machomebrew/files":http://sf.net/projects/machomebrew/files.
 
 If available, bottled binaries will be used by default except under the following conditions:
 
-  * Options were passed to the the install command. I.E. <code>brew install foo</code> will use a bottled version of foo, but <code>brew install foo --enable-bar</code> will trigger a source build.
+  * Options were passed to the the install command. I.E. <code>brew install $FORMULA</code> will use a bottled version of $FORMULA, but <code>brew install $FORMULA --enable-bar</code> will trigger a source build.
 
   * The <code>--build-from-source</code> option is invoked.
   * The environment variable <code>HOMEBREW_BUILD_FROM_SOURCE</code> is set.
@@ -112,12 +112,12 @@ If it's been a while, bump it with a "bump" comment. Sometimes we miss requests 
 
 h2. Can I edit formulae myself?
 
-Yes! It's easy! Just @brew edit foo@. You don't have to submit modifications back to_mxcl/master_, just edit the formula as you personally need it and @brew install@. As a bonus @brew update@ will merge your changes with upstream so you can still keep the formula up-to-date *with* your personal modifications!
+Yes! It's easy! Just @brew edit $FORMULA@. You don't have to submit modifications back to_mxcl/master_, just edit the formula as you personally need it and @brew install@. As a bonus @brew update@ will merge your changes with upstream so you can still keep the formula up-to-date *with* your personal modifications!
 
 
 h2. Can I make new formulae?
 
-Yes! It's easy! Just @brew create URL@ Homebrew will then open the formula in @$EDITOR@ so you can edit it, but it probably already installs, try it: @brew install foo@. If you come up any issues, run the command with the @-d@ switch like so: @brew install -d foo@ which drops you into a debugging shell.
+Yes! It's easy! Just @brew create URL@ Homebrew will then open the formula in @$EDITOR@ so you can edit it, but it probably already installs, try it: @brew install $FORMULA@. If you come up any issues, run the command with the @-d@ switch like so: @brew install -d $FORMULA@ which drops you into a debugging shell.
 
 If you want your new formula to be part of _mxcl/master_ or want to learn more about writing formula then please read the [[Formula Cookbook]].
 
@@ -142,9 +142,9 @@ Linking /usr/local/Cellar/foo/0.1... 17 symlinks created
 ```
 
 
-h2. Where was formula @foo@ deleted?
+h2. Where was a formula deleted?
 
-Use @brew log foo@ to find out!
+Use @brew log $FORMULA@ to find out!
 
 Sometimes formula are moved to specialized repositories. These are the likely candidates:
 
@@ -174,4 +174,4 @@ It means the formula is installed only into the Cellar, it is not linked into @/
 
 h2. How can I specify different configure arguments for a formula?
 
-`brew edit foo` and edit the formula. Currently there is no other way to do this, but we'll design something like that into brew2.
+`brew edit $FORMULA` and edit the formula. Currently there is no other way to do this, but we'll design something like that into brew2.
