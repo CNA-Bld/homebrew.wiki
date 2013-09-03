@@ -7,7 +7,7 @@ The "Command Line Tools" package is now installed from within Xcode. `⌘,` will
 
 ## Ruby `bad interpreter: /usr/bin/ruby^M: no such file or directory`
 
-You cloned with git, and your git configuration is set to use Windows line endings. Don't do that.
+You cloned with git, and your git configuration is set to use Windows line endings. See this page: https://help.github.com/articles/dealing-with-line-endings
 
 
 ## Ruby `bad interpreter: /usr/bin/ruby`
