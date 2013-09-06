@@ -3,7 +3,7 @@ PLEASE,<br>
 PLEASE,<br>
 PLEASE `brew doctor` *BEFORE CREATING A TICKET*!</big></big>
 
-<big><big>If you create a ticket please paste your `brew doctor`, `brew --config`, and `brew install foo 2>&1` output into a [Gist](https://gist.github.com) with your ticket.</big></big>
+<big><big>If you create a ticket please paste your `brew doctor`, `brew --config`, and `brew install -v foo 2>&1` output into a [Gist](https://gist.github.com) with your ticket.</big></big>
 
 <big><big>Thank you!</big></big>
 
