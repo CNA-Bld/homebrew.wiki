@@ -4,29 +4,27 @@ There are three types of Jenkins jobs:
 
 ## Homebrew
 This job automatically builds anything committed to the master branch. On
-failure it sends an email to `brew-test-bot@googlegroups.com`
+failure it sends an email to `brew-test-bot@googlegroups.com`. It tests rather than builds bottles.
 
 ## Homebrew Pull Requests
 
 This job automatically builds any pull requests submitted to mxcl/homebrew. On
 success or failure it updates the pull request status (see more details on the
-[main Brew Test Bot wiki page](Brew-Test-Bot))
+[main Brew Test Bot wiki page](Brew-Test-Bot)). It builds but does not upload bottles.
 
 ## Homebrew Testing
 
 This job is manually triggered to run
 [`brew-test-bot.rb`](https://github.com/mxcl/homebrew/blob/master/Library/Contributions/cmd/brew-test-bot.rb)
-on with user-specified parameters.
+on with user-specified parameters. It builds but does not upload bottles.
 
 ## Bottling
-Every job is automatically bottled but not uploaded unless manually requested.
-
 To bottle a job:
 
-1. Find the job and build number (e.g. "Homebrew" and build number #1735)
+1. Find the job and build number (e.g. "Homebrew Testing" and build number #1735)
 2. Ensure the job has already completed successfully
 3. Go to the [main Jenkins dashboard on http://bot.brew.sh](http://bot.brew.sh)
-4. Click the Bottling tab on the dashboard corresponding to the job (e.g. for "Homebrew" click "Homebrew Bottling"):<br/>![Bottling tabs](brew-test-bot-for-core-contributors-tabs.png)
+4. Click the Bottling tab on the dashboard corresponding to the job (e.g. for "Homebrew Testing" click "Homebrew Testing Bottling"):<br/>![Bottling tabs](brew-test-bot-for-core-contributors-tabs.png)
 5. Find the build pipeline corresponding to the build number
 6. Click on the Bottles trigger button in the bottom right corner:<br/>![Bottling trigger](brew-test-bot-for-core-contributors-trigger.png)
 7. When the Bottles job finishes click the console button in the bottom right corner:<br>![Bottling console](brew-test-bot-for-core-contributors-console.png)
