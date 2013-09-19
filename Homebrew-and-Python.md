@@ -2,7 +2,7 @@
 
 ## Overview
 
-This page describes how Python is handled in Homebrew and how to write formulae that install Python bindings.
+This page describes how Python is handled in Homebrew and how to write formulae that installs Python bindings.
 
 Homebrew should work with any [CPython](http://stackoverflow.com/questions/2324208/is-there-any-difference-between-cpython-and-python), in particular with OS X system's Python. Further, Homebrew provides formulae to brew a more up-to-date Python 2.7.x. (and 3.x). However, if you choose to use another Python than these two alternatives (system Python or brewed Python), the Homebrew team can only provide limited support.
 
