@@ -613,7 +613,8 @@ The downloaders offered by Homebrew are:
 </table>
 
 
-If you need more control over the way files are downloaded and staged, you can create a custom download strategy and specify it using the `Formula#download_strategy` function. Return the class type. For example:
+If you need more control over the way files are downloaded and staged, you can create a custom download strategy and specify it using the `url` method's `:using` option:
+
 
 ```ruby
 class MyDownloadStrategy < SomeHomebrewDownloadStrategy
