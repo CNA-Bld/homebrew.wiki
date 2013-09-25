@@ -172,11 +172,11 @@ A Hash specifies a formula dependency with some additional information. Given a 
         `depends_on 'foo' => :optional`, the user must pass `--with-foo` in order to enable the dependency.
     -   `:recommended` generates an implicit `without-foo` option, meaning that the dependency is enabled
         by default and the user must pass `--without-foo` to disable this dependency. The default 
-        description can be overridden using the normal option syntax:
+        description can be overridden using the normal option syntax (in this case, the option declaration must precede the dependency):
 
     ```ruby
-    depends_on 'foo' => :optional # Generated description is "Build with foo support"
     option 'with-foo', 'Compile with foo bindings' # This overrides the generated description if you want to
+    depends_on 'foo' => :optional # Generated description is "Build with foo support"
     ```
 
 *   a String or an Array
