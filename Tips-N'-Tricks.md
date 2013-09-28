@@ -7,7 +7,12 @@ brew versions python3
 3.2.2    git checkout f3408c9 /usr/local/Library/Formula/python3.rb
 3.2.1    git checkout 949d521 /usr/local/Library/Formula/python3.rb
 3.2      git checkout 83ed494 /usr/local/Library/Formula/python3.rb
+
+
 ...
+Execute git checkout, while in /usr/local
+i.e. cd /usr/local && git checkout 83ed494 /usr/local/Library/Formula/python3.rb
+brew install python3
 brew switch python3 3.2.2
 ```
 
