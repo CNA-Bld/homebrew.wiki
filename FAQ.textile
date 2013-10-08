@@ -46,7 +46,7 @@ Homebrew does provide pre-compiled versions for some formula that take a long ti
 
 If available, bottled binaries will be used by default except under the following conditions:
 
-  * Options were passed to the the install command. I.E. <code>brew install $FORMULA</code> will use a bottled version of $FORMULA, but <code>brew install $FORMULA --enable-bar</code> will trigger a source build.
+  * Options were passed to the install command. I.E. <code>brew install $FORMULA</code> will use a bottled version of $FORMULA, but <code>brew install $FORMULA --enable-bar</code> will trigger a source build.
 
   * The <code>--build-from-source</code> option is invoked.
   * The environment variable <code>HOMEBREW_BUILD_FROM_SOURCE</code> is set.
