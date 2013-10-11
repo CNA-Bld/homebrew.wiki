@@ -36,6 +36,10 @@ Homebrew has the capability to add (and remove) multiple taps to your local inst
 *   [marcqualie/nginx](https://github.com/marcqualie/homebrew-nginx)
     - Feature rich Nginx tap for modules
 
+*   [wilmoore/homebrew-home](https://github.com/wilmoore/homebrew-home)
+    - Homebrew install for those that like to Homebrew @ $HOME (i.e. ~/.homebrew).
+
+
 `brew search` looks in these main taps and as well in [mxcl/master](https://github.com/mxcl/homebrew). So don't worry about missing stuff. We will add other taps to the search as they become well maintained and popular.
 
 You can be added as a collaborator to Homebrew organization taps and aid the project! If you are interested write to our list: homebrew@librelist.com. We want your help!
