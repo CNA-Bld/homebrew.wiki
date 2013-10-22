@@ -680,6 +680,11 @@ Again, in your mind, replace `/usr/local` by `brew --prefix`:
       <td><code>/usr/local/Cellar/foo/0.1</code></td>
     </tr>
     <tr>
+      <td><code>opt_prefix</code></td>
+      <td><code>#{HOMEBREW_PREFIX}/opt/#{name}</code></td>
+      <td><code>/usr/local/opt/foo</code></td>
+    </tr>
+    <tr>
       <td><code>bin</code></td>
       <td><code>#{prefix}/bin</code></td>
       <td><code>/usr/local/Cellar/foo/0.1/bin</code></td>
