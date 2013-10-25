@@ -1,7 +1,10 @@
 ## Package versions
 
-show and switch
-```zsh
+The preferred and supported method of installing specific versions of formulae is to use the [Homebrew-versions](https://github.com/Homebrew/homebrew-versions) tap.
+
+If it does not yet have the version you are looking for, you can use the `brew versions` command to find it and submit a pull request.
+ 
+```sh
 brew versions python3
 3.2.3    git checkout 83b3771 /usr/local/Library/Formula/python3.rb
 3.2.2    git checkout f3408c9 /usr/local/Library/Formula/python3.rb
@@ -11,8 +14,6 @@ brew versions python3
 
 ...
 cd /usr/local && git checkout f3408c9 /usr/local/Library/Formula/python3.rb
-brew install python3
-brew switch python3 3.2.2
 ```
 
 ### Installing directly from pull-requests
