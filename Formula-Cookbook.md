@@ -241,6 +241,14 @@ class Foo < Formula
 end
 ```
 
+Likewise, you can check for Perl CPAN module dependency
+
+```ruby
+class Foo < Formmula
+  depends_on 'Mail::IMAPClient' => :perl
+  depends_on 'Authen::NTLM'     => :perl
+end
+```
 
 ## Test the formula
 
