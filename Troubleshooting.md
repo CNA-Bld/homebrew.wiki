@@ -1,20 +1,20 @@
 <big><big>
 PLEASE,<br>
 PLEASE,<br>
-PLEASE `brew doctor` *BEFORE CREATING A TICKET*!</big></big>
+PLEASE run `brew update` and `brew doctor` *BEFORE CREATING AN ISSUE*!</big></big>
 
-<big><big>If you create a ticket please paste your `brew doctor`, `brew --config`, and `brew install -v foo 2>&1` output into a [Gist](https://gist.github.com) with your ticket.</big></big>
+<big><big>If you create an issue please paste you the output of running `brew doctor`, `brew --config` and `brew install -v foo 2>&1` into a [Gist](https://gist.github.com) with your the issue.</big></big>
 
 <big><big>Thank you!</big></big>
 
 ## 1) Check for Common Issues
-* `brew update` — then try again.
-* `brew doctor` — the doctor diagnoses common issues.
-* Try using the old environment, e.g. `brew install --env=std graphviz`.
+* Run `brew update` — then try again.
+* Run `brew doctor` — the doctor diagnoses common issues.
+* Try using the old environment, e.g. run `brew install --env=std graphviz`.
 * If you’re installing something Java-related, maybe you need the [Java Developer Update][Apple Connect]?
-* Check that *Xcode* and/or the “Command Line Tools for Xcode” (CLT) are up to date*
+* Check that *Command Line Tools for Xcode* (CLT) and/or *Xcode* are up to date.
 * If things fail with permissions errors you should check the permissions in `/usr/local`. If you’re unsure what to do, you can:
-```sh
+```bash
 sudo chown -R $(whoami) /usr/local
 ```
 But really you should know what you’re doing.
