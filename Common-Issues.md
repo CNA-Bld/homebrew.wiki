@@ -79,7 +79,7 @@ $ git clean -f # this will remove untracked files
 ## `brew search` errors out
 
 The search command makes a bunch of Github API calls and can give a strange error such as the following:
-```
+```bash
 $ brew search mono
 libmonome  monotone
 Error: wrong status line: "HTTP/1.1 0"
@@ -98,7 +98,7 @@ Please report this bug:
 ```
 
 or, more informatively
-```
+```bash
 $ brew search mono
 libmonome  monotone
 Error: GitHub API rate limit exceeded for <IP address redacted>.
