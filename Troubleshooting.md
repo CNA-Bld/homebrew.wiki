@@ -3,7 +3,7 @@ PLEASE,<br>
 PLEASE,<br>
 PLEASE run `brew update` and `brew doctor` *BEFORE CREATING AN ISSUE*!</big></big>
 
-<big><big>If you create an issue please paste you the output of running `brew doctor`, `brew --config` and `brew install -v foo 2>&1` into a [Gist](https://gist.github.com) with your the issue.</big></big>
+<big><big>If you create an issue please paste the output of running `brew doctor`, `brew --config` and `brew install -v foo 2>&1` into a [Gist](https://gist.github.com) and provide link to aforementioned gist within your issue.</big></big>
 
 <big><big>Thank you!</big></big>
 
