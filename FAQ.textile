@@ -87,7 +87,7 @@ h2(#usrlocal). Why does Homebrew insist I install to @/usr/local@ with such vehe
 
 # *It's easier*<br><code>/usr/local/bin</code> is already in your <code>PATH</code>.
 # *It's easier*<br>Tons of build scripts break if their dependencies aren't in either <code>/usr</code> or <code>/usr/local</code>. We fix this for Homebrew formulae (although we don't always test for it), but you'll find that many RubyGems and Python setup scripts break which is something outside our control.
-# *It's safe*<br>Apple has conformed to POSIX and left this directory for us. Which means there is no <code>/usr/local</code> directory by default, so there is no need to worry about messing up existing tools.
+# *It's safe*<br>Apple has left this directory for us. Which means there is no <code>/usr/local</code> directory by default, so there is no need to worry about messing up existing tools.
 
 <center><big style='color:red'><b>If you plan to install gems that depend on brews then save yourself a bunch of hassle and install to <code>/usr/local</code>!</b></big></center>
 
