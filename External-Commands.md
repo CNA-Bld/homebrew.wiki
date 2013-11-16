@@ -67,12 +67,6 @@ Some commands in the example commands directory are documented in the `brew`(1) 
 ### `grep [grep-options]`
 >Grep through Homebrew formulae in `HOMEBREW_REPOSITORY/Library/Formula`. Options given here are passed on to `grep`(1).
 
-### `leaves`
->List all installed formulae that are not dependencies of other installed formulae.
-
-### `linkapps`
->Link any Mac OS X applications (###.app) found in the kegs of installed formulae into ~/Applications.
-
 ### `man [--verbose|-v] [--link|-l] [--server|-s]`
 >[Re]generate man pages for Homebrew using `ronn`(1).
 >
