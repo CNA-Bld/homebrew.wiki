@@ -37,7 +37,7 @@ We’ll fix the bug if you ticket it. In the following instructions replace *$FO
 2. Title it “$FORMULA failed to build on 10.x”, where 10.x is your version of MacOS;
 3. Upload relevant debugging information by either:
   1. manually creating a new [gist](https://gist.github.com), and adding (in the same gist!) the following:
-     1. The output from `HOMEBREW_MAKE_JOBS=1 VERBOSE=1 brew install $FORMULA 2>&1` or `brew install -v $FORMULA 2>&1`
+     1. The output from `HOMEBREW_MAKE_JOBS=1 brew install -v $FORMULA 2>&1`
      2. The contents of the largest numbered log in `~/Library/Logs/Homebrew/$FORMULA`, for example: `03.make`;
      3. The output from `brew doctor`;
   2. or alternatively with `brew gist-logs --config --doctor $FORMULA`.
