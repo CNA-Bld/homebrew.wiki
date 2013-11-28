@@ -2,7 +2,8 @@ This is a list of commonly encountered problems, known issues, and their solutio
 
 ## `brew` complains about absence of "Command Line Tools"
 
-The "Command Line Tools" package is now installed from within Xcode. `⌘,` will get you to preferences. Visit the "Downloads" tab and hit the install button next to "Command Line Tools".
+You need to have the Xcode command line utlities installed (and updated): run `xcode-select --install` in the terminal.
+(In Xcode prior to v5.0, the "Command Line Tools" package can alternatively be installed from within Xcode. `⌘,` will get you to preferences. Visit the "Downloads" tab and hit the install button next to "Command Line Tools".)
 
 
 ## Ruby `bad interpreter: /usr/bin/ruby^M: no such file or directory`
