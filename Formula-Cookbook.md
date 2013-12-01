@@ -60,9 +60,12 @@ Ensure you’ve run `brew update` at least once even before you start. This turn
 
 Before contributing, make sure your package:
 
+*   meets all our [[Acceptable Formulae]] requirements
 *   isn't already waiting to be merged  (check the [issue tracker](http://github.com/mxcl/homebrew/issues))
 *   isn't already in Homebrew (check `brew search $FORMULA`)
-*   isn't in another [Homebrew tap](https://github.com/Homebrew).
+*   isn't in another [Homebrew tap](https://github.com/Homebrew)
+*   is still supported by upstream
+*   has a stable, tagged version (i.e. not just a GitHub repository with no versions)
 
 Make sure you search thoroughly (all aliases!) We don’t want you to waste your time.
 
@@ -71,10 +74,9 @@ Make sure you search thoroughly (all aliases!) We don’t want you to waste your
 
 Probably. But we have rules to keep the quality and goals of Homebrew intact: Please read [[Acceptable Formulae]].
 
-
 ## Some Quick Examples Before You Get Started
 
-Formulae aren’t that complicated. [etl](https://github.com/mxcl/homebrew/blob/master/Library/Formula/etl.rb) and [browser](https://github.com/mxcl/homebrew/blob/master/Library/Formula/browser.rb) are as simple as it gets.
+Formulae aren’t that complicated. [etl](https://github.com/mxcl/homebrew/blob/master/Library/Formula/etl.rb) is as simple as it gets.
 
 And then [Git](http://github.com/mxcl/homebrew/tree/master/Library/Formula/git.rb) and [flac](http://github.com/mxcl/homebrew/tree/master/Library/Formula/flac.rb) show more advanced functionality.
 
@@ -134,12 +136,10 @@ Check the package’s `README`. Does the package install with `autotools`, `cmak
 
 The `README` probably tells you about dependencies. Homebrew or OS X probably already has them. You can check for Homebrew deps with `brew search`. These are the common deps that OS X comes with:
 
-* `Freetype`
 * `libexpat`
 * `libGL`
 * `libiconv`
 * `libpcap`
-* `libpng`
 * `libxml2`
 * `Python`
 * `Ruby`
@@ -148,7 +148,7 @@ There are plenty of others. Check `/usr/lib` to see.
 
 We try to not duplicate libraries and complicated tools in core Homebrew. We dupe some common tools though. But generally, we avoid dupes because it’s one of Homebrew’s foundations. (And it causes build and usage problems!)
 
-However, we maintain a special [tap that provides dupes](https://github.com/Homebrew/homebrew-dupes). 
+However, we maintain a special [tap that provides dupes](https://github.com/Homebrew/homebrew-dupes).
 
 *Important:* Since the introduction of `superenv`, `brew --prefix`/bin is NOT on the `$PATH` during formula installation. If you have dependencies at build time, you must specify them and brew will add them to the `$PATH`. You can test around this with `--env=std`.
 
@@ -171,12 +171,12 @@ A Symbol specifies a special conditional dependency, such as X11.
 
 A Hash specifies a formula dependency with some additional information. Given a single string key, the value can take several forms:
 *   a Symbol (currently one of `:build`, `:optional`, `:recommended`).
-    -   `:build` tags that dependency as a build-time only dependency, meaning it can be safely ignored 
+    -   `:build` tags that dependency as a build-time only dependency, meaning it can be safely ignored
         when installing from a bottle and when listing missing dependencies using `brew missing`.
-    -   `:optional` generates an implicit `with-foo` option for the formula. This means that, given 
+    -   `:optional` generates an implicit `with-foo` option for the formula. This means that, given
         `depends_on 'foo' => :optional`, the user must pass `--with-foo` in order to enable the dependency.
     -   `:recommended` generates an implicit `without-foo` option, meaning that the dependency is enabled
-        by default and the user must pass `--without-foo` to disable this dependency. The default 
+        by default and the user must pass `--without-foo` to disable this dependency. The default
         description can be overridden using the normal option syntax (in this case, the option declaration must precede the dependency):
 
     ```ruby
@@ -185,8 +185,8 @@ A Hash specifies a formula dependency with some additional information. Given a 
     ```
 
 *   a String or an Array
-    String values are interpreted as options to be passed to the dependency. You can also pass 
-    an array of strings, or an array of symbols and strings, in which case the symbols are 
+    String values are interpreted as options to be passed to the dependency. You can also pass
+    an array of strings, or an array of symbols and strings, in which case the symbols are
     interpreted as described above, and the strings are passed to the dependency as options.
 
     ```ruby
@@ -219,36 +219,36 @@ You can double-check which libraries a binary links to with the `otool` command 
 
 ## Specifying gems, Python modules etc. as dependencies
 
-Homebrew doesn’t package the already-packaged. If your formula needs a gem or python module, you’ll need to check for these external dependencies:
+Homebrew doesn’t package already packaged language-specific libraries. These should be installed directly from `gem`/`cpan`/`pip` etc.
+
+If you're installing an application then please locally vendor all the language-specific dependencies:
+
+```ruby
+class Foo < Formula
+  resource 'pycrypto' do
+    url 'https://pypi.python.org/packages/source/p/pycrypto/pycrypto-2.6.tar.gz'
+    sha1 'c17e41a80b3fbf2ee4e8f2d8bb9e28c5d08bbb84'
+  end
+
+  def install
+    resource('pycrypto').stage { system "python", "setup.py", "install", "--prefix=#{libexec}" }
+  end
+end
+```
+
+See [ansible](https://github.com/mxcl/homebrew/blob/master/Library/Formula/ansible.rb) for an example of a formula that does this well. The end-result means the user doesn't have to faff with `pip` or Python and can just run `ansible`.
+
+If your formula needs a gem or python module and it can't be made into a resource you’ll need to check for these external dependencies:
 
 ```ruby
 class Foo < Formula
   depends_on 'mg' => :ruby
   depends_on 'json' => :python
-  # New style (but only implemented for Python):
-  depends_on :python => 'json'
-  depends_on :python3 => 'json'
+  depends_on 'Authen::NTLM' => :perl
 end
 ```
 
-Sometimes Python or Ruby package names [don't match the way that the dependency should be checked](https://github.com/mxcl/homebrew/issues/11078). For instance, Python's `PyYAML` installs the package, but its existence is checked with `python -c "import yaml"`:
-
-```ruby
-class Foo < Formula
-  depends_on :python => ['yaml' => 'PyYAML']
-  # for other languanges we need to use the old style like so:
-  depends_on LanguageModuleDependency.new :python, 'PyYAML', 'yaml'
-end
-```
-
-Likewise, you can check for Perl CPAN module dependency
-
-```ruby
-class Foo < Formmula
-  depends_on 'Mail::IMAPClient' => :perl
-  depends_on 'Authen::NTLM'     => :perl
-end
-```
+Note that we probably won't accept the formulae in this case; it's a far worse user experience than vendoring libraries with resources.
 
 ## Test the formula
 
@@ -405,14 +405,13 @@ inreplace 'Makefile' do |s|
 end
 ```
 
-*NOTE*: We really prefer that you use patches. Patches fail to apply if the code changes too much, and this is good! `in replace` could theoretically continue to apply *long* after it has subtly broken the code.
-
+inreplace should be used instead of patches when it is patching something that will never be accepted upstream e.g. make the software’s build system respect Homebrew’s installation hierarchy. If it's Homebrew and MacPorts or OS X specific it should be turned into a patch instead.
 
 ## Patches
 
 While patches should generally be avoided, sometimes they are necessary.
 
-Patches to make the software’s build system respect Homebrew’s installation hierarchy are usually fine and don’t necessitate an upstream bug report, but if the patch is more complex (i.e. fixing header file inclusion, fixing compiler warnings, etc.), the first thing to do is check whether or not the upstream project is aware of the issue. If not, file a bug report and/or submit your patch for inclusion. We will normally still accept your patches, but by getting the ball rolling on fixing the upstream issue, you reduce the length of time we have to carry the patch around.
+When patching (i.e. fixing header file inclusion, fixing compiler warnings, etc.) the first thing to do is check whether or not the upstream project is aware of the issue. If not, file a bug report and/or submit your patch for inclusion. We may sometimes still accept your patch before it was submitted upstream but by getting the ball rolling on fixing the upstream issue you reduce the length of time we have to carry the patch around.
 
 *Always, always, always justify a patch with a comment!* Otherwise, nobody will know when it is safe to remove the patch, or safe to leave it in when updating the formula. The comment should include a link to the relevant upstream issue(s).
 
@@ -420,8 +419,8 @@ Return a string or array from your re-implemented patches function:
 
 ```ruby
 def patches
-  # fixes doc install on OS X 10.6
-  "http://gist.github.com/623/my.patch/raw/"
+  # fixes doc install on OS X 10.9
+  "https://gist.github.com/myusername/7458788/raw/8df392/my.patch"
 end
 
 # or ...
@@ -429,9 +428,9 @@ end
 def patches
   # fixes multiple problems
   [
-    "http://gist.github.com/623/my-1.patch/raw/",
-    "http://gist.github.com/623/my-2.patch/raw/",
-    "http://gist.github.com/623/my-3.patch/raw/"
+    "https://gist.github.com/myusername/7458788/raw/8df392/my1.patch",
+    "https://gist.github.com/myusername/7458788/raw/abcdef/my2.patch",
+    "https://gist.github.com/myusername/7458788/raw/123abc/my3.patch",
   ]
 end
 ```
@@ -441,11 +440,11 @@ Patches can be `gzipped`...or not. If the patches are not p1, return a Hash:
 ```ruby
 def patches
   # back ported fix for memory leak in drawing functions
-  { :p0 => "http://gist.github.com/623/my.patch/raw/" }
+  { :p0 => "https://gist.github.com/myusername/7458788/raw/8df392/my.patch" }
 end
 ```
 
-Small patches should be put in the formula:
+Small patches can be put in the formula:
 
 ```ruby
 class Foo < Formula
@@ -469,7 +468,7 @@ The magic variable `HOMEBREW_PREFIX` is expanded to whatever the Homebrew prefix
 
 ## Creating the diff
 
-We use git for everything...Didn’t you know?
+We use git for everything... didn’t you know?
 
     brew install --interactive --git foo
     …
@@ -479,7 +478,7 @@ We use git for everything...Didn’t you know?
     brew edit foo
 
 Now just paste into the formula after `__END__`.
-Instead of `git diff | pbcopy`, for some editors `git diff >> path/to/your/formula/foo.rb` might help you that the diff is not touched (eg. white space removal, indentation, etc.)
+Instead of `git diff | pbcopy`, for some editors `git diff >> path/to/your/formula/foo.rb` might help you that the diff is not touched (e.g. white space removal, indentation, etc.)
 
 
 
@@ -513,6 +512,8 @@ class Foo < Formula
                                          # or :tag => '1_0_release'
 end
 ```
+
+Formulae that only have `head` versions should be submitted to [homebrew/headonly](https://github.com/Homebrew/homebrew-headonly) instead of mxcl/homebrew.
 
 ### devel
 
@@ -549,7 +550,7 @@ end
 
 ## Compiler selection
 
-Sometimes a package fails to build when using a certain compiler. Since recent XCode no longer includes a vanilla GCC compiler, we cannot simply force the use of GCC. Instead, the correct way to declare this is the `fails_with` DSL method. A properly constructed `fails_with` block documents the latest compiler build version known to cause compilation to fail, and the cause of the failure. For example:
+Sometimes a package fails to build when using a certain compiler. Since recent XCode no longer includes a GCC compiler, we cannot simply force the use of GCC. Instead, the correct way to declare this is the `fails_with` DSL method. A properly constructed `fails_with` block documents the latest compiler build version known to cause compilation to fail, and the cause of the failure. For example:
 
 ```ruby
 fails_with :llvm do
@@ -661,8 +662,10 @@ prefix.install 'file1', 'file2'
 Or everything:
 
 ```ruby
-prefix.install Dir['*']
+prefix.install Dir['bin/*']
 ```
+
+Generally we'd rather you were specific about what files or directories need to be installed rather than installing everything.
 
 ### Variables for directory locations
 
@@ -763,7 +766,7 @@ Again, in your mind, replace `/usr/local` by `brew --prefix`:
 These can be used, for instance, in code such as
 
 ```ruby
-bin.install Dir['*']
+bin.install Dir['bin/*']
 ```
 
 to install binaries into their correct location into the cellar, and
@@ -818,7 +821,7 @@ if build.include? 'with-ham'
 end
 ```
 
-Option names should usually be prefixed with one of the words `with`, `without`, `no`, or a verb in the imperative tense describing the action to be taken. For example, an option to run a test suite should be named `--with-test` or `--with-check` rather than `--test`, and an option to enable a shared library should be named `--enable-shared` rather than `--shared`.
+Option names should be prefixed with one of the words `with`, `without`, `no`, or a verb in the imperative tense describing the action to be taken. For example, an option to run a test suite should be named `--with-test` or `--with-check` rather than `--test`, and an option to enable a shared library should be named `--enable-shared` rather than `--shared`.
 
 See the [graphviz](https://github.com/mxcl/homebrew/blob/master/Library/Formula/graphviz.rb) formula for an example.
 
@@ -844,7 +847,7 @@ Homebrew provides two Formula methods for launchd plist files. `plist_name` will
 
 Homebrew tries to maintain a consistent ruby style across all formulae. In case of doubt, please consult existing formulae and do the same.
 
-* The order of methods in a formula should be consistent with other formulae (eg.: `def patches` goes before `def install`)
+* The order of methods in a formula should be consistent with other formulae (e.g.: `def patches` goes before `def install`)
 * An empty line is required before the `__END__` line
 
 

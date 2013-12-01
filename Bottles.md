@@ -2,7 +2,7 @@
 Bottles are Homebrew's binary packages. They are produced by installing a formula with `brew install --build-bottle $FORMULA` and then bottling it with `brew bottle $FORMULA`. This outputs the bottle DSL which should be inserted into the formula file.
 
 ## Bottle Usage
-If a bottle is available and usable it will be downloaded and poured automatically when you `brew install <formula>`. If you wish to disable this you can do it by specifying `--build-from-source` or set `export HOMEBREW_BUILD_FROM_SOURCE=1` environment variable.  
+If a bottle is available and usable it will be downloaded and poured automatically when you `brew install <formula>`. If you wish to disable this you can do it by specifying `--build-from-source` or set `export HOMEBREW_BUILD_FROM_SOURCE=1` environment variable.
 
 Bottles will not be used if the user requests it (see above), if the formula requests it (with `pour_bottle?`), if any options are specified on installation (bottles are all compiled with default options), if the bottle is not up to date (e.g. lacking a checksum) or the bottle's `cellar` is not `:any` or equal to the current `HOMEBREW_CELLAR`.
 
@@ -45,19 +45,19 @@ end
 ```
 
 ### `root_url`
-Optionally contains the URL root used to calculate bottle URLs.  
+Optionally contains the URL root used to calculate bottle URLs.
 By default this is omitted and the Homebrew default bottle URL root is used. This may be useful for taps which wish to provide bottles for their formulae or to cater for a non-default `HOMEBREW_CELLAR`.
 
 ### `cellar`
-Optionally contains the value of `HOMEBREW_CELLAR` in which the bottles were built.  
+Optionally contains the value of `HOMEBREW_CELLAR` in which the bottles were built.
 Most compiled software contains references to its compiled location so cannot be simply relocated anywhere on disk. If this value is `:any` this means that the bottle can be safely installed in any Cellar as it did not contain any references to its installation Cellar. This can be omitted if a bottle is compiled (as all default Homebrew ones are) for the default `HOMEBREW_CELLAR` of `/usr/local/Cellar`
 
 ### `prefix`
-Optionally contains the value of `HOMEBREW_PREFIX` in which the bottles were built.  
+Optionally contains the value of `HOMEBREW_PREFIX` in which the bottles were built.
 See description of `cellar`. When `cellar` is `:any` prefix should be omitted.
 
 ### `revision`
-Optionally contains the revision of the bottle.  
+Optionally contains the revision of the bottle.
 Sometimes bottles may need be updated without bumping the version of the formula e.g. a new patch was applied. In that case the revision will have a value of 1 or more.
 
 ### `sha1`
@@ -67,11 +67,8 @@ Contains the SHA-1 of bottle for a particular version of OS X.
 Additionally there is a method available in the formula DSL.
 
 ### `pour_bottle?`
-Optionally returns a boolean to decide whether a bottle should be used for this formula.  
+Optionally returns a boolean to decide whether a bottle should be used for this formula.
 For example a bottle may break if another formula has been compiled with non-default options so this method could check for that case and return `false`.
 
 ## Planned Improvements
-Most bottle features have been (and planned improvements will be) implemented by @mikemcquaid. Contact him directly with questions or to add to this list.
-
-- Use the hardware from [successful Kickstarter](http://www.kickstarter.com/projects/homebrew/brew-test-bot) to build more bottles
-- Write a basic [Bundler](http://gembundler.com) clone that allows vendoring local bottles
+Most bottle features have been (and planned improvements will be) implemented by @mikemcquaid. Contact him directly with questions.

@@ -51,20 +51,20 @@ h2. Why do you compile everything?
 
 Projects distribute source tarballs, generally, but if they provide a good binary, we’ll use it. Though we don’t always, because Homebrew is about *homebrewing*, it’s half the point that you can just @brew edit $FORMULA@ and change how the formula is compiled to your own specification.
 
-Homebrew does provide pre-compiled versions for some formula that take a long time to compile (such as Qt which can take many hours to build). These pre-compiled versions are referred to as *bottles* and are available at: "http://sf.net/projects/machomebrew/files":http://sf.net/projects/machomebrew/files.
+Homebrew does provide pre-compiled versions for some formula. These pre-compiled versions are referred to as *bottles* and are available at: "http://sf.net/projects/machomebrew/files":http://sf.net/projects/machomebrew/files.
 
 If available, bottled binaries will be used by default except under the following conditions:
 
-  * Options were passed to the install command. I.E. <code>brew install $FORMULA</code> will use a bottled version of $FORMULA, but <code>brew install $FORMULA --enable-bar</code> will trigger a source build.
+  * Options were passed to the install command i.e. <code>brew install $FORMULA</code> will use a bottled version of $FORMULA, but <code>brew install $FORMULA --enable-bar</code> will trigger a source build.
 
   * The <code>--build-from-source</code> option is invoked.
   * The environment variable <code>HOMEBREW_BUILD_FROM_SOURCE</code> is set.
-  * The machine is not running OS X 10.6+ as all bottled builds are generated on Snow Leopard or later.
-  * Homebrew is installed to a prefix other than the standard `/usr/local`
+  * The machine is not running OS X 10.7+ as all bottled builds are generated on Lion or later.
+  * Homebrew is installed to a prefix other than the standard `/usr/local` (although some bottles support this)
 
 In order to completely disable bottled builds, simply add a value for the environment variable <code>HOMEBREW_BUILD_FROM_SOURCE</code> to your profile.
 
-We aim to bottle everything, maybe.
+We aim to bottle everything.
 
 
 h2. How do I get a formula from someone else's branch?

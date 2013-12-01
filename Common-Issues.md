@@ -2,8 +2,8 @@ This is a list of commonly encountered problems, known issues, and their solutio
 
 ## `brew` complains about absence of "Command Line Tools"
 
-You need to have the Xcode command line utlities installed (and updated): run `xcode-select --install` in the terminal.
-(In Xcode prior to v5.0, the "Command Line Tools" package can alternatively be installed from within Xcode. `⌘,` will get you to preferences. Visit the "Downloads" tab and hit the install button next to "Command Line Tools".)
+You need to have the Xcode Command Line Utilities installed (and updated): run `xcode-select --install` in the terminal.
+(In OS X prior to 10.9, the "Command Line Tools" package can alternatively be installed from within Xcode. `⌘,` will get you to preferences. Visit the "Downloads" tab and hit the install button next to "Command Line Tools".)
 
 
 ## Ruby `bad interpreter: /usr/bin/ruby^M: no such file or directory`
@@ -49,7 +49,7 @@ These are likely due to one of three issues:
 
 1. You are using iTerm. The solution is to use Terminal.app when interacting with `launchctl`.
 2. You are using a terminal multiplexer such as `tmux` or `screen`. You should interact with `launchctl` from a separate Terminal.app shell.
-3. You are attempting to run `launchctl` while logged in remotely.  You should enable screen sharing on the remote machine and issue the command using Terminal.app running on that machine. 
+3. You are attempting to run `launchctl` while logged in remotely.  You should enable screen sharing on the remote machine and issue the command using Terminal.app running on that machine.
 
 
 ## `brew upgrade` errors out
@@ -166,50 +166,3 @@ To list all files that would be deleted:
 
 Don't follow the advice of setuptools here but fix by adding
 `--record=installed.txt` and `--single-version-externally-managed` flags to `setup.py`:
-
-
-## Python: site-packages path in the Cellar not in the `PYTHONPATH`
-
-Symptom:
-
-    system python, "setup.py", "install", "--prefix=#{prefix}"
-
-    TEST FAILED: /usr/local/Cellar/mapserver/6.2.1/lib/python2.7/site-packages/ does NOT support .pth files
-    error: bad install directory or PYTHONPATH
-    
-    You are attempting to install a package to a directory that is not
-    on PYTHONPATH and which Python does not read ".pth" files from.  The
-    installation directory you specified (via --install-dir, --prefix, or
-    the distutils default setting) was:
-    
-        /usr/local/Cellar/mapserver/6.2.1/lib/python2.7/site-packages/
-    
-    and your PYTHONPATH environment variable currently contains:
-    
-        ''
-    
-    Here are some of your options for correcting the problem:
-    
-    * You can choose a different installation directory, i.e., one that is
-      on PYTHONPATH or supports .pth files
-    
-    * You can add the installation directory to the PYTHONPATH environment
-      variable.  (It must then also be on PYTHONPATH whenever you run
-      Python and want to use the package(s) you are installing.)
-    
-    * You can set up the installation directory to support ".pth" files by
-      using one of the approaches described here:
-    
-      http://packages.python.org/distribute/easy_install.html#custom-installation-locations
-    
-    Please make the appropriate changes for your system and try again.
-
-Solution: The failing python command has to be put into a `python do ... end` block:
-
-    def install
-      ..
-      python do
-        system python, "setup.py", "install", "--prefix=#{prefix}"
-      end
-      ...
-    end

@@ -10,7 +10,7 @@ Homebrew has the capability to add (and remove) multiple taps to your local inst
     - Need GDB or a newer Tk? System duplicates go here.
 
 *   [homebrew/versions](https://github.com/Homebrew/homebrew-versions)
-    - Need eg. older or newer versions of Python? Newer versions of GCC?
+    - Need e.g. older or newer versions of Python? Newer versions of GCC?
 
 *   [homebrew/games](https://github.com/Homebrew/homebrew-games)
 
@@ -30,7 +30,7 @@ Homebrew has the capability to add (and remove) multiple taps to your local inst
 
 *   [homebrew/x11](https://github.com/Homebrew/homebrew-x11)
 
-*   [homebrew/boneyard](https://github.com/Homebrew/homebrew-boneyard) 
+*   [homebrew/boneyard](https://github.com/Homebrew/homebrew-boneyard)
     - Formula are not deleted, they are moved here.
 
 *   [marcqualie/nginx](https://github.com/marcqualie/homebrew-nginx)

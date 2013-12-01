@@ -9,7 +9,7 @@ PLEASE run `brew update` and `brew doctor` *BEFORE CREATING AN ISSUE*!</big></bi
 
 ## 1) Check for Common Issues
 * Run `brew update` — then try again.
-* Run `brew doctor` — the doctor diagnoses common issues.
+* Run `brew doctor` — the doctor diagnoses common issues.
 * Try using the old environment, e.g. run `brew install --env=std graphviz`.
 * If you’re installing something Java-related, maybe you need the [Java Developer Update][Apple Connect]?
 * Check that *Command Line Tools for Xcode* (CLT) and/or *Xcode* are up to date.

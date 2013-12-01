@@ -2,20 +2,6 @@
 
 The preferred and supported method of installing specific versions of formulae is to use the [Homebrew-versions](https://github.com/Homebrew/homebrew-versions) tap.
 
-If it does not yet have the version you are looking for, you can use the `brew versions` command to find it and submit a pull request.
- 
-```sh
-brew versions python3
-3.2.3    git checkout 83b3771 /usr/local/Library/Formula/python3.rb
-3.2.2    git checkout f3408c9 /usr/local/Library/Formula/python3.rb
-3.2.1    git checkout 949d521 /usr/local/Library/Formula/python3.rb
-3.2      git checkout 83ed494 /usr/local/Library/Formula/python3.rb
-
-
-...
-cd /usr/local && git checkout f3408c9 /usr/local/Library/Formula/python3.rb
-```
-
 ### Installing directly from pull-requests
 
 You can browse pull requests https://github.com/mxcl/homebrew/pulls
@@ -31,7 +17,7 @@ brew install https://raw.github.com/dsr/homebrew/9b22d42f50fcbc5e52c764448b3ac00
 brew unlink $FORMULA
 ```
 
-This can be useful if a package can't build against the version of something you have linked into `/usr/local`.  
+This can be useful if a package can't build against the version of something you have linked into `/usr/local`.
 
 And of course, you can simply `brew link $FORMULA` again afterwards!
 
@@ -77,7 +63,7 @@ typeset -U fpath
 
 Sometimes it's faster to download a file via means other than those strategies that are available as part of Homebrew.  For example, Erlang provides a Torrent that'll let you download at 4–5× the normal HTTP method.  Download the file and drop it in `~/Library/Caches/Homebrew`, but watch the file name.  Homebrew downloads files as <code>{{ formula name }}-{{ version }}</code>.  In the case of Erlang, this requires renaming the file from <code>otp_src_R13B03</code> to <code>erlang-R13B03</code>.
 
-**New:** 
+**New:**
 ```bash
 mv the_tarball `brew --cache formula-name`
 ```
@@ -103,7 +89,7 @@ $ http_proxy=http://<proxyhost>:<proxyport>  brew install $FORMULA
 $ http_proxy=http://<user>:<password>@<proxyhost>:<proxyport>  brew install $FORMULA
 ```
 
-**NB:** this technique will also work if you prefer to use `sudo` with Homebrew.  But as `sudo` clears the environment before executing Homebrew, your proxy settings may get lost.  
+**NB:** this technique will also work if you prefer to use `sudo` with Homebrew.  But as `sudo` clears the environment before executing Homebrew, your proxy settings may get lost.
 
 **Workaround:**
 
@@ -131,7 +117,7 @@ brew install `brew deps $FORMULA`
 ```bash
 $ brew irb
 1.8.7 :001 > Formula.factory("ace").methods - Object.methods
- => [:install, :path, :homepage, :downloader, :stable, :bottle, :devel, :head, :active_spec, :buildpath, :ensure_specs_set, :url, :version, :specs, :mirrors, :installed?, :explicitly_requested?, :linked_keg, :installed_prefix, :prefix, :rack, :bin, :doc, :include, :info, :lib, :libexec, :man, :man1, :man2, :man3, :man4, :man5, :man6, :man7, :man8, :sbin, :share, :etc, :var, :plist_name, :plist_path, :download_strategy, :cached_download, :caveats, :options, :patches, :keg_only?, :fails_with?, :skip_clean?, :brew, :std_cmake_args, :deps, :external_deps, :recursive_deps, :system, :fetch, :verify_download_integrity, :fails_with_llvm, :fails_with_llvm?, :std_cmake_parameters, :mkdir, :mktemp] 
+ => [:install, :path, :homepage, :downloader, :stable, :bottle, :devel, :head, :active_spec, :buildpath, :ensure_specs_set, :url, :version, :specs, :mirrors, :installed?, :explicitly_requested?, :linked_keg, :installed_prefix, :prefix, :rack, :bin, :doc, :include, :info, :lib, :libexec, :man, :man1, :man2, :man3, :man4, :man5, :man6, :man7, :man8, :sbin, :share, :etc, :var, :plist_name, :plist_path, :download_strategy, :cached_download, :caveats, :options, :patches, :keg_only?, :fails_with?, :skip_clean?, :brew, :std_cmake_args, :deps, :external_deps, :recursive_deps, :system, :fetch, :verify_download_integrity, :fails_with_llvm, :fails_with_llvm?, :std_cmake_parameters, :mkdir, :mktemp]
 1.8.7 :002 >
 ```
 

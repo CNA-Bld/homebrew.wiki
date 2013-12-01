@@ -30,7 +30,7 @@ A shell script for an command named `extcmd` should be named `brew-extcmd`. This
 	</tr>
   <tr>
     <td>HOMEBREW_CELLAR</td>
-		<td>The location of the Homebrew Cellar, where software is staged, usually <code>/usr/local/Cellar</code>.</td>
+		<td>The location of the Homebrew Cellar, where software is staged, by default <code>/usr/local/Cellar</code>.</td>
   </tr>
   <tr>
     <td>HOMEBREW_LIBRARY_PATH</td>
@@ -38,7 +38,7 @@ A shell script for an command named `extcmd` should be named `brew-extcmd`. This
 	</tr>
   <tr>
     <td>HOMEBREW_PREFIX</td>
-		<td>Where Homebrew installs software to, usually <code>/usr/local</code>.</td>
+		<td>Where Homebrew installs software to, by default <code>/usr/local</code>.</td>
 	</tr>
   <tr>
     <td>HOMEBREW_REPOSITORY</td>
@@ -109,7 +109,7 @@ supplied, patches will also be downloaded and applied.
 >
 > If `<formulae>` are given, only list versions for the specified brews.
 
-  
+
 ## USER-SUBMITTED COMMANDS
 These commands have been contributed by Homebrew users but are not included in the main Homebrew repository, nor are they installed by the installer script. You can install them manually, as outlined above.
 

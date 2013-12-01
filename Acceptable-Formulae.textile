@@ -5,7 +5,7 @@ h2. We really don't like dupes in mxcl/master
 
 __However, we do like dupes in the tap [[https://github.com/Homebrew/homebrew-dupes]]!__
 
-Stuff that comes with OS X or that is provided by "RubyGems, CPAN or PyPi":http://github.com/mxcl/homebrew/wiki/Gems,-Eggs-and-Perl-Modules should not be duped. There are good reasons for this:
+Stuff that comes with OS X or is a library that is provided by "RubyGems, CPAN or PyPi":http://github.com/mxcl/homebrew/wiki/Gems,-Eggs-and-Perl-Modules should not be duped. There are good reasons for this:
 
   # Duplicate libraries regularly break builds
   # Subtle bugs emerge with duplicate libraries, and to a lesser extent, duplicate tools
@@ -27,7 +27,7 @@ There are exceptions. Mainly for stuff that is *very well designed to be install
 
 h2. We don't like tools that upgrade themselves
 
-Eg. recently we removed the formula for npm. We worked with the maintainer of npm to do this. It was the best decision for npm and Homebrew.
+e.g. recently we removed the formula for npm. We worked with the maintainer of npm to do this. It was the best decision for npm and Homebrew.
 
 
 h2. We don't like install-scripts that download additional parts
@@ -42,18 +42,19 @@ First check that there is not already a binding available via "@gem@":http://rub
 If not, then put bindings in the formula they bind to. This is more useful to people. Just install the stuff! Having to faff around with foo-ruby foo-perl etc. sucks.
 
 
-h2. Niche Stuff
+h2. Niche (or self-submitted) Stuff
 <a name="Niche_Stuff"></a>
 
-The software in question must be 
+The software in question must be
   # maintained
   # known
-  # used and 
-  # have a homepage.
+  # stable
+  # used
+  # have a homepage
 
 We will reject formulae that seem too obscure, partly because they won't get maintained and partly because we have to draw the line somewhere.
 
-We generally frown on authors submitting their own work unless it is suitably notable.
+We frown on authors submitting their own work unless it is very popular.
 
 Don't forget Homebrew is all git underneath! Maintain your own fork or tap if you have to!
 
@@ -61,3 +62,8 @@ Don't forget Homebrew is all git underneath! Maintain your own fork or tap if yo
 h2. Stuff that builds a .app
 
 Don't make your formula build an @.app@ (native OS X Application), we don't want those things in Homebrew. Make it build a command line tool or a library. However, we have a few exceptions to that, e.g. when the App is just additional to CLI or if the GUI-application is non-native for OS X and/or hard to get in binary elsewhere (example: font forge). Check out the "homebrew-cask":https://github.com/phinze/homebrew-cask project if you'd like to brew native OS X Applications.
+
+
+h2. Sometimes there are exceptions
+
+Even if all criteria are met we may not accept the formula. Documentation tends to lag behind current decision-making. Although some rejections may seem arbitrary or strange they are based from years of experience making Homebrew work acceptably for our users.
