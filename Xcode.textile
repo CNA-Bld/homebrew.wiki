@@ -6,8 +6,8 @@ Homebrew supports and recommends the latest Xcode and/or Command Line Tools avai
 | 10.5 | 3.1.4 | N/A |
 | 10.6 | 3.2.6, 4.2 | N/A |
 | 10.7 | 4.6.3 | April 2013 |
-| 10.8 | 5.0.1 | October 2013 |
-| 10.9 | 5.0.1 | October 2013 |
+| 10.8 | 5.0.2 | October 2013 |
+| 10.9 | 5.0.2 | October 2013 |
 
 h2. Compiler Version Database
 
