@@ -8,7 +8,7 @@ h2. Requirements
 
 * An Intel CPU [1]
 * OS X 10.5 or higher [2]
-* "Command Line Tools for Xcode":@xcode-select --install@, https://developer.apple.com/downloads or "Xcode":http://itunes.apple.com/us/app/xcode/id497799835 [3]
+* Command Line Tools for Xcode: @xcode-select --install@, https://developer.apple.com/downloads or "Xcode":http://itunes.apple.com/us/app/xcode/id497799835 [3]
 * A Bourne-compatible shell for installation (e.g. bash or zsh) [4]
 
 fn1. Not all formulae have CPU or OS requirements, but you can assume you will have trouble if you don't conform. Also, you can find PowerPC and Tiger branches from other users in the fork network. See [[Interesting Taps & Branches]].
