@@ -51,7 +51,7 @@ h2. Why do you compile everything?
 
 Projects distribute source tarballs, generally, but if they provide a good binary, we’ll use it. Though we don’t always, because Homebrew is about *homebrewing*, it’s half the point that you can just @brew edit $FORMULA@ and change how the formula is compiled to your own specification.
 
-Homebrew does provide pre-compiled versions for some formula. These pre-compiled versions are referred to as *bottles* and are available at: "http://sf.net/projects/machomebrew/files":http://sf.net/projects/machomebrew/files.
+Homebrew does provide pre-compiled versions for some formulae. These pre-compiled versions are referred to as *bottles* and are available at: "http://sf.net/projects/machomebrew/files":http://sf.net/projects/machomebrew/files.
 
 If available, bottled binaries will be used by default except under the following conditions:
 
