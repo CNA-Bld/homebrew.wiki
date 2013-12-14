@@ -40,7 +40,7 @@ However do yourself a favor and install to @/usr/local@. Some things may not bui
 
 fn4. Here's a one-liner:
 
-@mkdir homebrew && curl -L https://github.com/mxcl/homebrew/tarball/master | tar xz --strip 1 -C homebrew@
+@mkdir homebrew && curl -L https://github.com/Homebrew/homebrew/tarball/master | tar xz --strip 1 -C homebrew@
 
 h3. Untar anywhere and then symlink the @brew@ command elsewhere
 
@@ -56,7 +56,7 @@ Let's say you are developing an app that must distribute Taglib. Add Homebrew as
 
 h3. Corporate Installs
 
-If you use Homebrew at your company, you probably have your own fork with modifications relevant to your coworkers. Fortunately it is very easy to make Homebrew use a company fork rather than mxcl's. Just change the origin remote of the git clone and Homebrew will continue to use that origin instead of the normal one. It is then up to you to update your fork as often as you see fit so that updates propagate. Feel free to fork the installation script to make it install your fork by default.
+If you use Homebrew at your company, you probably have your own fork with modifications relevant to your coworkers. Fortunately it is very easy to make Homebrew use a company fork rather than the default's. Just change the origin remote of the git clone and Homebrew will continue to use that origin instead of the normal one. It is then up to you to update your fork as often as you see fit so that updates propagate. Feel free to fork the installation script to make it install your fork by default.
 
 h2. Uninstallation
 

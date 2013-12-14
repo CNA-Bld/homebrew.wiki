@@ -58,7 +58,7 @@ When running `brew upgrade`, you see something like this:
 $ brew upgrade
 Error: undefined method `include?' for nil:NilClass
 Please report this bug:
-    https://github.com/mxcl/homebrew/wiki/checklist-before-filing-a-new-issue
+    https://github.com/Homebrew/homebrew/wiki/checklist-before-filing-a-new-issue
 /usr/local/Library/Homebrew/formula.rb:393:in `canonical_name'
 /usr/local/Library/Homebrew/formula.rb:425:in `factory'
 /usr/local/Library/Contributions/examples/brew-upgrade.rb:7
@@ -85,7 +85,7 @@ $ brew search mono
 libmonome  monotone
 Error: wrong status line: "HTTP/1.1 0"
 Please report this bug:
-    https://github.com/mxcl/homebrew/wiki/troubleshooting
+    https://github.com/Homebrew/homebrew/wiki/troubleshooting
 /System/Library/Frameworks/Ruby.framework/Versions/1.8/usr/lib/ruby/1.8/net/http.rb:2030:in `read_status_line'
 /usr/local/Library/Homebrew/cmd/search.rb:99:in `value'
 /usr/local/Library/Homebrew/cmd/search.rb:99:in `search_taps'

@@ -61,7 +61,7 @@ Ensure you’ve run `brew update` at least once even before you start. This turn
 Before contributing, make sure your package:
 
 *   meets all our [[Acceptable Formulae]] requirements
-*   isn't already waiting to be merged  (check the [issue tracker](http://github.com/mxcl/homebrew/issues))
+*   isn't already waiting to be merged  (check the [issue tracker](http://github.com/Homebrew/homebrew/issues))
 *   isn't already in Homebrew (check `brew search $FORMULA`)
 *   isn't in another [Homebrew tap](https://github.com/Homebrew)
 *   is still supported by upstream
@@ -76,11 +76,11 @@ Probably. But we have rules to keep the quality and goals of Homebrew intact: Pl
 
 ## Some Quick Examples Before You Get Started
 
-Formulae aren’t that complicated. [etl](https://github.com/mxcl/homebrew/blob/master/Library/Formula/etl.rb) is as simple as it gets.
+Formulae aren’t that complicated. [etl](https://github.com/Homebrew/homebrew/blob/master/Library/Formula/etl.rb) is as simple as it gets.
 
-And then [Git](http://github.com/mxcl/homebrew/tree/master/Library/Formula/git.rb) and [flac](http://github.com/mxcl/homebrew/tree/master/Library/Formula/flac.rb) show more advanced functionality.
+And then [Git](http://github.com/Homebrew/homebrew/tree/master/Library/Formula/git.rb) and [flac](http://github.com/Homebrew/homebrew/tree/master/Library/Formula/flac.rb) show more advanced functionality.
 
-A more complete [cheat-sheet](https://github.com/mxcl/homebrew/blob/master/Library/Contributions/example-formula.rb) shows almost all the stuff you can use in a Formula.
+A more complete [cheat-sheet](https://github.com/Homebrew/homebrew/blob/master/Library/Contributions/example-formula.rb) shows almost all the stuff you can use in a Formula.
 
 ## Grab the URL
 
@@ -236,7 +236,7 @@ class Foo < Formula
 end
 ```
 
-See [ansible](https://github.com/mxcl/homebrew/blob/master/Library/Formula/ansible.rb) for an example of a formula that does this well. The end-result means the user doesn't have to faff with `pip` or Python and can just run `ansible`.
+See [ansible](https://github.com/Homebrew/homebrew/blob/master/Library/Formula/ansible.rb) for an example of a formula that does this well. The end-result means the user doesn't have to faff with `pip` or Python and can just run `ansible`.
 
 If your formula needs a gem or python module and it can't be made into a resource you’ll need to check for these external dependencies:
 
@@ -326,9 +326,9 @@ Ensure you reference any relevant GitHub issue `#12345` in the commit message. H
 
 Now you just need to push back to GitHub.
 
-If you haven’t forked Homebrew yet, [go to the repo and hit the fork button](http://github.com/mxcl/homebrew).
+If you haven’t forked Homebrew yet, [go to the repo and hit the fork button](http://github.com/Homebrew/homebrew).
 
-If you have already forked Homebrew on Github, then you can manually push (just make sure you have been pulling from the mxcl/homebrew master):
+If you have already forked Homebrew on Github, then you can manually push (just make sure you have been pulling from the Homebrew/homebrew master):
 
     git push git@github.com:myname/homebrew.git <what-you-called-your-branch>
 
@@ -513,7 +513,7 @@ class Foo < Formula
 end
 ```
 
-Formulae that only have `head` versions should be submitted to [homebrew/headonly](https://github.com/Homebrew/homebrew-headonly) instead of mxcl/homebrew.
+Formulae that only have `head` versions should be submitted to [homebrew/headonly](https://github.com/Homebrew/homebrew-headonly) instead of Homebrew/homebrew.
 
 ### devel
 
@@ -823,7 +823,7 @@ end
 
 Option names should be prefixed with one of the words `with`, `without`, `no`, or a verb in the imperative tense describing the action to be taken. For example, an option to run a test suite should be named `--with-test` or `--with-check` rather than `--test`, and an option to enable a shared library should be named `--enable-shared` rather than `--shared`.
 
-See the [graphviz](https://github.com/mxcl/homebrew/blob/master/Library/Formula/graphviz.rb) formula for an example.
+See the [graphviz](https://github.com/Homebrew/homebrew/blob/master/Library/Formula/graphviz.rb) formula for an example.
 
 
 ## File level operations
@@ -884,7 +884,7 @@ class Foo < Formula
 end
 ```
 
-If that fixes it, please open an [issue](http://github.com/mxcl/homebrew/issues) so that we can fix it for everyone.
+If that fixes it, please open an [issue](http://github.com/Homebrew/homebrew/issues) so that we can fix it for everyone.
 
 ## Still won’t work?
 

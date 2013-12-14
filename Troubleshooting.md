@@ -33,7 +33,7 @@ But really you should know what you’re doing.
 
 We’ll fix the bug if you ticket it. In the following instructions replace *$FORMULA* with the name of the formula that failed to build.
 
-1. [Create a new ticket](https://github.com/mxcl/homebrew/issues/new). If the formula comes from another tap, like [josegonzalez/php](https://github.com/josegonzalez/homebrew-php/) or [homebrew/dupes](https://github.com/Homebrew/homebrew-dupes/), please create a ticket there;
+1. [Create a new ticket](https://github.com/Homebrew/homebrew/issues/new). If the formula comes from another tap, like [josegonzalez/php](https://github.com/josegonzalez/homebrew-php/) or [homebrew/dupes](https://github.com/Homebrew/homebrew-dupes/), please create a ticket there;
 2. Title it “$FORMULA failed to build on 10.x”, where 10.x is your version of MacOS;
 3. Upload relevant debugging information by either:
   1. manually creating a new [gist](https://gist.github.com), and adding (in the same gist!) the following:

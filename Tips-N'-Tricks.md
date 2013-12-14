@@ -4,8 +4,8 @@ The preferred and supported method of installing specific versions of formulae i
 
 ### Installing directly from pull-requests
 
-You can browse pull requests https://github.com/mxcl/homebrew/pulls
-and install through the direct link. For example Python 3.3.0 pull request https://github.com/mxcl/homebrew/pull/15199
+You can browse pull requests https://github.com/Homebrew/homebrew/pulls
+and install through the direct link. For example Python 3.3.0 pull request https://github.com/Homebrew/homebrew/pull/15199
 
 ```zsh
 brew install https://raw.github.com/dsr/homebrew/9b22d42f50fcbc5e52c764448b3ac002bc153bd7/Library/Formula/python3.rb

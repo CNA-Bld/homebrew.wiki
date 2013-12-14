@@ -8,17 +8,17 @@ failure it sends an email to `brew-test-bot@googlegroups.com`. It tests rather t
 
 ## Homebrew Pull Requests
 
-This job automatically builds any pull requests submitted to mxcl/homebrew. On
+This job automatically builds any pull requests submitted to Homebrew/homebrew. On
 success or failure it updates the pull request status (see more details on the
 [main Brew Test Bot wiki page](Brew-Test-Bot)). On a successful build it automatically uploads bottles.
 
 ## Homebrew Testing
 
 This job is manually triggered to run
-[`brew-test-bot.rb`](https://github.com/mxcl/homebrew/blob/master/Library/Contributions/cmd/brew-test-bot.rb)
+[`brew-test-bot.rb`](https://github.com/Homebrew/homebrew/blob/master/Library/Contributions/cmd/brew-test-bot.rb)
 on with user-specified parameters. On a successful build it automatically uploads bottles.
 
-You can manually start this job with parameters to run [`brew-test-bot`](https://github.com/mxcl/homebrew/blob/master/Library/Contributions/cmd/brew-test-bot.rb) with the same parameters. It's often useful to pass a pull request URL, a commit URL, a commit SHA-1 and/or formula names to have `brew-test-bot` test them, report the results and produce bottles.
+You can manually start this job with parameters to run [`brew-test-bot`](https://github.com/Homebrew/homebrew/blob/master/Library/Contributions/cmd/brew-test-bot.rb) with the same parameters. It's often useful to pass a pull request URL, a commit URL, a commit SHA-1 and/or formula names to have `brew-test-bot` test them, report the results and produce bottles.
 
 ## Bottling
 To bottle a job:

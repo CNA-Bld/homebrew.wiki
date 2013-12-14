@@ -17,11 +17,11 @@ h2. Contributing
 
 In short:
 
-# "Fork Homebrew":https://github.com/mxcl/homebrew/fork.
+# "Fork Homebrew":https://github.com/Homebrew/homebrew/fork.
 # @brew create http://example.com/foo-0.1.tar.gz@
 # @git checkout -b foo@
 # @git commit Library/Formula/foo.rb && git push@
-# "Pull Request":https://github.com/mxcl/homebrew/pulls.
+# "Pull Request":https://github.com/Homebrew/homebrew/pulls.
 
 In long:
 
@@ -42,4 +42,4 @@ h1. News
 
 h1. Supporters
 
-"A list of the awesome people who gave £5 or more to our Kickstarter":https://github.com/mxcl/homebrew/blob/master/SUPPORTERS.md.
+"A list of the awesome people who gave £5 or more to our Kickstarter":https://github.com/Homebrew/homebrew/blob/master/SUPPORTERS.md.

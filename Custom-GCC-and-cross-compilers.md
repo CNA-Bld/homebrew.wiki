@@ -7,9 +7,9 @@ For cross-compilers based on GCC, these brews will typically be "keg-only", and 
 Rather than merging in brews for either of these cases at this time, we're listing them on this page. If you come up with a formula for a new version of GCC or cross-compiler suite, please link it in here.
 
 * [[Homebrew-dupes|https://github.com/Homebrew/homebrew-dupes]] provides a binary `gcc-4.2` formula for use with Xcode 4.2+. It can be installed with: `brew tap homebrew/dupes && brew install apple-gcc42`
-* [[GCC 4.5.1|http://github.com/mxcl/homebrew/issues/issue/374]]
+* [[GCC 4.5.1|http://github.com/Homebrew/homebrew/issues/issue/374]]
 * [[Homebrew-versions|https://github.com/homebrew/homebrew-versions]] provides an up to date GCC duplicate.
   `brew tap homebrew/versions && brew install gcc48`
-* [[MSP430 development|http://github.com/mxcl/homebrew/issues/issue/2336]]
+* [[MSP430 development|http://github.com/Homebrew/homebrew/issues/issue/2336]]
 * [[OS161 development|https://github.com/maxpow4h/homebrew-os161]] Your university probably uses a different version, replacing the URLs with your university's URLs will probably work.
 * [[ARM-EABI|https://github.com/paxswill/homebrew-paxswill]] provides an arm-none-eabi toolchain formula.

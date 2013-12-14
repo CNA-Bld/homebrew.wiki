@@ -1,2 +1,2 @@
 Idea for Homebrew 2:
-* https://github.com/mxcl/homebrew/issues/11041
+* https://github.com/Homebrew/homebrew/issues/11041
