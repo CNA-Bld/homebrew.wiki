@@ -65,7 +65,7 @@ h3. An Alternative
 
 Just install everything into the Homebrew prefix like this:
 
-@echo "export GEM_HOME='$(brew --prefix)'" >> ~/.bashrc@
+@echo "export GEM_HOME=\"$(brew --prefix)\"" >> ~/.bashrc@
 
 h3. It doesn't work! I get some "permissions" error when I try to install stuff!
 
