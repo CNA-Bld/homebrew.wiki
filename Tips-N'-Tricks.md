@@ -43,21 +43,11 @@ source `brew --repository`/Library/Contributions/brew_bash_completion.sh
 
 
 ### ZSH
-Run in terminal:
+Run in terminal (may require `sudo`):
 
 ```zsh
-mkdir -p ~/.zsh/func
-ln -s "$(brew --prefix)/Library/Contributions/brew_zsh_completion.zsh" ~/.zsh/func/_brew
+ln -s "$(brew --prefix)/Library/Contributions/brew_zsh_completion.zsh" /usr/local/share/zsh/site-functions
 ```
-
-Add to your `~/.zshrc`:
-
-```zsh
-fpath=($HOME/.zsh/func $fpath)
-typeset -U fpath
-```
-
-
 
 ## Pre-downloading a file for a formula
 
