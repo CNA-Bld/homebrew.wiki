@@ -27,10 +27,11 @@ In long:
 
 * [[Formula Cookbook]]
 * [[Acceptable Formulae]]
+* "Ruby Style Guide:https://github.com/styleguide/ruby
 
 h2. Community Forums
 
-* "@machomebrew":http://twitter.com/machomebrew
+* "@MacHomebrew":https://twitter.com/MacHomebrew
 * "homebrew@librelist.com":mailto:homebrew@librelist.com ("archive":http://librelist.com/browser/homebrew)
 * "freenode.net#machomebrew":irc://irc.freenode.net/#machomebrew
 
