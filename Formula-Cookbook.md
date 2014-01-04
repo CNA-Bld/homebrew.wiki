@@ -1,5 +1,3 @@
-# Formula Cookbook
-
 Making a formula is easy. Just `brew create URL` and then `brew install $FORMULA` (perhaps with `--debug --verbose`). Basically, a formula is a Ruby file. You can place it anywhere you want (local or remote) and install it by pointing to the file or URL.
 
 We want your formula to be awesome, and the cookbook will tell you how.
