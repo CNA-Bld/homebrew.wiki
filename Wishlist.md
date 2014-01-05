@@ -37,6 +37,9 @@ This is an **unofficial** list.  Don’t expect work you do to always be pulled 
 
 > Note, that there is already the tap `homebrew/versions` with certain (older) versions of some formulae. This is not a first-class versions support, but still okay for testing against multiple version **--Sam**
 
+> If/When work begins to support multiple versions, it might be worth perusing [Nix](http://nixos.org/nix/), a "purely functional package manager".
+> **--Josh T**
+
 ----
 
 ## Completed Wishlist Items
