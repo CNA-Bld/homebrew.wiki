@@ -9,7 +9,16 @@ Please note: Homebrew is not 1.0 yet. Generally it works well, but when it doesn
 
 h2. Troubleshooting
 
-Before you report a bug, run @brew doctor@ to *diagnose known issues*. If the doctor can’t help then use *[[this checklist|Troubleshooting]]* to correctly report the bug and we’ll get it fixed.
+Please run:
+
+* `brew update`
+* `brew doctor`
+
+Please read:
+
+* [[Troubleshooting Checklist|https://github.com/Homebrew/homebrew/wiki/troubleshooting]]
+
+**If you don't read these it will take us far longer to help you with your problem.**
 
 However! Fixing build issues is easier than you think: try @brew edit $FORMULA@ and see how you fare.
 
