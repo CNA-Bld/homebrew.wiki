@@ -71,9 +71,6 @@ You can be added as a collaborator to Homebrew organization taps and aid the pro
 *   [codebutler](https://github.com/codebutler/homebrew/commits/master)
     - Preliminary support for GTK+ using the Quartz (native OS X) back-end
 
-*   [rgabo](https://github.com/rgabo/homebrew/commits/master)
-    - Experimental support for download-and-install for non-source software
-
 *   [paxan/linux](https://github.com/paxan/homebrew/commits/linux)
     - Experimental Linux version
 
