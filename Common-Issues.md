@@ -50,6 +50,7 @@ These are likely due to one of three issues:
 1. You are using iTerm. The solution is to use Terminal.app when interacting with `launchctl`.
 2. You are using a terminal multiplexer such as `tmux` or `screen`. You should interact with `launchctl` from a separate Terminal.app shell.
 3. You are attempting to run `launchctl` while logged in remotely.  You should enable screen sharing on the remote machine and issue the command using Terminal.app running on that machine.
+4. You are su'ed as a different user.
 
 
 ## `brew upgrade` errors out
