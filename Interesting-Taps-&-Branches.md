@@ -62,6 +62,9 @@ You can be added as a collaborator to Homebrew organization taps and aid the pro
 *   [petere/postgresql](https://github.com/petere/homebrew-postgresql)
     - Allows installing multiple PostgreSQL versions in parallel.
 
+*   [iMichka/MacVTKITKPythonBottles](https://github.com/iMichka/homebrew-MacVTKITKPythonBottles)
+    - VTK and ITK binaries with Python wrapping.
+
 
 ## Interesting Branches (aka forks)
 
