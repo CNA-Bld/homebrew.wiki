@@ -258,6 +258,15 @@ Debug will ask you to open an interactive shell when the build fails so you can 
 
 Check the top of the `./configure` output (if applicable)! Some configure scripts do not recognize `--disable-debug`. If you see a warning about it, remove the option from the formula.
 
+## Add a test to the formula
+
+Please add a `test do` block to the formula. This will be run by `brew test foo` and the [[Brew-Test-Bot]].
+
+The `test do` block automatically creates and changes to a temporary directory which is deleted after run. You can access this Pathname with the `testpath` function.
+
+We want tests that don't require any user input and test the basic functionality of the application. For example `foo build-foo input.foo` is a good test and (despite their widespread use) `foo --version` and `foo --help` are bad tests. However, a bad test is better than no test at all.
+
+See [cmake](https://github.com/Homebrew/homebrew/blob/master/Library/Formula/ansible.rb) for an example of a formula with a good test. A basic `CMakeLists.txt` file is written CMake uses it to generate Makefiles. This test checks that CMake doesn't e.g. segfault during basic operation.
 
 ## Manuals
 
