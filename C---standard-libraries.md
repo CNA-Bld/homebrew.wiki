@@ -13,3 +13,8 @@ There are subtle incompatibilities between several of the C++ standard libraries
 [@onewheelskyward](https://gist.github.com/onewheelskyward) created a Ruby script for displaying on stdout the brew install commands (along with any options used when they were original installed) to re-install all the packages which are root packages [generate-hombrew-install-commands.rb](https://gist.github.com/onewheelskyward/7228938).
 
 As of 2013-11-04 there are issues with re-compiling some packages to use **libc++**. An example was [Qt4 on Mavericks (WIP)](https://github.com/Homebrew/homebrew/pull/23793#issuecomment-28468283); however, this example is now (2014-01-13) fixed.
+
+Example install using GCC 4.8 (```brew install gcc48```):
+```bash
+brew install DESIRED_FORMULA --cc=gcc-4.8
+``` 
