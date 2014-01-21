@@ -51,9 +51,11 @@ h2. Rubygems without sudo
 
 *If you use rbenv or RVM then you should ignore this stuff*
 
-Ruby installs executables to @~/.gem/bin@ without sudo. This is non-ideal, so this section is about making it install to @/usr/local@ instead.
+Brewed Ruby installs executables to @$(brew --prefix)/opt/ruby/bin@ without sudo. You should add this to your path. See the caveats in the @ruby@ formula for up-to-date information.
 
-We need to add @gem: -n/usr/local/bin@ to your @~/.gemrc@. It's YAML…so do it manually or use this:
+h3. With system's Ruby
+
+To make Ruby install install to @/usr/local@, we need to add @gem: -n/usr/local/bin@ to your @~/.gemrc@. It's YAML…so do it manually or use this:
 
 <pre>echo "gem: -n/usr/local/bin" >> ~/.gemrc</pre>
 
