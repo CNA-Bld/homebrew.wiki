@@ -3,7 +3,7 @@
 
 ## Overview
 
-This page describes how Python is handled in Homebrew, and how to write formulae that install Python bindings.
+This page describes how Python is handled in Homebrew.
 
 Homebrew should work with any [CPython](http://stackoverflow.com/questions/2324208/is-there-any-difference-between-cpython-and-python), including the OS X system Python. 
 
@@ -59,21 +59,11 @@ Homebrew's `site-packages` directory is first created if (1) any Homebrew formul
 
 The reasoning for this location is to preserve your modules between (minor) upgrades or re-installations of Python. Additionally, Homebrew has a strict policy never to write stuff outside of the `brew --prefix`, so we don't spam your system.
 
-### Non-brewed Python
-
-For other (non-brewed) Pythons, you'll have to add that dir to your [`PYTHONPATH` environment variable](http://docs.python.org/2/using/cmdline.html#envvar-PYTHONPATH). In this case, you may want to update your `~/.bash_profile` file like so (_**only** for non-brewed Python!_):
-
-    touch ~/.bash_profile
-    echo export PYTHONPATH=\"$(brew --prefix)/lib/python2.7/site-packages:\$PYTHONPATH\" >> ~/.bash_profile
-    source ~/.bash_profile
-    echo $PYTHONPATH
-
-
 ## Homebrew-provided Python bindings
 
 Some formulae provide python bindings. Sometimes a `--with-python` or `--with-python3` option has to be passed to `brew install` in order to build the python bindings. (Check with `brew options <formula>`.)
 
-If you have a brewed python, then the bindings are installed for that one. But if you don't have a brewed Python, Homebrew basically just uses the first `python` (and `python-config`) in your `PATH`. (Check with `which python`.
+If you have a brewed python, then the bindings are installed for that one. But if you don't have a brewed Python, Homebrew uses the first `python` (and `python-config`) in your `PATH`. (Check with `which python`.
 
 **Warning!** Python may crash (see [[Common Issues]]) if you `import <module>` from a different python interpreter than the one used during `brew install <formula_with_python_bindings>`. Therefore, if you decide to switch between brewed and system pythons, then re-&zwj;install all formulae with python bindings (such as `pyside`, `wxwidgets`, `pygtk`, `pygobject`, `opencv`, `vtk`, and `boost`…to name just a few).
 
@@ -105,11 +95,11 @@ Virtualenv has a switch to allow "global" (i.e. Homebrew's) `site-packages` to b
 
 ## Creating a formulae with nice Python bindings
 
-Just add the following :special dependency to the formula:
+You can add the following :special dependency to the formula:
 
     depends_on :python
 
-This assures that Homebrew looks for a suiteable CPython 2.6+ and sets up `PATH` accordingly (as well as a few other things; see below). Omitting this line typically leads to error messages like `Python.h not found`.
+This assures that Homebrew looks for a suiteable CPython 2.6+ and sets up `PATH` accordingly (as well as a few other things; see below). Omitting this line may lead to error messages like `Python.h not found`.
 
 To allow the user to opt-out (via `--without-python`):
 
@@ -142,26 +132,6 @@ If the `setup.py` is older, it may need two additional arguments to avoid writin
 
     "--single-version-externally-managed", "--record=installed.txt"
 
-### If the formula uses `cmake`
-
-Unfortunately, Cmake hard-codes the System Python, even if another python is in the `PATH`. Therefore, you'll have to set something like this (read about the `python do` block down below):
-
-    def install
-      ...
-      python do
-        # Cmake picks up system Python on OS X
-        args << "-DPYTHON_INCLUDE_DIR='#{python.incdir}'"
-        args << "-DPYTHON_LIBRARY='#{python.libdir}/lib#{python.xy}.dylib'"
-        # Set the prefix for the python bindings to the Cellar
-        args << "-DPYTHON_SETUP_ARGS:STRING='--prefix=#{prefix} --single-version-externally-managed --record=installed.txt'"
-        system 'cmake', '.', *args
-        system 'make'
-        system 'make install'
-      end
-    end
-
-You may want to have a look at the [homebrew/science/vtk.rb](https://github.com/Homebrew/homebrew-science/blob/master/vtk.rb) formula.
-
 ### If the formula uses `configure`/`make`
 
 Generally, the `./configure` files provided by software Homebrew installs can find `python` or `python-config` (and/or look at the `PYTHON` var). Both are set up by Homebrew during brewing. 
@@ -184,4 +154,3 @@ Adding `depends_on :python` triggers the following actions:
 
 - The user `PATH` (the original `PATH`, not the superenv `PATH`) is searched for a suitable `python` executable (`python3` for 3.x).
 - The `PYTHONPATH` is set (internally only), so non-brewed Python do find brewed python modules.
-
