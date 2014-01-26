@@ -922,3 +922,14 @@ First, it looks to see if you have set the `FC` environment variable. If it is s
 If you have set `FC` to a custom Fortran compiler, you may additionally set `FCFLAGS` and `FFLAGS`. Alternatively, you can pass `--default-fortran-flags` to `brew install` to use Homebrew's standard `CFLAGS`.
 
 When using Homebrew's own gfortran compiler, the standard `CFLAGS` are used and user-supplied values of `FCFLAGS` and `FFLAGS` are ignored for consistency and reproducibility reasons.
+
+
+# How to start over (reset to `master`)?
+
+Have you created a real mess in git which paralyzes you to create the commit you just want to push?
+Then you might consider start from scratch.
+Your changes will be discarded in favour of the `master` branch:
+
+`git checkout master` 
+
+`git reset --hard FETCH_HEAD`
