@@ -326,6 +326,8 @@ The established standard for Git commit messages is:
 At Homebrew, we like to put the name of the formula upfront like so "foobar: 7.3 - tool to do foo".
 This may seem crazy short, but you’ll find that forcing yourself to summarise the commit encourages you to be atomic and concise. If you can’t summarise it in 50-80 characters, you’re probably trying to commit two commits as one. For a more thorough explanation, please read Tim Pope’s excellent blog post, [A Note About Git Commit Messages](http://tbaggery.com/2008/04/19/a-note-about-git-commit-messages.html).
 
+The preferred commit message format for simple version updates is "foobar: n.n.n".
+
 Ensure you reference any relevant GitHub issue `#12345` in the commit message. Homebrew’s history is the first thing future contributors will look to when trying to understand the current state of formulae they’re interested in.
 
 
