@@ -70,7 +70,7 @@ If you have a brewed python, then the bindings are installed for that one. But i
 
 ## Policy for non-brewed Python bindings
 
-These should be installed via `pip install <x>`. To discover, you can use `pip search`, or <http://crate.io>, or <http://pypi.python.org/pypi>. (**Note:** System Python does not provide `pip`. Simply `easy_install pip` to fix that.)
+These should be installed via `pip install <x>`. To discover, you can use `pip search` or <http://pypi.python.org/pypi>. (**Note:** System Python does not provide `pip`. Simply `easy_install pip` to fix that.)
 
 
 ## Brewed Python modules 
