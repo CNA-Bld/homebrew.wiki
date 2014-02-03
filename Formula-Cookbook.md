@@ -39,7 +39,7 @@ We want your formula to be awesome, and the cookbook will tell you how.
   </tbody>
 </table>
 
-_More general: `brew --prefix` and `brew --repository` instead of `/usr/local` but let's KISS._
+_More general: `brew --prefix` and `brew --repository` instead of `/usr/local` but lets KISS._
 
 
 ## An Introduction
