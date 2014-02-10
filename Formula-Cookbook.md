@@ -769,6 +769,11 @@ Again, in your mind, replace `/usr/local` by `brew --prefix`:
       <td><code>#{HOMEBREW_PREFIX}/var</code></td>
       <td><code>/usr/local/var</code></td>
     </tr>
+    <tr>
+      <td><code>buildpath</code></td>
+      <td>A temporary dir somewhere on your system</td>
+      <td><code>/private/tmp/[formula-name]-0q2b/[formula-name]</code></td>
+    </tr>
   </tbody>
 </table>
 
