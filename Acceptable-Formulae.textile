@@ -18,7 +18,7 @@ There are exceptions. Mainly for stuff that is *very well designed to be install
 | Bash | Version 4 is cool |
 | Emacs | "Too popular to move to dupes":https://github.com/Homebrew/homebrew/pull/21594#issuecomment-21968819 |
 | Subversion | For some tasks Homebrew requires a newer version than OS X 10.5 provides |
-| Zsh | This was a mistake, but it's a bit late to remove it |
+| Zsh | This was a mistake, but it's a bit too late to remove it |
 | libcurl | Some formulae require a newer version than OS X 10.5 provides |
 | openssl | Some formulae require a newer version than OS X 10.5 provides |
 | libxml2 | The version that is bundled with OS X has some notable crash bugs |
@@ -33,6 +33,10 @@ e.g. recently we removed the formula for npm. We worked with the maintainer of n
 h2. We don't like install-scripts that download additional parts
 
 Because that circumvents our hash-checks, makes finding/fixing bugs harder, often breaks patches and disables the caching. Almost always you can add a second formula into the main formula file to handle the separate download and then the installer script will not attempt to load that stuff on demand. Or there is a command line switch where you can point it to the downloaded archive in order to avoid loading.
+
+h2. We don't like binary formulae
+
+Our policy is that formulae in the core repository ("Homebrew/homebrew":https://github.com/Homebrew/homebrew) must be built from source. Binary-only formulae should go to "Homebrew/homebrew-binary":https://github.com/Homebrew/homebrew-binary. 
 
 
 h2. Bindings
