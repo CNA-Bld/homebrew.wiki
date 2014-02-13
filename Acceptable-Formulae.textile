@@ -39,6 +39,13 @@ h2. We don't like binary formulae
 Our policy is that formulae in the core repository ("Homebrew/homebrew":https://github.com/Homebrew/homebrew) must be built from source. Binary-only formulae should go to "Homebrew/homebrew-binary":https://github.com/Homebrew/homebrew-binary. 
 
 
+h2. Stable versions
+
+Formulae in the core repository should have a stable version tagged by the upstream project. Tarballs are preferred to git checkouts, and tarballs should include the version in the filename whenever possible.
+
+Software that does not provide a stable version, or had guidance to always install the most recent version, should be put in "Homebrew/homebrew-headonly":https://github.com/Homebrew/homebrew-headonly.
+
+
 h2. Bindings
 
 First check that there is not already a binding available via "@gem@":http://rubygems.org/ or "@pip@":http://www.pip-installer.org/ etc..
