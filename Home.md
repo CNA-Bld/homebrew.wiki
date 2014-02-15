@@ -7,8 +7,8 @@ Homebrew installs the stuff you need that Apple didn’t.
 
 Please note: Homebrew is not 1.0 yet. Generally it works well, but when it doesn't we'd hope you report the bug. If it's still broken at 1.0 you have our permission to throw a strop and make a big fuss.
 
-Because Homebrew is _continuously, aggressively_ updated, it's important to revisit the documentation frequently.
-If something isn't working quite as you expected, check [the history (https://github.com/Homebrew/homebrew/wiki/_history) (and/or `git log`): it might be an intentional change.
+Because Homebrew is _continuously_ updated, it's important to revisit the documentation frequently.
+If something isn't working quite as you expected, check [the history](https://github.com/Homebrew/homebrew/wiki/_history) (and/or `git log`): it might be an intentional change.
 
 h2. Troubleshooting
 
