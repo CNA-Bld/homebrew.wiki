@@ -1,22 +1,17 @@
 This is a list of commonly encountered problems, known issues, and their solutions.
 
-## `brew` complains about absence of "Command Line Tools"
-
+### `brew` complains about absence of "Command Line Tools"
 You need to have the Xcode Command Line Utilities installed (and updated): run `xcode-select --install` in the terminal.
 (In OS X prior to 10.9, the "Command Line Tools" package can alternatively be installed from within Xcode. `⌘,` will get you to preferences. Visit the "Downloads" tab and hit the install button next to "Command Line Tools".)
 
-
-## Ruby `bad interpreter: /usr/bin/ruby^M: no such file or directory`
-
+### Ruby `bad interpreter: /usr/bin/ruby^M: no such file or directory`
 You cloned with git, and your git configuration is set to use Windows line endings. See this page: https://help.github.com/articles/dealing-with-line-endings
 
 
-## Ruby `bad interpreter: /usr/bin/ruby`
-
+### Ruby `bad interpreter: /usr/bin/ruby`
 You don't have a `/usr/bin/ruby` or it is not executable. It's not recommended to let this persist, you'd be surprised how many .apps, tools and scripts expect your OS X provided files and directories to be *unmodified* since OS X was installed.
 
-
-## `brew update` complains about untracked working tree files
+### `brew update` complains about untracked working tree files
 After running `brew update`, you receive a git error warning about untracked files or local changes that would be overwritten by a checkout or merge, followed by a list of files inside your Homebrew installation.
 
 This is caused by an old bug in in the `update` code that has long since been fixed. However, the nature of the bug requires that you do the following:
@@ -31,7 +26,7 @@ cd $(brew --repository)/Library
 git clean -fd
 ```
 
-## `launchctl` refuses to load launchd plist files
+### `launchctl` refuses to load launchd plist files
 When trying to load a plist file into launchctl, you receive an error that resembles
 
 ```bash
@@ -52,8 +47,7 @@ These are likely due to one of three issues:
 3. You are attempting to run `launchctl` while logged in remotely.  You should enable screen sharing on the remote machine and issue the command using Terminal.app running on that machine.
 4. You are su'ed as a different user.
 
-
-## `brew upgrade` errors out
+### `brew upgrade` errors out
 When running `brew upgrade`, you see something like this:
 ```text
 $ brew upgrade
@@ -78,7 +72,7 @@ $ git clean -n # if this doesn't list anything that you want to keep, then
 $ git clean -f # this will remove untracked files
 ```
 
-## `brew search` errors out
+### `brew search` errors out
 
 The search command makes a bunch of Github API calls and can give a strange error such as the following:
 ```bash
@@ -110,7 +104,7 @@ and then set HOMEBREW_GITHUB_API_TOKEN.
 
 This can be fixed by creating a Personal Access Token in your Github account and assigning it to the HOMEBREW_GITHUB_API_TOKEN environment variable.
 
-## Python: `Segmentation fault: 11` on `import <some_python_module>
+### Python: `Segmentation fault: 11` on `import <some_python_module>
 
 A `Segmentation fault: 11` is in 95% due to a different Python executable used for building the software vs. the python you use to import the module. Note that e.g. the `boost` bottle is built against system python and should be brewed from source to make it work with a brewed Python.
 This can even happen when both python executables are the same version (e.g. 2.7.2). The explanation is that Python packages with C-extensions (those that have `.so` files) are compiled against a certain python binary/library that may have been built with a different arch (e.g. Apple's python is still not a pure 64bit). Other things can go wrong, too. Welcome to the dirty underworld of C.
@@ -127,7 +121,7 @@ To solve this, you should remove the problematic formulae with those python bind
 You can basically use any Python (2.x) for the bindings homebrew provides, but you can't mix.
 Homebrew formulae use a brewed Python if available or, if not so, they use whatever `python` is in your `PATH`.
 
-## Python: `Fatal Python error: PyThreadState_Get: no current thread`
+### Python: `Fatal Python error: PyThreadState_Get: no current thread`
 
 ```
 Fatal Python error: PyThreadState_Get: no current thread
@@ -139,14 +133,11 @@ If the `boost` is your problem, please `brew rm boost`, `brew install boost --bu
 
 To solve this, follow the steps above.
 
-
-## Python: `Python.h not found`
+### Python: `Python.h not found`
 
 The formula needs a `depends_on :python`, probably.
 
-
-## Python: easy-install.pth cannot be linked
-
+### Python: easy-install.pth cannot be linked
 ```
 Warning: Could not link <formulaname>. Unlinking...
 Error: The `brew link` step did not complete successfully
