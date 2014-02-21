@@ -1,17 +1,13 @@
-<big>\
-**This guide is for collaborators.** These special people have **write
+<big>**This guide is for collaborators.** These special people have **write
 access** to Homebrew’s repository and help merge the contributions of
 others. You may find what is written here interesting, but it’s
 definitely not a beginner’s guide.
 
-Maybe you were looking for the [[Formula Cookbook]]?\
-</big>
+Maybe you were looking for the [[Formula Cookbook]]?</big>
 
-Quick Checklist
-===============
+## Quick Checklist
 
 This is all that really matters:
-
 -   Ensure the name is correct. This cannot be changed later, so it must
     be right the first time!
 -   Add aliases
@@ -39,9 +35,7 @@ themselves provide.
 Homebrew is about UNIX software. Stuff that builds to an `.app` should
 be accepted frugally. That is, rarely.
 
-Naming
-------
-
+### Naming
 The name is the strictest item, because we can’t change it afterwards.
 
 Choose a name that’s the colloquial (most common) name for the project.
@@ -60,9 +54,7 @@ language and installs no conflicting executables.)
 For now, if someone submits a formula like this, we’ll leave them in
 their own tree.
 
-Merging, rebasing, cherry-picking
----------------------------------
-
+### Merging, rebasing, cherry-picking
 Merging is mainly useful when new work is being done. Please `rebase` or
 cherry-pick contributions rather than fill our tree up with noisy merge
 commits.
@@ -77,9 +69,7 @@ their branch is filled with nonsensical merges, then `rebase` and squash
 the commits. Our main branch history should be useful to other people,
 not confusing.
 
-Testing
--------
-
+### Testing
 We need to at least check it builds. Use [[Brew-Test-Bot]] for this.
 
 Verify the formula works if possible. If you can’t tell—for example, if
@@ -93,9 +83,7 @@ If the formula uses a repository, then the `url` parameter should have a
 tag or revision. `url` s have versions and are stable (not yet
 implemented!).
 
-Testing in `/usr/local` and somewhere else
-------------------------------------------
-
+### Testing in `/usr/local` and somewhere else
 If not completely annoying, test in both `/usr/local` and somewhere
 else. Preferably on different machines to ensure the `/usr/local`
 install doesn’t effect the other one.
@@ -104,9 +92,7 @@ The reason for this is some build systems suck, and fail if deps aren’t
 installed in `/usr/local`, even though Homebrew goes to some lengths to
 try to make this work.
 
-Common “Gotchas”
-================
-
+## Common “Gotchas”
 1.  [Ensure you have set your username and email address
     properly](http://help.github.com/git-email-settings/)
 2.  Sign off cherry-picks if you amended them (GitX can do this,
@@ -114,15 +100,11 @@ Common “Gotchas”
 3.  If the commit fixes a bug, use “Fixes \#104” syntax to close the bug
     report and link to the commit
 
-Build “Gotchas”
----------------
-
+### Build “Gotchas”
 Often parallel builds work with 2-core systems, but fail on 4-core
 systems.
 
-Dupes
------
-
+### Dupes
 The main branch avoids dupes as much as possible. The exception is
 libraries that OS X provides but have bugs, and the bugs are fixed in a
 newer version. Or libraries that OS X provides, but they are too old for
@@ -137,20 +119,16 @@ some can cause subtle issues we don’t want to have to deal with in the
 future.
 
 Dupes we have allowed:
-
 -   `libxml` \<— OS X version is old and buggy
 -   `libpng` \<— Ditto
 
-### Add comments!
-
+#### Add comments!
 It may be enough to refer to an issue ticket, but make sure changes that
 if you came to them unaware of the surrounding issues would make sense
 to you. Many times on other projects I’ve seen code removed because the
 new guy didn’t know why it was there. Regressions suck.
 
-Don’t allow bloated diffs
--------------------------
-
+### Don’t allow bloated diffs
 Amend a cherry-pick to remove commits that are only changes in
 whitespace. They are not acceptable because our history is important and
 `git blame` should be useful.
@@ -163,16 +141,14 @@ making changes to inline patches—make sure they still apply.
 This rule is why the `case` statement in the `brew` tool is a mess.
 We’ll fix such things up for v2.
 
-Working with the network
-------------------------
-
+### Working with the network
 The network is huge, you can get an idea for that by doing:
 
-\`\`\`bash\
-gem install drnic-github\
-cd \`brew —prefix\`\
-gh network fetch\
-\`\`\`
+```bash
+gem install drnic-github
+cd `brew —prefix`
+gh network fetch
+```
 
 The github gem helps. I wouldn’t fetch the whole network into your
 actual Homebrew that you use though.
@@ -181,9 +157,7 @@ Other useful github gem commands include `fetch` (makes a branch too)
 and `fetch_all` (just allows you to view the remote branches with
 `gitx/gitk --all`).
 
-Moving formulae from one tap to another
----------------------------------------
-
+### Moving formulae from one tap to another
 And preserving the history. I made a
 [gist](https://gist.github.com/samueljohn/5280700) about this, based on
 Jack’s initial version.
