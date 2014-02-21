@@ -1,6 +1,8 @@
 Homebrew, like Git, supports *external commands*. This lets you create new commands that can be run like:
 
-    $ brew mycommand --option1 --option3 formula
+```bash
+$ brew mycommand --option1 --option3 formula
+```
 
 without modifying Homebrew's internals.
 
