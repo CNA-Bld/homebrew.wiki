@@ -45,7 +45,7 @@ with your network connection during the install to compromise your
 machine.
 
 ### Untar anywhere
-Just extract <sup>[5](#5)</sup> (or `git clone`) Homebrew wherever you want. Just
+Just extract (or `git clone`) Homebrew wherever you want. Just
 avoid:
 
 -   Directories with spaces in them because build scripts are dumb and
@@ -106,9 +106,5 @@ Uninstallation is documented in the [[FAQ]].
     supports all three configurations.
 
 <a name="4"><sup>4</sup></a> The one-liner installation method found on
-    [brew.sh](http://brew.sh) requires a Bourne-compatible shell (e.g.
-    bash or zsh). Notably, fish, tcsh and csh will not work.
-
-<a name="5"><sup>5</sup></a> The one-liner installation method found on
     [brew.sh](http://brew.sh) requires a Bourne-compatible shell (e.g.
     bash or zsh). Notably, fish, tcsh and csh will not work.
