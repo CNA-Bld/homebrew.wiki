@@ -1,9 +1,6 @@
-# brew tap
-
 The `brew tap` command is powerful, but has a few subtleties worth describing.
 
 **tl;dr** `brew tap` allows you to add more Github repos to the list of formulae that `brew` tracks, updates and installs from. When naming tap repos and formulas, however, there are a few gotchas to beware of.
-
 
 ## The command
 
@@ -22,7 +19,6 @@ The `brew tap` command is powerful, but has a few subtleties worth describing.
     and relink all valid formulae across all your taps.
 
 *   You can remove a tapped repository using the `brew untap` command.
-
 
 ## Naming conventions and limitations
 
@@ -43,9 +39,7 @@ The `brew tap` command is powerful, but has a few subtleties worth describing.
 
     In particular, other than the mandatory `homebrew-`, the name of the repo *cannot* contain a hyphen. If you try to tap a repo `user/homebrew-foo-bar`, `brew tap` will choke on the name.
 
-
 ## Formula duplicate names
-
 If your tap contains a formula that is also present in master, that's fine, but it means that you must install it explicitly.
 
 For example, you can create a tap for an alternative `vim` formula, but in that case when you install from there you must run the command with a more explicit installation target:
