@@ -124,20 +124,17 @@ These commands have been contributed by Homebrew users but are not included in t
 > https://github.com/phinze/homebrew-cask
 >
 > Install using:
-> ```shell
-> $ brew tap phinze/homebrew-cask
-> $ brew install brew-cask
+> ```bash
+> $ brew install phinze/cask/brew-cask
 > ```
 
 ### brew-desc
 >Get short descriptions for Homebrew formulae or search formulae by description: [https://github.com/telemachus/brew-desc](https://github.com/telemachus/homebrew-desc)
 
 >You can install manually or using `brew tap`:
-> ```shell
-> $ brew tap telemachus/homebrew-desc
-> $ brew install brew-desc
+> ```bash
+> $ brew install telemachus/desc/brew-desc
 > ```
-
 
 ### brew-gem and brew-pip
 >Install any gem pip package into a self-contained Homebrew cellar location
