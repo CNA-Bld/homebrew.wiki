@@ -103,7 +103,7 @@ You can add the following :special dependency to the formula:
 
     depends_on :python
 
-This assures that Homebrew looks for a suiteable CPython 2.6+ and sets up `PATH` accordingly (as well as a few other things; see below). Omitting this line may lead to error messages like `Python.h not found`.
+This assures that Homebrew looks for a suitable Python 2 and sets up `PATH` accordingly (as well as a few other things; see below). Omitting this line may lead to error messages like `Python.h not found`.
 
 To allow the user to opt-out (via `--without-python`):
 
