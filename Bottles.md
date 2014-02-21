@@ -1,4 +1,3 @@
-# Bottles
 Bottles are Homebrew's binary packages. They are produced by installing a formula with `brew install --build-bottle $FORMULA` and then bottling it with `brew bottle $FORMULA`. This outputs the bottle DSL which should be inserted into the formula file.
 
 ## Bottle Usage
@@ -10,7 +9,7 @@ Bottles will not be used if the user requests it (see above), if the formula req
 Bottles can also be cached locally and installed by path e.g. `brew install /Library/Caches/Homebrew/qt-4.8.4.mountain_lion.bottle.1.tar.gz`.
 
 ## Bottle Creation
-Bottles are currently created manually for a few formulae by Homebrew maintainers (mostly @mikemcquaid) using personal or virtual machines. As the result of [our successful Kickstarter](http://www.kickstarter.com/projects/homebrew/brew-test-bot) we will be creating them automatically for all formulae and trying to integrate them more widely into Homebrew.
+Bottles are currently created using the [[Brew Test Bot]]. We will be slowly adding them to all formulae.
 
 By default, bottles will be built for the oldest CPU supported by the OS/architecture you're building for. (That's Core 2 for 64-bit OSs, Core for 32-bit.) This ensures that bottles are compatible with all computers you might distribute them to. If you *really* want your bottles to be optimized for something else, you can pass the `--bottle-arch=` option to build for another architecture - for example, `brew install foo --bottle-arch=penyrn`. Just remember that if you build for a newer architecture some of your users might get binaries they can't run and that would be sad!
 
