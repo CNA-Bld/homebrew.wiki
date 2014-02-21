@@ -36,7 +36,7 @@ In long:
 -   [Ruby Style Guide](https://github.com/styleguide/ruby)
 
 ### Community Forums
--   [`MacHomebrew":https://twitter.com/MacHomebrew
+-   [@MacHomebrew](https://twitter.com/MacHomebrew)
 -   [homebrew@librelist.com](mailto:homebrew@librelist.com)
     ([archive](http://librelist.com/browser/homebrew))
 -   [freenode.net\#machomebrew](irc://irc.freenode.net/#machomebrew)
