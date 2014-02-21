@@ -1,9 +1,9 @@
-<big>**This guide is for collaborators.** These special people have **write
+**This guide is for collaborators.** These special people have **write
 access** to Homebrew’s repository and help merge the contributions of
 others. You may find what is written here interesting, but it’s
 definitely not a beginner’s guide.
 
-Maybe you were looking for the [[Formula Cookbook]]?</big>
+Maybe you were looking for the [[Formula Cookbook]]?
 
 ## Quick Checklist
 
@@ -39,7 +39,7 @@ be accepted frugally. That is, rarely.
 The name is the strictest item, because we can’t change it afterwards.
 
 Choose a name that’s the colloquial (most common) name for the project.
-For example, we chose objective-caml, but we should have chosen ocaml.
+For example, we chose `objective-caml`, but we should have chosen `ocaml`.
 Choose what people say to each other when talking about the project.
 
 Add other names as aliases with the `aka` class function. Ensure the
