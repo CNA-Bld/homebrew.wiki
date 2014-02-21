@@ -4,7 +4,7 @@ additional [[Interesting Taps & Branches]] and anyone can start his/her
 own!
 
 ## We really don’t like dupes in Homebrew/homebrew
-*However, we do like dupes in the tap!*
+*However, we do like dupes in [the tap](https://github.com/Homebrew/homebrew-dupes)!*
 
 Stuff that comes with OS X or is a library that is provided by
 [RubyGems, CPAN or
@@ -39,7 +39,7 @@ e.g. recently we removed the formula for npm. We worked with the
 maintainer of npm to do this. It was the best decision for npm and
 Homebrew.
 
-## We don’t like install-scripts that download additional parts
+## We don’t like install-scripts that download things
 Because that circumvents our hash-checks, makes finding/fixing bugs
 harder, often breaks patches and disables the caching. Almost always you
 can add a second formula into the main formula file to handle the
@@ -58,7 +58,7 @@ Formulae in the core repository should have a stable version tagged by
 the upstream project. Tarballs are preferred to git checkouts, and
 tarballs should include the version in the filename whenever possible.
 
-Software that does not provide a stable version, or had guidance to
+Software that does not provide a stable, tagged version, or had guidance to
 always install the most recent version, should be put in
 [Homebrew/homebrew-headonly](https://github.com/Homebrew/homebrew-headonly).
 
