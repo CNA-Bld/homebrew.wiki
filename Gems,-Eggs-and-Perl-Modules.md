@@ -14,7 +14,6 @@ for example, will let you add packages to Python 2.7 as yourself. That
 is probably safer than changing the group ownership of the directory.
 
 ### So why was I using sudo?
-
 Habit maybe?
 
 One reason is executables go in `/usr/local/bin`. Usually this isn’t a
@@ -22,16 +21,11 @@ writable location. But if you installed Homebrew as we recommend,
 `/usr/local` will be writable without sudo. So now you are good to
 install the development tools you need without risking a sudo.
 
-Python packages (eggs) without sudo
------------------------------------
-
-*For general information, read ].*
-
+### Python packages (eggs) without sudo
 Rather than changing the rights on /Library/Python, we recommend the
 following options:
 
 ### With a brewed Python - you don’t need sudo
-
 Note, `easy_install` is deprecated. We install `pip` (or `pip3` for
 python3) along with python/python3.
 
@@ -45,8 +39,7 @@ about the paths. Note, a brewed Python still searches for modules in
 `~/Library/Python/X.Y/lib/python/site-packages`.
 
 ### With system’s Python
-
-*This is only recommended if you **don’t** use a brewed Python.*
+_This is only recommended if you **don't** use a brewed Python._
 
 On OS X, any [Python version X.Y also searches in
 `~/Library/Python/X.Y/lib/python/site-packages` for
@@ -55,7 +48,7 @@ That dir might not yet exist, but you can create it:
 `mkdir -p ~/Library/Python/2.7/lib/python/site-packages`
 
 To teach `easy_install` and `pip` to install there, either use the
-\`—user\` switch or create a `~/.pydistutils.cfg` file with the
+`—user` switch or create a `~/.pydistutils.cfg` file with the
 following content:
 
     [install]
@@ -119,7 +112,7 @@ pollutes your /Library/Perl a little is to install
 
 Note that will install some other dependencies like `Module::Install`.
 Then put the appropriate incantation in your shell’s startup, e.g. for
-.bash\_profile you insert the below, for others see the
+`.bash_profile` you insert the below, for others see the
 [local::lib](http://search.cpan.org/search?query=local::lib) docs.
 
 `eval $(perl -I$HOME/perl5/lib/perl5 -Mlocal::lib)`
@@ -132,14 +125,11 @@ subdirectories will be in your `PATH` and `PERL5LIB` etc.
 
 If you don’t even want (or can’t) use sudo for bootstrapping
 `local::lib` just manually install `local::lib` in
-~/perl5\\ and\\ add\\ the\\ relevant\\ path\\ to\\ `PERL5LIB`\\ before\\ the\\ .bashrc\\ eval\\ incantation.
-\
-Another\\ alternative\\ is\\ to\\ use\\ `perlbrew`\\ to\\ install\\ a\\ separate\\ copy\\ of\\ Perl\\ in\\ your\\ home\\ directory,\\ or\\ wherever\\ you\\ like\\ :
-\
-\<pre\>\
-curl\\ -kL\\ http://install.perlbrew.pl\\ |\\ bash\
-perlbrew\\ install\\ perl-5.16.2\
-echo\\ ".~/perl5/perlbrew/etc/bashrc" \>\> \~/.bashrc
+~/perl5 and add the relevant path to `PERL5LIB` before the .bashrc eval incantation.
 
-</pre>
-
+Another alternative is to use `perlbrew` to install a separate copy of Perl in your home directory, or wherever you like :
+```bash
+curl -kL http://install.perlbrew.pl | bash
+perlbrew install perl-5.16.2
+echo ".~/perl5/perlbrew/etc/bashrc" >> ~/.bashrc
+```
