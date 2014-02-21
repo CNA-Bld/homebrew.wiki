@@ -1,6 +1,4 @@
-How do I update my local packages?
-----------------------------------
-
+### How do I update my local packages?
 First update the formulae and Homebrew itself:
 
     brew update
@@ -19,9 +17,7 @@ Or upgrade a specific formula with:
 
 <a name="uninstall"></a>
 
-How do I uninstall Homebrew?
-----------------------------
-
+### How do I uninstall Homebrew?
 If you installed to `/usr/local` then you can use the script in [this
 gist](https://gist.github.com/1173223) to uninstall — it will only
 remove Homebrew and the stuff Homebrew installed leaving anything else
@@ -33,9 +29,7 @@ is because Homebrew won’t touch files outside its prefix.
 
 <a name="uninstall-package"></a>
 
-How do I uninstall a formula?
------------------------------
-
+### How do I uninstall a formula?
 If you do not uninstall all of the versions that Homebrew has installed,
 Homebrew will continue to attempt to install the newest version it knows
 about when you do (`brew upgrade`). This can be surprising.
@@ -47,16 +41,13 @@ Be careful as this is a destructive operation and unfortunately, in
 Homebrew 0.9.5 it seems that Homebrew does not support the `--dry-run`
 option.
 
-Where does stuff get downloaded?
---------------------------------
+### Where does stuff get downloaded?
 
     brew --cache
 
 Which is usually: `/Library/Caches/Homebrew`
 
-My Mac `.app`s don’t find `/usr/local/bin` utilities!
------------------------------------------------------
-
+### My Mac `.app`s don’t find `/usr/local/bin` utilities!
 GUI apps on OS X don’t have `/usr/local/bin` in their `PATH` by default.
 If you’re on Mountain Lion, you can fix this by running
 `launchctl setenv PATH "/usr/local/bin:$PATH"`. [More details
@@ -65,14 +56,10 @@ including how to set this across reboots. If you’re pre-Mountain Lion,
 [here’s an official
 alternative](http://developer.apple.com/library/mac/#qa/qa1067/_index.html).
 
-How do I contribute to Homebrew?
---------------------------------
-
+### How do I contribute to Homebrew?
 See the [[Formula Cookbook]].
 
-Why do you compile everything?
-------------------------------
-
+### Why do you compile everything?
 Projects distribute source tarballs, generally, but if they provide a
 good binary, we’ll use it. Though we don’t always, because Homebrew is
 about **homebrewing**, it’s half the point that you can just
@@ -87,26 +74,23 @@ at:
 If available, bottled binaries will be used by default except under the
 following conditions:
 
-\* Options were passed to the install command i.e. <code>brew install
-\$FORMULA</code> will use a bottled version of \$FORMULA, but <code>brew
-install \$FORMULA —enable-bar</code> will trigger a source build.
-
-\* The <code>—build-from-source</code> option is invoked.\
- \* The environment variable <code>HOMEBREW\_BUILD\_FROM\_SOURCE</code>
-is set.\
- \* The machine is not running OS X 10.7+ as all bottled builds are
-generated on Lion or later.\
- \* Homebrew is installed to a prefix other than the standard
-\`/usr/local\` (although some bottles support this)
+* Options were passed to the install command i.e. `brew install $FORMULA`
+will use a bottled version of $FORMULA, but 
+`brew install `$FORMULA —enable-bar` will trigger a source build.
+* The `-—build-from-source` option is invoked.
+* The environment variable `HOMEBREW_BUILD_FROM_SOURCE` is set.
+* The machine is not running OS X 10.7+ as all bottled builds are
+generated on Lion or later.
+* Homebrew is installed to a prefix other than the standard
+`/usr/local` (although some bottles support this)
 
 In order to completely disable bottled builds, simply add a value for
-the environment variable <code>HOMEBREW\_BUILD\_FROM\_SOURCE</code> to
+the environment variable `HOMEBREW_BUILD_FROM_SOURCE` to
 your profile.
 
 We aim to bottle everything.
 
-How do I get a formula from someone else’s branch?
---------------------------------------------------
+### How do I get a formula from someone else’s branch?
 
     brew install hub
     brew update
@@ -121,30 +105,27 @@ Or:
 
 `brew pull http://github.com/Homebrew/homebrew/pulls/1234`
 
-Why does Homebrew insist I install to `/usr/local` with such vehemence? {#usrlocal}
------------------------------------------------------------------------
+### Why does Homebrew insist I install to `/usr/local` with such vehemence?
+<a name="usrlocal"></a>
 
-1.  **It’s easier**<br><code>/usr/local/bin</code> is already in your
-    <code>PATH</code>.
+1.  **It’s easier**<br>`/usr/local/bin` is already in your
+    `PATH`.
 2.  **It’s easier**<br>Tons of build scripts break if their dependencies
-    aren’t in either <code>/usr</code> or <code>/usr/local</code>. We
+    aren’t in either `/usr` or `/usr/local`. We
     fix this for Homebrew formulae (although we don’t always test for
     it), but you’ll find that many RubyGems and Python setup scripts
     break which is something outside our control.
 3.  **It’s safe**<br>Apple has left this directory for us. Which means
-    there is no <code>/usr/local</code> directory by default, so there
+    there is no `/usr/local` directory by default, so there
     is no need to worry about messing up existing tools.
 
-<center>
-<big style='color:red'><b>If you plan to install gems that depend on
+**If you plan to install gems that depend on
 brews then save yourself a bunch of hassle and install to
-<code>/usr/local</code>![](</b></big></center>
+`/usr/local`!**
 
-It is not trivial to tell gem to look in non-standard directories for headers and dylibs. If you choose <code>/usr/local</code>, everything “just works)”
+It is not trivial to tell gem to look in non-standard directories for headers and dylibs. If you choose `/usr/local`, everything “just works)”
 
-Why does Homebrew say sudo is bad? {#sudo}
-----------------------------------
-
+### Why does Homebrew say sudo is bad? <a name="sudo"></a>
 **tl;dr** Sudo is dangerous, and you installed TextMate.app without sudo
 anyway.
 
@@ -161,33 +142,26 @@ make syntax. It’s too high a risk to sudo such stuff. It could break
 your base system, or alter it subtly.
 
 And indeed, we’ve seen some build scripts try to modify
-<code>/usr</code> even when the prefix was specified as something else
+`/usr` even when the prefix was specified as something else
 entirely.
 
-Did you <code>chown root /Applications/TextMate.app</code>? Probably
-not. So is it that important to <code>chown root wget</code>?
+Did you `chown root /Applications/TextMate.app`? Probably
+not. So is it that important to `chown root wget`?
 
 If you need to run Homebrew in a multi-user environment, consider
 creating a separate user account especially for use of Homebrew.
 
-Why isn’t the **\_ command documented?
-\
-If it’s not in \`man brew\`, it’s probably an external command. These are documented [here](https://github.com/Homebrew/homebrew/wiki/External-Commands).
+### Why isn’t a particular command documented?
 
-\
-h2. Why haven’t you pulled my pull request?
-\
+If it’s not in `man brew`, it’s probably an external command. These are documented [here](https://github.com/Homebrew/homebrew/wiki/External-Commands).
+
+### Why haven’t you pulled my pull request?
 If it’s been a while, bump it with a “bump” comment. Sometimes we miss requests and there are plenty of them. Maybe we were thinking on something. It will encourage consideration. In the meantime if you could rebase the pull request so that it can be cherry-picked more easily we will love you for a long time.
 
-\
-h2. Can I edit formulae myself?
-\
+### Can I edit formulae myself?
 Yes! It’s easy! Just `brew edit $FORMULA`. You don’t have to submit modifications back to*Homebrew/homebrew*, just edit the formula as you personally need it and `brew install`. As a bonus `brew update` will merge your changes with upstream so you can still keep the formula up-to-date **with** your personal modifications!
------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
 
-Can I make new formulae?
-------------------------
-
+### Can I make new formulae?
 Yes! It’s easy! Just `brew create URL` Homebrew will then open the
 formula in `$EDITOR` so you can edit it, but it probably already
 installs, try it: `brew install $FORMULA`. If you come up any issues,
@@ -195,12 +169,9 @@ run the command with the `-d` switch like so: `brew install -d $FORMULA`
 which drops you into a debugging shell.
 
 If you want your new formula to be part of *Homebrew/homebrew* or want
-to learn more about writing formula then please read the [[Formula
-Cookbook]].
+to learn more about writing formula then please read the [[Formula Cookbook]].
 
-Can I install my own stuff to `/usr/local`?
--------------------------------------------
-
+### Can I install my own stuff to `/usr/local`?
 Yes, brew is designed to not get in your way so you can use it how you
 like.
 
@@ -212,56 +183,48 @@ about this.
 Thus it’s probably better to install your own stuff to the Cellar and
 then `brew link` it. Like so:
 
-\`\`\`bash\
-\$ cd foo-0.1\
-\$ brew diy\
-./configure —prefix=/usr/local/Cellar/foo/0.1\
-\$ ./configure —prefix=/usr/local/Cellar/foo/0.1\
-[snip]\
-\$ make && make install\
-\$ brew link foo\
-Linking /usr/local/Cellar/foo/0.1… 17 symlinks created\
-\`\`\`
+```bash
+$ cd foo-0.1
+$ brew diy
+./configure —prefix=/usr/local/Cellar/foo/0.1
+$ ./configure —prefix=/usr/local/Cellar/foo/0.1
+[snip]
+$ make && make install
+$ brew link foo
+Linking /usr/local/Cellar/foo/0.1… 17 symlinks created
+```
 
-Where was a formula deleted?
-----------------------------
-
+### Where was a formula deleted?
 Use `brew log $FORMULA` to find out!
 
 Sometimes formula are moved to specialized repositories. These are the
 likely candidates:
 
-[https://github.com/Homebrew/homebrew-dupes](https://github.com/Homebrew/homebrew-dupes)\
-[https://github.com/Homebrew/homebrew-versions](https://github.com/Homebrew/homebrew-versions)\
-[https://github.com/Homebrew/homebrew-games](https://github.com/Homebrew/homebrew-games)
+* [https://github.com/Homebrew/homebrew-dupes](https://github.com/Homebrew/homebrew-dupes)
+* [https://github.com/Homebrew/homebrew-versions](https://github.com/Homebrew/homebrew-versions)
+* [https://github.com/Homebrew/homebrew-games](https://github.com/Homebrew/homebrew-games)
 
 You can use `brew tap` to access these formulae:
 
-\`\`\`\
-brew tap homebrew/games\
-brew install …\
-\`\`\`
+```bash
+brew tap homebrew/games
+brew install …
+```
 
 Note that brew search still finds formula in taps.
 
-Homebrew is a poor name, it is generic, why was it chosen?
-----------------------------------------------------------
-
+### Homebrew is a poor name, it is generic, why was it chosen?
 mxcl was too concerned with the beer theme and didn’t consider that the
 project may actually prove popular. By the time he realized it was too
 late. However, today, the first google hit for “homebrew” is not beer
 related ;-)
 
-What does *keg-only* mean?
---------------------------
-
+### What does *keg-only* mean?
 It means the formula is installed only into the Cellar, it is not linked
 into `/usr/local`. This means most tools will not find it. We don’t do
 this for stupid reasons. You can link the formula in still if you need
 to with `brew link`.
 
-How can I specify different configure arguments for a formula?
---------------------------------------------------------------
-
-\`brew edit \$FORMULA\` and edit the formula. Currently there is no
+### How can I specify different configure arguments for a formula?
+`brew edit $FORMULA` and edit the formula. Currently there is no
 other way to do this, but we’ll design something like that into brew2.
