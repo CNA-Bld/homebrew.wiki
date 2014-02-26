@@ -21,15 +21,19 @@ on with user-specified parameters. On a successful build it automatically upload
 You can manually start this job with parameters to run [`brew-test-bot`](https://github.com/Homebrew/homebrew/blob/master/Library/Contributions/cmd/brew-test-bot.rb) with the same parameters. It's often useful to pass a pull request URL, a commit URL, a commit SHA-1 and/or formula names to have `brew-test-bot` test them, report the results and produce bottles.
 
 ## Bottling
-To bottle a job:
+To pull and bottle a pull request with `brew pull`:
 
-1. Find the job and build number (e.g. "Homebrew Testing" and build number #1735)
-2. Ensure the job has already completed successfully
-3. Go to the [main Jenkins dashboard on http://bot.brew.sh](http://bot.brew.sh)
-4. Click the Bottling tab on the dashboard corresponding to the job (e.g. for "Homebrew Testing" click "Homebrew Testing Bottling"):<br/>![Bottling tabs](brew-test-bot-for-core-contributors-tabs.png)
-5. Find the build pipeline corresponding to the build number
-6. When the Bottles job finishes click the console button in the bottom right corner:<br>![Bottling console](brew-test-bot-for-core-contributors-console.png)
-7. The bottles have been uploaded to SourceForge. The bottle block will be displayed on the console page:<br>![Bottling block](brew-test-bot-for-core-contributors-block.png)
-8. Copy and paste the bottle block into the local formula.
-9. Run `brew fetch --force-bottle $FORMULA` to check the SHA-1 in the formula matches the uploaded file.
-10. Commit and push the formula.
+1. Ensure the job has already completed successfully.
+2. Run `brew pull --bottle 12345` where `12345` is the pull request number (or URL). If it complains about a missing URL with `BrewTestBot` in it then the bottles have not finished uploading yet; wait and try again later.
+3. Run `brew fetch --force-bottle $FORMULAE` to check the SHA-1 in the bottled formulae match the uploaded files.
+4. Run `git push` to push the commits.
+
+To bottle a test build or pull request without `brew pull`:
+
+1. Ensure the job has already completed successfully. 
+2. For testing builds note the job number (e.g. `123`). For pull request builds note the pull request number (e.g. `45678`).
+3. Run `git fetch --tags https://github.com/BrewTestBot/homebrew.git`
+4. For testing builds run `git merge testing-123` (where `123` is the testing job number). For pull requests builds run `git merge pr-45678` (where `45678` is the pull request number).
+5. Run `git rebase origin/master` to get rid of any nasty merge commits.
+6. Run `brew fetch --force-bottle $FORMULAE` to check the SHA-1 in the bottled formulae match the uploaded files.
+7. Run `git push` to push the commits.
