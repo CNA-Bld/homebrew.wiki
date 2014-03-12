@@ -5,7 +5,7 @@
 
 This page describes how Python is handled in Homebrew.
 
-Homebrew should work with any [CPython](http://stackoverflow.com/questions/2324208/is-there-any-difference-between-cpython-and-python), including the OS X system Python. 
+Homebrew should work with any [CPython](http://stackoverflow.com/questions/2324208/is-there-any-difference-between-cpython-and-python) and defaults to the OS X system Python. 
 
 Homebrew provides formulae to brew a more up-to-date Python 2.7.x (and 3.x).
 
@@ -21,7 +21,7 @@ Homebrew provides a formula for Python 2.7.x and one for Python 3.x. They don't 
 
 ## Setuptools, Pip, etc.
 
-The Python formula installs [`pip`](http://www.pip-installer.org) and [Setuptools](https://pypi.python.org/pypi/setuptools).
+The Python formulae install [`pip`](http://www.pip-installer.org) and [Setuptools](https://pypi.python.org/pypi/setuptools).
 
 Setuptools can be updated via Pip, without having to re-brew Python:
 
@@ -50,14 +50,14 @@ The `site-packages` is a directory that contains Python modules (especially bind
 
     $(brew --prefix)/lib/pythonX.Y/site-packages
 
-So, for brewed Python 2.7.x, you'll find it at `/usr/local/lib/python2.7/site-packages`. 
+So, for Python 2.7.x, you'll find it at `/usr/local/lib/python2.7/site-packages`. 
 
-A brewed Python 2.7 also searches for modules in:
+Python 2.7 also searches for modules in:
 
   - `/Library/Python/2.7/site-packages`
   - `~/Library/Python/2.7/lib/python/site-packages`
 
-Homebrew's `site-packages` directory is first created if (1) any Homebrew formula with Python bindings are installed, or (2) upon `brew install python`. A brewed Python already knows about its location.
+Homebrew's `site-packages` directory is first created if (1) any Homebrew formula with Python bindings are installed, or (2) upon `brew install python`.
 
 ### Why here?
 
@@ -67,10 +67,9 @@ The reasoning for this location is to preserve your modules between (minor) upgr
 
 Some formulae provide python bindings. Sometimes a `--with-python` or `--with-python3` option has to be passed to `brew install` in order to build the python bindings. (Check with `brew options <formula>`.)
 
-If you have a brewed python, then the bindings are installed for that one. But if you don't have a brewed Python, Homebrew uses the first `python` (and `python-config`) in your `PATH`. (Check with `which python`.
+Homebrew builds bindings against the first `python` (and `python-config`) in your `PATH`. (Check with `which python`).
 
-**Warning!** Python may crash (see [[Common Issues]]) if you `import <module>` from a different python interpreter than the one used during `brew install <formula_with_python_bindings>`. Therefore, if you decide to switch between brewed and system pythons, then re-&zwj;install all formulae with python bindings (such as `pyside`, `wxwidgets`, `pygtk`, `pygobject`, `opencv`, `vtk`, and `boost`…to name just a few).
-
+**Warning!** Python may crash (see [[Common Issues]]) if you `import <module>` from a brewed Python if you ran `brew install <formula_with_python_bindings>` against the system Python. If you decide to switch to the brewed Python, then reinstall all formulae with python bindings (e.g. `pyside`, `wxwidgets`, `pygtk`, `pygobject`, `opencv`, `vtk` and `boost`).
 
 ## Policy for non-brewed Python bindings
 
@@ -81,14 +80,12 @@ These should be installed via `pip install <x>`. To discover, you can use `pip s
 
 For brewed Python, modules installed with `pip` or `python setup.py install` will be installed to `$(brew --prefix)/lib/pythonX.Y/site-packages` directory (explained above). Executable python scripts will be in `$(brew --prefix)/bin`. (To better conform to standard behavior, `brew` no longer puts Python scripts into `share/python/$(brew --prefix)`.)
 
-Further, a brewed Python (or more precisely distutils) knows which compiler flags to set in order to build bindings for software installed in Homebrew (Find the includes, the libs, the compiler and so forth). In contrast to that, system's Python does not know about the the correct flags, so you may need to
+The system Python may not know which compiler flags to set in order to build bindings for software installed in Homebrew so you may need to:
 
 `CFLAGS=-I$(brew --prefix)/include LDFLAGS=-L$(brew --prefix)/lib pip install <package>`.
 
 
 ## Virtualenv
-
-Brewed Python works nicely with [Virtualenv](http://pypi.python.org/pypi/virtualenv). 
 
 **WARNING:** When you `brew install` formulae that provide Python bindings, you should **not be in an active virtual environment**.
 
@@ -103,7 +100,7 @@ You can add the following :special dependency to the formula:
 
     depends_on :python
 
-This assures that Homebrew looks for a suitable Python 2 and sets up `PATH` accordingly (as well as a few other things; see below). Omitting this line may lead to error messages like `Python.h not found`.
+This assures that Homebrew looks for a suitable Python 2.7 and sets up `PATH` accordingly (as well as a few other things; see below). Omitting this line may lead to error messages like `Python.h not found`.
 
 To allow the user to opt-out (via `--without-python`):
 
@@ -118,6 +115,10 @@ These options are automatically generated. In the formula you can check via `bui
 If you need to specify that specific Python modules (rather than just Python itself) are needed:
 
     depends_on 'numpy' => :python
+
+Or if the import name is different to the module name:
+
+    depends_on "MacFSEvents" => [:python, "fsevents"]
 
 
 ### If the software provides a `setup.py`
@@ -157,4 +158,4 @@ Formula authors necessarily don't need to read this.
 Adding `depends_on :python` triggers the following actions:
 
 - The user `PATH` (the original `PATH`, not the superenv `PATH`) is searched for a suitable `python` executable (`python3` for 3.x).
-- The `PYTHONPATH` is set (internally only), so non-brewed Python do find brewed python modules.
+- The `PYTHONPATH` is set (internally only), so the system Python can find brewed python modules.
