@@ -405,16 +405,24 @@ end
 
 Make sure you modify `s`! This block ignores the returned value.
 
-There are some special functions you can use inside the block that makes it easier to modify `Makefiles`:
+`inreplace` should be used instead of patches when it is patching something that will never be accepted upstream e.g. make the software’s build system respect Homebrew’s installation hierarchy. If it's Homebrew and MacPorts or OS X specific it should be turned into a patch instead.
 
-```ruby
-inreplace 'Makefile' do |s|
-  s.remove_make_var! %w[CFLAGS LDFLAGS CC LD]
-  s.change_make_var! "CC", ENV.cc
-end
+If you need modify variables in a Makefile, rather than using `inreplace`, pass them as arguments to make:
+
+```rb
+system "make", "target", "VAR2=value1", "VAR2=value2", "VAR3=values can have spaces"
 ```
 
-inreplace should be used instead of patches when it is patching something that will never be accepted upstream e.g. make the software’s build system respect Homebrew’s installation hierarchy. If it's Homebrew and MacPorts or OS X specific it should be turned into a patch instead.
+```rb
+args = %W[
+  CC=#{ENV.cc}
+  PREFIX=#{prefix}
+]
+
+system "make", *args
+```
+
+Note that values *can* contain unescaped spaces if you use the multiple-argument form of `system`.
 
 ## Patches
 
