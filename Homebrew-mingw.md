@@ -1,1 +1,0 @@
-[homebrew-mingw](https://github.com/nddrylliog/homebrew-mingw) is deprecated, please see [[Winbrew]] instead.
