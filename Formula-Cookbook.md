@@ -430,47 +430,49 @@ While patches should generally be avoided, sometimes they are necessary.
 
 When patching (i.e. fixing header file inclusion, fixing compiler warnings, etc.) the first thing to do is check whether or not the upstream project is aware of the issue. If not, file a bug report and/or submit your patch for inclusion. We may sometimes still accept your patch before it was submitted upstream but by getting the ball rolling on fixing the upstream issue you reduce the length of time we have to carry the patch around.
 
-*Always, always, always justify a patch with a comment!* Otherwise, nobody will know when it is safe to remove the patch, or safe to leave it in when updating the formula. The comment should include a link to the relevant upstream issue(s).
+*Always, always, always justify a patch with a code comment!* Otherwise, nobody will know when it is safe to remove the patch, or safe to leave it in when updating the formula. The comment should include a link to the relevant upstream issue(s).
 
-Return a string or array from your re-implemented patches function:
+External patches can be declared using resource-style blocks:
 
-```ruby
-def patches
-  # fixes doc install on OS X 10.9
-  "https://gist.github.com/myusername/7458788/raw/8df392/my.patch"
-end
-
-# or ...
-
-def patches
-  # fixes multiple problems
-  [
-    "https://gist.github.com/myusername/7458788/raw/8df392/my1.patch",
-    "https://gist.github.com/myusername/7458788/raw/abcdef/my2.patch",
-    "https://gist.github.com/myusername/7458788/raw/123abc/my3.patch",
-  ]
+```rb
+patch do
+  url "https://example.com/example_patch.diff"
+  sha1 "deadbeefdeadbeefdeadbeefdeadbeefdeadbeef"
 end
 ```
 
-Patches can be `gzipped`...or not. If the patches are not p1, return a Hash:
+A strip level of -p1 is assumed. It can be overridden using a symbol argument:
 
-```ruby
-def patches
-  # back ported fix for memory leak in drawing functions
-  { :p0 => "https://gist.github.com/myusername/7458788/raw/8df392/my.patch" }
+```rb
+patch :p0 do
+  url "https://example.com/example_patch.diff"
+  sha1 "deadbeefdeadbeefdeadbeefdeadbeefdeadbeef"
 end
 ```
 
-Small patches can be put in the formula:
+Patches can be declared in stable, devel, and head blocks. NOTE: always use a block instead of a conditional, i.e. `stable do ... end` instead of `if build.stable? then ... end`.
 
-```ruby
-class Foo < Formula
-  def patches
-    # fixes something small
-    DATA
+```rb
+stable do
+  # some other things...
+
+  patch do
+    url "https://example.com/example_patch.diff"
+    sha1 "deadbeefdeadbeefdeadbeefdeadbeefdeadbeef"
   end
 end
+```
 
+Embedded (__END__) patches can be declared like so:
+
+```rb
+patch :DATA
+patch :p0, :DATA
+```
+
+with the patch data included at the end of the file:
+
+```
 __END__
 diff --git a/foo/showfigfonts b/foo/showfigfonts
 index 643c60b..543379c 100644
@@ -480,7 +482,12 @@ index 643c60b..543379c 100644
 …
 ```
 
-The magic variable `HOMEBREW_PREFIX` is expanded to whatever the Homebrew prefix is before the patch is applied.
+Patches can also be embedded by passing a string. This makes it possible to provide multiple embedded patches while making only some of them conditional.
+```rb
+patch :p0, "..."
+```
+
+In embedded patches, the string `HOMEBREW_PREFIX` is replaced with the value of the constant `HOMEBREW_PREFIX` before the patch is applied.
 
 
 ## Creating the diff
