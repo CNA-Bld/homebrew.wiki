@@ -40,13 +40,14 @@ But really you should know what you’re doing.
 We’ll fix the bug if you ticket it. In the following instructions replace *$FORMULA* with the name of the formula that failed to build.
 
 1. [Create a new ticket](https://github.com/Homebrew/homebrew/issues/new). If the formula comes from another tap, like [josegonzalez/php](https://github.com/josegonzalez/homebrew-php/) or [homebrew/dupes](https://github.com/Homebrew/homebrew-dupes/), please create a ticket there;
-2. Title it “$FORMULA failed to build on 10.x”, where 10.x is your version of MacOS;
+2. Title it “<formula name> failed to build on 10.x”, where 10.x is your version of OS X;
 3. Upload relevant debugging information by either:
-  1. manually creating a new [gist](https://gist.github.com), and adding (in the same gist!) the following:
-     1. The output from `HOMEBREW_MAKE_JOBS=1 brew install -v $FORMULA 2>&1`
-     2. The contents of the largest numbered log in `~/Library/Logs/Homebrew/$FORMULA`, for example: `03.make`;
-     3. The output from `brew doctor`;
-  2. or alternatively with `brew gist-logs --config --doctor $FORMULA`.
+  * Manually creating a new [Gist](https://gist.github.com), that contains the following:
+     1. The output from `HOMEBREW_MAKE_JOBS=1 brew install -v <formula name> 2>&1`,
+     2. The contents of the largest numbered log in `~/Library/Logs/Homebrew/<formula name>`, e.g. `03.make`,
+     3. The output from `brew doctor`, and
+     4. The output from `brew --config`.
+  * Alternatively, use `brew gist-logs --config --doctor <formula name>`.
 4. Link to the gist in your ticket. Be sure to post the `https:` link from the browser bar and not the `git:` link.
 
 Thank you!
