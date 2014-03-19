@@ -7,32 +7,32 @@ We want your formula to be awesome, and the cookbook will tell you how.
 <table>
   <tbody>
     <tr>
-      <td><strong>Formula</strong></td>
+      <th>Formula</th>
       <td>The package description</td>
       <td><code>/usr/local/Library/Formula/foo.rb</code></td>
     </tr>
     <tr>
-      <td><strong>Keg</strong></td>
+      <th>Keg</th>
       <td>The installation prefix of a Formula</td>
       <td><code>/usr/local/Cellar/foo/0.1</code></td>
     </tr>
     <tr>
-      <td><strong>Opt prefix</strong></td>
+      <th>opt prefix</th>
       <td>A symlink to the currently-active version of a keg</td>
       <td><code>/usr/local/opt/foo</code></td>
     </tr>
     <tr>
-      <td><strong>Cellar</strong></td>
+      <th>Cellar</th>
       <td>All kegs are installed in here</td>
       <td><code>/usr/local/Cellar</code></td>
     </tr>
     <tr>
-      <td><strong>Tap</strong></td>
+      <th>Tap</th>
       <td>An optional repository (git) of Formulae</td>
       <td><code>/usr/local/Library/Taps</code></td>
     </tr>
     <tr>
-      <td><strong>Bottle</strong></td>
+      <th>Bottle</th>
       <td>Pre-built (binary) Keg that can be unpacked</td>
       <td><code>qt-4.8.4.mountain_lion.bottle.1.tar.gz</code></td>
     </tr>
