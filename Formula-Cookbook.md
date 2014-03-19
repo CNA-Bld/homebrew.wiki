@@ -353,6 +353,7 @@ If a commit touches multiple files, or isn’t one logical bug fix, or a file is
 
 
 # Overview of the Formula Install Process
+<!-- TODO rewrite this. It is outdated, there are more layers now, and the implementation details discussed here are not relevant or useful to most users anyway. --> 
 
 *   The result of `Formula.download_strategy` is instantiated.
 *   `DownloadStrategy.fetch` is called (downloads tarball, checks out git repository, etc.)
