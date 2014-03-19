@@ -8,7 +8,7 @@ We want your formula to be awesome, and the cookbook will tell you how.
   <tbody>
     <tr>
       <th>Formula</th>
-      <td>The package description</td>
+      <td>The package definition</td>
       <td><code>/usr/local/Library/Formula/foo.rb</code></td>
     </tr>
     <tr>
