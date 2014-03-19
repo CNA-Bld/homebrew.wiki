@@ -695,99 +695,92 @@ Generally we'd rather you were specific about what files or directories need to 
 
 ### Variables for directory locations
 
-Again, in your mind, replace `/usr/local` by `brew --prefix`:
-
 <table>
   <thead>
     <tr>
       <th>Name</th>
       <th>Default</th>
-      <th>E.g.</th>
+      <th>Example</th>
     </tr>
   </thead>
   <tbody>
     <tr>
-      <td>name</td>
-      <td>[formula name]</td>
-      <td>foo</td>
-    </tr>
-    <tr>
-      <td><code>HOMEBREW_PREFIX</code></td>
+      <th><code>HOMEBREW_PREFIX</code></th>
       <td><code>/usr/local</code></td>
       <td></td>
     </tr>
     <tr>
-      <td><code>prefix</code></td>
+      <th><code>prefix</code></th>
       <td><code>#{HOMEBREW_PREFIX}/Cellar/#{name}/#{version}</code></td>
       <td><code>/usr/local/Cellar/foo/0.1</code></td>
     </tr>
     <tr>
-      <td><code>opt_prefix</code></td>
+      <th><code>opt_prefix</code></th>
       <td><code>#{HOMEBREW_PREFIX}/opt/#{name}</code></td>
       <td><code>/usr/local/opt/foo</code></td>
     </tr>
     <tr>
-      <td><code>bin</code></td>
+      <th><code>bin</code></th>
       <td><code>#{prefix}/bin</code></td>
       <td><code>/usr/local/Cellar/foo/0.1/bin</code></td>
     </tr>
     <tr>
-      <td><code>doc</code></td>
+      <th><code>doc</code></th>
       <td><code>#{prefix}/share/doc/foo</code></td>
       <td><code>/usr/local/Cellar/foo/0.1/share/doc/foo</code></td>
     </tr>
     <tr>
-      <td><code>include</code></td>
+      <th><code>include</code></th>
       <td><code>#{prefix}/include</code></td>
       <td><code>/usr/local/Cellar/foo/0.1/include</code></td>
     </tr>
     <tr>
-      <td><code>info</code></td>
+      <th><code>info</code></th>
       <td><code>#{prefix}/share/info</code></td>
       <td><code>/usr/local/Cellar/foo/0.1/share/info</code></td>
     </tr>
     <tr>
-      <td><code>lib</code></td>
+      <th><code>lib</code></th>
       <td><code>#{prefix}/lib</code></td>
       <td><code>/usr/local/Cellar/foo/0.1/lib</code></td>
     </tr>
     <tr>
-      <td><code>libexec</code></td>
+      <th><code>libexec</code></th>
       <td><code>#{prefix}/libexec</code></td>
       <td><code>/usr/local/Cellar/foo/0.1/libexec</code></td>
     </tr>
     <tr>
-      <td><code>man</code></td>
+      <th><code>man</code></th>
       <td><code>#{prefix}/share/man</code></td>
       <td><code>/usr/local/Cellar/foo/0.1/share/man</code></td>
     </tr>
     <tr>
-      <td><code>man[1-8]</code></td>
+      <th><code>man[1-8]</code></th>
       <td><code>#{prefix}/share/man/man[1-8]</code></td>
       <td><code>/usr/local/Cellar/foo/0.1/share/man/man[1-8]</code></td>
     </tr>
     <tr>
-      <td><code>sbin</code></td>
+      <th><code>sbin</code></th>
       <td><code>#{prefix}/sbin</code></td>
       <td><code>/usr/local/Cellar/foo/0.1/sbin</code></td>
     </tr>
     <tr>
-      <td><code>share</code></td>
+      <th><code>share</code></th>
       <td><code>#{prefix}/share</code></td>
       <td><code>/usr/local/Cellar/foo/0.1/share</code></td>
     </tr>
     <tr>
-      <td><code>etc</code></td>
+      <th><code>etc</code></th>
       <td><code>#{HOMEBREW_PREFIX}/etc</code></td>
       <td><code>/usr/local/etc</code></td>
     </tr>
     <tr>
-      <td><code>var</code></td>
+      <th><code>var</code></th>
       <td><code>#{HOMEBREW_PREFIX}/var</code></td>
       <td><code>/usr/local/var</code></td>
     </tr>
     <tr>
-      <td><code>buildpath</code></td>
+      <th><code>buildpath</code></th>
       <td>A temporary dir somewhere on your system</td>
       <td><code>/private/tmp/[formula-name]-0q2b/[formula-name]</code></td>
     </tr>
@@ -797,7 +790,7 @@ Again, in your mind, replace `/usr/local` by `brew --prefix`:
 These can be used, for instance, in code such as
 
 ```ruby
-bin.install Dir['bin/*']
+bin.install Dir["bin/*"]
 ```
 
 to install binaries into their correct location into the cellar, and
@@ -808,7 +801,7 @@ man.mkpath
 
 to create the directory structure to the man location.
 
-To install man pages into specific locations, use `man1.install ['foo.1']`, `man2.install ['foo.2']`, etc.
+To install man pages into specific locations, use `man1.install 'foo.1', 'bar.1'`, `man2.install 'foo.2'`, etc.
 
 Note that in the context of Homebrew, `libexec` is reserved for private use by the formula and therefore is not symlinked into `HOMEBREW_PREFIX`.
 
