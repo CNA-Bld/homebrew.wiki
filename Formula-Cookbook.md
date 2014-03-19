@@ -18,12 +18,12 @@ We want your formula to be awesome, and the cookbook will tell you how.
     </tr>
     <tr>
       <th>opt prefix</th>
-      <td>A symlink to the currently-active version of a keg</td>
+      <td>A symlink to the active version of a keg</td>
       <td><code>/usr/local/opt/foo</code></td>
     </tr>
     <tr>
       <th>Cellar</th>
-      <td>All kegs are installed in here</td>
+      <td>All kegs are installed here</td>
       <td><code>/usr/local/Cellar</code></td>
     </tr>
     <tr>
