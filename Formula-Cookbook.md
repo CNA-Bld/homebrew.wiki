@@ -913,7 +913,7 @@ If that fixes it, please open an [issue](http://github.com/Homebrew/homebrew/iss
 
 ## Still won’t work?
 
-Check out what macports and fink do:
+Check out what MacPorts and Fink do:
 
 `brew -S --macports foo`
 
