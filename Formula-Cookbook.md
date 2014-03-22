@@ -95,14 +95,14 @@ This creates:
 And opens it in your `$EDITOR`. It'll look like:
 
 ```ruby
-require 'formula'
+require "formula"
 
 class Foo < Formula
-  url 'http://example.com/foo-0.1.tar.gz'
-  homepage ''
-  sha1 '1234567890ABCDEF1234567890ABCDEF'
+  url "http://example.com/foo-0.1.tar.gz"
+  homepage ""
+  sha1 "1234567890ABCDEF1234567890ABCDEF"
 
-  # depends_on 'cmake' => :build
+  # depends_on "cmake" => :build
 
   def install
     system "./configure", "--prefix=#{prefix}", "--disable-debug", "--disable-dependency-tracking"
@@ -112,7 +112,7 @@ class Foo < Formula
 end
 ```
 
-**Note:**  If `brew` said `Warning: Version cannot be determined from URL` when doing the `create` step, you’ll need to explicitly add the correct version to the formula with `version 'foo'` **and then save the formula**. `brew install` should then proceed without any trouble.
+**Note:**  If `brew` said `Warning: Version cannot be determined from URL` when doing the `create` step, you’ll need to explicitly add the correct version to the formula with `version "foo"` **and then save the formula**. `brew install` should then proceed without any trouble.
 
 **Note:** If `brew` said `No formula found for "php54-timezonedb". Searching open pull requests...` and you are writing a Tap, you should run `brew tap --repair`.
 
@@ -157,10 +157,10 @@ However, we maintain a special [tap that provides dupes](https://github.com/Home
 
 ```ruby
 class Foo < Formula
-  depends_on 'jpeg'
-  depends_on 'gtk+' => :optional
-  depends_on 'readline' => :recommended
-  depends_on 'boost' => 'with-icu'
+  depends_on "jpeg"
+  depends_on "gtk+" => :optional
+  depends_on "readline" => :recommended
+  depends_on "boost" => "with-icu"
   depends_on :x11
 end
 ```
@@ -174,14 +174,14 @@ A Hash specifies a formula dependency with some additional information. Given a 
     -   `:build` tags that dependency as a build-time only dependency, meaning it can be safely ignored
         when installing from a bottle and when listing missing dependencies using `brew missing`.
     -   `:optional` generates an implicit `with-foo` option for the formula. This means that, given
-        `depends_on 'foo' => :optional`, the user must pass `--with-foo` in order to enable the dependency.
+        `depends_on "foo" => :optional`, the user must pass `--with-foo` in order to enable the dependency.
     -   `:recommended` generates an implicit `without-foo` option, meaning that the dependency is enabled
         by default and the user must pass `--without-foo` to disable this dependency. The default
         description can be overridden using the normal option syntax (in this case, the option declaration must precede the dependency):
 
     ```ruby
-    option 'with-foo', 'Compile with foo bindings' # This overrides the generated description if you want to
-    depends_on 'foo' => :optional # Generated description is "Build with foo support"
+    option "with-foo", "Compile with foo bindings" # This overrides the generated description if you want to
+    depends_on "foo" => :optional # Generated description is "Build with foo support"
     ```
 
 *   a String or an Array
@@ -190,9 +190,9 @@ A Hash specifies a formula dependency with some additional information. Given a 
     interpreted as described above, and the strings are passed to the dependency as options.
 
     ```ruby
-    depends_on 'foo' => 'with-bar'
-    depends_on 'foo' => %w{with-bar with-baz}
-    depends_on 'foo' => [:optional, 'with-bar']
+    depends_on "foo" => "with-bar"
+    depends_on "foo" => %w{with-bar with-baz}
+    depends_on "foo" => [:optional, "with-bar"]
     ```
 
 
@@ -225,13 +225,13 @@ If you're installing an application then please locally vendor all the language-
 
 ```ruby
 class Foo < Formula
-  resource 'pycrypto' do
-    url 'https://pypi.python.org/packages/source/p/pycrypto/pycrypto-2.6.tar.gz'
-    sha1 'c17e41a80b3fbf2ee4e8f2d8bb9e28c5d08bbb84'
+  resource "pycrypto" do
+    url "https://pypi.python.org/packages/source/p/pycrypto/pycrypto-2.6.tar.gz"
+    sha1 "c17e41a80b3fbf2ee4e8f2d8bb9e28c5d08bbb84"
   end
 
   def install
-    resource('pycrypto').stage { system "python", "setup.py", "install", "--prefix=#{libexec}" }
+    resource("pycrypto").stage { system "python", "setup.py", "install", "--prefix=#{libexec}" }
   end
 end
 ```
@@ -242,9 +242,9 @@ If your formula needs a gem or python module and it can't be made into a resourc
 
 ```ruby
 class Foo < Formula
-  depends_on 'mg' => :ruby
-  depends_on 'json' => :python
-  depends_on 'Authen::NTLM' => :perl
+  depends_on "mg" => :ruby
+  depends_on "json" => :python
+  depends_on "Authen::NTLM" => :perl
 end
 ```
 
@@ -353,7 +353,7 @@ If a commit touches multiple files, or isn’t one logical bug fix, or a file is
 
 
 # Overview of the Formula Install Process
-<!-- TODO rewrite this. It is outdated, there are more layers now, and the implementation details discussed here are not relevant or useful to most users anyway. --> 
+<!-- TODO rewrite this. It is outdated, there are more layers now, and the implementation details discussed here are not relevant or useful to most users anyway. -->
 
 *   The result of `Formula.download_strategy` is instantiated.
 *   `DownloadStrategy.fetch` is called (downloads tarball, checks out git repository, etc.)
@@ -383,12 +383,12 @@ In particular, when a test needs to be performed before installation use `onoe` 
 if some_test?
   system "make install"
 else
-  onoe 'Error! Something is wrong.'
+  onoe "Error! Something is wrong."
 end
 ```
 
 
-## bin.install('foo')
+## bin.install "foo"
 
 You’ll see stuff like that in other formulae. This installs the file foo into the Formula’s `bin` directory (`/usr/local/Cellar/pkg/0.1/bin`) and makes it executable (`chmod +x foo`).
 
@@ -396,13 +396,13 @@ You’ll see stuff like that in other formulae. This installs the file foo into 
 
 A convenience function that can edit files in-place. For example:
 
-`inreplace 'path', before, after`
+`inreplace "path", before, after`
 
 `before` and `after` can be strings or regexps. You can also use the block form:
 
 ```ruby
-inreplace 'path' do |s|
-  s.gsub! /foo/, 'bar'
+inreplace "path" do |s|
+  s.gsub! /foo/, "bar"
 end
 ```
 
@@ -524,7 +524,7 @@ HEAD URLs (activated by passing `--HEAD`) build the development cutting edge. Sp
 
 ```ruby
 class Foo < Formula
-  head 'https://github.com/mxcl/lastfm-cocoa.git'
+  head "https://github.com/mxcl/lastfm-cocoa.git"
 end
 ```
 
@@ -534,9 +534,9 @@ To use a specific commit, tag, or branch from a repository, specify head with th
 
 ```ruby
 class Foo < Formula
-  head 'https://github.com/some/package.git', :revision => '090930930295adslfknsdfsdaffnasd13'
-                                         # or :branch => 'develop'
-                                         # or :tag => '1_0_release'
+  head "https://github.com/some/package.git", :revision => "090930930295adslfknsdfsdaffnasd13"
+                                         # or :branch => "develop"
+                                         # or :tag => "1_0_release"
 end
 ```
 
@@ -544,16 +544,16 @@ Formulae that only have `head` versions should be submitted to [homebrew/headonl
 
 ### devel
 
-The 'devel' spec (activated by passing `--devel`) is used for a project’s unstable releases. It is specified in a block:
+The "devel" spec (activated by passing `--devel`) is used for a project’s unstable releases. It is specified in a block:
 
 ```ruby
 devel do
-  url 'https://foo.com/foo-0.1.tar.gz'
-  sha1 'deadbeefdeadbeefdeadbeafdeadbeefdeadbeef'
+  url "https://foo.com/foo-0.1.tar.gz"
+  sha1 "deadbeefdeadbeefdeadbeafdeadbeefdeadbeef"
 end
 ```
 
-You can test if the 'devel' spec is in use with `build.devel?`.
+You can test if the "devel" spec is in use with `build.devel?`.
 
 
 
@@ -583,7 +583,7 @@ Sometimes a package fails to build when using a certain compiler. Since recent X
 fails_with :llvm do
   build 2335
   cause <<-EOS.undent
-    The 'cause' field should include a short summary of the error. Include
+    The "cause" field should include a short summary of the error. Include
     the URLs of any relevant information, such as upstream bug reports. Wrap
     the text at a sensible boundary (~72-80 characters), but do not break
     URLs over multiple lines.
@@ -602,10 +602,10 @@ To use one of Homebrew’s built-in download strategies, specify the `:using =>`
 
 ```ruby
 class Sip < Formula
-  url 'http://www.riverbankcomputing.co.uk/hg/sip/archive/4.11'
-  md5 'dbafd7101a4e7caee6f529912a1356e5'
-  head 'http://www.riverbankcomputing.co.uk/hg/sip', :using => :hg
-  homepage 'http://www.riverbankcomputing.co.uk/software/sip'
+  url "http://www.riverbankcomputing.co.uk/hg/sip/archive/4.11"
+  md5 "dbafd7101a4e7caee6f529912a1356e5"
+  head "http://www.riverbankcomputing.co.uk/hg/sip", :using => :hg
+  homepage "http://www.riverbankcomputing.co.uk/software/sip"
 ```
 
 The downloaders offered by Homebrew are:
@@ -671,7 +671,7 @@ Specifying download strategies can be useful when used with a local repo, where 
 
 ```ruby
 class Bar < Formula
-  head '/users/abc/src/git.git', :using => :git
+  head "/users/abc/src/git.git", :using => :git
 end
 ```
 
@@ -683,13 +683,13 @@ When your code in the install function is run, the current working directory is 
 So it is easy to just copy some files:
 
 ```ruby
-prefix.install 'file1', 'file2'
+prefix.install "file1", "file2"
 ```
 
 Or everything:
 
 ```ruby
-prefix.install Dir['bin/*']
+prefix.install Dir["bin/*"]
 ```
 
 Generally we'd rather you were specific about what files or directories need to be installed rather than installing everything.
@@ -802,7 +802,7 @@ man.mkpath
 
 to create the directory structure to the man location.
 
-To install man pages into specific locations, use `man1.install 'foo.1', 'bar.1'`, `man2.install 'foo.2'`, etc.
+To install man pages into specific locations, use `man1.install "foo.1", "bar.1"`, `man2.install "foo.2"`, etc.
 
 Note that in the context of Homebrew, `libexec` is reserved for private use by the formula and therefore is not symlinked into `HOMEBREW_PREFIX`.
 
@@ -824,25 +824,25 @@ If you want to add an option:
 ```ruby
 class Yourformula < Formula
   ...
-  option 'with-ham', "Description of the option"
-  option 'without-spam', "Another description"
-  depends_on 'foo' => :optional  # will automatically add a with-foo option
+  option "with-ham", "Description of the option"
+  option "without-spam", "Another description"
+  depends_on "foo" => :optional  # will automatically add a with-foo option
   ...
 ```
 
 And then to define the effects the options have:
 
 ```ruby
-if build.with? 'ham'
-  # note, no 'with' in the option name (it is added by the build.with? method)
+if build.with? "ham"
+  # note, no "with" in the option name (it is added by the build.with? method)
 end
 
-if build.without? 'ham'
+if build.without? "ham"
   # works as you'd expect. True if `--without-ham` was given.
 end
 
-if build.include? 'with-ham'
-  # the old style, mostly useful for options other than `with`/`without` style
+if build.include? "enable-ham"
+  # the old style, only useful for options other than `with`/`without` style
 end
 ```
 
@@ -948,6 +948,6 @@ Have you created a real mess in git which paralyzes you to create the commit you
 Then you might consider start from scratch.
 Your changes will be discarded in favour of the `master` branch:
 
-`git checkout master` 
+`git checkout master`
 
 `git reset --hard FETCH_HEAD`
