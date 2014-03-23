@@ -564,7 +564,7 @@ With a simple if/else statement, you can use a preferred toolchain if available,
 ```ruby
 def install
   if MacOS::Xcode.installed?
-    system "xcodebuild install DSTROOT=#{prefix}"
+    xcodebuild "install", "DSTROOT=#{prefix}"
   else
     system "autoconf"
     system "./configure", "--prefix=#{prefix}"
