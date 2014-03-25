@@ -1,6 +1,3 @@
-[Python](http://python.org) is a powerful and beautiful interpreted language.
-
-
 ## Overview
 
 This page describes how Python is handled in Homebrew.
