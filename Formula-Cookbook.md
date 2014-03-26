@@ -853,10 +853,21 @@ See the [graphviz](https://github.com/Homebrew/homebrew/blob/master/Library/Form
 
 ## File level operations
 
-You can use the file utilities provided by Ruby (`FileUtils`). These are included in the `Formula` class, so you do not need the `FileUtils.` prefix to use them.
+You can use the file utilities provided by Ruby (`FileUtils`). These are included in the `Formula` class, so you do not need the `FileUtils.` prefix to use them. They are documented [here](http://www.ruby-doc.org/stdlib/libdoc/fileutils/rdoc/index.html).
 
-They are documented [here](http://www.ruby-doc.org/stdlib/libdoc/fileutils/rdoc/index.html)
+When creating symlinks, take special care to ensure they are *relative* symlinks. This makes it easier to create a relocatable bottle. For example, to create a symlink in `bin` to an executable in `libexec`, use
 
+```rb
+bin.install_symlink libexec/"name"
+```
+
+*not*
+
+```rb
+ln_s libexec/"name", bin
+```
+
+The symlinks created by `install_symlink` are guaranteed to be relative. `ln_s` will only produce a relative symlink when given a relative path.
 
 ## Handling files that should persist over formula upgrades
 
