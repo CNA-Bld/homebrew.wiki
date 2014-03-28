@@ -689,7 +689,7 @@ prefix.install "file1", "file2"
 Or everything:
 
 ```ruby
-prefix.install Dir["bin/*"]
+prefix.install Dir["output/*"]
 ```
 
 Generally we'd rather you were specific about what files or directories need to be installed rather than installing everything.
@@ -791,7 +791,7 @@ Generally we'd rather you were specific about what files or directories need to 
 These can be used, for instance, in code such as
 
 ```ruby
-bin.install Dir["bin/*"]
+bin.install Dir["output/*"]
 ```
 
 to install binaries into their correct location into the cellar, and
@@ -881,7 +881,7 @@ Homebrew provides two Formula methods for launchd plist files. `plist_name` will
 
 # Style guide
 
-Homebrew tries to maintain a consistent ruby style across all formulae. In case of doubt, please consult existing formulae and do the same.
+Homebrew wants to maintain a consistent Ruby style across all formulae based on [Ruby Style Guide](https://github.com/styleguide/ruby). Other formulae may not have been updated to match this guide yet but all new ones should. Also:
 
 * The order of methods in a formula should be consistent with other formulae (e.g.: `def patches` goes before `def install`)
 * An empty line is required before the `__END__` line
