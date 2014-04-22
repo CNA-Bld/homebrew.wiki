@@ -5,7 +5,7 @@ It comprises of four Mac Minis running in a data centre in England which host
 [a Jenkins instance at http://bot.brew.sh](http://bot.brew.sh) and run the
 [`brew-test-bot.rb`](https://github.com/Homebrew/homebrew/blob/master/Library/Contributions/cmd/brew-test-bot.rb)
 Ruby script to perform automated testing of commits to the master branch, pull
-requests and custom builds requested by core contributors.
+requests and custom builds requested by maintainers.
 
 ## Pull Requests
 

@@ -1,4 +1,4 @@
-**This guide is for collaborators.** These special people have **write
+**This guide is for maintainers.** These special people have **write
 access** to Homebrew’s repository and help merge the contributions of
 others. You may find what is written here interesting, but it’s
 definitely not a beginner’s guide.
@@ -60,7 +60,7 @@ cherry-pick contributions rather than fill our tree up with noisy merge
 commits.
 
 Don’t `rebase` until you finally `push`. Once pushed, you can’t `rebase`
-: **you’re a collaborator now!**
+: **you’re a maintainer now!**
 
 Cherry-picking changes the date of the commit, which kind of sucks.
 
