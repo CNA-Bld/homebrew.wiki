@@ -13,6 +13,7 @@ Homebrew has the capability to add (and remove) multiple taps to your local inst
     - Need e.g. older or newer versions of Python? Newer versions of GCC?
 
 *   [homebrew/games](https://github.com/Homebrew/homebrew-games)
+    - Game formulae.
 
 *   [homebrew/apache](https://github.com/Homebrew/homebrew-apache)
     - A tap for Apache modules, extending OS X's built-in Apache. These brews may require unconventional additional setup, as explained in the caveats.
@@ -20,21 +21,26 @@ Homebrew has the capability to add (and remove) multiple taps to your local inst
 *   [homebrew/headonly](https://github.com/Homebrew/homebrew-headonly)
     - A tap for brews that don't have stable versions.
 
-*   [josegonzalez/php](https://github.com/josegonzalez/homebrew-php)
+*   [homebrew/php](https://github.com/Homebrew/homebrew-php)
     - Repository for php-related formulae.
 
-*   [samueljohn/python](https://github.com/samueljohn/homebrew-python)
+*   [homebrew/python](https://github.com/Homebrew/homebrew-python)
     - A few Python formulae that do not build well with `pip` alone.
 
 *   [homebrew/completions](https://github.com/Homebrew/homebrew-completions)
+    - Shell completion formulae.
 
 *   [homebrew/x11](https://github.com/Homebrew/homebrew-x11)
+    - Formulae with hard X11 dependencies.
 
 *   [homebrew/boneyard](https://github.com/Homebrew/homebrew-boneyard)
     - Formula are not deleted, they are moved here.
 
-*   [marcqualie/nginx](https://github.com/marcqualie/homebrew-nginx)
+*   [homebrew/nginx](https://github.com/Homebrew/homebrew-nginx)
     - Feature rich Nginx tap for modules
+
+*   [homebrew/binary](https://github.com/Homebrew/homebrew-nginx)
+    - Precompiled binary formulae.
 
 
 `brew search` looks in these main taps and as well in [Homebrew/homebrew](https://github.com/Homebrew/homebrew). So don't worry about missing stuff. We will add other taps to the search as they become well maintained and popular.
