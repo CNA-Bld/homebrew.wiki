@@ -39,7 +39,7 @@ Homebrew has the capability to add (and remove) multiple taps to your local inst
 *   [homebrew/nginx](https://github.com/Homebrew/homebrew-nginx)
     - Feature rich Nginx tap for modules
 
-*   [homebrew/binary](https://github.com/Homebrew/homebrew-nginx)
+*   [homebrew/binary](https://github.com/Homebrew/homebrew-binary)
     - Precompiled binary formulae.
 
 
