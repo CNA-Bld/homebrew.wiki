@@ -15,6 +15,22 @@ Or upgrade a specific formula with:
 
     brew upgrade $FORMULA
 
+<a name="cleanup"></a>
+
+### How do I uninstall old versions of a formula?
+By default, Homebrew does not uninstall old versions of a formula, so
+over time you will accumulate old versions. To remove them, simply use:
+
+    brew cleanup $FORMULA
+
+or clean up everything at once:
+
+    brew cleanup
+
+to see what would be cleaned up:
+
+    brew cleanup -n
+
 <a name="uninstall"></a>
 
 ### How do I uninstall Homebrew?
