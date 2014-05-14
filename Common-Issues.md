@@ -72,39 +72,7 @@ $ git clean -n # if this doesn't list anything that you want to keep, then
 $ git clean -f # this will remove untracked files
 ```
 
-### `brew search` errors out
-
-The search command makes a bunch of Github API calls and can give a strange error such as the following:
-```bash
-$ brew search mono
-libmonome  monotone
-Error: wrong status line: "HTTP/1.1 0"
-Please report this bug:
-    https://github.com/Homebrew/homebrew/wiki/troubleshooting
-/System/Library/Frameworks/Ruby.framework/Versions/1.8/usr/lib/ruby/1.8/net/http.rb:2030:in `read_status_line'
-/usr/local/Library/Homebrew/cmd/search.rb:99:in `value'
-/usr/local/Library/Homebrew/cmd/search.rb:99:in `search_taps'
-/System/Library/Frameworks/Ruby.framework/Versions/1.8/usr/lib/ruby/1.8/open-uri.rb:230:in `inject'
-/usr/local/Library/Homebrew/cmd/search.rb:96:in `each'
-/usr/local/Library/Homebrew/cmd/search.rb:96:in `inject'
-/usr/local/Library/Homebrew/cmd/search.rb:96:in `search_taps'
-/usr/local/Library/Homebrew/cmd/search.rb:59:in `search'
-/usr/local/Library/brew.rb:95:in `send'
-/usr/local/Library/brew.rb:95
-```
-
-or, more informatively
-```bash
-$ brew search mono
-libmonome  monotone
-Error: GitHub API rate limit exceeded for <IP address redacted>.
-You may want to create an API token: https://github.com/settings/applications
-and then set HOMEBREW_GITHUB_API_TOKEN.
-```
-
-This can be fixed by creating a Personal Access Token in your Github account and assigning it to the HOMEBREW_GITHUB_API_TOKEN environment variable.
-
-### Python: `Segmentation fault: 11` on `import <some_python_module>
+### Python: `Segmentation fault: 11` on `import <some_python_module>`
 
 A `Segmentation fault: 11` is in 95% due to a different Python executable used for building the software vs. the python you use to import the module. Note that e.g. the `boost` bottle is built against system python and should be brewed from source to make it work with a brewed Python.
 This can even happen when both python executables are the same version (e.g. 2.7.2). The explanation is that Python packages with C-extensions (those that have `.so` files) are compiled against a certain python binary/library that may have been built with a different arch (e.g. Apple's python is still not a pure 64bit). Other things can go wrong, too. Welcome to the dirty underworld of C.
