@@ -26,10 +26,32 @@ cd $(brew --repository)/Library
 git clean -fd
 ```
 
+### invalid multibyte escape: /^\037\213/
+
+You see an error similar to:
+
+```
+Error: /usr/local/Library/Homebrew/download_strategy.rb:84: invalid multibyte escape: /^\037\213/
+invalid multibyte escape: /^\037\235/
+```
+
+In the past, Homebrew assumed that `/usr/bin/ruby` was Ruby 1.8. On OS X 10.9, it is now Ruby 2.0. There are various incompatibilities between the two versions, so if you upgrade to OS X 10.9 while using a sufficiently old version of Homebrew, you will encounter errors.
+
+The incompatibilities have been addressed in more recent versions of Homebrew, and it does not make assumptions about `/usr/bin/ruby`, instead it uses the executable inside OS X's Ruby 1.8 framework.
+
+To recover from this situation, do the following:
+
+```
+cd /usr/local # your Homebrew prefix
+git fetch origin
+git reset --hard FETCH_HEAD
+brew update
+```
+
 ### `launchctl` refuses to load launchd plist files
 When trying to load a plist file into launchctl, you receive an error that resembles
 
-```bash
+```
 Bug: launchctl.c:2325 (23930):13: (dbfd = open(g_job_overrides_db_path, [...]
 launch_msg(): Socket is not connected
 ```
