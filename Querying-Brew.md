@@ -54,6 +54,7 @@ To find the names of linked keg-only formulae:
 ### Unlinked normal formulae
 
 To find the names of normal (not keg-only) formulae that are installed, but not linked to the shared directories:
+
 `brew info --json=v1 --installed | jq "map(select(.keg_only == false and .linked_keg == null) | .name)"`
 
 ## Concluding remarks
