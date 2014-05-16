@@ -49,12 +49,12 @@ Some formulae are marked as "keg-only", meaning that installed files are not lin
 
 To find the names of linked keg-only formulae:
 
-`brew info --json=v1 --installed | jq -c "map(select(.keg_only == true and .linked_keg != null) | .name)"`
+`brew info --json=v1 --installed | jq "map(select(.keg_only == true and .linked_keg != null) | .name)"`
 
 ### Unlinked normal formulae
 
 To find the names of normal (not keg-only) formulae that are installed, but not linked to the shared directories:
-`brew info --json=v1 --installed | jq -c "map(select(.keg_only == false and .linked_keg == null) | .name)"`
+`brew info --json=v1 --installed | jq "map(select(.keg_only == false and .linked_keg == null) | .name)"`
 
 ## Concluding remarks
 
