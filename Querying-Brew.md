@@ -41,7 +41,7 @@ To show full JSON information about all installed formulae:
 
 You'll note that processing all formulae can be slow; it's quicker to let `brew` do this:
 
-`brew info --json=v1 --installed | jq "."`
+`brew info --json=v1 --installed`
 
 ### Linked keg-only formulae
 
