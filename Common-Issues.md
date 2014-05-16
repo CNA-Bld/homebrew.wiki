@@ -148,3 +148,7 @@ To list all files that would be deleted:
 
 Don't follow the advice of setuptools here but fix by adding
 `--record=installed.txt` and `--single-version-externally-managed` flags to `setup.py`:
+
+### Python: `/usr/local/bin/virtualenv: ...: bad interpreter: No such file or directory`
+
+Did you try to pip install --upgrade virtualenv? Since the full path to Python is included, you will need to reinstall software like this after upgrading python itself.
