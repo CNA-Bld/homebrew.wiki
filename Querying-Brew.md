@@ -21,10 +21,6 @@ From the manpage:
     Pass `--all` to get information on all formulae, or `--installed` to get
     information on all installed formulae.
 
-    If a single formula is specified, a single JSON object is displayed.
-    If multiple formulae are specified, or `--installed` or `--all` are used,
-    a JSON array is displayed, even if the array would only contain one object.
-
 The current schema version is `v1`. Note that fields may be added to the schema as needed without incrementing the schema. Any significant breaking changes will cause a change to the schema version.
 
 The schema itself is not currently documented outside of the code that generates it: [Formula#to_hash](https://github.com/Homebrew/homebrew/blob/master/Library/Homebrew/formula.rb#L443)
@@ -32,6 +28,8 @@ The schema itself is not currently documented outside of the code that generates
 (**TODO**: add a manpage for the schema)
 
 ## Examples
+
+_The top-level element of the JSON is always an array, so the `map` operator is used to act on the data._
 
 ### Installed formulae
 
