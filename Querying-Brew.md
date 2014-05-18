@@ -1,4 +1,4 @@
-_In this document we will be using [jq](http://stedolan.github.io/jq/) to parse JSON, available from Homebrew using_ `brew install jq`.
+_In this document we will be using [jq](http://stedolan.github.io/jq/) to parse JSON, available from Homebrew using `brew install jq`._
 
 ## Overview
 
