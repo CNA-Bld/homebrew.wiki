@@ -139,7 +139,7 @@ Or:
 brews then save yourself a bunch of hassle and install to
 `/usr/local`!**
 
-It is not trivial to tell gem to look in non-standard directories for headers and dylibs. If you choose `/usr/local`, everything “just works)”
+It is not always straightforward to tell `gem` to look in non-standard directories for headers and libraries. If you choose `/usr/local`, many things will "just work".
 
 ### Why does Homebrew say sudo is bad? <a name="sudo"></a>
 **tl;dr** Sudo is dangerous, and you installed TextMate.app without sudo
