@@ -31,6 +31,10 @@ The schema itself is not currently documented outside of the code that generates
 
 _The top-level element of the JSON is always an array, so the `map` operator is used to act on the data._
 
+### Prety-print a single formula's info
+
+`brew info --json=v1 tig | jq .`
+
 ### Installed formulae
 
 To show full JSON information about all installed formulae:
