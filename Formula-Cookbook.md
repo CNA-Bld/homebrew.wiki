@@ -44,7 +44,7 @@ _More general: `brew --prefix` and `brew --repository` instead of `/usr/local` b
 
 ## An Introduction
 
-Did you see `/usr/local/.git`? Homebrew is built on Git (as long as you did `brew update` at least once). This means you can just do your work in `/usr/local` and `merge` in upstream updates as you go.
+Did you see `/usr/local/.git`? Homebrew is built on Git. This means you can just do your work in `/usr/local` and merge in upstream changes as you go.
 
 Homebrew installs to the `Cellar`, it then symlinks some of the installation into `/usr/local` so that other programs can see what's going on. We suggest you `brew ls` a few of the kegs in your Cellar to see how it is all arranged.
 
@@ -495,8 +495,6 @@ In embedded patches, the string `HOMEBREW_PREFIX` is replaced with the value of 
 
 ## Creating the diff
 
-We use git for everything... didn’t you know?
-
     brew install --interactive --git foo
     …
     (make some edits)
@@ -554,26 +552,6 @@ end
 ```
 
 You can test if the "devel" spec is in use with `build.devel?`.
-
-
-
-## Build toolchain selection
-
-With a simple if/else statement, you can use a preferred toolchain if available, and if not, fall back to a secondary toolchain. For example, the following `install` stanza will check whether Xcode is installed and use `xcodebuild` if it is, falling back to `autoconf` if necessary.
-
-```ruby
-def install
-  if MacOS::Xcode.installed?
-    xcodebuild "install", "DSTROOT=#{prefix}"
-  else
-    system "autoconf"
-    system "./configure", "--prefix=#{prefix}"
-    system "make install"
-  end
-end
-```
-
-
 
 ## Compiler selection
 
