@@ -125,9 +125,6 @@ These commands have been contributed by Homebrew users but are not included in t
 ### brew-more
 >Scrapes a formula's homepage to get more information: [https://gist.github.com/475200](https://gist.github.com/475200)
 
-### brew-refresh
->Does brew update followed by brew outdated: [https://gist.github.com/514247](https://gist.github.com/514247)
-
 ### brew-services
 >Simple support to start formulae using launchctl, has out of the box support for any formula which defines `startup_plist` (e.g. mysql, postgres, redis u.v.m.): [https://gist.github.com/766293](https://gist.github.com/766293)
 
