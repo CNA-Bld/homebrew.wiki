@@ -1,6 +1,6 @@
 Homebrew, like Git, supports *external commands*. This lets you create new commands that can be run like:
 
-```bash
+```
 $ brew mycommand --option1 --option3 formula
 ```
 
@@ -57,17 +57,8 @@ Some example external commands ship with Homebrew and are enabled by default. Yo
 
 Some commands in the example commands directory are documented in the `brew`(1) man page. For documentation on the `missing`, `server`, and `which` commands, see `man brew`.
 
-### `bottle <formulae>`
->Build a binary package (bottle) from the keg(s) of `<formulae>`.
-
-### `dirty`
->Like `brew list --versions`, but lists only formulae with multiple installed versions.
-
 ### `graph [brew-deps-options]`
 >Generate a GraphViz DOT file from the Homebrew dependency graph. Options given here are passed on to `brew deps`.
-
-### `grep [grep-options]`
->Grep through Homebrew formulae in `HOMEBREW_REPOSITORY/Library/Formula`. Options given here are passed on to `grep`(1).
 
 ### `man [--verbose|-v] [--link|-l] [--server|-s]`
 >[Re]generate man pages for Homebrew using `ronn`(1).
@@ -78,22 +69,10 @@ Some commands in the example commands directory are documented in the `brew`(1) 
 >
 >If `--server` is passed, start the `ronn`(1) test server.
 
-### `mirror-check <formula...>`
-
-> Cycle through mirror lists for each formula, attempt a download and validate MD5 sums.
-
-### `missing [<formulae>]`
-> Check the given `<formulae>` for missing dependencies.
->
-> If no `<formulae>` are given, check all installed brews.
-
 ### `pull <URLish> [--install]`
 >Get a patch from a GitHub commit or pull request and apply it to Homebrew. `<URLish>` may be the URL of a GitHub commit or pull request, or the issue number of a pull request.
 >
 >If `--install` is passed, installs any formulae added or modified by the patch.
-
-### `readall`
->Import all formulae one by one. This is useful for testing new functionality across all formulae, or to check all formulae for errors.
 
 ### `server`
 > Start a local web app that lets you browse available formulae, similar
@@ -101,10 +80,6 @@ Some commands in the example commands directory are documented in the `brew`(1) 
 
 ### `switch <formula> <version>`
 >Switch between installed versions of `<formula>`. If you have multiple versions of a formula installed, the standard `brew link` command will fail. `switch` tries to unlink all versions from `HOMEBREW_PREFIX`, then [re]links the requested version.
-
-### `unpack [--patch] [--destdir=path/to/extract/in] <formulae>`
->Unpack the source code of `<formulae>` for inspection. Formulae archives will be extracted to subdirectories inside the current working directory or a directory specified by `--destdir`. If the `--patch` option is
-supplied, patches will also be downloaded and applied.
 
 ### `which [<formulae>]`
 > List versions of installed brews.
@@ -121,18 +96,19 @@ These commands have been contributed by Homebrew users but are not included in t
 
 >Install .app and other "Drag to install" packages from Homebrew.
 >
-> https://github.com/phinze/homebrew-cask
+> https://github.com/caskroom/homebrew-cask
 >
 > Install using:
-> ```bash
-> $ brew install phinze/cask/brew-cask
+> ```
+  $ brew tap caskroom/cask
+  $ brew install brew-cask
 > ```
 
 ### brew-desc
 >Get short descriptions for Homebrew formulae or search formulae by description: [https://github.com/telemachus/brew-desc](https://github.com/telemachus/homebrew-desc)
 
 >You can install manually or using `brew tap`:
-> ```bash
+> ```
 > $ brew install telemachus/desc/brew-desc
 > ```
 
@@ -144,7 +120,6 @@ These commands have been contributed by Homebrew users but are not included in t
 >*Note:* These can also be installed with `brew install brew-gem` and `brew install brew-pip`
 
 ### brew-growl
-
 >Get Growl notifications for Homebrew https://github.com/secondplanet/brew-growl
 
 ### brew-more
@@ -152,9 +127,6 @@ These commands have been contributed by Homebrew users but are not included in t
 
 ### brew-refresh
 >Does brew update followed by brew outdated: [https://gist.github.com/514247](https://gist.github.com/514247)
-
-### brew-rebase
->Does a rebase on "brew update" instead of a merge: [https://gist.github.com/493669](https://gist.github.com/493669)
 
 ### brew-services
 >Simple support to start formulae using launchctl, has out of the box support for any formula which defines `startup_plist` (e.g. mysql, postgres, redis u.v.m.): [https://gist.github.com/766293](https://gist.github.com/766293)
