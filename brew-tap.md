@@ -34,13 +34,6 @@ telemachus/vim
 
     That is, `brew tap username/foobar` can be used as a shortcut for the long version: `brew tap username/homebrew-foobar`. The command will automatically add back the 'homebrew-' prefix.
 
-*   The name of the repository (other than the 'homebrew-' prefix) is
-    checked against a regular expression. The details of the regular expression don't matter, but what does matter is that it creates some limitations on what `brew tap` considers a legal name.
-
-    In a nutshell, your repository name can only contain letters, numbers, and underscores.
-
-    In particular, other than the mandatory `homebrew-`, the name of the repo *cannot* contain a hyphen. If you try to tap a repo `user/homebrew-foo-bar`, `brew tap` will choke on the name.
-
 ## Formula duplicate names
 If your tap contains a formula that is also present in master, that's fine, but it means that you must install it explicitly.
 
