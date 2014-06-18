@@ -53,7 +53,7 @@ Note that the script itself can use any suitable shebang (`#!`) line, so an exte
 ## EXAMPLE COMMANDS
 Some example external commands ship with Homebrew and are enabled by default. You can list them by doing
 
-    $ ls `brew --repository`/Library/Contributions/cmd
+    $ ls $(brew --repository)/Library/Contributions/cmd
 
 Some commands in the example commands directory are documented in the `brew`(1) man page. For documentation on the `missing`, `server`, and `which` commands, see `man brew`.
 
