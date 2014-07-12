@@ -34,15 +34,6 @@ Berkeley-DB, CMake, etc.) Apple’s “Java Developer Update” is required.
 The latest versions are “Update 10” for 10.5 and “Update 9” for 10.6.
 
 ## Alternative Installs
-### Ignoring SSL certificate errors
-The instructions on the homepage use `curl` to download a Ruby script
-from GitHub over HTTPS. On 10.5 you may not have the necessary CA
-certificates to verify GitHub’s SSL certificate. In that case you can
-add `--insecure` to the `curl` command line, telling it to ignore SSL
-certificate errors. Note that this makes it easier for someone tampering
-with your network connection during the install to compromise your
-machine.
-
 ### Untar anywhere
 Just extract (or `git clone`) Homebrew wherever you want. Just
 avoid:
@@ -88,6 +79,14 @@ use that origin instead of the normal one. It is then up to you to
 update your fork as often as you see fit so that updates propagate. Feel
 free to fork the installation script to make it install your fork by
 default.
+
+### Ignoring SSL certificate errors (not recommended)
+The instructions on the homepage use `curl` to download a Ruby script
+from GitHub over HTTPS. Older versions of OS X may not have the necessary CA
+certificates to verify GitHub's SSL certificate. In that case, you can
+add `--insecure` to the `curl` command, forcing `curl` to ignore SSL certificate errors.
+This will leave your connection to GitHub vulnerable to MITM, and is <strong>not recommended</strong>.
+You may consider updating your CA certificates instead.
 
 ## Uninstallation
 Uninstallation is documented in the [[FAQ]].
