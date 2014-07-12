@@ -1,6 +1,5 @@
 The suggested and easiest way to install Homebrew is on the
-[homepage](http://brew.sh/). We don’t duplicate it here because it is a
-security risk to list it on a user-editable wiki.
+[homepage](http://brew.sh/).
 
 The standard script installs Homebrew to `/usr/local` so that
 [[you don’t need sudo|FAQ#wiki-sudo]] when you `brew install`. It is a
