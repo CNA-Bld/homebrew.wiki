@@ -70,16 +70,6 @@ process. This way you can easily build Taglib, tweak its build options
 as you like (`brew edit taglib`) and let the Homebrew community worry
 about keeping Taglib up to date for you.
 
-### Corporate Installs
-If you use Homebrew at your company, you probably have your own fork
-with modifications relevant to your coworkers. Fortunately it is very
-easy to make Homebrew use a company fork rather than the default’s. Just
-change the origin remote of the git clone and Homebrew will continue to
-use that origin instead of the normal one. It is then up to you to
-update your fork as often as you see fit so that updates propagate. Feel
-free to fork the installation script to make it install your fork by
-default.
-
 ### Ignoring SSL certificate errors (not recommended)
 The instructions on the homepage use `curl` to download a Ruby script
 from GitHub over HTTPS. Older versions of OS X may not have the necessary CA
