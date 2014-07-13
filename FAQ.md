@@ -73,7 +73,7 @@ including how to set this across reboots. If you’re pre-Mountain Lion,
 alternative](http://developer.apple.com/library/mac/#qa/qa1067/_index.html).
 
 ### How do I contribute to Homebrew?
-See the [[Formula Cookbook]].
+Read everything in https://github.com/Homebrew/homebrew/blob/master/CONTRIBUTING.md.
 
 ### Why do you compile everything?
 Projects distribute source tarballs, generally, but if they provide a
