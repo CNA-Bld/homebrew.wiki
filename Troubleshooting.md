@@ -17,7 +17,7 @@ and paste it into a [Gist](https://gist.github.com), and provide a link to this 
 * Run `brew update` — then try again.
 * Run `brew doctor` — the doctor diagnoses common issues.
 * Try using the old environment, e.g. run `brew install --env=std graphviz`.
-* If you’re installing something Java-related, maybe you need the [Java Developer Update][Apple Connect]?
+* If you’re installing something Java-related, maybe you need the [Java Developer Update][] or [JDK 7][]?
 * Check that *Command Line Tools for Xcode* (CLT) and/or *Xcode* are up to date.
 * If things fail with permissions errors you should check the permissions in `/usr/local`. If you’re unsure what to do, you can:
 ```bash
@@ -27,11 +27,11 @@ But really you should know what you’re doing.
 * Read through the [[Common Issues]] page
 
 
- \* <sub> `brew --config` will list these versions. If you have Xcode installed, check the App Store for upgrades and in Preferences for CLT upgrades. If you only have the CLT installed, then check [Apple Connect][].</sub>
+ \* <sub> `brew --config` will list these versions. If you have Xcode installed, check the App Store for upgrades and in Preferences for CLT upgrades. If you only have the CLT installed, then check [Apple Developer][].</sub>
 
 ### Listen to Dr. Brew
 
-* __Update your Xcode and Command Line Tools for Xcode!__ Make sure that Xcode is up-to-date in the App Store. Check the CLT package is up-to-date (either via Xcode, Preferences or at [Apple Connect][]).
+* __Update your Xcode and Command Line Tools for Xcode!__ Make sure that Xcode is up-to-date in the App Store. Check the CLT package is up-to-date (either via Xcode, Preferences or at [Apple Developer][]).
 * If `brew doctor` warns about unbrewed dylibs, **these seriously cause build trouble**. Yes, we know it’s hard to know what to do with this warning. But it’s hard to advise!
 * If `brew doctor` tells you to reinstall Xcode. If you have Xcode 4.3 or later, and `clang --version` returns an outdated version, but `xcrun clang --version` returns a newer. Then you'll need to reinstall Command Line Tools. Uninstall using **[remove_CLI_tools.sh](http://www.cocoanetics.com/2012/07/you-dont-need-the-xcode-command-line-tools/)** script, reopen Xcode and you should be able to install Command Line Tools again. Finally, `clang --version` should show the correct version.
 
@@ -52,4 +52,6 @@ We’ll fix the bug if you ticket it. In the following instructions replace *\<f
 
 Thank you!
 
-[Apple Connect]:http://connect.apple.com
+[Apple Developer]:https://developer.apple.com/downloads
+[Java Developer Update]:http://support.apple.com/kb/DL1572
+[JDK 7]:http://docs.oracle.com/javase/7/docs/webnotes/install/mac/mac-install-faq.html
