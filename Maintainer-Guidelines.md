@@ -141,22 +141,6 @@ making changes to inline patches—make sure they still apply.
 This rule is why the `case` statement in the `brew` tool is a mess.
 We’ll fix such things up for v2.
 
-### Working with the network
-The network is huge, you can get an idea for that by doing:
-
-```bash
-gem install drnic-github
-cd `brew —prefix`
-gh network fetch
-```
-
-The github gem helps. I wouldn’t fetch the whole network into your
-actual Homebrew that you use though.
-
-Other useful github gem commands include `fetch` (makes a branch too)
-and `fetch_all` (just allows you to view the remote branches with
-`gitx/gitk --all`).
-
 ### Moving formulae from one tap to another
 And preserving the history. I made a
 [gist](https://gist.github.com/samueljohn/5280700) about this, based on
