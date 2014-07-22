@@ -50,43 +50,6 @@ A shell script for an command named `extcmd` should be named `brew-extcmd`. This
 
 Note that the script itself can use any suitable shebang (`#!`) line, so an external “shell script” can be written for sh, bash, Ruby, or anything else.
 
-## EXAMPLE COMMANDS
-Some example external commands ship with Homebrew and are enabled by default. You can list them by doing
-
-    $ ls $(brew --repository)/Library/Contributions/cmd
-
-Some commands in the example commands directory are documented in the `brew`(1) man page. For documentation on the `missing`, `server`, and `which` commands, see `man brew`.
-
-### `graph [brew-deps-options]`
->Generate a GraphViz DOT file from the Homebrew dependency graph. Options given here are passed on to `brew deps`.
-
-### `man [--verbose|-v] [--link|-l] [--server|-s]`
->[Re]generate man pages for Homebrew using `ronn`(1).
->
->If `--verbose` is passed, run `man brew` after generating man pages.
->
->If `--link` is passed, symlink generated man pages to `HOMEBREW_PREFIX/share/man`. This is useful when Homebrew is not installed directly into `/usr/local`.
->
->If `--server` is passed, start the `ronn`(1) test server.
-
-### `pull <URLish> [--install]`
->Get a patch from a GitHub commit or pull request and apply it to Homebrew. `<URLish>` may be the URL of a GitHub commit or pull request, or the issue number of a pull request.
->
->If `--install` is passed, installs any formulae added or modified by the patch.
-
-### `server`
-> Start a local web app that lets you browse available formulae, similar
-> to `gem server`. Requires [sinatra](http://www.sinatrarb.com).
-
-### `switch <formula> <version>`
->Switch between installed versions of `<formula>`. If you have multiple versions of a formula installed, the standard `brew link` command will fail. `switch` tries to unlink all versions from `HOMEBREW_PREFIX`, then [re]links the requested version.
-
-### `which [<formulae>]`
-> List versions of installed brews.
->
-> If `<formulae>` are given, only list versions for the specified brews.
-
-
 ## USER-SUBMITTED COMMANDS
 These commands have been contributed by Homebrew users but are not included in the main Homebrew repository, nor are they installed by the installer script. You can install them manually, as outlined above.
 
