@@ -27,8 +27,8 @@ Thank you!
 * **Update Xcode and/or Command Line Tools for Xcode!** Make sure that Xcode is up-to-date in the App Store. Check that the CLT package is up-to-date (either via Xcode, Preferences or at [Apple Developer][]).
 * If `brew doctor` warns about unbrewed dylibs, be advised that they are **very likely to cause build problems**.
 
-## Check to see if the issue has already been reported
-* Browse open issues on the [issue tracker](https://github.com/Homebrew/homebrew/issues) to see if someone else has reported the same problem.
+## Check to see if the issue has been reported
+* Browse open issues on the [issue tracker](https://github.com/Homebrew/homebrew/issues) to see if someone else has already reported the same problem.
 * Make sure you check issues on the correct repository. If the formula that failed to build is part of a tap, like [homebrew-science](https://github.com/Homebrew/homebrew-science) or [homebrew-dupes](https://github.com/Homebrew/homebrew-dupes), check there instead.
 
 ## Create an issue
