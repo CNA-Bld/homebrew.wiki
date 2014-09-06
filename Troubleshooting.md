@@ -35,7 +35,8 @@ Thank you!
 
 2. [Create an issue](https://github.com/Homebrew/homebrew/issues/new)
   * Again, make sure you file the issue against the correct repository.
-  * Title it "\<formula name> failed to build on 10.x", where \<formula name> is the name of the formula that failed to build, and 10.x is the version of OS X you are using
+  * If you are reporting a build failure, title it "\<formula name> failed to build on 10.x", where \<formula name> is the name of the formula that failed to build, and 10.x is the version of OS X you are using.
+  * Otherwise, choose a title that best describes the problem you are experiencing.
 
 3. Upload a [Gist][] with relevant debugging information
   * The simplest way is to run `brew gist-logs --config --doctor <formula name>`
@@ -44,6 +45,7 @@ Thank you!
      2. The contents of the largest numbered log in `~/Library/Logs/Homebrew/<formula name>`, e.g. `03.make`
      3. The output from `brew doctor`
      4. The output from `brew --config`
+  * If you are reporting a bug rather than a build failure, please include `brew --config`, `brew doctor`, and enough information to reliably reproduce the bug.
 
 4. Include a link to the gist in your new issue
   * Be sure to use the `https:` URL (i.e. the URL in your browser's address bar), not the `git`: URL.
