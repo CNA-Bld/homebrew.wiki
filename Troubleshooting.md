@@ -39,13 +39,16 @@ Thank you!
   * Otherwise, choose a title that best describes the problem you are experiencing.
 
 3. Upload a [Gist][] with relevant debugging information
-  * The simplest way is to run `brew gist-logs --config --doctor <formula name>`
+  * The simplest method is to run
+    ```
+    brew gist-logs --config --doctor <formula name>
+    ```
+
   * You can also create a [Gist][] manually. Include the following:
      1. The output from `HOMEBREW_MAKE_JOBS=1 brew install -v <formula name> 2>&1`
      2. The contents of the largest numbered log in `~/Library/Logs/Homebrew/<formula name>`, e.g. `03.make`
-     3. The output from `brew doctor`
-     4. The output from `brew --config`
-  * If you are reporting a bug rather than a build failure, please include `brew --config`, `brew doctor`, and enough information to reliably reproduce the bug.
+     3. The output from `brew config` and `brew doctor`
+  * If you are reporting a bug rather than a build failure, please include `brew config`, `brew doctor`, and enough information to reliably reproduce the bug.
 
 4. Include a link to the gist in your new issue
   * Be sure to use the `https:` URL (i.e. the URL in your browser's address bar), not the `git`: URL.
