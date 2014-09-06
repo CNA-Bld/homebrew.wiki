@@ -1,57 +1,55 @@
-<big><big>
-PLEASE,<br>
-PLEASE,<br>
-PLEASE run `brew update` and `brew doctor` *BEFORE CREATING AN ISSUE*!</big></big>
+## Read this first!
 
-<big><big>If you create an issue, please copy the output of running
+Please run `brew update` and `brew doctor` *before* creating an issue!
 
- * `brew --config`
- * `brew doctor`
- * `brew install -v <formula name> 2>&1`
+If you create an issue, please also create a [Gist][] by running
 
-and paste it into a [Gist](https://gist.github.com), and provide a link to this gist in your issue.</big></big>
-
-<big><big>Thank you!</big></big>
-
-## 1) Check for Common Issues
-* Run `brew update` — then try again.
-* Run `brew doctor` — the doctor diagnoses common issues.
-* Try using the old environment, e.g. run `brew install --env=std graphviz`.
-* If you’re installing something Java-related, maybe you need the [Java Developer Update][] or [JDK 7][]?
-* Check that *Command Line Tools for Xcode* (CLT) and/or *Xcode* are up to date.
-* If things fail with permissions errors you should check the permissions in `/usr/local`. If you’re unsure what to do, you can:
-```bash
-sudo chown -R $(whoami) /usr/local
 ```
-But really you should know what you’re doing.
-* Read through the [[Common Issues]] page
+brew gist-logs --config --doctor <formula name>
+```
 
+and include a link to the gist in the issue.
 
- \* <sub> `brew --config` will list these versions. If you have Xcode installed, check the App Store for upgrades and in Preferences for CLT upgrades. If you only have the CLT installed, then check [Apple Developer][].</sub>
-
-### Listen to Dr. Brew
-
-* __Update your Xcode and Command Line Tools for Xcode!__ Make sure that Xcode is up-to-date in the App Store. Check the CLT package is up-to-date (either via Xcode, Preferences or at [Apple Developer][]).
-* If `brew doctor` warns about unbrewed dylibs, **these seriously cause build trouble**. Yes, we know it’s hard to know what to do with this warning. But it’s hard to advise!
-* If `brew doctor` tells you to reinstall Xcode. If you have Xcode 4.3 or later, and `clang --version` returns an outdated version, but `xcrun clang --version` returns a newer. Then you'll need to reinstall Command Line Tools. Uninstall using **[remove_CLI_tools.sh](http://www.cocoanetics.com/2012/07/you-dont-need-the-xcode-command-line-tools/)** script, reopen Xcode and you should be able to install Command Line Tools again. Finally, `clang --version` should show the correct version.
-
-## 2) File a Ticket for the Bug
-
-We’ll fix the bug if you ticket it. In the following instructions replace *\<formula name>* with the name of the formula that failed to build.
-
-1. [Create a new ticket](https://github.com/Homebrew/homebrew/issues/new). If the formula comes from another tap, like [josegonzalez/php](https://github.com/josegonzalez/homebrew-php/) or [homebrew/dupes](https://github.com/Homebrew/homebrew-dupes/), please create a ticket there;
-2. Title it “\<formula name> failed to build on 10.x”, where 10.x is your version of OS X;
-3. Upload relevant debugging information by either:
-  * Manually creating a new [Gist](https://gist.github.com), that contains the following:
-     1. The output from `HOMEBREW_MAKE_JOBS=1 brew install -v <formula name> 2>&1`,
-     2. The contents of the largest numbered log in `~/Library/Logs/Homebrew/<formula name>`, e.g. `03.make`,
-     3. The output from `brew doctor`, and
-     4. The output from `brew --config`.
-  * Alternatively, use `brew gist-logs --config --doctor <formula name>`.
-4. Link to the gist in your ticket. Be sure to post the `https:` link from the browser bar and not the `git:` link.
+Read on for more detailed instructions.
 
 Thank you!
 
+## Check for common issues
+* Run `brew update` — then try again.
+* Run `brew doctor` — the doctor diagnoses common issues.
+* Read through the [[Common Issues]] page.
+* If you’re installing something Java-related, maybe you need the [Java Developer Update][] or [JDK 7][]?
+* Check that **Command Line Tools for Xcode (CLT)** and/or **Xcode** are up to date.
+* If things fail with permissions errors, check the permissions in `/usr/local`. If you’re unsure what to do, you can `sudo chown -R $(whoami) /usr/local`.
+
+#### Listen to Dr. Brew
+
+* **Update Xcode and/or Command Line Tools for Xcode!** Make sure that Xcode is up-to-date in the App Store. Check that the CLT package is up-to-date (either via Xcode, Preferences or at [Apple Developer][]).
+* If `brew doctor` warns about unbrewed dylibs, be advised that they are **very likely to cause build problems**.
+
+## Create an issue
+
+1. Check to see if the issue has already been reported
+  * Browse open issues on the [issue tracker](https://github.com/Homebrew/homebrew/issues) to see if someone else has reported the same problem.
+  * Make sure you check issues on the correct repository. If the formula is part of a tap, like [homebrew-science](https://github.com/Homebrew/homebrew-science) or [homebrew-dupes](https://github.com/Homebrew/homebrew-dupes), check there.
+
+2. [Create an issue](https://github.com/Homebrew/homebrew/issues/new)
+  * Again, make sure you file the issue against the correct repository.
+  * Title it "\<formula name> failed to build on 10.x", where \<formula name> is the name of the formula that failed to build, and 10.x is the version of OS X you are using
+
+3. Upload a [Gist][] with relevant debugging information
+  * The simplest way is to run `brew gist-logs --config --doctor <formula name>`
+  * You can also create a [Gist][] manually. Include the following:
+     1. The output from `HOMEBREW_MAKE_JOBS=1 brew install -v <formula name> 2>&1`
+     2. The contents of the largest numbered log in `~/Library/Logs/Homebrew/<formula name>`, e.g. `03.make`
+     3. The output from `brew doctor`
+     4. The output from `brew --config`
+
+4. Include a link to the gist in your new issue
+  * Be sure to use the `https:` URL (i.e. the URL in your browser's address bar), not the `git`: URL.
+
+Thank you!
+[Gist]:https://gist.github.com
 [Apple Developer]:https://developer.apple.com/downloads
 [Java Developer Update]:http://support.apple.com/kb/DL1572
 [JDK 7]:http://docs.oracle.com/javase/7/docs/webnotes/install/mac/mac-install-faq.html
