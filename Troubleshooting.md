@@ -47,7 +47,7 @@ Thank you!
   * If you are reporting a bug rather than a build failure, please include `brew config`, `brew doctor`, and enough information to reliably reproduce the bug.
 
 3. Include a link to the gist in your new issue
-  * Be sure to use the `https:` URL (i.e. the URL in your browser's address bar), not the `git`: URL.
+  * Be sure to use the `https:` URL (i.e. the URL in your browser's address bar), not the `git:` URL.
 
 [Gist]:https://gist.github.com
 [Apple Developer]:https://developer.apple.com/downloads
