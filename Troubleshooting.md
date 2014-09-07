@@ -5,7 +5,7 @@ Please run `brew update` and `brew doctor` *before* creating an issue!
 If you create an issue, please also create a [Gist][] by running
 
 ```
-brew gist-logs --config --doctor <formula name>
+brew gist-logs <formula name>
 ```
 
 and include a link to the gist in the issue.
@@ -39,7 +39,7 @@ Thank you!
   * Otherwise, choose a title that best describes the problem you are experiencing.
 
 2. Upload a [Gist][] with relevant debugging information
-  * The simplest method is to run `brew gist-logs --config --doctor <formula name>`
+  * The simplest method is to run `brew gist-logs <formula name>`
   * You can also create a [Gist][] manually. Include the following:
      1. The output from `HOMEBREW_MAKE_JOBS=1 brew install -v <formula name> 2>&1`
      2. The contents of the largest numbered log in `~/Library/Logs/Homebrew/<formula name>`, e.g. `03.make`
