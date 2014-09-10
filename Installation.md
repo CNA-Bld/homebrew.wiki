@@ -1,5 +1,5 @@
 The suggested and easiest way to install Homebrew is on the
-[homepage](http://brew.sh/).
+[homepage](http://brew.sh).
 
 The standard script installs Homebrew to `/usr/local` so that
 [[you don’t need sudo|FAQ#wiki-sudo]] when you `brew install`. It is a
@@ -12,12 +12,12 @@ There are other ways to install Homebrew which provide you with more
 flexibility. They are listed below the requirements.
 
 ## Requirements
--   An Intel CPU <sup>[1](#1)</sup>
--   OS X 10.5 or higher <sup>[2](#2)</sup>
--   Command Line Tools for Xcode: `xcode-select --install`,
-    https://developer.apple.com/downloads or
-    [Xcode](http://itunes.apple.com/us/app/xcode/id497799835) <sup>[3](#3)</sup>
--   A Bourne-compatible shell for installation (e.g. bash or zsh) <sup>[4](#4)</sup>
+* An Intel CPU <sup>[1](#1)</sup>
+* OS X 10.5 or higher <sup>[2](#2)</sup>
+* Command Line Tools for Xcode: `xcode-select --install`,
+  https://developer.apple.com/downloads or
+  [Xcode](http://itunes.apple.com/us/app/xcode/id497799835) <sup>[3](#3)</sup>
+* A Bourne-compatible shell for installation (e.g. bash or zsh) <sup>[4](#4)</sup>
 
 If you want to build software that utilizes X11 components, you’ll need
 to install [XQuartz](https://xquartz.macosforge.org). Apple provided a
@@ -38,10 +38,9 @@ The latest versions are “Update 10” for 10.5 and “Update 9” for 10.6.
 Just extract (or `git clone`) Homebrew wherever you want. Just
 avoid:
 
--   Directories with spaces in them because build scripts are dumb and
-    can’t handle spaces.
--   `/sw` and `/opt/local` because build scripts get confused when
-    Homebrew is there instead of Fink or MacPorts, respectively.
+* Directories with names that contain spaces. Homebrew itself can handle spaces, but many build scripts cannot.
+* `/sw` and `/opt/local` because build scripts get confused when
+Homebrew is there instead of Fink or MacPorts, respectively.
 
 However do yourself a favor and install to `/usr/local`. Some things may
 not build when installed elsewhere. One of the reasons Homebrew just
@@ -52,16 +51,16 @@ to `/usr/local`. *Pick another prefix at your peril!*
 
 ### Untar anywhere and then symlink the `brew` command elsewhere
 You can also install Homebrew into e.g.
-<code>~/Developer</code> and then symlink the brew command into <code>/usr/local/bin</code> .
+`~/Developer` and then symlink the brew command into `/usr/local/bin`.
 
-Everything will install into </code>~/Developer</code>, but your
+Everything will install into `~/Developer`, but your
 brew command is still in the path. **NOTE** that Homebrew will still
-need to create symlinks into <code>/usr/local</code> or nothing will
+need to create symlinks into `/usr/local` or nothing will
 work! But the actual files are installed to
-<code>~/Developer/Cellar</code>.
+`~/Developer/Cellar`.
 
 ### Multiple installations
-Create a Homebrew installation wherever you extract the tarball. Whichever brew command is called is where the packages will be installed. You can use this as you see fit, e.g. a system set of libs in <code>/usr/local</code> and tweaked formulae for development in <code>~/homebrew</code>.
+Create a Homebrew installation wherever you extract the tarball. Whichever brew command is called is where the packages will be installed. You can use this as you see fit, e.g. a system set of libs in `/usr/local` and tweaked formulae for development in `~/homebrew`.
 
 Let’s say you are developing an app that must distribute Taglib. Add
 Homebrew as a git submodule for your project and then make Xcode
