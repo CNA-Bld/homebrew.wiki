@@ -85,8 +85,8 @@ Uninstallation is documented in the [[FAQ]].
     PowerPC and Tiger branches from other users in the fork network. See
     [[Interesting Taps & Branches]].
 
-<a name="2"><sup>2</sup></a> 10.7 or higher is recommended. 10.6 and 10.5 are supported on a
-    best-effort basis.
+<a name="2"><sup>2</sup></a> 10.7 or higher is recommended. 10.6 is supported on a
+    best-effort basis. For 10.4 and 10.5, see [Tigerbrew](https://github.com/mistydemeo/tigerbrew).
 
 <a name="3"><sup>3</sup></a> Most formulae require a compiler. A handful require a full Xcode
     installation. You can install Xcode, the CLT, or both; Homebrew
