@@ -45,6 +45,8 @@ Tools available for your platform:
   5.0.1     | -           | -           | -                | -           | 5.0 (clang-500.2.79) (based on LLVM 3.3svn)
   5.1       | -           | -           | -                | -           | 5.1 (clang-503.0.38) (based on LLVM 3.4svn)
   5.1.1     | -           | -           | -                | -           | 5.1 (clang-503.0.40) (based on LLVM 3.4svn)
+  6.0       | -           | -           | -                | -           |  6.0 (clang-600.0.51) (based on LLVM 3.5svn)
+
 
 
 ## References to Xcode and compiler versions in code
