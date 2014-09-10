@@ -62,13 +62,6 @@ work! But the actual files are installed to
 ### Multiple installations
 Create a Homebrew installation wherever you extract the tarball. Whichever brew command is called is where the packages will be installed. You can use this as you see fit, e.g. a system set of libs in `/usr/local` and tweaked formulae for development in `~/homebrew`.
 
-Let’s say you are developing an app that must distribute Taglib. Add
-Homebrew as a git submodule for your project and then make Xcode
-`$PROJECT_ROOT/homebrew/bin/brew install taglib` as part of the build
-process. This way you can easily build Taglib, tweak its build options
-as you like (`brew edit taglib`) and let the Homebrew community worry
-about keeping Taglib up to date for you.
-
 ### Ignoring SSL certificate errors (not recommended)
 The instructions on the homepage use `curl` to download a Ruby script
 from GitHub over HTTPS. Older versions of OS X may not have the necessary CA
