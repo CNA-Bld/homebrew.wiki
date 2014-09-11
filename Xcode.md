@@ -5,7 +5,7 @@ Tools available for your platform:
    OS X Version      | Supported Xcode Versions    | Supported CLT Versions
   -------------------|-----------------------------|----------------------------
    10.5              | 3.1.4                       | N/A
-   10.6              | 3.2.6, 4.2                  | N/A
+   10.6              | 3.2.6                       | N/A
    10.7              | 4.6.3                       | April 2013
    10.8              | 5.1.1                       | April 2014
    10.9              | 5.1.1                       | April 2014
