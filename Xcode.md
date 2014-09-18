@@ -8,7 +8,7 @@ Tools available for your platform:
    10.6              | 3.2.6                       | N/A
    10.7              | 4.6.3                       | April 2013
    10.8              | 5.1.1                       | April 2014
-   10.9              | 5.1.1                       | April 2014
+   10.9              | 6.0.1                       | September 2014 (for Xcode 6)
 
 ## Compiler Version Database
 
@@ -46,7 +46,7 @@ Tools available for your platform:
   5.1       | —           | —           | —                | —           | 5.1 (503.0.38)  | 3.4
   5.1.1     | —           | —           | —                | —           | 5.1 (503.0.40)  | 3.4
   6.0       | —           | —           | —                | —           | 6.0 (600.0.51)  | 3.5
-
+  6.0.1     | —           | —           | —                | —           | 6.0 (600.0.51)  | 3.5
 
 
 ## References to Xcode and compiler versions in code
