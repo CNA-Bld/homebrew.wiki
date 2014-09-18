@@ -13,7 +13,7 @@ flexibility. They are listed below the requirements.
 
 ## Requirements
 * An Intel CPU <sup>[1](#1)</sup>
-* OS X 10.5 or higher <sup>[2](#2)</sup>
+* OS X 10.6 or higher <sup>[2](#2)</sup>
 * Command Line Tools for Xcode: `xcode-select --install`,
   https://developer.apple.com/downloads or
   [Xcode](http://itunes.apple.com/us/app/xcode/id497799835) <sup>[3](#3)</sup>
