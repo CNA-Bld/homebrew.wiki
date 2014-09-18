@@ -2,7 +2,7 @@
 Homebrew supports and recommends the latest Xcode and/or Command Line
 Tools available for your platform:
 
-   OS X Version      | Supported Xcode Versions    | Supported CLT Versions
+   OS X Version      | Supported Xcode Version     | Supported CLT Version
   -------------------|-----------------------------|----------------------------
    10.5              | 3.1.4                       | N/A
    10.6              | 3.2.6                       | N/A
