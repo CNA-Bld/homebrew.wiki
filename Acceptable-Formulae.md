@@ -37,9 +37,8 @@ We also maintain [a tap](https://github.com/Homebrew/homebrew-dueps) that
 contains many duplicates not otherwise found in Homebrew.
 
 ### We don’t like tools that upgrade themselves
-e.g. recently we removed the formula for npm. We worked with the
-maintainer of npm to do this. It was the best decision for npm and
-Homebrew.
+Software that can upgrade itself does not integrate well with Homebrew's own
+upgrade functionality.
 
 ### We don’t like install-scripts that download things
 Because that circumvents our hash-checks, makes finding/fixing bugs
@@ -73,7 +72,7 @@ If not, then put bindings in the formula they bind to. This is more
 useful to people. Just install the stuff! Having to faff around with
 foo-ruby foo-perl etc. sucks.
 
-### Niche (or self-submitted) Stuff<a name="Niche_Stuff"></a>
+### Niche (or self-submitted) Stuff
 The software in question must be
 * maintained
 * known
