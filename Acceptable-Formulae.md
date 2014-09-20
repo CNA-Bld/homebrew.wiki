@@ -72,7 +72,7 @@ If not, then put bindings in the formula they bind to. This is more
 useful to people. Just install the stuff! Having to faff around with
 foo-ruby foo-perl etc. sucks.
 
-### Niche (or self-submitted) Stuff
+### Niche (or self-submitted) Stuff<a name="Niche_Stuff"></a>
 The software in question must be
 * maintained
 * known
