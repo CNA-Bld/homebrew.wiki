@@ -20,7 +20,9 @@ There are exceptions:
 * Libraries that provide functionality or contain security updates not found in
   the system version
 * Things that are **designed to be installed in parallel to earlier versions of
-  themselves**:
+  themselves**
+
+#### Examples
 
   Formula         | Reason
   ---             | ---
