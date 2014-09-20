@@ -3,36 +3,38 @@ Some formulae should not go in
 additional [[Interesting Taps & Branches]] and anyone can start his/her
 own!
 
-### We really don’t like dupes in Homebrew/homebrew
-*However, we do like dupes in [the tap](https://github.com/Homebrew/homebrew-dupes)!*
-
+### We try hard to avoid dupes in Homebrew/homebrew
 Stuff that comes with OS X or is a library that is provided by
-[RubyGems, CPAN or
-PyPi](http://github.com/Homebrew/homebrew/wiki/Gems,-Eggs-and-Perl-Modules)
-should not be duped. There are good reasons for this:
+[RubyGems, CPAN or PyPi](http://github.com/Homebrew/homebrew/wiki/Gems,-Eggs-and-Perl-Modules)
+should not be duplicated. There are good reasons for this:
 
 * Duplicate libraries regularly break builds
 * Subtle bugs emerge with duplicate libraries, and to a lesser extent,
 duplicate tools
-* We want you to try harder to make your formula work with what OS X
-comes with
+* We want our formulae to work with what comes with OS X
 
-There are exceptions. Mainly for stuff that is **very well designed to
-be installed in parallel to other versions of itself** or for stuff that
-people **really need**:
+There are exceptions:
 
-  Formula      | Reason
-  ---          | ---
-  Ruby         | People need version 2.0
-  Python       | People want version 2.7 and 3.x
-  Bash         | Version 4 is cool
-  Emacs        | [Too popular to move to dupes](https://github.com/Homebrew/homebrew/pull/21594#issuecomment-21968819)
-  Subversion   | For some tasks Homebrew requires a newer version than OS X 10.5 provides
-  Zsh          | This was a mistake, but it’s a bit too late to remove it
-  libcurl      | Some formulae require a newer version than OS X 10.5 provides
-  openssl      | Some formulae require a newer version than OS X 10.5 provides
-  libxml2      | The version that is bundled with OS X has some notable crash bugs
-  cairo        | Cairo is not provided by OS X 10.5, and some formulae require a newer version on 10.6 as well
+* Programs that a user will regularly interact with directly, like editors and
+  language runtimes
+* Libraries that provide functionality or contain security updates not found in
+  the system version
+* Things that are **designed to be installed in parallel to earlier versions of
+  themselves**:
+
+  Formula         | Reason
+  ---             | ---
+  ruby, python    | People want newer versions
+  bash            | OS X's bash is stuck at 3.2 because newer versions are licensed under GPLv3
+  zsh             | This was a mistake, but it’s too late to remove it
+  emacs, vim      | [Too popular to move to dupes](https://github.com/Homebrew/homebrew/pull/21594#issuecomment-21968819)
+  subversion      | Originally added for 10.5, but people want the latest version
+  libcurl         | Some formulae require a newer version than OS X provides
+  openssl         | OS X's openssl is deprecated
+  libxml2         | Historically, OS X's libxml2 has been buggy
+
+We also maintain [a tap](https://github.com/Homebrew/homebrew-dueps) that
+contains many duplicates not otherwise found in Homebrew.
 
 ### We don’t like tools that upgrade themselves
 e.g. recently we removed the formula for npm. We worked with the
