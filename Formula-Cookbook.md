@@ -238,6 +238,8 @@ end
 
 See [ansible](https://github.com/Homebrew/homebrew/blob/master/Library/Formula/ansible.rb) for an example of a formula that does this well. The end-result means the user doesn't have to faff with `pip` or Python and can just run `ansible`.
 
+[This script](https://raw.githubusercontent.com/tdsmith/labmisc/master/mkpydeps) can help you generate resource stanzas for the dependencies of your Python application.
+
 If your formula needs a gem or python module and it can't be made into a resource you’ll need to check for these external dependencies:
 
 ```ruby
