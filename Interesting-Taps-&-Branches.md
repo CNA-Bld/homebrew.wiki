@@ -71,6 +71,8 @@ You can be added as a maintainer for one of the Homebrew organization taps and a
 *   [iMichka/MacVTKITKPythonBottles](https://github.com/iMichka/homebrew-MacVTKITKPythonBottles)
     - VTK and ITK binaries with Python wrapping.
 
+*   [edavis/emacs](https://github.com/edavis/homebrew-emacs)
+    - A tap for Emacs packages.
 
 ## Interesting Branches (aka forks)
 
