@@ -45,7 +45,7 @@ upgrade functionality.
 ### We don’t like install-scripts that download things
 Because that circumvents our hash-checks, makes finding/fixing bugs
 harder, often breaks patches and disables the caching. Almost always you
-can add a second formula into the main formula file to handle the
+can add a resource to the formula file to handle the
 separate download and then the installer script will not attempt to load
 that stuff on demand. Or there is a command line switch where you can
 point it to the downloaded archive in order to avoid loading.
