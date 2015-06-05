@@ -1,3 +1,4 @@
 * Prioritization of Taps is automatically followed **only** when the command is `brew install`.
 * For commands where it makes no sense to check the prioritization (such as `brew uninstall`), throw `TapFormulaAmbiguityError`. We need to check the code to see if all these commands properly rescue the exception to behave correctly. (These commands are mainly those using `ARGV.keg` instead of `ARGV.formulae`.)
+* New feature for `brew search` to put formulae with same name together and inform the user which one will be installed when using `brew install`.
 * For other commands like `brew audit`, throw `TapFormulaAmbiguityError` and warn the user about *all* possible formulae with the same name and ask the user to use the fully qualified name.
