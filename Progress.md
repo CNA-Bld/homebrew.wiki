@@ -30,9 +30,7 @@ This command is working and it now displays priority indexes of taps. However, a
 
 # What does not work properly
 
-### `brew deps`, `brew edit`, `brew uses` and `brew postinstall` (and many other)
-
-They now share the logic with `brew install`, which should not be the case.
+`brew deps`, `brew edit`, `brew uses` and `brew postinstall` now share the logic with `brew install`, which should not be the case.
 
 # Not Tested and Likely to Have Problems
 
