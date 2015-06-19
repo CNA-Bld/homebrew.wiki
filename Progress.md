@@ -4,7 +4,7 @@
 
 `brew tap` now supports an additional argument `--priority=xx` where `xx` is the assigned priority index. The priority index has an allowed range from 00 to 99 (both inclusive) and the core formulae always have an index of 50. If `brew tap` is called on an already tapped tap, its priority index will be updated. By default (if tapped without the argument), the priority index will be set to 99.
 
-If two or more taps have same priority indexes, users will be warned when the index is set. (This also applies if the user attempts to set the index to 50, which is for core formulae.)
+If two or more taps have same priority indexes, users will be warned when the index is set. (This also applies if the user attempts to set the index to 50, which will be the same with core formulae.)
 
 Output of `brew tap` with no arguments as well as `brew tap-info` now includes priority indexes of the taps.
 
